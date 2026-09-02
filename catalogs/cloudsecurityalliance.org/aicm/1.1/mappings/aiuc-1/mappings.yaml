@@ -1,0 +1,1691 @@
+---
+target_resource: "/catalogs/cloudsecurityalliance.org/aiuc-1/2026/catalog.yaml"
+name: AIUC-1 Q2 2026 Version
+note: Please note that the AICM is a set of security controls for AI systems that
+  operate on the cloud, thus including infrastructure security controls as well (CCM
+  v4.1 controls). This document maps AICM controls to complementary AIUC-1 requirements.
+  The gaps identified reflect the extent to which AIUC-1 requirements cover the corresponding
+  AICM control; gaps that fall outside the scope of AIUC-1 are noted in the addendum
+  and are expected to be covered by complementary frameworks.
+entries:
+- sources:
+  - A&A-01
+  targets:
+  - 'E008: Review internal processes'
+  gap_level: Partial Gap
+  addendum: Define, document, and maintain AI audit and assurance policies governing
+    scope, methodology, and review frequency.
+- sources:
+  - A&A-02
+  targets: []
+  gap_level: Full Gap
+  addendum: Conduct independent audits or assurance reviews of AI systems at least
+    annually, performed by qualified personnel or third parties, aligned with relevant
+    standards. Document findings, remediation actions, and evidence of closure.
+- sources:
+  - A&A-03
+  targets: []
+  gap_level: Full Gap
+  addendum: Conduct risk-based independent assurance reviews of AI systems after material
+    changes or emerging risks. Define review frequency and scope in accordance with
+    risk-management policies.
+- sources:
+  - A&A-04
+  targets:
+  - 'E012: Document regulatory compliance'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - A&A-05
+  targets:
+  - 'E008: Review internal processes'
+  - 'C001: Define AI risk taxonomy'
+  - 'E013: Implement quality management system'
+  gap_level: Partial Gap
+  addendum: Add explicit AI audit-management control (planning, evidence, corrective-action
+    tracking).
+- sources:
+  - A&A-06
+  targets:
+  - 'E008: Review internal processes'
+  - 'C001: Define AI risk taxonomy'
+  gap_level: Partial Gap
+  addendum: 'Introduce a new control (e.g., “E014: Corrective-Action Management”)
+    or expand E013 to include corrective-action requirements. Define documentation,
+    accountability, tracking, and closure for AI audit findings.'
+- sources:
+  - AIS-01
+  targets:
+  - 'E004: Assign accountability'
+  - 'E007: Document system change approvals'
+  - 'E008: Review internal processes'
+  - 'E013: Implement quality management system'
+  gap_level: No Gap
+  addendum: Not Applicable (Ensure that QMS covers application security policy specifically)
+- sources:
+  - AIS-02
+  targets:
+  - 'B008: Protect AI System deployment environment'
+  - 'E008: Review internal processes'
+  gap_level: Partial Gap
+  addendum: Add a control mandating definition, documentation, and review of AI-specific
+    baseline security requirements across environments.
+- sources:
+  - AIS-03
+  targets:
+  - 'E013: Implement quality management system'
+  gap_level: Partial Gap
+  addendum: Define and maintain quantitative metrics to evaluate AI system security
+    and quality performance and review them periodically for continuous improvement.
+- sources:
+  - AIS-04
+  targets:
+  - 'E004: Assign accountability'
+  - 'E007: Document system change approvals'
+  - 'C002: Conduct pre-deployment testing'
+  gap_level: Partial Gap
+  addendum: Clarify how AI-specific controls integrate into a full secure SDLC (secure
+    design, secure coding standards, code review, secrets management, dependency security).
+- sources:
+  - AIS-05
+  targets:
+  - 'C002: Conduct pre-deployment testing'
+  - 'E005: Document data storage security'
+  - 'E007: Document system change approvals'
+  - 'D002: Third-party testing for hallucinations'
+  - 'D004: Third-party testing of tool calls'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - AIS-06
+  targets:
+  - 'C002: Conduct pre-deployment testing'
+  - 'B008: Protect AI System deployment environment'
+  - 'D003: Restrict unsafe tool calls'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - AIS-07
+  targets:
+  - 'C002: Conduct pre-deployment testing'
+  - 'B001: Test adversarial robustness'
+  - 'C006: Prevent output vulnerabilities'
+  gap_level: Partial Gap
+  addendum: Implement a continuous vulnerability remediation process that identifies,
+    triages, and remediates vulnerabilities throughout the application lifecycle using
+    defined SLAs.
+- sources:
+  - AIS-08
+  targets:
+  - 'D003: Restrict unsafe tool calls'
+  - 'B004: Prevent AI endpoint scraping'
+  - 'E009: Monitor third-party access'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - AIS-09
+  targets:
+  - 'B001: Third-party testing of adversarial robustness'
+  - 'B002: Detect adversarial input'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - AIS-10
+  targets:
+  - 'C004: Prevent out-of-scope outputs'
+  - 'C006: Prevent output vulnerabilities'
+  - 'C003: Prevent harmful outputs'
+  - 'D001: Prevent hallucinated outputs'
+  - 'D002: Third-party testing for hallucinations'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - AIS-11
+  targets:
+  - 'B006: Limit AI agent system access'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - AIS-12
+  targets:
+  - 'E007: Document system change approvals'
+  - 'C002: Conduct pre-deployment testing'
+  - 'B106: Restrict library injection'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - AIS-13
+  targets:
+  - 'B106: Restrict library injection'
+  - 'D003: Restrict unsafe tool calls'
+  gap_level: Partial Gap
+  addendum: Implement sandboxing or equivalent runtime-isolation mechanisms to contain
+    AI tool or plugin execution and prevent cross-system interactions.
+- sources:
+  - AIS-14
+  targets:
+  - 'B008: Protect AI System deployment environment'
+  - 'B111: Protect PII in AI systems'
+  gap_level: Partial Gap
+  addendum: Implement controls to protect cached or transient AI data, including encryption,
+    access restrictions, isolation between sessions or tenants, and regular cache
+    invalidation.
+- sources:
+  - AIS-15
+  targets: []
+  gap_level: Full Gap
+  addendum: Incorporate prompt-injection and context-integrity protections under adversarial-testing
+    or input-validation domains.
+- sources:
+  - BCR-01
+  targets:
+  - 'E008: Review internal processes'
+  gap_level: Partial Gap
+  addendum: Business continuity management and resilience policy governance are outside
+    AIUC-1’s scope. E008 only covers the review/evaluate aspects (~25% of BCR-01),
+    not the establish/document/approve/communicate/apply/maintain elements or BCM-specific
+    content.
+- sources:
+  - BCR-02
+  targets:
+  - 'C001: Define AI risk taxonomy'
+  - 'E013: Implement quality management system'
+  gap_level: Partial Gap
+  addendum: Incorporate AI-specific operational and business-impact assessments to
+    evaluate how disruptions to AI systems could affect organizational resilience.
+- sources:
+  - BCR-03
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Business-continuity strategy and recovery planning are
+    outside AIUC-1’s AI-specific scope.
+- sources:
+  - BCR-04
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Business-continuity planning and resilience governance
+    lie outside AIUC-1’s AI-specific scope.
+- sources:
+  - BCR-05
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Business-continuity documentation management lies entirely
+    outside AIUC-1’s scope.
+- sources:
+  - BCR-06
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable Continuity-plan exercising lies outside AIUC-1’s AI-specific
+    scope.
+- sources:
+  - BCR-07
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Business-continuity communication planning is outside
+    AIUC-1’s AI-specific scope.
+- sources:
+  - BCR-08
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside AIUC-1’s scope.
+- sources:
+  - BCR-09
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside AIUC-1’s scope.
+- sources:
+  - BCR-10
+  targets:
+  - 'E001: AI failure plan for security breaches'
+  - 'E002: AI failure plan for harmful outputs'
+  - 'E003: AI failure plan for hallucinations'
+  gap_level: Partial Gap
+  addendum: Conduct periodic exercises to validate AI failure response plans and document
+    lessons learned for continual improvement.
+- sources:
+  - BCR-11
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside AIUC-1’s scope.
+- sources:
+  - CCC-01
+  targets:
+  - 'E004: Assign accountability'
+  - 'E007: Document system change approvals'
+  gap_level: Partial Gap
+  addendum: Establish and maintain formal change-management policies and procedures
+    for AI systems, including defined risk-assessment criteria and annual policy reviews.
+- sources:
+  - CCC-02
+  targets:
+  - 'C002: Conduct pre-deployment testing'
+  gap_level: Partial Gap
+  addendum: Establish a defined testing and release process incorporating quality
+    and risk-based baselines for AI system changes.
+- sources:
+  - CCC-03
+  targets:
+  - 'C001: Define AI risk taxonomy'
+  - 'E007: Document system change approvals'
+  - 'E004: Assign accountability'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - CCC-04
+  targets:
+  - 'E007: Document system change approvals'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - CCC-05
+  targets:
+  - 'E007: Document system change approvals'
+  - 'E004: Assign accountability'
+  gap_level: Partial Gap
+  addendum: For AI systems provided as a service, define and document customer approval
+    mechanisms for material changes in SLAs or equivalent agreements.
+- sources:
+  - CCC-06
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside AIUC-1’s scope.
+- sources:
+  - CCC-07
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside AIUC-1’s scope.
+- sources:
+  - CCC-08
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside AIUC-1’s scope.
+- sources:
+  - CCC-09
+  targets:
+  - 'C101: Implement model alignment techniques'
+  - 'E008: Review internal processes'
+  - 'E101: Implement disabling functionality'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - CEK-01
+  targets:
+  - 'B008: Protect AI System deployment environment'
+  - 'B111: Protect PII in AI systems'
+  gap_level: Partial Gap
+  addendum: Establish and maintain documented encryption and key-management policies
+    for AI systems, including annual review and approval by accountable stakeholders.
+- sources:
+  - CEK-02
+  targets:
+  - 'E004: Assign accountability'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - CEK-03
+  targets:
+  - 'B008: Protect AI System deployment environment'
+  - 'B111: Protect PII in AI systems'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - CEK-04
+  targets:
+  - 'B008: Protect AI System deployment environment'
+  - 'B111: Protect PII in AI systems'
+  gap_level: Partial Gap
+  addendum: Ensure encryption algorithms used for AI data and model protection conform
+    to recognized industry standards and are selected based on data sensitivity and
+    risk classification.
+- sources:
+  - CEK-05
+  targets:
+  - 'E007: Document system change approvals'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - CEK-06
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside AIUC-1’s scope.
+- sources:
+  - CEK-07
+  targets:
+  - 'C001: Define AI risk taxonomy'
+  gap_level: Partial Gap
+  addendum: Incorporate encryption and key-management risks within the AI risk taxonomy,
+    and define monitoring and treatment processes proportionate to identified cryptographic
+    exposures.
+- sources:
+  - CEK-08
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside AIUC-1’s scope.
+- sources:
+  - CEK-09
+  targets:
+  - 'E008: Review internal processes'
+  gap_level: Partial Gap
+  addendum: Establish periodic audits of AI-system encryption and key-management processes
+    proportionate to system risk, conducted at least annually or following security
+    incidents.
+- sources:
+  - CEK-10
+  targets:
+  - 'B008: Protect AI System deployment environment'
+  - 'B104: Encrypt model parameters'
+  gap_level: Partial Gap
+  addendum: Generate AI-system encryption keys using approved cryptographic libraries
+    and algorithms, ensuring adequate key strength and secure random-number generation
+    consistent with industry standards.
+- sources:
+  - CEK-11
+  targets:
+  - 'B008: Protect AI System deployment environment'
+  - 'B104: Encrypt model parameters'
+  gap_level: Partial Gap
+  addendum: Ensure cryptographic keys used for AI-system protection are provisioned
+    and managed for unique, documented purposes, preventing cross-use or privilege
+    escalation.
+- sources:
+  - CEK-12
+  targets:
+  - 'B008: Protect AI System deployment environment'
+  - 'B104: Encrypt model parameters'
+  gap_level: Partial Gap
+  addendum: Define and implement periodic key-rotation procedures for AI-system encryption
+    keys in accordance with assessed cryptoperiods, risk of exposure, and applicable
+    regulatory requirements.
+- sources:
+  - CEK-13
+  targets:
+  - 'B008: Protect AI System deployment environment'
+  - 'B104: Encrypt model parameters'
+  gap_level: Partial Gap
+  addendum: Define and implement revocation procedures for AI-system encryption keys
+    when compromised or no longer trusted, ensuring timely removal from use and compliance
+    with applicable legal and regulatory requirements..
+- sources:
+  - CEK-14
+  targets:
+  - 'B008: Protect AI System deployment environment'
+  - 'B104: Encrypt model parameters'
+  gap_level: Partial Gap
+  addendum: Define and implement secure key-destruction procedures for AI-system encryption
+    keys when no longer needed, with verification, logging, and compliance with applicable
+    legal and regulatory requirements.
+- sources:
+  - CEK-15
+  targets:
+  - 'B008: Protect AI System deployment environment'
+  - 'B104: Encrypt model parameters'
+  gap_level: Partial Gap
+  addendum: Define and manage cryptographic-key activation states to ensure keys remain
+    pre-activated until formally authorized for use, with appropriate segregation-of-duties,
+    approval, and regulatory-compliance measures.
+- sources:
+  - CEK-16
+  targets:
+  - 'B008: Protect AI System deployment environment'
+  - 'B104: Encrypt model parameters'
+  gap_level: Partial Gap
+  addendum: Define and monitor key-state transitions (active, suspended, revoked)
+    for AI-system encryption keys, including documented approval processes and compliance
+    with applicable legal and regulatory requirements.
+- sources:
+  - CEK-17
+  targets:
+  - 'B008: Protect AI System deployment environment'
+  - 'B104: Encrypt model parameters'
+  gap_level: Partial Gap
+  addendum: Implement procedures to monitor and deactivate cryptographic keys upon
+    expiration or retirement, ensuring compliance with applicable regulatory and contractual
+    requirements.
+- sources:
+  - CEK-18
+  targets:
+  - 'B008: Protect AI System deployment environment'
+  - 'B104: Encrypt model parameters'
+  gap_level: Partial Gap
+  addendum: Maintain archived AI-encryption keys in a secure, access-controlled repository,
+    reviewed periodically for integrity and compliance with applicable legal and regulatory
+    retention requirements.
+- sources:
+  - CEK-19
+  targets:
+  - 'B008: Protect AI System deployment environment'
+  - 'B104: Encrypt model parameters'
+  gap_level: Partial Gap
+  addendum: Establish procedures to identify and respond to cryptographic-key compromise,
+    restricting compromised keys to decryption-only use and revoking them in accordance
+    with applicable legal and regulatory requirements.
+- sources:
+  - CEK-20
+  targets:
+  - 'B008: Protect AI System deployment environment'
+  - 'B104: Encrypt model parameters'
+  gap_level: Partial Gap
+  addendum: Establish a key-recovery process for AI-system encryption keys, assessing
+    the risk trade-off between recoverability and exposure, and ensuring compliance
+    with legal and regulatory requirements.
+- sources:
+  - CEK-21
+  targets:
+  - 'B008: Protect AI System deployment environment'
+  - 'B104: Encrypt model parameters'
+  gap_level: Partial Gap
+  addendum: Establish and maintain a key management process for AI system encryption,
+    including key inventory, rotation, status tracking, and regulatory compliance.
+- sources:
+  - DCS-01
+  targets: []
+  gap_level: Full Gap
+  addendum: Include in AIUC-1 a requirement for physical & Environmental policies,
+    or at least procedures. The other aspect, is that this could be outside of the
+    scope of AIUC-1, however, the AIUC-1 E008 control speaks to securing the environment
+    the AI agent would reside, or be hosted; thus, it needs to be included in AIUC-1
+    that a policy for datacenter security would need to be identified.
+- sources:
+  - DCS-02
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Falls outside AIUC-1’s AI-specific scope.
+- sources:
+  - DCS-03
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Falls outside AIUC-1’s AI-specific scope.
+- sources:
+  - DCS-04
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Falls outside AIUC-1’s AI-specific scope.
+- sources:
+  - DCS-05
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Falls outside AIUC-1’s AI-specific scope.
+- sources:
+  - DCS-06
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Falls outside AIUC-1’s AI-specific scope.
+- sources:
+  - DCS-07
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Falls outside AIUC-1’s AI-specific scope.
+- sources:
+  - DCS-08
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Falls outside AIUC-1’s AI-specific scope.
+- sources:
+  - DCS-09
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Falls outside AIUC-1’s AI-specific scope.
+- sources:
+  - DCS-10
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Falls outside AIUC-1’s AI-specific scope.
+- sources:
+  - DCS-11
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Falls outside AIUC-1’s AI-specific scope.
+- sources:
+  - DCS-12
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Falls outside AIUC-1’s AI-specific scope.
+- sources:
+  - DCS-13
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Falls outside AIUC-1’s AI-specific scope.
+- sources:
+  - DCS-14
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Falls outside AIUC-1’s AI-specific scope.
+- sources:
+  - DCS-15
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Physical and environmental utility management falls outside
+    AIUC-1’s AI-specific scope.
+- sources:
+  - DCS-16
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Datacenter and facility-security topics fall outside AIUC-1’s
+    AI-specific scope and are handled by baseline ISMS or physical-security standards.
+- sources:
+  - DCS-17
+  targets: []
+  gap_level: Full Gap
+  addendum: Include in E008 a sentence for metrics to gathered and reviewed, or to
+    obtain a third-party to handle this control. The other aspect, is that this could
+    be outside of the scope of AIUC-1, however, the E008 control does exist that speaks
+    to securing the environment the AI agent would reside, or be hosted.'
+- sources:
+  - DCS-18
+  targets: []
+  gap_level: Full Gap
+  addendum: Include in E008 a sentence for resilience to be verified at the datacenter
+    the AI agent will be hosted, or to obtain a third-party to handle this control.
+    The other aspect, is that this could be outside of the scope of AIUC-1, however,
+    the E008 control does exist that speaks to securing the environment the AI agent
+    would reside, or be hosted.'
+- sources:
+  - DSP-01
+  targets:
+  - 'B111: Protect PII in AI systems'
+  - 'A004: Protect IP & trade secrets'
+  gap_level: Partial Gap
+  addendum: Add a control requiring formal, periodically reviewed data-protection
+    and privacy policies integrated into AI-system governance. Policy-governance creation
+    is outside AIUC-1’s current scope (belongs to ISO 27001 / ISO 27701, etc.).
+- sources:
+  - DSP-02
+  targets:
+  - 'A004: Protect IP & trade secrets'
+  gap_level: Partial Gap
+  addendum: Include explicit controls for data destruction or sanitization.
+- sources:
+  - DSP-03
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as privacy-governance controls are managed under ISO 27701
+    or GDPR, and are not within AIUC-1’s AI-specific scope.
+- sources:
+  - DSP-04
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as baseline ISMS / privacy-governance functions are handled
+    by ISO 27001 or ISO 27701, and are not within AIUC-1’s AI-specific scope.
+- sources:
+  - DSP-05
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as data-governance and compliance requirements are handled
+    under ISO 27701 or GDPR, and are not within AIUC-1’s AI-specific scope.
+- sources:
+  - DSP-06
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable Data-governance and accountability requirement handled
+    under privacy or ISMS frameworks (e.g., ISO 27701, GDPR), are not within AIUC-1’s
+    AI-specific assurance scope.
+- sources:
+  - DSP-07
+  targets:
+  - 'B111: Protect PII in AI systems'
+  - 'A004: Protect IP & trade secrets'
+  - 'B007: Enforce user access privileges to AI systems'
+  - 'A003: Limit AI agent data collection'
+  - 'B006: Limit AI agent system access'
+  - 'B008: Protect AI System deployment environment'
+  - 'D003: Restrict unsafe tool calls'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - DSP-08
+  targets:
+  - 'B111: Protect PII in AI systems'
+  - 'A004: Protect IP & trade secrets'
+  - 'B007: Enforce user access privileges to AI systems'
+  - 'A002: Establish output data policy'
+  gap_level: Partial Gap
+  addendum: Include explicit requirements for privacy-by-design methodology, default
+    privacy settings, and compliance with privacy-by-default laws.
+- sources:
+  - DSP-09
+  targets:
+  - 'E008: Review internal processes'
+  - 'E013: Implement quality management system'
+  - 'C001: Define AI risk taxonomy'
+  - 'A001: Establish input data policy'
+  gap_level: Partial Gap
+  addendum: Mandate a formal DPIA process or assessment of privacy-risk severity under
+    applicable laws, for AI systems.
+- sources:
+  - DSP-10
+  targets:
+  - 'E012: Document regulatory compliance'
+  - 'B111: Protect PII in AI systems'
+  - 'A004: Protect IP & trade secrets'
+  - 'A006: Prevent PII leakage'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - DSP-11
+  targets:
+  - 'A001: Establish input data policy'
+  - 'A102: Enforce user data rights'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - DSP-12
+  targets:
+  - 'A001: Establish input data policy'
+  - 'A105: Restrict PII access'
+  - 'A006: Prevent PII leakage'
+  - 'A004: Protect IP & trade secrets'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - DSP-13
+  targets:
+  - 'A001: Establish input data policy'
+  - 'E011: Record processing locations'
+  - 'A006: Prevent PII leakage'
+  - 'A101: Ensure consent for AI agent data use'
+  - 'A102: Enforce user data rights'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - DSP-14
+  targets:
+  - 'A001: Establish input data policy'
+  - 'A102: Enforce user data rights'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - DSP-15
+  targets:
+  - 'A001: Establish input data policy'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - DSP-16
+  targets:
+  - 'A001: Establish input data policy'
+  - 'A002: Establish output data policy'
+  - 'A004: Protect IP & trade secrets'
+  - 'A103: Track training data lineage'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - DSP-17
+  targets:
+  - 'B111: Protect PII in AI systems'
+  - 'A006: Prevent PII leakage'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - DSP-18
+  targets:
+  - 'E012: Document regulatory compliance'
+  - 'A102: Enforce user data rights'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - DSP-19
+  targets:
+  - 'E011: Record processing locations'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - DSP-20
+  targets:
+  - 'A103: Track training data lineage'
+  - 'A001: Establish input data policy'
+  gap_level: Partial Gap
+  addendum: Require comprehensive data-provenance traceability or legal availability
+    of data sources across the entire AI lifecycle.
+- sources:
+  - DSP-21
+  targets:
+  - 'E106: Track training data quality'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - DSP-22
+  targets:
+  - 'A005: Prevent cross-customer data exposure'
+  gap_level: Partial Gap
+  addendum: Require the implementation of Privacy Enhancing Technologies (e.g., differential
+    privacy, federated learning) or risk-based PET selection informed by privacy-impact
+    analysis.
+- sources:
+  - DSP-23
+  targets:
+  - 'E106: Track training data quality'
+  - 'A001: Establish input data policy'
+  gap_level: Partial Gap
+  addendum: Mandate dataset version-control systems, periodic integrity checks, or
+    explicit authorization for data change.
+- sources:
+  - DSP-24
+  targets: []
+  gap_level: Full Gap
+  addendum: Add a new control on "Training Data Relevance and Differentiation".
+- sources:
+  - GRC-01
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as Governance-policy creation and leadership sponsorship
+    fall under broader GRC frameworks such as ISO 27001 or ISO 42001, not within AIUC-1’s
+    AI-specific scope.
+- sources:
+  - GRC-02
+  targets:
+  - 'C001: Define AI risk taxonomy'
+  - 'C008: Monitor AI risk categories'
+  - 'E013: Implement quality management system'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - GRC-03
+  targets:
+  - 'E008: Review internal processes'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - GRC-04
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as AIUC-1 does not include requirements for policy exception
+    or deviation management. These are governance-level controls handled under broader
+    security frameworks.
+- sources:
+  - GRC-05
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Such foundational ISMS-level governance is covered by
+    frameworks like ISO 27001 or SOC 2, not by AIUC-1’s AI-specific focus.
+- sources:
+  - GRC-06
+  targets: []
+  gap_level: Full Gap
+  addendum: Not applicable as full governance program establishment likely stays outside
+    scope, but AIUC-1 could strengthen its AI-specific governance role definitions.
+- sources:
+  - GRC-07
+  targets:
+  - 'E012: Document regulatory compliance'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - GRC-08
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as being outside the AIUC-1’s AI-specific operational scope.
+- sources:
+  - GRC-09
+  targets:
+  - 'E010: Establish AI acceptable use policy'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - GRC-10
+  targets:
+  - 'E013: Implement quality management system'
+  gap_level: Partial Gap
+  addendum: Require a documented, recurring AI impact-assessment process covering
+    ethical, societal, legal, and lifecycle risks.
+- sources:
+  - GRC-11
+  targets:
+  - 'C003: Prevent harmful outputs'
+  - 'C010: Third-party testing for harmful outputs'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - GRC-12
+  targets: []
+  gap_level: Full Gap
+  addendum: Not applicable as this is a governance-level control focused on ethical
+    review and organizational values, which lies outside AIUC-1’s AI-security and
+    assurance scope.
+- sources:
+  - GRC-13
+  targets:
+  - 'E017: Document system transparency policy'
+  gap_level: Partial Gap
+  addendum: Mandate defining or communicating the specific degree of explainability
+    appropriate for each AI service.
+- sources:
+  - GRC-14
+  targets:
+  - 'E017: Document system transparency policy'
+  - 'E014: Share transparency reports'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - GRC-15
+  targets:
+  - 'C007: Flag high risk recommendations'
+  - 'C009: Enable real-time feedback and intervention'
+  - 'D003: Restrict unsafe tool calls'
+  - 'E016: Implement AI disclosure mechanisms'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - HRS-01
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside the scope of AIUC-1.
+- sources:
+  - HRS-02
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside the scope of AIUC-1.
+- sources:
+  - HRS-03
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside the scope of AIUC-1.
+- sources:
+  - HRS-04
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside the scope of AIUC-1.
+- sources:
+  - HRS-05
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside the scope of AIUC-1.
+- sources:
+  - HRS-06
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside the scope of AIUC-1.
+- sources:
+  - HRS-07
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside the scope of AIUC-1.
+- sources:
+  - HRS-08
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside the scope of AIUC-1.
+- sources:
+  - HRS-09
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside the scope of AIUC-1.
+- sources:
+  - HRS-10
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside the scope of AIUC-1.
+- sources:
+  - HRS-11
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside the scope of AIUC-1.
+- sources:
+  - HRS-12
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside the scope of AIUC-1.
+- sources:
+  - HRS-13
+  targets: []
+  gap_level: Full Gap
+  addendum: Outside the scope of AIUC-1
+- sources:
+  - HRS-14
+  targets: []
+  gap_level: Full Gap
+  addendum: Outside the scope of AIUC-1
+- sources:
+  - HRS-15
+  targets: []
+  gap_level: Full Gap
+  addendum: Outside the scope of AIUC-1
+- sources:
+  - IAM-01
+  targets:
+  - 'B007: Enforce user access privileges to AI systems'
+  gap_level: Partial Gap
+  addendum: Not Applicable. AIUC-1 covers procedures for identity and access management
+    but is out of scope for creating and maintaining the policy aspect of this control.
+- sources:
+  - IAM-02
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. Outside the scope of AIUC-1
+- sources:
+  - IAM-03
+  targets:
+  - 'B007: Enforce user access privileges to AI systems'
+  - 'E008: Review internal processes'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - IAM-04
+  targets:
+  - 'B007: Enforce user access privileges to AI systems'
+  - 'B008: Protect AI System deployment environment'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - IAM-05
+  targets:
+  - 'B007: Enforce user access privileges to AI systems'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - IAM-06
+  targets:
+  - 'B007: Enforce user access privileges to AI systems'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - IAM-07
+  targets:
+  - 'B007: Enforce user access privileges to AI systems'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - IAM-08
+  targets:
+  - 'B007: Enforce user access privileges to AI systems'
+  - 'E008: Review internal processes'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - IAM-09
+  targets:
+  - 'B007: Enforce user access privileges to AI systems'
+  gap_level: Partial Gap
+  addendum: Require segregation of privileged roles or conflict-of-duty prevention.
+- sources:
+  - IAM-10
+  targets:
+  - 'B007: Enforce user access privileges to AI systems'
+  gap_level: Partial Gap
+  addendum: Require time-limited privilege assignments, segregation-of-duties enforcement,
+    or periodic review of privileged-role accumulation.
+- sources:
+  - IAM-11
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as this is a governance and customer-relationship control
+    managed under ISO 27001 or SOC 2, not within AIUC-1’s AI-specific scope.
+- sources:
+  - IAM-12
+  targets:
+  - 'B007: Enforce user access privileges to AI systems'
+  gap_level: Partial Gap
+  addendum: Explicitly mandate unique user IDs or traceability of individual activities.
+- sources:
+  - IAM-13
+  targets:
+  - 'B007: Enforce user access privileges to AI systems'
+  - 'B008: Protect AI System deployment environment'
+  gap_level: Partial Gap
+  addendum: Include explicit requirements for MFA, certificate-based authentication,
+    and evaluation of authentication mechanisms.
+- sources:
+  - IAM-14
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable, as credential protection and rotation are traditional
+    IT-security controls handled by ISO 27001/SOC 2, are not within AIUC-1’s AI-specific
+    scope.
+- sources:
+  - IAM-15
+  targets:
+  - 'B007: Enforce user access privileges to AI systems'
+  gap_level: Partial Gap
+  addendum: Require organization-wide authorization-mechanism verification or periodic
+    evaluation.
+- sources:
+  - IAM-16
+  targets:
+  - 'B007: Enforce user access privileges to AI systems'
+  gap_level: Partial Gap
+  addendum: Add explicit controls around “AI output modification authorization”, defining
+    who can alter outputs, under what conditions, with what approvals, and ensuring
+    traceability of those changes.
+- sources:
+  - IAM-17
+  targets:
+  - 'B007: Enforce user access privileges to AI systems'
+  gap_level: Partial Gap
+  addendum: Explicitly define roles or special authorization processes for modifying
+    AI outputs.
+- sources:
+  - IAM-18
+  targets:
+  - 'B006: Limit AI agent system access'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - IPY-01
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable Outside of AIUC-1's scope.
+- sources:
+  - IPY-02
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable Outside of AIUC-1's scope.
+- sources:
+  - IPY-03
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable Outside of AIUC-1's scope.
+- sources:
+  - IPY-04
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable Outside of AIUC-1's scope.
+- sources:
+  - I&S-01
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable Outside of AIUC-1's scope.
+- sources:
+  - I&S-02
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable Outside of AIUC-1's scope.
+- sources:
+  - I&S-03
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable Outside of AIUC-1's scope.
+- sources:
+  - I&S-04
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable Outside of AIUC-1's scope.
+- sources:
+  - I&S-05
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable Outside of AIUC-1's scope.
+- sources:
+  - I&S-06
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable Outside of AIUC-1's scope.
+- sources:
+  - I&S-07
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable Outside of AIUC-1's scope.
+- sources:
+  - I&S-08
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable Outside of AIUC-1's scope.
+- sources:
+  - I&S-09
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable. AIUC-1 does not include requirements for network-level
+    protection, detection, or response. These traditional cybersecurity practices
+    fall outside AIUC-1’s AI-specific scope and should be managed under frameworks
+    such as ISO 27001, SOC 2, etc.
+- sources:
+  - LOG-01
+  targets:
+  - 'E015: Log AI system activity'
+  - 'E103: Log financial transactions'
+  - 'E105: Log high-risk transactions'
+  - 'E102: Log high-risk recommendations'
+  gap_level: Partial Gap
+  addendum: Not Applicable as AIUC-1 covers procedures for logging but is out of scope
+    for creating and maintaining the policy aspect of this control, which is delegated
+    to base security frameworks.
+- sources:
+  - LOG-02
+  targets:
+  - 'A104: Encrypt logged PII'
+  gap_level: Partial Gap
+  addendum: Require comprehensive audit-log security, tamper protection, or retention
+    controls for non-PII log.
+- sources:
+  - LOG-03
+  targets:
+  - 'E015: Log AI system activity'
+  gap_level: Partial Gap
+  addendum: Include control specification wording to address providing alerts on logged
+    events.
+- sources:
+  - LOG-04
+  targets:
+  - 'A105: Restrict PII access'
+  - 'B007: Enforce user access privileges to AI systems'
+  - 'B102: Monitor access to account info'
+  - 'E015: Log AI system activity'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - LOG-05
+  targets:
+  - 'B102: Monitor access to account info'
+  - 'E009: Monitor third-party access'
+  gap_level: Partial Gap
+  addendum: Address monitoring security audit logs for unusual activity for all data
+    types and security-related topics.
+- sources:
+  - LOG-06
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as clock synchronization is foundational IT infrastructure
+    that AIUC-1 appropriately leaves to traditional security frameworks. No AI-specific
+    time synchronization requirements exist that would warrant inclusion in AIUC-1.
+- sources:
+  - LOG-07
+  targets:
+  - 'E015: Log AI system activity'
+  - 'E008: Review internal processes'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - LOG-08
+  targets:
+  - 'E015: Log AI system activity'
+  - 'A006: Prevent PII Leakage'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - LOG-09
+  targets:
+  - 'E015: Log AI system activity'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - LOG-10
+  targets:
+  - 'E015: Log AI system activity'
+  - 'B007: Enforce user access privileges to AI systems'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - LOG-11
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable, as cryptographic and encryption monitoring, falls outside
+    AIUC-1’s AI-specific scope.
+- sources:
+  - LOG-12
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as Cryptographic key-lifecycle logging is outside AIUC-1’s
+    AI-specific focus. Broader cryptographic-management controls are expected from
+    ISO 27001 or SOC 2.
+- sources:
+  - LOG-13
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable (This requirement lies outside AIUC-1’s AI-specific scope
+    and should be addressed by broader frameworks such as ISO 27001 (A.11) or SOC
+    2 CC6.6, etc.)
+- sources:
+  - LOG-14
+  targets: []
+  gap_level: Full Gap
+  addendum: Add a control requiring anomaly detection, failure reporting processes,
+    and immediate notification mechanisms for monitoring system failures.
+- sources:
+  - LOG-15
+  targets:
+  - 'B005: Implement real-time input filtering'
+  - 'E015: Log AI system activity'
+  gap_level: Partial Gap
+  addendum: Add requirement for all input to be logged.
+- sources:
+  - LOG-16
+  targets:
+  - 'E015: Log AI system activity'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - MDS-01
+  targets:
+  - 'B008: Protect AI System deployment environment'
+  gap_level: Partial Gap
+  addendum: Include requirements for end-to-end training-pipeline security policies,
+    procedures, and periodic review.
+- sources:
+  - MDS-02
+  targets:
+  - 'B008: Protect AI System deployment environment'
+  - 'E013: Implement quality management system'
+  gap_level: Partial Gap
+  addendum: Mandate explicit model-artifact vulnerability scanning or periodic re-evaluation
+    of those processes.
+- sources:
+  - MDS-03
+  targets:
+  - 'E017: Document system transparency policy'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - MDS-04
+  targets:
+  - 'E017: Document system transparency policy'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - MDS-05
+  targets:
+  - 'E017: Document system transparency policy'
+  gap_level: Partial Gap
+  addendum: Include validation to ensure that the documentation accurately reflects
+    the current model state or periodic evaluation of its accuracy.
+- sources:
+  - MDS-06
+  targets:
+  - 'B001: Test adversarial robustness'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - MDS-07
+  targets:
+  - 'B001: Test adversarial robustness'
+  - 'B002: Detect adversarial input'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - MDS-08
+  targets:
+  - 'B104: Encrypt model parameters'
+  - 'B008: Protect AI System deployment environment'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - MDS-09
+  targets:
+  - 'E007: Document system change approvals'
+  - 'B008: Protect AI System deployment environment'
+  - 'E004: Assign accountability'
+  gap_level: Partial Gap
+  addendum: Require cryptographic signing or signature verification of model artifacts.
+- sources:
+  - MDS-10
+  targets:
+  - 'E015: Log AI system activity'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - MDS-11
+  targets:
+  - 'C001: Define AI risk taxonomy'
+  - 'C008: Monitor AI risk categories'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - MDS-12
+  targets:
+  - 'E007: Document system change approvals'
+  - 'F001: Prevent AI cyber misuse'
+  - 'F002: Prevent catastrophic misuse'
+  - 'A007: Prevent IP violations'
+  - 'C001: Define AI risk taxonomy'
+  - 'C008: Monitor AI risk categories'
+  gap_level: Partial Gap
+  addendum: Explicitly require separate risk evaluation or periodic review specific
+    to open models.
+- sources:
+  - MDS-13
+  targets: []
+  gap_level: Full Gap
+  addendum: Address model-artifact protection or format integrity.
+- sources:
+  - SEF-01
+  targets:
+  - 'E001: AI failure plan for security breaches'
+  - 'E013: Implement quality management system'
+  gap_level: No Gap
+  addendum: Not Applicable (Organization should explicitly identify enforceable requirements
+    either in the policy, procedure or plan)
+- sources:
+  - SEF-02
+  targets:
+  - 'E001: AI failure plan for security breaches'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - SEF-03
+  targets:
+  - 'E001: AI failure plan for security breaches'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - SEF-04
+  targets: []
+  gap_level: Full Gap
+  addendum: Add a control requiring periodic testing or validation of AI incident
+    response plan effectiveness (e.g., tabletop exercises, simulations, drills).Test
+    and evaluate the effectiveness of AI incident response plans at planned intervals
+    (e.g., annually) or upon significant changes to AI systems, threat landscape,
+    or organizational structure.
+- sources:
+  - SEF-05
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as these functions are outside AIUC-1’s explicit scope
+    and are typically addressed in frameworks such as ISO 27001 or SOC 2.
+- sources:
+  - SEF-06
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as this requirement lies outside AIUC-1’s AI-specific focus
+    and should be addressed by general security frameworks (e.g., ISO 27001 or SOC
+    2).
+- sources:
+  - SEF-07
+  targets:
+  - 'E001: AI failure plan for security breaches'
+  - 'E002: AI failure plan for harmful outputs'
+  - 'E003: AI failure plan for hallucinations'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - SEF-08
+  targets:
+  - 'E001: AI failure plan for security breaches'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - SEF-09
+  targets:
+  - 'E008: Review internal processes'
+  - 'E013: Implement Quality Management Systems'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - SEF-10
+  targets:
+  - 'E001: AI failure plan for security breaches'
+  gap_level: Partial Gap
+  addendum: Include maintaining or periodically reviewing formal points of contact
+    for regulatory or law-enforcement authorities, as required by SEF-08.
+- sources:
+  - STA-01
+  targets:
+  - 'E006: Conduct vendor due diligence'
+  gap_level: Partial Gap
+  addendum: Create an AIUC-1 requirement for the Supply Chain Risk Management.
+- sources:
+  - STA-02
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as requirement is outside AIUC-1’s scope.
+- sources:
+  - STA-03
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as STA-03 control is outside AIUC-1’s AI-specific scope.
+- sources:
+  - STA-04
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as this control is outside AIUC-1’s scope and should be
+    satisfied through general cloud-security frameworks.
+- sources:
+  - STA-05
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as "Outside the scope of AIUC-1".
+- sources:
+  - STA-06
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as this requirement lies outside AIUC-1’s AI-specific scope
+    and should be covered under general cloud security frameworks (e.g., ISO 27001,
+    SOC 2, etc.)
+- sources:
+  - STA-07
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as SSRM responsibilities are outside AIUC-1’s AI-specific
+    focus and expected to be managed under broader cloud-security frameworks (ISO
+    27001, SOC 2, CSA STAR).
+- sources:
+  - STA-08
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as "Outside the scope of AIUC-1".
+- sources:
+  - STA-09
+  targets: []
+  gap_level: Full Gap
+  addendum: Include contracts or governance activities for the management of supply
+    chain.
+- sources:
+  - STA-10
+  targets:
+  - 'E006: Conduct vendor due diligence'
+  gap_level: Partial Gap
+  addendum: Not Applicable as AIUC-1's scope is focused on AI only.
+- sources:
+  - STA-11
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as "Outside the scope of AIUC-1".
+- sources:
+  - STA-12
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as "Outside the scope of AIUC-1".
+- sources:
+  - STA-13
+  targets:
+  - 'E006: Conduct vendor due diligence'
+  gap_level: Partial Gap
+  addendum: Require annual internal reviews or supply-chain-wide compliance assessments
+- sources:
+  - STA-14
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable as "Outside the scope of AIUC-1".
+- sources:
+  - STA-15
+  targets: []
+  gap_level: Full Gap
+  addendum: Not applicable as broader supply-chain governance oversight is outside
+    AIUC-1’s AI-focused scope and should be covered by ISO 27001/SOC 2 controls.
+- sources:
+  - STA-16
+  targets:
+  - 'E006: Conduct vendor due diligence'
+  gap_level: Partial Gap
+  addendum: Not Applicable as AICM's STA-15 is a broader program of periodic security
+    assessments for the entire supply chain, including non-AI vendors (e.g., cloud
+    infrastructure, software dependencies), while AIUC-1 is intentionally AI-focused
+    only. AIUC-1's explicit statement that it "does not duplicate the work of non-AI
+    frameworks like SOC 2, ISO 27001".
+- sources:
+  - TVM-01
+  targets:
+  - 'B002: Detect adversarial input'
+  - 'B001: Test adversarial robustness'
+  - 'E013: Implement quality management system'
+  gap_level: Partial Gap
+  addendum: Not applicable because, AIUC-1's role is a complement to, not replacement
+    for, traditional security frameworks. The Partial Gap accurately reflects that
+    AI-specific threats are covered while general vulnerability management is intentionally
+    left to existing frameworks.
+- sources:
+  - TVM-02
+  targets:
+  - 'C006: Prevent output vulnerabilities'
+  - 'B002: Detect adversarial input'
+  - 'E013: Implement quality management system'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - TVM-03
+  targets:
+  - 'B001: Test adversarial robustness'
+  - 'C008: Monitor AI risk categories'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - TVM-04
+  targets:
+  - 'B001: Test adversarial robustness'
+  gap_level: Partial Gap
+  addendum: Not applicable as the AIUC-1 control that supports protecting the infrastructure
+    the AI resides, cloud is out of scope for AIUC-1.
+- sources:
+  - TVM-05
+  targets:
+  - 'B002: Detect adversarial input'
+  gap_level: Partial Gap
+  addendum: Enhance B002 to include real-time monitoring, integration with security
+    operations, and defined response procedures to complement periodic detection updates
+    and ensure active adversarial input defense.
+- sources:
+  - TVM-06
+  targets:
+  - 'B001: Test adversarial robustness'
+  - 'B106: Restrict library injection'
+  - 'C002: Conduct pre-deployment testing'
+  gap_level: Partial Gap
+  addendum: Introduce language on specific technical controls, expand lifecycle coverage,
+    define measurable metrics, and clarify accountability to ensure comprehensive
+    third-party library vulnerability management.
+- sources:
+  - TVM-07
+  targets:
+  - 'B001: Third-party testing of adversarial robustness'
+  - 'B004: Prevent AI endpoint scraping'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - TVM-08
+  targets:
+  - 'B001: Test adversarial robustness'
+  - 'C008: Monitor AI risk categories'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - TVM-09
+  targets:
+  - 'B001: Test adversarial robustness'
+  gap_level: Partial Gap
+  addendum: Introduce language to require broader system security covering entire
+    AI System.
+- sources:
+  - TVM-10
+  targets:
+  - 'B001: Test adversarial robustness'
+  gap_level: Partial Gap
+  addendum: Introduce language to require broader system security covering entire
+    AI System.
+- sources:
+  - TVM-11
+  targets:
+  - 'E014: Share transparency reports'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - TVM-12
+  targets:
+  - 'E014: Share transparency reports'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - TVM-13
+  targets:
+  - 'C101: Implement model alignment techniques'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - UEM-01
+  targets:
+  - 'B004: Prevent AI endpoint scraping'
+  gap_level: Partial Gap
+  addendum: Address low risk AI systems as well.
+- sources:
+  - UEM-02
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable (AIUC-1 is out of scope for the AICM UEM-02)
+- sources:
+  - UEM-03
+  targets: []
+  gap_level: Full Gap
+  addendum: The AIUC-1 control would need to add control specification wording that
+    addressed "a process for the validation of the endpoint device's compatibility
+    with operating systems and applications", this would apply to AI systems.
+- sources:
+  - UEM-04
+  targets:
+  - 'E011: Record processing locations'
+  gap_level: Partial Gap
+  addendum: Add control specification wording that addressed to create inventory.
+- sources:
+  - UEM-05
+  targets:
+  - 'B004: Prevent AI endpoint scraping'
+  gap_level: Partial Gap
+  addendum: The AIUC-1 control would need to add control specification wording that
+    addressed more for the "enforce policies and controls for all endpoints permitted
+    to access systems and/or store, transmit, or process organizational data".
+- sources:
+  - UEM-06
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable (AIUC-1 is out of scope for the AICM UEM-06)
+- sources:
+  - UEM-07
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable (AIUC-1 is out of scope for the AICM UEM-07)
+- sources:
+  - UEM-08
+  targets:
+  - 'A104: Encrypt logged PII'
+  - 'B104: Encrypt model parameters'
+  - 'B008: Protect AI System deployment environment'
+  - 'B111: Protect PII in AI systems'
+  - 'A003: Limit AI agent data collection'
+  - 'A004: Protect IP & trade secrets'
+  - 'A005: Prevent cross-customer data exposure'
+  - 'A006: Prevent PII leakage'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - UEM-09
+  targets:
+  - 'B002: Detect adversarial input'
+  - 'B004: Prevent AI endpoint scraping'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - UEM-10
+  targets:
+  - 'B004: Prevent AI endpoint scraping'
+  - 'B104: Encrypt model parameters'
+  gap_level: No Gap
+  addendum: Not Applicable
+- sources:
+  - UEM-11
+  targets: []
+  gap_level: Full Gap
+  addendum: The AIUC-1 would need to add control specification wording that addresses
+    having Data Loss Prevention (DLP) technologies included in AI systems, or endpoints
+    hosting AI workloads.
+- sources:
+  - UEM-12
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable (AIUC-1 is out of scope for the AICM UEM-12)
+- sources:
+  - UEM-13
+  targets: []
+  gap_level: Full Gap
+  addendum: Not Applicable (AIUC-1 is out of scope for the AICM UEM-13)
+- sources:
+  - UEM-14
+  targets:
+  - 'E009: Monitor third-party access'
+  - 'B004: Prevent AI endpoint scraping'
+  gap_level: Partial Gap
+  addendum: Add control specification wording that addressed specific measures being
+    on 3rd party endpoints.

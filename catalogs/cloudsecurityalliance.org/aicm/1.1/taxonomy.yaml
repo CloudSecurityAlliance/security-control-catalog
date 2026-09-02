@@ -1,0 +1,627 @@
+---
+name: LLM Taxonomy
+categories:
+- title: Lifecycle
+  definitions:
+  - title: Preparation
+    description: This phase lays the foundation for the entire LLM development process
+      and greatly influences the model's quality and ethical behavior. It begins with
+      careful data considerations
+    definitions:
+    - title: Data Collection
+      description: should focus on identifying diverse, sufficiently large, high-quality
+        data sources (text, code, etc.) that align with the LLM's purpose. Ethical
+        sourcing practices and potential biases in the data must be considered. It's
+        important to determine the data needed for effective training and ensure it
+        reflects the real-world contexts where the LLM will be deployed to avoid biased
+        or discriminatory outputs.
+    - title: Data Curation
+      description: is the process that enhances data quality. This includes cleaning
+        (removing errors, inconsistencies, and irrelevant information), categorization
+        (organizing data by logical topics or themes), classification (assigning labels
+        for supervised learning), labeling, anonymization, and transformation (changing
+        data formats for compatibility).
+    - title: Data Storage
+      description: must ensure accessibility through solutions like databases or cloud
+        storage services while prioritizing strong security measures to protect sensitive
+        data and comply with privacy regulations.
+    - title: Resource Provisioning
+      description: in the preparation phase involves selecting appropriate compute
+        and cloud resources. Hardware choices should consider processors (CPUs, GPUs,
+        TPUs) and memory-optimized for the LLM, while software selections include
+        reliable operating systems, libraries, and programming languages suitable
+        for LLM development. Cloud infrastructure might be leveraged for scalability,
+        flexibility, and cost efficiency.
+    - title: Team and Expertise
+      description: Data scientists gather, process, and analyze data, machine learning
+        engineers design and fine-tune the LLM, software developers create necessary
+        tools, linguists offer language expertise, and ethicists evaluate the model's
+        social impacts and ways to mitigate risks.
+  - title: Development
+    description: This phase transforms the prepared data and computational resources
+      into a functional LLM
+    definitions:
+    - title: Design
+      description: "Model Architecture: Choose a suitable LLM architecture (e.g.,
+        Transformer-based, Recurrent Neural Networks) based on the model's intended
+        tasks. Consider factors like performance requirements, computational constraints,
+        and the type of data the model will process. \nHyperparameter Selection: Determine
+        optimal hyperparameters (learning rate, batch size, number of layers, etc.)
+        that govern the model's training process. These choices impact training time,
+        convergence, and the model's accuracy. Evaluation Metrics: Define metrics
+        (e.g., accuracy, perplexity, BLEU score) to track the model's performance
+        during training and identify areas for improvement.\n"
+    - title: Training
+      description: |
+        Training process: Feed the curated data into the chosen model architecture. Update the model's parameters iteratively, using an optimization algorithm (like gradient descent) to minimize errors in the training data.
+        Monitoring: Closely monitor training progress with the defined evaluation metrics. Look for signs of overfitting or underfitting and adjust the training strategy or hyperparameters accordingly.
+        Experimentation: Adopt an iterative approach. Test different model architectures, hyperparameters, and data preprocessing techniques to find the best configuration.
+        Tokenization: This involves breaking down the input text into smaller units called tokens, which can be individual words, subword units, or even individual characters. Its main purpose is to convert raw text into a numerical format that can be processed by the LLM's neural network by mapping each token to a unique integer value or embedding vector. Tokenization directly affects how the input text is represented and processed by the model, making it a fundamental step in the pipeline of LLMs, as proper tokenization can improve the model's ability to understand and generate natural language while ensuring computational efficiency.
+    - title: Guardrails
+      description: |
+        Prevent unintended or harmful model behaviors during the development and delivery process
+        Key Components:
+        Input filtering mechanisms to block potentially harmful queries
+        Output screening to detect and prevent generation of inappropriate content
+        Ethical constraint embeddings that limit the model's response generation
+        Bias detection and mitigation techniques
+        Domain-specific content restrictions
+        Implementation Requirements:
+        Rule-based filtering systems
+        Machine learning-based content classification
+        Dynamic threshold adjustments
+        Comprehensive test cases covering potential misuse scenarios
+    - title: Supply Chain
+      description: |
+        Foundation Models: Consider leveraging pre-trained foundation models (e.g., GPT-3, BERT) that offer
+        a strong starting point and fine-tune them with your specific data for tailored results.
+        Components: Evaluate the need for specialized components for tasks like named entity recognition, sentiment analysis, or text summarization. Choose pre-built open-source or closed-source components or develop custom ones.
+        Frameworks: Select a machine learning framework (e.g., TensorFlow, PyTorch, Ray) that simplifies model development, training, and deployment.
+  - title: Evaluation/Validation
+    description: This phase rigorously assesses the LLM's performance, reliability,
+      and suitability for its intended purpose before deployment.
+    definitions:
+    - title: Evaluation
+      description: |
+        Metrics: Use a combination of quantitative and qualitative metrics tailored to the LLM's task. Quantitative metrics include accuracy, precision, recall, F1-score, perplexity (for language generation), and BLEU score (for translation). Qualitative metrics may involve human judgment of outputs for fluency, coherence, and relevance.
+        Benchmarking: Compare the LLM's performance to established baselines or other state-of-the-art models to understand its relative strengths and weaknesses.
+        Bias and Fairness Testing: Examine the model's output for potential biases across various demographic groups or sensitive attributes. Use fairness metrics to quantify disparities.
+    - title: Validation/Red Teaming
+      description: |
+        Real-world Testing: Test the LLM in realistic scenarios resembling its intended use case. Evaluate its
+        performance on unseen data to assess generalization capabilities.
+        Human-in-the-loop: Involve human experts to evaluate the LLM's outputs, especially in sensitive domains where accuracy and nuance are critical. Collect feedback to guide future refinements.
+        Red Teaming: Employ an adversarial team to intentionally probe the LLM's vulnerabilities, biases, and failure modes. This approach can uncover weaknesses that may be missed during regular testing
+    - title: Re-evaluation
+      description: |
+        Monitoring: Continuously monitor the LLM's performance after deployment. Implement mechanisms to
+        detect potential data and model drift or declining performance over time.
+        Triggering Re-training: Establish criteria for when performance degradation or shifts in the data distribution warrant a full or partial re-training of the LLM.
+  - title: Deployment
+    description: This phase involves integrating the trained and validated LLM into
+      operational systems where it can provide its intended service.
+    definitions:
+    - title: Orchestration
+      description: |
+        Containerization: Package the LLM and its dependencies (libraries, data, etc.) into a self-contained unit
+        (e.g., a Docker container) for portability and simplified deployment across different environments.
+        Scalability: Design a deployment architecture that can scale up or down based on demand. Consider load-balancing techniques to distribute incoming requests efficiently.
+        Versioning: Implement a system to track different LLM versions, their configurations, and performance metrics. This will facilitate rollbacks and comparisons when deploying updates.
+        IaC: Use infrastructure as code for orchestration of infrastructure. This gives many advantages like traceability of changes, easier rollbacks, and so on.
+    - title: AI Services supply chain
+      description: |
+        Agents: If the LLM is part of a larger conversational AI system, determine how it will interact with other components like natural language understanding (NLU) modules, dialogue managers, and knowledge bases.
+        Plug-ins: Integrate the LLM with necessary plugins or extensions to enhance its functionality (e.g., plugins for specific domains like healthcare or finance). Consider the security implications of integrating external components.
+        Security: Prioritize security measures throughout the supply chain. Protect API endpoints, implement user authentication/authorization protocols, tokenize access credentials, and encrypt sensitive data in transit and at rest.
+    - title: AI applications
+      description: |
+        Application Programming Interfaces (APIs): Develop well-structured APIs to allow external entities (systems and users) to interact with the LLM-powered applications. Provide clear documentation of input/output formats and expected behavior. APIs should be built using standards like Representation State Transfer (REST) and have version controls.
+        Retrieval-Augmented Generation (RAG): If applicable, consider integrating a retrieval component to enable the LLM to access and incorporate relevant information from external knowledge sources for more informed responses.
+        Prompt Injection: Explore techniques for injecting prompts or instructions to guide the LLM's behavior towards specific tasks or to constrain outputs for safety.
+        Insecure Output Handling: Double-checking the output is essential to avoid harmful outputs that could lead to downstream security exploits, including code execution that compromises systems and exposes data
+  - title: Delivery
+    description: This phase focuses on the ongoing management of the deployed LLM
+      and iterative improvements to maintain its value and performance.
+    definitions:
+    - title: Operations
+      description: |
+        Logging and Monitoring: Continuously track the LLM's performance using established metrics for accuracy, latency, and resource utilization. Implement alert systems to notify relevant personnel of any security issues or performance degradation.
+        Incident Response: Establish plans and procedures to promptly address and resolve system failures and security incidents, such as cyber-attacks, bugs, or performance bottlenecks.
+        User Feedback: Establish mechanisms to collect user feedback about the LLM's outputs. Analyze this feedback to identify areas for improvement or potential issues.
+    - title: Maintenance
+      description: |
+        Bug Fixes: Address errors or malfunctions within the code used to train, fine-tune, and deploy LLM models or their supporting systems. Release patches or updates to ensure the system's stability and integrity.
+        Security Updates: Stay vigilant against emerging security threats and vulnerabilities. The patching process should include an inventory of third-party/public LLMs being used and their versions. Patch (i.e., provide security updates for) LLMs and related systems based on established vulnerability management SLAs.
+        Retrain Model: As the nature of the data the LLM interacts with changes, you may need to update the training data or retrain the model to maintain optimal performance.
+    - title: Continuous Monitoring
+      description: |
+        Purpose: Real-time tracking and assessment of AI system performance, safety, and compliance.
+        Key Monitoring Dimensions: Performance metrics tracking, accuracy and reliability assessment, resource utilization monitoring, security vulnerability detection, ethical compliance checks.
+        Technical Requirements: Real-time logging and analysis infrastructure, automated alerting systems, machine learning drift detection, comprehensive dashboard for system health, incident response protocols, regular automated and manual audits.
+    - title: Continuous Improvement
+      description: |
+        Re-training: Regularly evaluate the need to retrain the LLM on new data or with updated hyperparameters. This can help address concept drift, performance declines, or expand the LLM's capabilities.
+        Continuous Feedback Loop: Implement a feedback loop where insights from monitoring and user feedback guide re-training and refinement efforts.
+        Experimentation: Continuously explore new model architectures, algorithms, or training techniques that could potentially improve the LLM's overall performance.
+  - title: Service Retirement
+    description: This phase focuses on properly decommissioning the LLM service when
+      it's no longer needed, superseded by a newer model, or if its continued operation
+      poses unacceptable risks.
+    definitions:
+    - title: Archiving
+      description: |
+        Model Preservation: Archive the LLM model itself, along with its relevant code, configuration files, and training data. This can be valuable for historical analysis, auditing, or potential future reuse. This archive should be stored according to organizational data retention policies.
+        Documentation: Preserve thorough documentation of the LLM's design, development process, performance metrics, known limitations, and any incidents or ethical concerns encountered during its use.
+    - title: Data Deletion
+      description: |
+        Regulations: Comply with data governance regulations (e.g., GDPR, CCPA) regarding the secure deletion of any personal or sensitive data collected or used in training or prompting during the LLM's operation.
+        Retention Policies: Implement clear data retention policies that determine how long data needs to be stored and when it should be securely disposed of.
+    - title: Model Disposal
+      description: |
+        Reuse Assessment: Determine if the LLM or its components can be repurposed for other applications
+        or research projects, potentially reducing development costs and environmental impact.
+        Intellectual Property: Address any intellectual property considerations related to retiring a model, particularly if it was developed using external resources or licensed technology.
+        Secure Disposal: If the LLM cannot be reused, it should be securely disposed of, preventing unauthorized access or potential misuse. If the LLM was stored on physical media (e.g., hard drives, SSDs, or removable storage), consider physically destroying the media to ensure that no data can be recovered. This can be done through degaussing, shredding, or physically destroying the media beyond recovery.
+- title: Asset Categories
+  definitions:
+  - title: Data
+    description: 'In LLM services, many assets play an integral role in shaping a
+      service''s efficacy and functionality. Data assets are at the forefront of these
+      assets and serve as the cornerstone of LLM operations.
+
+      '
+    definitions:
+    - title: General Purpose Data (used for training / benchmarking / testing / validation)
+      description: "This encompasses the data set used to train, benchmark, test,
+        and validate the model, consisting of text sources from which the model derives
+        insights into language patterns, and semantics that are imperative for quality
+        of the model. Each data element is treated and managed individually. \n"
+    - title: Data used for fine-tune training
+      description: 'Additional data is employed to fine-tune or further pre-train
+        the model post-initial training. This facilitates adjustments to the model’s
+        parameters to align more closely with specific use cases or domains, enhancing
+        its adaptability and accuracy.
+
+        '
+    - title: Data used for Retrieval-Augmented Generation (RAG)
+      description: 'Integrates external knowledge bases with LLMs. By retrieving relevant
+        information before generating responses, RAG enables LLMs to leverage both
+        model knowledge and external knowledge effectively. RAG can retrieve supplementary
+        data from various sources, including internal systems, and public sources,
+        such as the Internet, enriching input prompts and refining the model''s contextual
+        understanding to produce higher-quality responses.
+
+        '
+    - title: Data cards (that define the metadata of the data in use)
+      description: 'Metadata of the data sets used for various purposes in LLM needs
+        to be maintained. This helps govern AI data and provides lineage, traceability,
+        ownership, data sensitivity, and compliance regimes for every data set used.
+        Storing and then continuously updating data cards as the data, ownership,
+        or requirements change is essential to maintain compliance and visibility.
+
+        '
+    - title: Input data
+      description: 'The input data is provided to set the context and boundaries around
+        LLM systems. These data sets are additionally used to set topic boundaries
+        and guardrails in case of adversarial generation.
+
+        '
+    - title: User session data
+      description: 'Information amassed during user interactions with the AI systems,
+        encompassing input queries, model-generated responses, and any supplementary
+        context provided by users, facilitating personalized interactions.
+
+        '
+    - title: Model output data
+      description: 'The resultant output generated by the model in response to input
+        prompts, encompassing text responses, predictions, or other forms of processed
+        data, reflective of the model''s comprehension and inference capabilities.
+
+        '
+    - title: Model parameters (weights)
+      description: 'Internal parameters or weights acquired by the model during training,
+        delineating its behavior and exerting a profound influence on its capacity
+        to generate and contextually relevant responses.
+
+        '
+    - title: Model hyperparameters
+      description: 'Configurations or settings specified during model training, including
+        parameters such as learning rate, batch size, or architecture choices, are
+        pivotal in shaping the model''s overall performance and behavior.
+
+        '
+    - title: Log data from LLM systems
+      description: 'Recorded data encapsulating various events and interactions during
+        the model''s operation, including input prompts, model responses, performance
+        metrics, and any encountered errors or anomalies, instrumental for monitoring
+        and refining the model''s functionality and performance.
+
+        '
+  - title: LLM/GenAI Ops
+    description: 'The LLM-Ops Environment encompasses the infrastructure and processes
+      involved in the deployment and operation of LLMs
+
+      '
+    definitions:
+    - title: Cloud Environment
+      description: |
+        This includes (a) Cloud running the training environment: This denotes the cloud platform or service provider entrusted with hosting and managing the computational resources, storage facilities, and ancillary infrastructure pivotal for training LLMs. It serves as the development space where models undergo iterative refinement and enhancement.
+        (b) Cloud running the model inference point: This encapsulates the cloud platform or service provider tasked with hosting and administering the computational resources, storage solutions, and associated infrastructure indispensable for deploying LLMs and facilitating inference processes. It enables the model to generate responses based on user inputs, ensuring seamless interaction and responsiveness.
+    - title: Hybrid and Multi-Cloud Infrastructure
+      description: 'This refers to the cloud platform or service provider entrusted
+        with hosting and overseeing the infrastructure essential for running AI applications
+        or AI services, harnessing the capabilities of trained language models. It
+        serves as the operational hub where AI-driven applications leverage the inference
+        prowess of models to deliver value-added functionalities and services to end-users.
+
+        '
+    - title: Security of the Deployment Environment
+      description: 'This encompasses the array of mechanisms and policies implemented
+        to govern and fortify access to the assorted components of the LLM-Ops Environment.
+        It encompasses Identity and Access Management (IAM) protocols and network
+        security measures, safeguarding the integrity and confidentiality of critical
+        assets and functionalities.
+
+        '
+    - title: Continuous Monitoring
+      description: 'This denotes the ongoing process of vigilantly scrutinizing the
+        LLM-Ops Environment''s performance, security posture, and overall well-being.
+        It encompasses the vigilant surveillance of the training environment, inference
+        end point, and application components, ensuring optimal functionality while
+        promptly identifying and remedying any anomalies or issues that may arise.
+
+        '
+    - title: Storage
+      description: 'This signifies the cloud platform or service provider tasked with
+        securely housing and managing the extensive data sets requisite for training
+        language models. It entails robust storage and data management capabilities
+        to accommodate the voluminous and diverse data sets fundamental for nurturing
+        and refining language models.
+
+        '
+  - title: Model
+    description: |
+      The concept of "Model" in the context of ML refers to a mathematical representation or an algorithm trained to make predictions or perform a specific task.
+      The choice of foundation model, fine-tuning approach, and the decision to use open-source or closed-source models can significantly affect LLMs' capabilities, performance, and deployment flexibility within various applications and domains
+    definitions:
+    - title: Foundation Model
+      description: 'The foundation model is the base upon which further advancements
+        are built. These models are typically large, pre-trained language models that
+        encapsulate a broad understanding of language, obtained from extensive exposure
+        to unlabeled text data through self-supervised learning techniques. Foundation
+        models, in general, provide a starting point for subsequent fine-tuning and
+        specialization to cater to specific tasks or domains. For some advanced and
+        innovative foundation models, another term, “Frontier Model” can be used to
+        represent a brand new foundation model in the AI Marketplace. From an AI perspective,
+        sometimes the term “Base Model'''' represents foundation models in the application
+        technology stacks.
+
+        '
+    - title: Fine-Tuned Model
+      description: 'Derived from the Foundation Model, the Fine-Tuned Model undergoes
+        refinement and adaptation to cater to specific tasks or domains. Through the
+        process of fine-tuning, the parameters of the foundation model are updated
+        utilizing supervised learning techniques and task-specific labeled data. This
+        iterative process enables the model to enhance its performance on target tasks
+        or domains while retaining the foundational knowledge and capabilities inherited
+        from the Foundation Model.
+
+        '
+    - title: Open Source vs. Closed Source Models
+      description: |
+        This dichotomy pertains to the accessibility and licensing of a model's source code, model weights, and associated artifacts. Open-source models may release some or all of their training data and source code, data used for the model development, model architecture, weights, and tools to the public under open-source licenses, granting free usage with specific terms and conditions. However, closed-source models maintain proprietary status, withholding their source code, weights, and implementation details from the public domain, often motivated by intellectual property protection or commercial interests. Closed-source models that allow users to access the models for fine tuning or inference purposes are called Open access models.
+        These model assets collectively form the backbone of model development, fostering innovation, adaptability, and accessibility within GenAI.
+    - title: Domain-Specific Models
+      description: 'Domain-specific models refer to machine learning models that are
+        designed and trained to excel on specific domain knowledge, such as financial,
+        medicines, and coding.
+
+        '
+    - title: Model cards
+      description: 'The characteristics of models can be described using model cards.
+        Model cards are files that maintain the context of the model which is essential
+        for Governance and making sure AI models can be used correctly. Model cards2
+        consist of model context details like ownership, performance characteristics,
+        data sets the model is trained on, order of training etc. This also helps
+        with traceability, lineage and understanding the behavior of the model. Model
+        cards need to be continuously maintained and updated as the context metadata
+        changes. [CSA, 2025]
+
+        '
+  - title: Orchestrated Services
+    description: 'These services encompass a range of components and functionalities
+      that enable the efficient and secure operation of LLMs.
+
+      '
+    definitions:
+    - title: Caching Services
+      description: 'Caching Services refer to systems or components that facilitate
+        the caching of model predictions, inputs, or other data to enhance performance
+        by reducing redundant computations. By temporarily storing frequently accessed
+        data, caching services help minimize response times and alleviate computational
+        strain on LLMs.
+
+        '
+    - title: Security Gateways (LLM Gateways)
+      description: 'Security Gateways, also known as LLM Gateways, are specialized
+        components that serve as intermediaries between LLMs and external systems.
+        These gateways bolster security by implementing access control measures, input
+        validation, filtering malicious content (such as prompt injections), PII/privacy
+        information, and safeguards against potential threats or misuse, ensuring
+        the integrity and confidentiality of data processed by LLMs.
+
+        '
+    - title: Deployment Services
+      description: 'Deployment Services streamline the deployment and scaling of LLMs
+        across diverse environments, including cloud platforms and on-premises infrastructure.
+        These services automate deployment processes, facilitate version management,
+        and optimize resource allocation to ensure efficient and seamless LLM deployment.
+
+        '
+    - title: Monitoring Services
+      description: 'Monitoring Services are pivotal in overseeing LLM security, performance,
+        health, and usage. These services employ monitoring tools and techniques to
+        gather real-time insights, detect anomalies, misuse (such as prompt injections)
+        and issue alerts, enabling security, proactive maintenance, and timely intervention
+        to uphold the optimal operation of LLMs.
+
+        '
+  - title: AI Applications
+    description: 'Software systems that utilize artificial intelligence technologies
+      to perform tasks that typically require human intelligence such as decision-making,
+      natural language processing, or predictive analytics. These applications are
+      designed to enhance efficiency and capabilities but require robust security
+      measures to address risks like adversarial attacks, data poisoning, and compliance
+      challenges.
+
+      '
+    definitions:
+    - title: User Interfaces
+      description: 'User-friendly interfaces to interact with LLM-powered applications.
+        Consider the context where the LLM will be used and tailor the interface accordingly.
+
+        '
+    - title: Application-specific Models
+      description: 'AI models tailored and optimized for specific use cases or domains.
+        These models are trained using domain-specific data to perform specialized
+        tasks, such as customer support chatbots, medical diagnosis systems, or financial
+        fraud detection. They often prioritize efficiency, accuracy, and relevance
+        within their designated application context, while requiring focused security
+        measures to address risks unique to their specialized use and data.
+
+        '
+    - title: Integration Tools
+      description: 'Software and platforms that facilitate the seamless incorporation
+        of AI models into existing systems and workflows. These tools enable interoperability
+        between different applications, manage data flow, and ensure that AI functionalities
+        can be effectively utilized within various operational environments.
+
+        '
+    - title: Decision Support Systems
+      description: 'AI applications that leverage Large Language Models (LLMs) and
+        associated components to assist users in decision-making processes by providing
+        relevant insights, recommendations, or data-driven analyses. These systems
+        serve as an interface through which users interact with LLM outputs to support
+        complex, real-world decisions across domains such as healthcare, finance,
+        operations, and governance
+
+        '
+    - title: Content Generation Tools
+      description: 'Software applications that utilize artificial intelligence, particularly
+        generative models, to automatically produce various forms of content such
+        as text, images, audio, or video. These tools are designed to enhance productivity
+        and creativity by generating content that mimics human-like quality and diversity.
+        They can work autonomously or collaboratively.These tools streamline the creation
+        process by interpreting natural language inputs, generating high-quality outputs,
+        and enabling creativity, productivity, and scalability across industries.
+
+        '
+    - title: Accessibility Tools
+      description: 'Software or hardware solutions designed to assist individuals
+        with disabilities in accessing and interacting with digital content and technologies.
+        These tools aim to remove barriers and enhance usability for all users, regardless
+        of their physical or cognitive abilities. Examples include screen readers
+        for the visually impaired, voice recognition software for those with mobility
+        challenges, and captioning tools for individuals with hearing impairments.
+        Implementing accessibility tools is essential for creating inclusive digital
+        environments and ensuring compliance with accessibility standards and regulations.
+
+        '
+- title: Control Type
+  definitions:
+  - title: Cloud-Specific
+    description: This control is cloud security specific and does not apply to AI
+      security
+  - title: Cloud & AI Related
+    description: This control applies to both the cloud security and AI Security
+  - title: AI-Specific
+    description: This control is AI security specific and does not apply to cloud
+      security
+- title: Control Ownership ID/SSRM Control Ownership
+  definitions:
+  - title: Owned by the Cloud Service Provider (CSP)
+    description: The Cloud Service Provider (CSP) is responsible for the design, development,
+      implementation, and enforcement of the control to mitigate security, privacy,
+      or compliance risks associated with cloud computing (processing, storage, and
+      networking) technologies in the context of the services or products they develop
+      and offer. The CSP is responsible and accountable for implementing the control
+      within its own infrastructure/environment. The CSP is responsible for enabling
+      the customer and/or upstream partner to implement/configure the control within
+      their risk management approach. The CSP is accountable for ensuring that its
+      providers upstream implement the control related to the service/product developed
+      and offered by the CSP.
+  - title: Owned by the Model Provider (MP)
+    description: 'The model provider (MP) designs, develops, and implements the control
+      as part of their services or products to mitigate security, privacy, or compliance
+      risks associated with the Large Language Model (LLM). Model Providers are entities
+      that develop, train, and distribute foundational and fine-tuned AI models for
+      various applications. They create the underlying AI capabilities that other
+      actors build upon. Model Providers are responsible for model architecture, training
+      methodologies, performance characteristics, and documentation of capabilities
+      and limitations. They operate at the foundation layer of the AI stack and may
+      provide direct API access to their models. Examples: OpenAI (GPT, DALL-E, Whisper),  Anthropic(Claude),
+      Google(Gemini), Meta(Llama), as well as any customized model.'
+  - title: Owned by the Orchestrated Service Provider (OSP)
+    description: 'The Orchestrated Service Provider (OSP) is responsible for the design,
+      development, implementation, and enforcement of the control to mitigate security,
+      privacy, or compliance risks associated with Large Language Model (LLM)/GenAI
+      technologies in the context of the services or products they develop and offer.
+      The OSP is responsible and accountable for the implementation of the control
+      within its own infrastructure/environment. If the control has downstream implications
+      on the users/customers, the OSP is responsible for enabling the customer and/or
+      upstream partner in the implementation/configuration of the control within their
+      risk management approach. The OSP is accountable for ensuring that its providers
+      upstream (e.g MPs) implement the control as it relates to the service/product
+      the develop and offered by the OSP. This refers to entities that create the
+      technical building blocks and management tools that enable AI implementation.
+      This can include platforms, frameworks, and tools that facilitate the integration,
+      deployment, and management of AI models within enterprise workflows. These providers
+      focus on model orchestration and offer services like API access, automated scaling,
+      prompt management, workflow automation, monitoring, and governance rather than
+      end-user functionality or raw infrastructure. They help businesses implement
+      AI in a structured and efficient manner. Examples: AWS,  Azure, GCP, OpenAI,
+      Anthropic, LangChain (for AI workflow orchestration), Anyscale (Ray for distributed
+      AI workloads), Databricks (MLflow), IBM Watson Orchestrate, and developer platforms
+      like Google AI Studio.'
+  - title: Owned by the Application Provider (AP)
+    description: 'The Application Provider (AP) is responsible for the design, development,
+      implementation, and enforcement of the control to mitigate security, privacy,
+      or compliance risks associated with Large Language Model (LLM)/GenAI technologies
+      in the context of the services or products they develop and offer. The AP is
+      responsible and accountable for the implementation of the control within its
+      own infrastructure/environment. If the control has downstream implications on
+      the users/customers, the AP is responsible for enabling the customer and/or
+      upstream partner in the implementation/configuration of the control within their
+      risk management approach. The AP is accountable for carrying out the due diligence
+      on its upstream providers (e.g MPs, Orchestrated Services) to verify that they
+      implement the control as it relates to the service/product develop and offered
+      by the AP. These providers build and offer end-user applications that leverage
+      generative AI models for specific tasks such as content creation,  chatbots,
+      code generation, and enterprise automation. These applications are often delivered
+      as software-as-a-service (SaaS) solutions. These providers focus on user interfaces,
+      application logic, domain-specific functionality, and overall user experience
+      rather than underlying model development. Example: OpenAI (GPTs,Assistants),
+      Zapier, CustomGPT, Microsoft Copilot (integrated into Office products), Jasper
+      (AI-driven content generation), Notion AI (AI-enhanced productivity tools),
+      Adobe Firefly (AI-generated media), and AI-powered customer service solutions
+      like Amazon Rufus, as well as any organization that develops its AI-based application
+      internally.'
+  - title: Owned by the Customer (AIC)
+    description: 'The Customer (AIC) is responsible and accountable for the design,
+      development, implementation, and enforcement of the control to mitigate security,
+      privacy, or compliance risks associated with Large Language Model (LLM)/GenAI
+      technologies in the context of services or products they consume. '
+  - title: Shared across the supply chain
+    description: Shared control ownership refers to responsibilities and activities
+      related to LLM security that are distributed across multiple stakeholders within
+      the AI supply chain, including the Cloud Service Provider (CSP), Model Provider
+      (MP), Orchestrated Service Provider (OSP), Application Provider (AP), and Customer
+      (AIC). These controls require coordinated actions, communication, and governance
+      across all involved parties to ensure their effectiveness.
+  - title: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+    description: 'The CSP and MP are jointly responsible and accountable for the design,
+      development, implementation, and enforcement of the control to mitigate security,
+      privacy, or compliance risks associated with Large Language Model (LLM)/GenAI
+      technologies in the context of the services or products they develop and offer. '
+  - title: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+    description: The MP and OSP are jointly responsible and accountable for the design,
+      development, implementation, and enforcement of the control to mitigate security,
+      privacy, or compliance risks associated with Large Language Model (LLM)/GenAI
+      technologies in the context of the services or products they develop and offer.
+  - title: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+    description: The OSP and AP are jointly responsible and accountable for the design,
+      development, implementation, and enforcement of the control to mitigate security,
+      privacy, or compliance risks associated with Large Language Model (LLM)/GenAI
+      technologies in the context of the services or products they develop and offer.
+  - title: Shared Application Provider-AI Customer (Shared AP-AIC)
+    description: 'The AP and AIC both share responsibility and accountability for
+      the design, development, implementation, and enforcement of the control to mitigate
+      security, privacy, or compliance risks associated with Large Language Model
+      (LLM)/GenAI technologies in the context of the services or products they offer
+      and consume. '
+- title: Threat Category
+  definitions:
+  - title: Model Manipulation
+    description: 'This category involves attempts to evade detection or manipulate
+      the LLM model to produce inaccurate or misleading results. It encompasses techniques,
+      such as direct or indirect prompt injection (adversarial inputs), which aim
+      to exploit vulnerabilities in the model''s understanding and decision-making
+      processes.
+
+      '
+  - title: Data Poisoning
+    description: 'Data poisoning refers to manipulating training data used to train
+      an LLM model. This manipulation can be malicious, with attackers intentionally
+      injecting false, misleading, or unintentional data points, where errors or biases
+      in the original data set are included. In either case, data poisoning can lead
+      to a tainted model that learns incorrect patterns, produces biased predictions,
+      and becomes untrustworthy.
+
+      '
+  - title: Sensitive data disclosure
+    description: 'This category encompasses threats related to the unauthorized access,
+      exposure, or leakage of sensitive information processed or stored by the LLM
+      service. Sensitive data may include personal information, proprietary data,
+      or confidential documents, the exposure of which could lead to privacy violations
+      or security breaches.
+
+      '
+  - title: Model Theft
+    description: 'Model Theft (distillation) involves unauthorized access to, or replication
+      of, the LLM model by malicious actors. Attackers may attempt to reverse-engineer
+      the model architecture or extract proprietary algorithms and parameters, leading
+      to intellectual property theft or the creation of unauthorized replicas.
+
+      '
+  - title: Model/Service Failure/malfunctioning
+    description: 'This category covers various types of failures or malfunctions within
+      the LLM service, including software bugs, hardware failures, hallucinations,
+      or operational errors. Such incidents can disrupt service availability, degrade
+      performance, or compromise the accuracy and reliability of the LLM model''s
+      outputs.
+
+      '
+  - title: Insecure supply chain
+    description: 'An insecure supply chain refers to vulnerabilities introduced through
+      third-party components, dependencies, or services integrated into the LLM ecosystem.
+      Vulnerabilities in the supply chain, such as compromised software libraries
+      or hardware components, can be exploited to compromise the overall security
+      and trustworthiness of the LLM service.
+
+      '
+  - title: Insecure apps/plugins
+    description: 'This category pertains to vulnerabilities introduced in plugins,
+      functional calls, or extensions that interact with the LLM service. Insecure
+      or maliciously designed applications/plugins may introduce security loopholes,
+      elevate privilege levels, or facilitate unauthorized access to sensitive resources.
+      Insecure plugins pose risks to both the input and output of integrated systems.
+
+      '
+  - title: Denial of Service (DoS)
+    description: 'Denial of Service attacks aim to disrupt the availability or functionality
+      of the LLM service by overwhelming it with a high volume of requests or malicious
+      traffic. DoS attacks can render the service inaccessible to legitimate users,
+      causing downtime, service degradation, or loss of trust.
+
+      '
+  - title: Loss of governance/compliance
+    description: 'This category involves the risk of non-compliance with regulatory
+      requirements, industry standards, or internal governance policies governing
+      the operation and use of the LLM service. Failure to adhere to governance and
+      compliance standards can result in legal liabilities, financial penalties, or
+      reputational damage.
+
+      '
+- title: Other Definitions
+  definitions:
+  - title: Upon significant changes
+    description: A significant change could reasonably alter the risk posture of the
+      system or invalidate prior conclusions about control design or effectiveness.
+      Please note that each organization, might have their own definition/objectives
+      of what constitutes a significant change to their risk exposure.
+  - title: AI Service Delivery Layers
+    description: 'Coordinator, connection and management between the end user and
+      any or all of the infrastructure layer, the model layer, the orchestrated service
+      layer, the application layer.
+
+      '

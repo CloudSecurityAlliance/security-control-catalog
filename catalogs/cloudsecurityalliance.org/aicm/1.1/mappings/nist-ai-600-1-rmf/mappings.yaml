@@ -1,0 +1,2482 @@
+---
+target_resource: "/catalogs/nist.gov/ai-600-1-rmf/1.0/catalog.yaml"
+name: NIST AI RMF + NIST AI 600-1
+note: Please note that the AICM is a set of security controls for AI systems that
+  operate on the cloud, thus including infrastructure security controls as well (CCM
+  v4.1 controls). NIST AI 600-1 and AI RMF are focused only on AI and genAI. The gaps
+  identified that fall outside the scope of these 2 NIST frameworks are expected to
+  be covered by other NIST frameworks like NIST SP 800-53, etc.
+entries:
+- sources:
+  - A&A-01
+  targets:
+  - GOVERN 1.4
+  - GOVERN 1.5
+  gap_level: Partial Gap
+  addendum: Explicitly require organizations to establish AI audit and assurance policies
+    and procedures; (2) cover of the full artefact lifecycle, approval, communication,
+    application, and effectiveness evaluation, (3) a mandatory minimum annual review
+    cadence plus a trigger for out-of-cycle review upon significant changes to the
+    AI system or its risk profile. Explicitly name audit and assurance as a required
+    policy domain.
+- sources:
+  - A&A-02
+  targets:
+  - GOVERN 1.1
+  - GOVERN 1.2
+  - GOVERN 1.5
+  - MEASURE 1.3
+  gap_level: Partial Gap
+  addendum: Extend to explicitly address independent audit and assurance assessments
+    aligned with recognized standards and conducted at defined intervals (e.g., annually).
+- sources:
+  - A&A-03
+  targets:
+  - GOVERN 1.3
+  - GOVERN 1.5
+  - MEASURE 1.3
+  gap_level: Partial Gap
+  addendum: Explicitly mandate assessment activity triggered by significant changes
+    or emerging risks and include the formalization of risk-based audit plans as a
+    required governance artefact.
+- sources:
+  - A&A-04
+  targets:
+  - GV-1.1-001
+  - GOVERN 1.1
+  - GOVERN 1.2
+  - MEASURE 1.3
+  gap_level: Partial Gap
+  addendum: Extend to require verification of compliance with applicable legal, regulatory,
+    contractual, and standards-based requirements through periodic audit or assurance
+    assessments.
+- sources:
+  - A&A-05
+  targets:
+  - GOVERN 1.2
+  - GOVERN 1.3
+  - GOVERN 1.4
+  - GOVERN 1.5
+  - GOVERN 2.1
+  - GOVERN 4.1
+  gap_level: Partial Gap
+  addendum: Include security control assessment as a discrete required activity; formal
+    audit conclusion documentation as a required output; remediation schedules tied
+    to audit findings as a required artefact; retrospective review of prior audit
+    reports and supporting evidence as a structured requirement.
+- sources:
+  - A&A-06
+  targets:
+  - GV-1.3-007
+  - GV-1.2-002
+  - MG-1.3-001
+  - MG-1.3-002
+  - GOVERN 1.4
+  - MANAGE 1.3
+  - MANAGE 4.3
+  gap_level: Partial Gap
+  addendum: Extend to prescribe end-to-end corrective action lifecycle (full lifecycle
+    coverage) for risk/audit findings.
+- sources:
+  - AIS-01
+  targets:
+  - GOVERN 1.2
+  - GOVERN 1.4
+  - GOVERN 1.5
+  - MANAGE 2.3
+  gap_level: Partial Gap
+  addendum: Extend the existing GOVERN-aligned policy framework to incorporate formal
+    approval and communication (maybe include, at least, annual review cadence) ensuring
+    the established policies and procedures are consistently governed across their
+    full lifecycle.
+- sources:
+  - AIS-02
+  targets:
+  - GV-6.1-004
+  - GV-6.1-005
+  - GOVERN 1.1
+  - GOVERN 1.2
+  - GOVERN 1.3
+  - MAP 1.1
+  - MANAGE 2.2
+  gap_level: Partial Gap
+  addendum: Provide more explicit guidance on application security baseline requirements.
+- sources:
+  - AIS-03
+  targets:
+  - MS-2.7-002
+  - MS-2.7-004
+  - MG-3.1-002
+  - MS-2.11-002
+  - MEASURE 3.2
+  - MEASURE 3.3
+  - MEASURE 4.2
+  - MEASURE 1.1
+  - MEASURE 1.2
+  - MEASURE 2.1
+  - MEASURE 3.1
+  - GOVERN 1.1
+  - GOVERN 1.3
+  - MAP 1.1
+  - MAP 2.3
+  gap_level: Partial Gap
+  addendum: Include explicit security/compliance metric requirements.
+- sources:
+  - AIS-04
+  targets:
+  - MG-3.1-002
+  - MP-4.1-003
+  - GV-6.1-005
+  - GOVERN 1.1
+  - GOVERN 1.2
+  - GOVERN 1.4
+  - GOVERN 4.3
+  - GOVERN 6.1
+  - MAP 1.1
+  - MAP 1.6
+  - MANAGE 1.1
+  - MANAGE 2.2
+  - MANAGE 4.1
+  gap_level: Partial Gap
+  addendum: Explicitly address integration of secure SDLC processes across the full
+    development lifecycle.
+- sources:
+  - AIS-05
+  targets:
+  - MS-2.7-002
+  - MS-2.7-004
+  - MS-2.11-002
+  - MG-3.1-002
+  - MG-4.3-001
+  - GV-6.2-006
+  - MEASURE 1.1
+  - MEASURE 2.3
+  - MEASURE 2.5
+  - MEASURE 2.6
+  - GOVERN 1.3
+  - GOVERN 4.3
+  - MAP 2.3
+  - MANAGE 1.1
+  - MANAGE 2.2
+  - MANAGE 4.1
+  gap_level: Partial Gap
+  addendum: Incorporate explicit guidance for defining a formal testing strategy,
+    including establishment of acceptance criteria for system deployment and upgrades,
+    as well as requirements for application security assurance, compliance validation,
+    and automation of testing processes.
+- sources:
+  - AIS-06
+  targets:
+  - MP-4.1-003
+  - MG-3.1-002
+  - GV-1.1-001
+  - GV-6.1-004
+  - GV-6.1-005
+  - GV-1.6-002
+  - MEASURE 2.9
+  - MEASURE 2.10
+  gap_level: Partial Gap
+  addendum: Explicitly address secure and standardized application deployment processes
+    and related automation capabilities.
+- sources:
+  - AIS-07
+  targets:
+  - MG-2.4-003
+  - MS-2.7-001
+  - MG-4.3-001
+  - MG-4.3-002
+  - MG-3.1-002
+  - GV-6.2-004
+  - GV-6.1-005
+  - MANAGE 2.2
+  - MANAGE 2.3
+  - MANAGE 4.1
+  - MANAGE 4.3
+  gap_level: Partial Gap
+  addendum: Explicitly address structured processes for application security vulnerability
+    remediation and related automation capabilities.
+- sources:
+  - AIS-08
+  targets:
+  - GV-6.1-009
+  - MS-2.6-006
+  - MS-2.7-007
+  - MS-2.10-001
+  - MS-2.7-009
+  - GV-1.1-001
+  - MG-3.1-002
+  - GV-6.2-003
+  - MANAGE 2.2
+  - MAP 1.6
+  - GOVERN 1.2
+  - GOVERN 4.3
+  - MANAGE 4.1
+  gap_level: Partial Gap
+  addendum: Explicitly address API security processes and technical control measures.
+- sources:
+  - AIS-09
+  targets:
+  - MP-2.3-002
+  - MS-1.1-007
+  - MS-2.6-006
+  - MS-1.1-002
+  - MS-2.7-007
+  - GV-1.1-001
+  - MG-3.1-002
+  - MAP 2.3
+  - MEASURE 1.1
+  - MEASURE 2.4
+  - MEASURE 2.5
+  - GOVERN 1.1
+  gap_level: Partial Gap
+  addendum: Explicitly address mechanisms for validating, filtering, modifying, or
+    blocking inputs in accordance with organizational policies and applicable laws
+    and regulations.
+- sources:
+  - AIS-10
+  targets:
+  - MP-2.3-001
+  - MP-2.3-003
+  - MP-2.3-005
+  - MS-2.6-004
+  - MS-2.6-005
+  - MS-2.6-006
+  - MS-4.2-001
+  - MG-2.2-001
+  - MG-2.2-005
+  - MG-4.1-004
+  - MAP 2.3
+  - MEASURE 1.1
+  - MEASURE 2.4
+  - MEASURE 2.5
+  - GOVERN 1.1
+  gap_level: Partial Gap
+  addendum: Explicitly address mechanisms for validating, filtering, modifying, or
+    blocking outputs in accordance with organizational policies and applicable laws
+    and regulations.
+- sources:
+  - AIS-11
+  targets: []
+  gap_level: Full Gap
+  addendum: Explicitly address security boundaries and isolation mechanisms for agent-based
+    systems.
+- sources:
+  - AIS-12
+  targets: []
+  gap_level: Full Gap
+  addendum: Explicitly address source code management practices and their alignment
+    with the SDLC.
+- sources:
+  - AIS-13
+  targets: []
+  gap_level: Full Gap
+  addendum: Explicitly address sandboxing and isolation techniques for executing AI
+    tools and plugins.
+- sources:
+  - AIS-14
+  targets:
+  - MS-2.7-001
+  - MEASURE 2.7
+  gap_level: Partial Gap
+  addendum: Explicitly address security measures for protecting caches and intermediate
+    data in AI systems and services.
+- sources:
+  - AIS-15
+  targets:
+  - MP-5.1-005
+  - MEASURE 2.5
+  gap_level: Partial Gap
+  addendum: Require organizations to implement technical instruction hierarchy controls,
+    such as prompt scope isolation, source tagging, or instruction boundary enforcement,
+    as positive security architecture requirements rather than adversarial testing
+    objectives.
+- sources:
+  - BCR-01
+  targets: []
+  gap_level: Full Gap
+  addendum: 'Extend the AI RMF to require AI-specific business continuity and operational
+    resilience planning as a distinct governance obligation. Specifically: - Extend
+    GOVERN 1.7: currently scoped to planned decommissioning, to also address unplanned
+    disruption and continuity of AI services. The subcategory already governs AI system
+    lifecycle transitions; extending it to cover disruption-driven transitions (not
+    just planned retirement) would be architecturally coherent. - Extend MANAGE 2.4:
+    currently scoped to deactivating misbehaving systems, to also address maintaining
+    service continuity when AI systems must be superseded. The subcategory already
+    covers transitioning away from underperforming AI systems; extending it to cover
+    continuity during that transition would close the operational gap. - Add a dedicated
+    600-1 action under the Information Security or Value Chain risk category requiring
+    organizations to establish continuity and resilience plans for GAI systems, covering
+    model failover, value chain dependency management, and graceful degradation to
+    non-AI alternatives.'
+- sources:
+  - BCR-02
+  targets:
+  - GV-4.2-003
+  - MS-2.6-005
+  - GOVERN 1.5
+  - MAP 1.5
+  - MANAGE 1.2
+  gap_level: Partial Gap
+  addendum: Extend MAP 1.5 to explicitly require inward-facing impact analysis for
+    AI system disruptions alongside the existing outward-facing risk characterization,
+    assessing both what harm the AI could cause and what harm AI disruption would
+    cause to the organization. Add a dedicated MAP action in 600-1 requiring business
+    impact analysis for GAI-specific disruption scenarios, model degradation, value
+    chain cascading failure, extended retraining recovery, and regulatory exposure
+    during AI outage. Link impact analysis outputs to manage function, requiring that
+    AI-specific BIA results inform continuity criteria, recovery priorities, and resource
+    allocation decisions under MANAGE 1.2, creating a complete analytical-to-operational
+    pipeline from disruption impact assessment to continuity strategy development.
+- sources:
+  - BCR-03
+  targets:
+  - GV-6.2-001
+  - GV-6.2-003
+  - GV-6.2-005
+  - GV-6.2-006
+  - MG-2.3-001
+  - GV-1.7-001
+  - MANAGE 1.3
+  - MEASURE 2.7
+  gap_level: Partial Gap
+  addendum: Incorporate explicit guidance on establishing enterprise-level resilience
+    and recovery strategies that extend beyond AI system-level risks to address business
+    disruptions affecting the facilities, personnel, and operational infrastructure
+    that support GAI systems, including formal strategy development, approval, and
+    maintenance requirements aligned to recognized BCM disciplines.
+- sources:
+  - BCR-04
+  targets:
+  - MG-2.3-001
+  - GOVERN 1.2
+  - GOVERN 1.5
+  - MANAGE 1.3
+  - MEASURE 2.7
+  gap_level: Partial Gap
+  addendum: NIST AI RMF would need to incorporate explicit guidance on establishing
+    a formal BCM plan as a governed artifact, covering approval workflows, communication
+    requirements, and evaluation obligations tied specifically to business continuity
+    and operational resilience, extending beyond AI system-level risk response to
+    address the facilities, personnel, and operational infrastructure that support
+    GAI systems.
+- sources:
+  - BCR-05
+  targets:
+  - MP-2.3-002
+  - GV-4.2-003
+  - GOVERN 1.4
+  - GOVERN 1.5
+  - MANAGE 1.3
+  - MANAGE 1.4
+  gap_level: Partial Gap
+  addendum: Note documentation sourced from external parties as an explicit acquisition
+    obligation, BCM and operational resilience documentation as named categories distinct
+    from general AI risk documentation, a formal authorization framework governing
+    stakeholder access to documentation, and an explicit significant-change trigger
+    for out-of-cycle documentation review consistent with prior controls.
+- sources:
+  - BCR-06
+  targets:
+  - MS-2.7-007
+  - MP-5.1-005
+  - GV-6.2-003
+  - MANAGE 2.2
+  - GOVERN 1.5
+  - MEASURE 2.7
+  gap_level: Partial Gap
+  addendum: Incorporate explicit guidance on exercising and testing BCM and operational
+    resilience plans as a named, discrete obligation, extending beyond AI system-level
+    TEVV activities to include structured exercise methodologies such as tabletop
+    exercises, simulations, or live drills validated against disruption scenarios
+    affecting the facilities, personnel, and operational infrastructure supporting
+    GAI systems, with an explicit significant-change trigger for out-of-cycle testing
+    obligations.
+- sources:
+  - BCR-07
+  targets:
+  - GV-2.1-001
+  - GV-6.2-003
+  - GOVERN 1.2
+  - GOVERN 2.1
+  - GOVERN 1.4
+  gap_level: Partial Gap
+  addendum: Incorporate explicit guidance on establishing and maintaining communication
+    channels specifically in the context of BCM and operational resilience procedures,
+    extending beyond general AI risk management communication structures to address
+    all relevant stakeholders including external parties such as regulators, vendors,
+    and third-party service providers, with defined obligations for maintaining and
+    updating those channels upon significant changes to BCM and resilience procedures.
+- sources:
+  - BCR-08
+  targets:
+  - GV-6.2-006
+  - MG-2.3-001
+  - MG-4.3-001
+  - MG-2.4-003
+  - MANAGE 2.3
+  - MEASURE 2.1
+  gap_level: Partial Gap
+  addendum: Add a new suggested action so that explicit backup requirements are addressed.
+    For example, the action could be to implement and verify a process for the periodic
+    backup of cloud stored data, including restoring tests, to ensure data confidentiality,
+    integrity, and availability.
+- sources:
+  - BCR-09
+  targets:
+  - GV-1.5-002
+  - MG-2.3-001
+  - MANAGE 2.3
+  - GOVERN 1.5
+  gap_level: Partial Gap
+  addendum: Add an additional action that specifically requires disaster response
+    planning that includes natural and other man-made disasters in incident response
+    and recovery plans. This action should explicitly require a periodic review and
+    update cycle to account for changes in risk exposure and ensure readiness for
+    diverse disaster scenarios. Explicitly require scenario-based disaster recovery
+    planning across natural and man-made events, along with formal approval processes,
+    ensuring comprehensive enterprise coverage.
+- sources:
+  - BCR-10
+  targets:
+  - MANAGE 2.3
+  - MEASURE 2.7
+  gap_level: Partial Gap
+  addendum: BCR-10 is a general organizational disaster recovery exercise requirement,
+    thus this scope is out of the NIST AI RMF and 600-1 scope as they consider these
+    covered by other established disaster recovery frameworks. NIST AI RMF and 600-1
+    are AI-focused frameworks.
+- sources:
+  - BCR-11
+  targets: []
+  gap_level: Full Gap
+  addendum: Establish requirements for the redundancy of business-critical equipment
+    by ensuring that redundant assets are independently located in accordance with
+    industry standards or cross reference related NIST publications (such as SP 800-53)
+    that cover physical resiliency. Gap can be closed by supplementing with established
+    resilience and infrastructure standards that explicitly define redundancy, geographic
+    dispersion, and separation requirements
+- sources:
+  - CCC-01
+  targets:
+  - GV-1.3-002
+  - MANAGE 4.1
+  - GOVERN 1.2
+  - GOVERN 2.2
+  - MANAGE 2.4
+  gap_level: Partial Gap
+  addendum: Both frameworks would need explicit requirements for establishing and
+    maintaining change management policies covering changes to AI systems and AI-supporting
+    infrastructure, including model updates, configuration changes, data pipeline
+    modifications, and value chain dependency changes, with formal approval processes
+    and mandatory review cadence.
+- sources:
+  - CCC-02
+  targets:
+  - MANAGE 4.1
+  - MEASURE 2.3
+  gap_level: Partial Gap
+  addendum: Include the clear requirement to “have and follow a defined quality change
+    control, approval, and testing process with established baselines, testing, and
+    release standards”.
+- sources:
+  - CCC-03
+  targets:
+  - MANAGE 4.1
+  gap_level: Partial Gap
+  addendum: Add an explicit requirement to implement a structured change management
+    procedure for AI systems and AI-supporting infrastructure, covering approval workflows,
+    impact analysis, testing in non-production environments, controlled deployment,
+    rollback capability, and post-change verification.
+- sources:
+  - CCC-04
+  targets:
+  - MANAGE 2.4
+  gap_level: Partial Gap
+  addendum: Include procedure to authorize change management activities.
+- sources:
+  - CCC-05
+  targets:
+  - GV-6.1-004
+  gap_level: Partial Gap
+  addendum: NIST AI 600-1 would need an additional SLA content requirement specifying
+    that agreements must include provisions limiting provider changes impacting customer/tenant
+    environments to explicitly authorized requests, covering change notification,
+    customer approval workflows, and rollback rights for unauthorized changes. The
+    RMF would need a GOVERN subcategory addressing contractual protections for service
+    customers against unauthorized changes to their environments.
+- sources:
+  - CCC-06
+  targets: []
+  gap_level: Full Gap
+  addendum: Out of NIST AI RMF and 600-1 scope. Configuration baseline management
+    is a foundational IT function addressed by NIST SP 800-53. Organizations should
+    address CCC-06 through these established configuration Management frameworks.
+- sources:
+  - CCC-07
+  targets:
+  - MANAGE 4.1
+  gap_level: Partial Gap
+  addendum: Add an explicit requirement to implement detection mechanisms that compare
+    AI system configurations against established baselines; and a proactive notification
+    requirement mandating stakeholder alerting when deviations from approved baselines
+    are detected.
+- sources:
+  - CCC-08
+  targets:
+  - GV-1.3-007
+  - GV-6.2-006
+  - MANAGE 4.1
+  gap_level: Partial Gap
+  addendum: Extend MANAGE 4.1 to include an exception/emergency change management
+    requirement, when post-deployment monitoring identifies conditions requiring urgent
+    action, a defined exception procedure governs how emergency changes are authorised,
+    implemented, documented, and retrospectively reviewed.
+- sources:
+  - CCC-09
+  targets:
+  - GV-6.2-006
+  gap_level: Partial Gap
+  addendum: Add an explicit requirement to define and implement a rollback process
+    for AI systems, specifying trigger criteria (errors, security concerns, model
+    behaviour anomalies), restoration targets (documented known good states), execution
+    procedures, and post-rollback verification that the restored state functions as
+    expected.
+- sources:
+  - CEK-01
+  targets:
+  - GV-4.3-001
+  gap_level: Partial Gap
+  addendum: 'Address AI-specific cryptographic governance requirements. E.g.: Extend
+    GV-4.3-001 from measuring cryptographic effectiveness to governing cryptographic
+    policies for AI content provenance, covering key management for signing infrastructure,
+    algorithm selection, and certificate governance. Add a dedicated 600-1 action
+    under the Information Security risk category requiring organizations to establish
+    cryptographic governance policies specific to GAI systems, covering model encryption,
+    training data protection, API authentication credentials, and content provenance
+    signing infrastructure. Add an AI RMF GOVERN subcategory reference acknowledging
+    that AI systems depend on cryptographic infrastructure and requiring that AI risk
+    governance includes cryptographic policy governance appropriate to the organization''s
+    AI deployment, referencing NIST SP 800-57 for general key management while specifying
+    AI-specific cryptographic governance requirements that general frameworks do not
+    cover.'
+- sources:
+  - CEK-02
+  targets: []
+  gap_level: Full Gap
+  addendum: Cryptographic role governance is addressed by NIST SP 800-57 and SP 800-53
+    SC-12. The cryptography reference exists in the GV-4.3-001 control of NIST AI
+    600-1, but it does not address CEK-02's object (role definition).
+- sources:
+  - CEK-03
+  targets:
+  - GV-4.3-001
+  gap_level: Partial Gap
+  addendum: Add a reference requiring that AI risk governance includes assessment
+    of cryptographic protection adequacy for AI data across all three states, with
+    specific attention to in-use protection for AI workloads where model weights,
+    training data, or inference inputs require protection during processing.
+- sources:
+  - CEK-04
+  targets:
+  - GV-4.3-001
+  - MP-2.3-001
+  gap_level: Partial Gap
+  addendum: Extend from referencing cryptography as a provenance/authentication tool
+    to requiring its utilization as a data protection mechanism, specifically requiring
+    organizations to select and implement encryption algorithms based on data classification
+    and risk levels for protecting AI-related data, following industry standards such
+    as NIST SP 800-175B and FIPS 140-3.
+- sources:
+  - CEK-05
+  targets: []
+  gap_level: Full Gap
+  addendum: Organizations should address CEK-05 through NIST SP 800-57 (key management
+    lifecycle including transitions), NIST SP 800-53 and organizational change management
+    frameworks applied to cryptographic infrastructure.
+- sources:
+  - CEK-06
+  targets:
+  - MS-2.7-005
+  gap_level: Partial Gap
+  addendum: Extend from measuring cryptographic method reliability to governing cryptographic
+    change lifecycle for AI systems. Require that proposed changes to cryptographic
+    technologies undergo mandatory downstream impact analysis (which AI services,
+    pipelines, and provenance mechanisms are affected), residual risk assessment,
+    and cost-benefit analysis before adoption. This is particularly consequential
+    for post-quantum cryptographic migration, where AI models and training data as
+    high-value, long-lived assets require governed transitions that general cryptographic
+    frameworks do not address with AI-specific granularity.
+- sources:
+  - CEK-07
+  targets: []
+  gap_level: Full Gap
+  addendum: Organizations should address CEK-07 through NIST SP 800-57 and organizational
+    risk management frameworks applied to cryptographic infrastructure.
+- sources:
+  - CEK-08
+  targets: []
+  gap_level: Full Gap
+  addendum: Organizations should address CEK-08 through cloud service provider contractual
+    requirements, NIST SP 800-57 (key management), and industry standards for customer-managed
+    encryption keys such as CSA's own guidance on BYOK/HYOK implementations.
+- sources:
+  - CEK-09
+  targets: []
+  gap_level: Full Gap
+  addendum: Organizations should address CEK-09 through NIST SP 800-53 Audit and Accountability,
+    and the Cryptographic Key Management control families, ISO 27001 A.8.24, and cryptographic
+    compliance audit frameworks.
+- sources:
+  - CEK-10
+  targets: []
+  gap_level: Full Gap
+  addendum: Cryptographic key generation is a technical implementation control entirely
+    outside both frameworks' scope. Key generation using certified cryptographic libraries
+    with specified algorithm strength and random number generators is a foundational
+    cryptographic implementation function comprehensively addressed by NIST SP 800-133
+    (Recommendation for Cryptographic Key Generation), FIPS 140-3 (cryptographic module
+    validation), and SP 800-53 SC-12. The implementation is identical regardless of
+    whether the keys protect AI systems or any other assets.
+- sources:
+  - CEK-11
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST SP 800-57 Part 1 explicitly addresses key usage purpose separation.
+    AI frameworks should reference this rather than restate it.
+- sources:
+  - CEK-12
+  targets: []
+  gap_level: Full Gap
+  addendum: Out of scope for NIST AI RMF and NIST AI 600-1. Key rotation based on
+    calculated cryptoperiods is addressed by NIST SP 800-57 Part 1 (cryptoperiod definitions
+    and rotation guidance).
+- sources:
+  - CEK-13
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST SP 800-57 Part 1 covers key revocation procedures including compromise-triggered
+    and entity departure-triggered revocation.
+- sources:
+  - CEK-14
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST SP 800-57 Part 1 covers key destruction procedures including zeroization
+    methods and legal retention considerations.
+- sources:
+  - CEK-15
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST SP 800-57 Part 1 covers key state management including pre-activation,
+    activation, and transition between key states.
+- sources:
+  - CEK-16
+  targets: []
+  gap_level: Full Gap
+  addendum: Out of NIST AI RMF&AI 600-1's scope. NIST SP 800-57 Part 1 covers key
+    state transitions including suspension and reactivation governance.
+- sources:
+  - CEK-17
+  targets: []
+  gap_level: Full Gap
+  addendum: Out of NIST AI RMF&AI 600-1's scope. NIST SP 800-57 Part 1 covers key
+    deactivation upon cryptoperiod expiration.
+- sources:
+  - CEK-18
+  targets: []
+  gap_level: Full Gap
+  addendum: Out of NIST AI RMF&AI 600-1's scope. NIST SP 800-57 Part 1 covers key
+    archival requirements including secure storage and access controls for archived
+    keys.
+- sources:
+  - CEK-19
+  targets: []
+  gap_level: Full Gap
+  addendum: Out of NIST AI RMF&AI 600-1's scope. NIST SP 800-57 Part 1 covers compromised
+    key handling procedures including usage restrictions post-compromise.
+- sources:
+  - CEK-20
+  targets: []
+  gap_level: Full Gap
+  addendum: Out of NIST AI RMF&AI 600-1's scope. NIST SP 800-57 Part 1 covers key
+    recovery considerations including the operational continuity versus exposure risk
+    trade-off.
+- sources:
+  - CEK-21
+  targets: []
+  gap_level: Full Gap
+  addendum: 'Out of NIST AI RMF&AI 600-1''s scope. NIST SP 800-57 Part 1 covers key
+    inventory and tracking requirements including status reporting for cryptographic
+    materials. CEK-01 through CEK-21 are uniformly Full Gap across both frameworks,
+    with the minor exceptions of CEK-04 (GV-4.3-001 + MP-2.3-001 accepted as weak
+    partial) and CEK-06 (MS-2.7-005 accepted as weak partial). The entire cryptographic
+    governance domain, from policy establishment through key lifecycle management,
+    falls outside both AI frameworks'' scope. This is a systematic domain-level scope
+    exclusion, not a series of individual control gaps: the CEK domain is comprehensively
+    addressed by NIST SP 800-57 (Parts 1-3), NIST SP 800-133, FIPS 140-3, and NIST
+    SP 800-53 SC-12/SC-13, and organizations should implement these complementary
+    frameworks for cryptographic governance.'
+- sources:
+  - DCS-01
+  targets: []
+  gap_level: Full Gap
+  addendum: Physical and environmental security governance facility access, environmental
+    controls, surveillance, fire suppression, is entirely outside both AI frameworks'
+    scope. Organizations should address DCS-01 through NIST SP 800-53 PE (Physical
+    and Environmental Protection) control family and ISO 27001 A.7 (Physical Security).
+- sources:
+  - DCS-02
+  targets: []
+  gap_level: Full Gap
+  addendum: Scope exclusion. Organizations should address DCS-02 through NIST SP 800-53
+    PE-16 (Delivery and Removal), MP-6 (Media Sanitization), and ISO 27001 A.7.14
+    (Secure Disposal or Reuse of Equipment).
+- sources:
+  - DCS-03
+  targets: []
+  gap_level: Full Gap
+  addendum: Off-site transfer authorization for hardware, software, and data, requiring
+    written or cryptographically verifiable authorization, is a physical and data
+    security governance function outside both AI frameworks' scope. Organizations
+    should address DCS-03 through NIST SP 800-53 PE-16 (Delivery and Removal), MP-5
+    (Media Transport), and organizational asset transfer governance policies.
+- sources:
+  - DCS-04
+  targets:
+  - GV-1.3-002
+  - GOVERN 1.3
+  - GOVERN 1.5
+  gap_level: Partial Gap
+  addendum: 'Formally document the complementary framework relationship: stating explicitly
+    that AI RMF implementation assumes compliance with physical security baseline
+    controls as addressed in SP 800-53 PE controls or equivalent, and that organizations
+    should not treat AI RMF alignment as a substitute for physical security governance.
+    This is a documentation and scoping clarification, not a content expansion, and
+    it is the kind of change that belongs in a future AI RMF revision''s implementation
+    guidance rather than its core subcategory table.'
+- sources:
+  - DCS-05
+  targets: []
+  gap_level: Full Gap
+  addendum: Organizations should address DCS-05 through NIST SP 800-53 MP-5 (Media
+    Transport) and PE-16 (Delivery and Removal).
+- sources:
+  - DCS-06
+  targets:
+  - GV-1.6-001
+  - GV-1.6-002
+  - GV-1.6-003
+  - GOVERN 1.6
+  - MAP 3.3
+  gap_level: Partial Gap
+  addendum: Assign classification to the asset components based on business risk.
+    Review and update the assets’ classification at least annually or upon significant
+    changes.
+- sources:
+  - DCS-07
+  targets:
+  - GOVERN 1.6
+  gap_level: Partial Gap
+  addendum: Include a scoping statement acknowledging that AI system inventories (GV-1.6-001)
+    should be integrated into the organization's broader asset management programme
+    as governed by complementary frameworks, rather than creating a standalone AI
+    asset cataloging requirement that duplicates SP 800-53.
+- sources:
+  - DCS-08
+  targets: []
+  gap_level: Full Gap
+  addendum: Recommend complementary framework reference, consistent with the approach
+    established for DCS-01, DCS-04, and all physical security controls in this domain.
+- sources:
+  - DCS-09
+  targets: []
+  gap_level: Full Gap
+  addendum: Reference complementary frameworks as equipment identification for connection
+    authentication (device certificates, MAC authentication, hardware tokens) is a
+    network/physical security function addressed by NIST SP 800-53 IA-3 (Device Identification
+    and Authentication).
+- sources:
+  - DCS-10
+  targets: []
+  gap_level: Full Gap
+  addendum: Reference complementary frameworks that address physical access control
+    mechanisms.
+- sources:
+  - DCS-11
+  targets: []
+  gap_level: Full Gap
+  addendum: Reference other framework's implementation. Datacenter surveillance systems,
+    CCTV, perimeter monitoring, ingress/egress detection, addressed by NIST SP 800-53
+    PE-6 (Monitoring Physical Access).
+- sources:
+  - DCS-12
+  targets: []
+  gap_level: Full Gap
+  addendum: Similarly out of scope. Datacenter personnel training for adverse physical
+    security events, addressed by NIST SP 800-53.
+- sources:
+  - DCS-13
+  targets: []
+  gap_level: Full Gap
+  addendum: Reference relevant framework implementation for coverage. Cable security,
+    protection against interception, interference, and damage, addressed by NIST SP
+    800-53.
+- sources:
+  - DCS-14
+  targets: []
+  gap_level: Full Gap
+  addendum: Reference relevant framework implementation for coverage. Datacenter environmental
+    controls, temperature and humidity monitoring, addressed by NIST SP 800-53.
+- sources:
+  - DCS-15
+  targets: []
+  gap_level: Full Gap
+  addendum: Reference relevant framework implementation for coverage. Utilities services
+    security and monitoring, addressed by NIST SP 800-53.
+- sources:
+  - DCS-16
+  targets: []
+  gap_level: Full Gap
+  addendum: Reference relevant framework implementation for coverage. Utilities services
+    security and monitoring, Equipment siting away from environmental hazards, addressed
+    by NIST SP 800-53.
+- sources:
+  - DCS-17
+  targets: []
+  gap_level: Full Gap
+  addendum: Reference relevant framework implementation for coverage. Datacenter security
+    metrics, monitoring and reporting on physical security effectiveness, addressed
+    by NIST SP 800-53 controls and organizational security metrics frameworks.
+- sources:
+  - DCS-18
+  targets: []
+  gap_level: Full Gap
+  addendum: Reference relevant framework implementation for coverage. Datacenter operational
+    resilience and continuous operations, addressed by NIST SP 800-53.
+- sources:
+  - DSP-01
+  targets:
+  - GV-1.1-001
+  - GV-1.2-001
+  - MP-2.3-002
+  - MP-4.1-003
+  gap_level: Partial Gap
+  addendum: 'The NIST documents have scattered procedures. Additionally, the NIST
+    AI RMF and NIST 600-1 would need to include control specification wording the
+    annual review of policy and procedures. Specifically: Add a GOVERN subcategory
+    in the AI RMF requiring organizations to establish and maintain a comprehensive
+    data governance policy for AI systems covering preparation, classification, protection,
+    and handling throughout the data lifecycle, according to applicable laws, standards,
+    and organizational risk levels. This would be the RMF''s equivalent of DSP-01,
+    the foundational governance requirement on which all other data-related subcategories
+    build. Add a 600-1 GOVERN action requiring organizations to establish data governance
+    policies for GAI systems covering the complete data lifecycle, with explicit reference
+    to 600-1''s Data Privacy risk category and the data-related actions scattered
+    across MAP 4.1, MEASURE 2.10, and MANAGE 3.2. Reference rather than duplicate
+    existing data-related actions. The new policy requirement should not restate what
+    MP-2.3-002, MP-4.1-003, and other data actions already require. Instead, it should
+    require a unified policy framework that encompasses and organizes these existing
+    requirements, establishing the governance structure within which the individual
+    data actions operate.'
+- sources:
+  - DSP-02
+  targets:
+  - GV-1.7-002
+  - GOVERN 1.7
+  gap_level: Partial Gap
+  addendum: Extend data disposal requirements beyond the decommissioning context to
+    cover all instances where AI-related data is disposed of throughout the lifecycle;
+    require applying industry-accepted disposal methods (referencing NIST SP 800-88
+    or equivalent) ensuring data is not recoverable by any forensic means; and specify
+    that disposal applies to all storage media types, including training data repositories,
+    model weight storage, inference logs, and cached AI outputs.
+- sources:
+  - DSP-03
+  targets:
+  - GV-1.6-001
+  - GV-1.6-003
+  - GOVERN 1.6
+  gap_level: Partial Gap
+  addendum: Have a data inventory, at least for any sensitive, regulated. Review and
+    update the inventory at least annually, or upon significant changes. Add an explicit
+    requirement to create and maintain a data inventory for AI-related data classified
+    by sensitivity, regulatory status, and personal data category, with mandatory
+    annual review and significant-change update triggers.
+- sources:
+  - DSP-04
+  targets: []
+  gap_level: Full Gap
+  addendum: Both frameworks would need an explicit requirement to classify AI-related
+    data according to its type, criticality, and sensitivity level, serving as the
+    foundational precursor to the data protection, privacy risk, and sensitive data
+    handling controls that already depend on classification having been performed.
+    This requirement should reference established data classification standards and
+    require that classification inform protective measures proportionate to sensitivity
+    and risk level.
+- sources:
+  - DSP-05
+  targets: []
+  gap_level: Full Gap
+  addendum: Create data flow documentation to identify what data is processed, stored
+    or transmitted where. Review documentation annually.
+- sources:
+  - DSP-06
+  targets: []
+  gap_level: Full Gap
+  addendum: Document ownership and stewardship of all relevant documented personal
+    and sensitive data. Perform review at least annually.
+- sources:
+  - DSP-07
+  targets:
+  - MG-2.2-009
+  - MP-2.3-002
+  - MP-2.3-005
+  - MS-1.3-003
+  - GOVERN 4.1
+  - GOVERN 4.2
+  - MAP 1.6
+  - MAP 2.3
+  gap_level: No Gap
+  addendum: N/A
+- sources:
+  - DSP-08
+  targets:
+  - MS-2.2-002
+  - MS-2.2-003
+  - MS-2.2-004
+  - MAP 1.6
+  - MEASURE 2.10
+  - GOVERN 1.1
+  - GOVERN 1.3
+  - MAP 4.2
+  gap_level: Partial Gap
+  addendum: Add an explicit requirement to implement privacy by default in AI system
+    configurations, ensuring privacy-protective settings are the default state without
+    requiring user action, and reference to privacy engineering best practices such
+    as ISO 31700 (Privacy by Design) as implementation guidance.
+- sources:
+  - DSP-09
+  targets:
+  - MP-4.1-001
+  - MP-4.1-005
+  - MP-4.1-010
+  - GOVERN 1.3
+  - MEASURE 2.10
+  gap_level: Partial Gap
+  addendum: Include control specification wording that speak to the AICM DSP-09 requirement
+    - Conduct a Data Protection Impact Assessment (DPIA).
+- sources:
+  - DSP-10
+  targets:
+  - GV-1.1-001
+  - GOVERN 1.1
+  - MEASURE 2.10
+  gap_level: Partial Gap
+  addendum: Add explicit requirements for technical data transfer protection mechanisms,
+    such as encryption in transit, access controls on data movement, and scope enforcement
+- sources:
+  - DSP-11
+  targets:
+  - GV-1.1-001
+  - MS-2.2-003
+  - MANAGE 2.2
+  - MANAGE 4.1
+  - MEASURE 2.10
+  - GOVERN 1.1
+  gap_level: Partial Gap
+  addendum: Add an explicit requirement to implement data subject rights mechanisms
+    for AI systems, including AI-specific guidance on how right-to-erasure and right-to-access
+    obligations apply when personal data has been used for model training.
+- sources:
+  - DSP-12
+  targets:
+  - GV-1.1-001
+  - MP-4.1-010
+  - MANAGE 2.2
+  - MAP 4.1
+  - MAP 1.6
+  - GOVERN 1.1
+  - MEASURE 2.10
+  gap_level: Partial Gap
+  addendum: Add an explicit purpose limitation requirement for AI systems ensuring
+    personal data is processed only for declared purposes, with technical enforcement
+    mechanisms and AI-specific guidance on how purpose limitation applies to training,
+    fine-tuning, and model deployment.
+- sources:
+  - DSP-13
+  targets:
+  - GV-1.1-001
+  - GV-6.1-004
+  - MAP 4.1
+  - GOVERN 6.1
+  - GOVERN 1.1
+  - MEASURE 2.10
+  gap_level: Partial Gap
+  addendum: Include requirements of -procedures and technical measures for the transfer
+    and sub-processing of personal data within the service supply chain, according
+    to any applicable laws and regulations.
+- sources:
+  - DSP-14
+  targets:
+  - MP-4.1-010
+  gap_level: Partial Gap
+  addendum: Include requirement of - procedures and technical measures to disclose
+    the details of any personal or sensitive data access by sub-processors to the
+    data owner prior to initiation of that processing.
+- sources:
+  - DSP-15
+  targets:
+  - GV-1.1-001
+  - GOVERN 1.1
+  - MP-4.1-010
+  gap_level: Partial Gap
+  addendum: Obtain authorization from data owners, and manage associated risk before
+    replicating or using production data in non-production environments.
+- sources:
+  - DSP-16
+  targets:
+  - GV-1.1-001
+  - GV-1.7-002
+  - MP-4.1-005
+  - MEASURE 2.10
+  - GOVERN 1.7
+  gap_level: Partial Gap
+  addendum: 'Include explicit requirements for: archiving as a named data lifecycle
+    activity distinct from retention; deletion management outside the decommissioning
+    context as an ongoing operational obligation; and retention and archiving schedules
+    driven by both legal requirements and business requirements as dual qualifiers.'
+- sources:
+  - DSP-17
+  targets:
+  - MP-4.1-001
+  - MP-4.1-009
+  - MS-2.10-001
+  - GV-1.2-001
+  - GV-1.7-002
+  gap_level: Partial Gap
+  addendum: Add a dedicated 600-1 MANAGE action requiring organizations to define
+    and implement technical protective measures for sensitive data across all stages
+    of the GAI data lifecycle, from collection through training, storage, processing,
+    transmission, and deletion, with protection calibrated to data classification
+    and sensitivity. Extend MEASURE 2.10 from examining privacy risk to requiring
+    verification that protective measures are implemented at each lifecycle stage,
+    converting the privacy risk examination from an analytical activity to an assurance
+    activity that confirms protection is in place. Add an AI RMF GOVERN subcategory
+    requiring that AI risk governance explicitly addresses sensitive data protection
+    as a lifecycle-wide obligation, referencing NIST SP 800-53 for general data protection
+    measures while specifying AI-specific requirements for training data protection,
+    model weight security, and inference-time data handling. Add a MAP action requiring
+    organizations to identify and document where sensitive data exists at each lifecycle
+    stage as a precondition for implementing protection, connecting DSP-17 to DSP-19
+    (Data Location) and creating a complete chain from identification through protection.
+- sources:
+  - DSP-18
+  targets: []
+  gap_level: Full Gap
+  addendum: The service providers must implement and describe to service customers
+    the procedure to manage and respond to requests for disclosure of Personal Data
+    by Law Enforcement Authorities according to applicable laws and regulations.
+- sources:
+  - DSP-19
+  targets:
+  - MG-3.1-002
+  - GOVERN 1.6
+  - MEASURE 2.10
+  gap_level: Partial Gap
+  addendum: Add an explicit requirement to document physical data locations for AI-related
+    data across all processing, storage, and backup sites, with technical measures
+    enabling continuous location visibility and mandatory update triggers when data
+    flows or infrastructure change.
+- sources:
+  - DSP-20
+  targets:
+  - GV-1.1-001
+  - GV-1.6-003
+  - MP-2.2-001
+  - MG-2.2-002
+  - MG-3.2-003
+  - GOVERN 1.6
+  - GOVERN 1.1
+  gap_level: Partial Gap
+  addendum: Add a requirement of - procedures and technical measures to 1) Document
+    and trace data sources, and 2) Make the data source available according to legal
+    and regulatory requirements.
+- sources:
+  - DSP-21
+  targets:
+  - MG-3.1-002
+  - MG-3.2-006
+  - MS-2.7-007
+  - MEASURE 2.7
+  gap_level: Partial Gap
+  addendum: Add explicit requirements to implement training data integrity verification
+    pipelines (cryptographic dataset signing, input validation and sanitization),
+    access controls preventing unauthorised modification of training data repositories,
+    continuous monitoring specifically for poisoning indicators at the training data
+    ingestion level rather than only at the output level, and defined response procedures
+    when data poisoning is detected.
+- sources:
+  - DSP-22
+  targets:
+  - MS-2.2-004
+  - MEASURE 2.10
+  gap_level: Partial Gap
+  addendum: Use Privacy Enhancing Technologies for training data.
+- sources:
+  - DSP-23
+  targets:
+  - GV-6.1-008
+  - MS-2.5-005
+  - MS-2.8-003
+  - MG-4.1-006
+  - MEASURE 2.10
+  - MANAGE 4.1
+  - GOVERN 6.1
+  - MAP 2.3
+  gap_level: Partial Gap
+  addendum: Regularly validate the consistency and conformity of training, fine-tuning
+    or augmentation data. Implement dataset versioning.
+- sources:
+  - DSP-24
+  targets:
+  - GV-1.1-001
+  - MG-2.2-004
+  - MP-4.1-004
+  - MS-1.1-007
+  - MS-2.2-001
+  - MS-2.5-005
+  - MS-2.10-003
+  - MS-2.11-005
+  - MAP 2.3
+  - MEASURE 2.4
+  gap_level: Partial Gap
+  addendum: Include explicit action requiring organizations to define and implement
+    data curation processes, including source diversity requirements, relevance validation
+    against intended use cases, and curation methodology documentation, as proactive
+    engineering requirements applied prior to and during model training.
+- sources:
+  - GRC-01
+  targets:
+  - GV-1.1-001
+  - GV-1.3-002
+  - GV-4.1-001
+  - GV-4.1-002
+  - GV-4.1-003
+  - GOVERN 1.1
+  - GOVERN 1.3
+  - GOVERN 2.3
+  - GOVERN 4.1
+  - GOVERN 1.5
+  gap_level: No Gap
+  addendum: N/A
+- sources:
+  - GRC-02
+  targets:
+  - GV-1.2-002
+  - MG-1.3-001
+  - GOVERN 1.3
+  - GOVERN 1.4
+  - GOVERN 1.5
+  - GOVERN 2.3
+  - GOVERN 5.2
+  - MEASURE 2.8
+  gap_level: Partial Gap
+  addendum: Cover the establishment of a formal Risk Management program.
+- sources:
+  - GRC-03
+  targets:
+  - GOVERN 1.5
+  gap_level: Partial Gap
+  addendum: Include requirement - Review all relevant organizational policies and
+    associated procedures at least annually or when a substantial change occurs within
+    the organization.
+- sources:
+  - GRC-04
+  targets: []
+  gap_level: Full Gap
+  addendum: 'GOVERN 1.4, which establishes the risk management process through transparent
+    policies, procedures, and controls, could be extended to include: "including documented
+    processes for managing exceptions to established AI governance policies, with
+    defined approval authorities, compensating controls, and time-bounded scope."
+    This embeds exception governance within the existing policy framework, maintaining
+    the AI RMF''s focus on AI risk outcomes while closing the practical gap that GRC-04
+    identifies.'
+- sources:
+  - GRC-05
+  targets: []
+  gap_level: Full Gap
+  addendum: This is a top-level organizational governance artefact that both NIST
+    frameworks assume already exists as a foundational precondition for AI risk management.
+    Neither framework was designed to mandate the establishment of an enterprise-wide
+    security programme; both are scoped to managing AI-specific risks within an existing
+    organizational security governance structure.
+- sources:
+  - GRC-06
+  targets:
+  - GV-3.2-002
+  - GOVERN 1.5
+  - GOVERN 2.1
+  - GOVERN 2.3
+  gap_level: Partial Gap
+  addendum: Add explicit requirements to define roles for governance programme planning
+    and continuous improvement, not only for operational risk management activities;
+    and a scope extension addressing governance programs as organizational governance
+    artefacts, not only AI risk management functions.
+- sources:
+  - GRC-07
+  targets:
+  - GV-1.3-002
+  - GOVERN 1.1
+  - GOVERN 1.5
+  gap_level: No Gap
+  addendum: The NIST AI RMF and NIST 600-1 would need to include control specification
+    wording that speak to the annual review of policies/procedures however.
+- sources:
+  - GRC-08
+  targets:
+  - MP-1.1-002
+  - MAP 1.2
+  - MANAGE 4.2
+  gap_level: Partial Gap
+  addendum: Establish and maintain contact with related special interest groups and
+    other relevant entities in line with business context.
+- sources:
+  - GRC-09
+  targets:
+  - MEASURE 2.12
+  - MEASURE 1.1
+  - MEASURE 2.13
+  gap_level: Partial Gap
+  addendum: Add policies and procedures on the acceptable use of AI services offered
+    by the organization.
+- sources:
+  - GRC-10
+  targets:
+  - MS-3.3-001
+  - GOVERN 4.2
+  - GOVERN 1.3
+  - GOVERN 1.4
+  - GOVERN 2.1
+  gap_level: Partial Gap
+  addendum: Add an explicit requirement to establish a formal AI impact assessment
+    process with defined criteria covering ethical, societal, operational, legal,
+    and security dimensions, conducted regularly throughout the AI system lifecycle,
+    with the process methodology communicated to all relevant stakeholders.
+- sources:
+  - GRC-11
+  targets:
+  - MS-2.11-002
+  - MS-2.11-004
+  - MS-2.6-002
+  - MS-3.3-003
+  - MEASURE 2.11
+  gap_level: No Gap
+  addendum: N/A
+- sources:
+  - GRC-12
+  targets:
+  - GOVERN 1.2
+  - MAP 1.2
+  gap_level: Partial Gap
+  addendum: Add a dedicated subcategory requiring organizations to establish a formal
+    ethics oversight function specifically empowered to review AI applications against
+    defined ethical standards and organizational values.
+- sources:
+  - GRC-13
+  targets:
+  - MS-4.2-003
+  - MEASURE 2.9
+  - GOVERN 1.2
+  gap_level: Partial Gap
+  addendum: Establish, document, and communicate the degree of explainability needed
+    for the AI Services.
+- sources:
+  - GRC-14
+  targets:
+  - MS-4.2-003
+  - MG-3.2-001
+  - MEASURE 2.9
+  gap_level: No Gap
+  addendum: Explicit communication requirement mandating that the evaluated degree
+    of explainability be communicated to relevant stakeholders; and a documentation
+    requirement for limitations and exceptions specifying where explainability cannot
+    be achieved, why, and what compensating measures are in place.
+- sources:
+  - GRC-15
+  targets:
+  - MP-2.3-001
+  - MP-3.4-005
+  - GOVERN 3.2
+  - MAP 2.2
+  - MAP 3.4
+  - MAP 3.5
+  gap_level: No Gap
+  addendum: N/A
+- sources:
+  - HRS-01
+  targets:
+  - MG-3.1-001
+  gap_level: Partial Gap
+  addendum: Include control specification wording that spoke to the AICM HRS-01 requirements
+    of - policies and procedures for background verification of all new employees,
+    and review annually.
+- sources:
+  - HRS-02
+  targets:
+  - MP-1.1-002
+  gap_level: Partial Gap
+  addendum: Include control specification wording to speak to annual review of policies/procedures
+    of acceptable Use of Technology.
+- sources:
+  - HRS-03
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST AI RMF and 600-01 out of scope. Clean desk policies, preventing openly
+    visible confidential data in unattended workspaces, are a physical workplace security
+    function addressed by NIST SP 800-53 MP-4 (Media Storage) and ISO 27001 A.7.7
+    (Clear Desk and Clear Screen).
+- sources:
+  - HRS-04
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST AI 600-1 and NIST AI RMF out of scope. Remote and home working information
+    protection policies are a general IT security and HR governance function addressed
+    by NIST SP 800-53 and ISO 27001.
+- sources:
+  - HRS-05
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST AI 600-1 and NIST AI RMF out of scope. Asset return procedures for
+    terminated employees, contractors, and third parties are a general HR and IT asset
+    management function addressed by NIST SP 800-53 and ISO 27001.
+- sources:
+  - HRS-06
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST AI 600-1 and NIST AI RMF out of scope. Employment termination procedures
+    roles and responsibilities for managing employment changes are a general HR governance
+    function addressed by NIST SP 800-53 and ISO 27001.
+- sources:
+  - HRS-07
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST AI 600-1 and NIST AI RMF out of scope. Requiring signed employment
+    agreements before granting system access is a general HR and access governance
+    function addressed by NIST SP 800-53 and ISO 27001.
+- sources:
+  - HRS-08
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST AI 600-1 and NIST AI RMF out of scope. Including information governance
+    and security policy adherence provisions in employment agreements is a general
+    HR governance function addressed by NIST SP 800-53 and ISO 27001.
+- sources:
+  - HRS-09
+  targets:
+  - GV-2.1-001
+  - GV-1.6-003
+  - GOVERN 1.2
+  - GOVERN 1.4
+  - GOVERN 1.5
+  - GOVERN 2.1
+  - GOVERN 2.2
+  - GOVERN 3.2
+  gap_level: No Gap
+  addendum: N/A
+- sources:
+  - HRS-10
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST AI 600-1 and NIST AI RMF out of scope. Non-disclosure and confidentiality
+    agreement requirements are a general legal and HR governance function addressed
+    by NIST SP 800-53 and ISO 27001.
+- sources:
+  - HRS-11
+  targets:
+  - GOVERN 2.2
+  gap_level: Partial Gap
+  addendum: Include a scoping statement clarifying that general security awareness
+    training is addressed through complementary frameworks (SP 800-53 AT family),
+    while AI-specific security awareness, covering AI threats such as prompt injection,
+    adversarial inputs, and responsible AI use, should be integrated into the organization's
+    security awareness program as an AI-specific module.
+- sources:
+  - HRS-12
+  targets:
+  - GOVERN 2.2
+  gap_level: Partial Gap
+  addendum: Include a scoping statement noting that general role-based data handling
+    training is addressed through complementary frameworks, while AI-specific data
+    handling awareness, covering risks of sensitive data exposure through AI systems,
+    training data privacy, and AI output data leakage, should be integrated as an
+    AI-specific training module for personnel working with AI systems that process
+    sensitive data.
+- sources:
+  - HRS-13
+  targets:
+  - GOVERN 1.1
+  - GOVERN 2.2
+  gap_level: Partial Gap
+  addendum: For the AI-specific context, this should cover employee responsibilities
+    under AI regulations, responsible AI use policies, and the individual accountability
+    of personnel working with AI systems for maintaining compliance throughout the
+    AI lifecycle.
+- sources:
+  - HRS-14
+  targets:
+  - GOVERN 2.2
+  - GOVERN 3.1
+  - GOVERN 3.2
+  - MAP 1.2
+  - MAP 3.4
+  gap_level: Partial Gap
+  addendum: Add an explicit requirement to establish and maintain a role-based AI
+    competency training program with regular updates, building the practitioner proficiency
+    that MAP 3.4 assesses, ensuring all relevant personnel have AI competencies appropriate
+    to their roles throughout the AI lifecycle.
+- sources:
+  - HRS-15
+  targets:
+  - GV-6.1-010
+  - GV-1.4-002
+  - GV-3.2-003
+  - GV-1.3-004
+  - MAP 1.1
+  gap_level: Partial Gap
+  addendum: Add an explicit requirement to establish and communicate AI acceptable
+    use policies to all personnel, covering permitted uses, prohibited uses, data
+    handling when using AI tools, and responsible AI use expectations, addressing
+    not only AI developers and operators but all employees who interact with AI technologies
+    in their work.
+- sources:
+  - IAM-01
+  targets: []
+  gap_level: Full Gap
+  addendum: Create Policy and Procedure for identity and access management, and review
+    annually.
+- sources:
+  - IAM-02
+  targets: []
+  gap_level: Full Gap
+  addendum: Authentication credentials and password management policies are a foundational
+    identity and access management function addressed by NIST SP 800-53 IA-5 (Authenticator
+    Management), NIST SP 800-63B, and ISO 27001. Same scope exclusion as the cryptographic
+    (CEK) and physical security (DCS) domains as IAM is a general security domain
+    that neither AI framework addresses.
+- sources:
+  - IAM-03
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST AI 600-1 and NIST AI RMF out of scope. Identity inventory management
+    and access level monitoring are foundational IAM functions addressed by NIST SP
+    800-53 and ISO 27001.
+- sources:
+  - IAM-04
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST AI 600-1 and NIST AI RMF out of scope. Separation of duties for information
+    system access is a foundational IAM and access control function addressed by NIST
+    SP 800-53 and ISO 27001.
+- sources:
+  - IAM-05
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST AI 600-1 and NIST AI RMF out of scope. Least privilege for information
+    system access is a foundational IAM and access control function addressed by NIST
+    SP 800-53 and ISO 27001.
+- sources:
+  - IAM-06
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST AI 600-1 and NIST AI RMF out of scope. Addressed by NIST SP 800-53
+    AC-2 (Account Management).
+- sources:
+  - IAM-07
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST AI 600-1 and NIST AI RMF out of scope. Addressed by NIST SP 800-53.
+- sources:
+  - IAM-08
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST AI 600-1 and NIST AI RMF out of scope. Addressed by NIST SP 800-53.
+- sources:
+  - IAM-09
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST AI 600-1 and NIST AI RMF out of scope. Addressed by NIST SP 800-53.
+- sources:
+  - IAM-10
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST AI 600-1 and NIST AI RMF out of scope. Addressed by NIST SP 800-53.
+- sources:
+  - IAM-11
+  targets: []
+  gap_level: Full Gap
+  addendum: Neither framework governs customer involvement in access governance. This
+    is addressed by NIST SP 800-53 combined with customer contractual arrangements;
+    the customer participation dimension is CSA-specific (SSRM-derived).
+- sources:
+  - IAM-12
+  targets: []
+  gap_level: Full Gap
+  addendum: 'NIST should not duplicate general identity management (SP 800-53 IA-2/IA-4
+    covers human and machine identities). But it should add an AI-specific requirement
+    that AI agents and autonomous AI principals be uniquely identifiable and their
+    activities attributable, extending GOVERN 3.2''s human-AI configuration governance
+    to include AI agent identity attribution. This closes the genuinely novel gap
+    that IAM-12 creates to NIST AI RMF and AI 600-1: the accountability of autonomous
+    AI systems through unique identity, which is increasingly critical as agentic
+    AI deployments grow.'
+- sources:
+  - IAM-13
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST AI 600-1 and NIST AI RMF out of scope. MFA, digital certificates
+    for system identities are addressed by NIST SP 800-53 and NIST SP 800-63B.
+- sources:
+  - IAM-14
+  targets: []
+  gap_level: Full Gap
+  addendum: NIST AI 600-1 and NIST AI RMF out of scope. Addressed by NIST SP 800-53.
+- sources:
+  - IAM-15
+  targets: []
+  gap_level: Full Gap
+  addendum: Add an AI-specific requirement for authorizing and constraining autonomous
+    AI agent actions at runtime, defining each agent's authorized action scope, verifying
+    attempted actions against that scope before execution, and preventing agents from
+    accessing data or invoking functions beyond their granted authority. This is a
+    content extension addressing the agentic AI authorization gap, layered on top
+    of the general access authorization that existing frameworks already provide.
+- sources:
+  - IAM-16
+  targets: []
+  gap_level: Full Gap
+  addendum: Add an AI-specific requirement that need-to-know principles are enforced
+    for AI system resources, with particular emphasis on retrieval-layer enforcement
+    ensuring AI systems do not expose information to users who lack authorization
+    to access it, even when that information is within the system's accessible knowledge
+    base. This addresses the novel risk that AI systems, especially RAG and knowledge-retrieval
+    systems, can become unintended need-to-know bypass vectors, a concern entirely
+    outside the scope of traditional access control frameworks.
+- sources:
+  - IAM-17
+  targets: []
+  gap_level: Full Gap
+  addendum: Add a requirement that when AI-generated output can be modified, a defined
+    role governs this access and modifications are restricted to authorized identities,
+    with changes tracked to preserve the provenance distinction between AI-generated
+    and human-altered content.
+- sources:
+  - IAM-18
+  targets: []
+  gap_level: Full Gap
+  addendum: When allowing model output modification of AI generated output, establish
+    a role for this access and allow changes only by authorized identities.
+- sources:
+  - IPY-01
+  targets: []
+  gap_level: Full Gap
+  addendum: Create Interoperability and Portability Policy and Procedure, and review
+    annually. Interoperability and portability policy governance, application interface
+    communications, information processing interoperability, application development
+    portability, and data exchange/portability, is a general IT architecture and governance
+    function outside both NIST AI frameworks' scope.
+- sources:
+  - IPY-02
+  targets: []
+  gap_level: Full Gap
+  addendum: Application interface(s) to service customers so that they programmatically
+    retrieve their data to enable interoperability and portability are outside both
+    NIST AI frameworks' scope.
+- sources:
+  - IPY-03
+  targets: []
+  gap_level: Full Gap
+  addendum: Cryptographically secure network protocols for data transfer are addressed
+    by NIST SP 800-53.
+- sources:
+  - IPY-04
+  targets: []
+  gap_level: Full Gap
+  addendum: While GV-6.1-004 establishes SLA content requirements generally, it does
+    not cover the specific data portability provisions IPY-04 requires (data format,
+    retention duration, scope of retained data, deletion policy upon contract termination).
+    These data portability contractual provisions are addressed by other frameworks
+    ( e.g. ISO/IEC 19944 (cloud data flow and portability) and cloud service agreement
+    standards).
+- sources:
+  - I&S-01
+  targets: []
+  gap_level: Full Gap
+  addendum: The infrastructure/virtualization security policy domain is a general
+    security function that should be addressed through complementary frameworks rather
+    than expanded into either AI framework like their scope explains.
+- sources:
+  - I&S-02
+  targets:
+  - MANAGE 2.2
+  - MANAGE 2.3
+  gap_level: Partial Gap
+  addendum: Add AI-specific resource planning guidance addressing the distinctive
+    capacity characteristics of AI training and inference workloads, ensuring adequate
+    compute, storage, and scaling capacity to meet AI system performance requirements.
+- sources:
+  - I&S-03
+  targets: []
+  gap_level: Full Gap
+  addendum: Network security, monitoring, encrypting, and restricting inter-environment,
+    inter-service, and inter-application communications to authenticated and authorized
+    connections, is a general network/infrastructure security function outside both
+    NIST AI frameworks' scope. Addressed by NIST SP 800-53 and ISO 27017.
+- sources:
+  - I&S-04
+  targets: []
+  gap_level: Full Gap
+  addendum: The NIST AI RMF and NIST 600-1 would need to include control specification
+    about hardening systems or infrastructure AI resides
+- sources:
+  - I&S-05
+  targets: []
+  gap_level: Full Gap
+  addendum: Add a requirement so that production data is sanitized or protected before
+    use in non-production AI environments, with specific attention to the irreversibility
+    risk when production data enters AI training and fine-tuning pipelines. This addresses
+    the genuinely AI-specific concern (production data embedded in models via non-production
+    training) while deferring the general environment separation requirement to established
+    infrastructure security frameworks.
+- sources:
+  - I&S-06
+  targets: []
+  gap_level: Full Gap
+  addendum: 'Add an AI-specific requirement addressing cross-tenant isolation in shared
+    AI and model infrastructure: Ensure that tenant data, model customizations, and
+    inference results are isolated such that no tenant can access, influence, or extract
+    another tenant''s data through shared models or inference services. This addresses
+    the novel AI multi-tenancy risk (the shared model as a cross-tenant leakage vector)
+    while deferring general infrastructure segmentation to established cloud security
+    frameworks.'
+- sources:
+  - I&S-07
+  targets: []
+  gap_level: Full Gap
+  addendum: Secure encrypted communication channels for migrating servers, services,
+    applications, or data to hosted environments is a general infrastructure and data
+    transmission security function outside both these NIST AI frameworks' scope as
+    they are addressed by NIST SP 800-53.
+- sources:
+  - I&S-08
+  targets:
+  - MANAGE 1.2
+  gap_level: No Gap
+  addendum: N/A
+- sources:
+  - I&S-09
+  targets: []
+  gap_level: Full Gap
+  addendum: Network defense, defense-in-depth for protection, detection, and timely
+    response to network-based attacks, is a general network security operations function
+    outside both these NIST AI frameworks' scope and it is addressed by NIST SP 800-53
+    and SP 800-94.
+- sources:
+  - LOG-01
+  targets: []
+  gap_level: Full Gap
+  addendum: General logging and monitoring policy should be referenced through complementary
+    frameworks (NIST SP 800-53), while both NIST AI frameworks could include a scoping
+    statement clarifying that AI-specific monitoring (covered by MANAGE 4.1) operates
+    within the organization's broader logging and monitoring policy framework established
+    through those complementary standards. The annual review cadence and significant-change
+    trigger remain absent from both frameworks.
+- sources:
+  - LOG-02
+  targets: []
+  gap_level: Full Gap
+  addendum: Audit log protection should be referenced through complementary frameworks
+    (NIST SP 800-53), since log security and retention mechanisms are identical regardless
+    of whether the logs originate from AI systems or other infrastructure.
+- sources:
+  - LOG-03
+  targets: []
+  gap_level: Full Gap
+  addendum: General security monitoring and alerting should be referenced through
+    complementary frameworks (NIST SP 800-53), while AI-specific behavioral monitoring
+    (MANAGE 4.1) operates as a complement to, not a replacement for, the general security
+    monitoring established through those standards.
+- sources:
+  - LOG-04
+  targets: []
+  gap_level: Full Gap
+  addendum: Audit log access restriction should be referenced through complementary
+    frameworks (NIST SP 800-53)
+- sources:
+  - LOG-05
+  targets: []
+  gap_level: Full Gap
+  addendum: Security audit log correlation and anomaly response should be referenced
+    through complementary frameworks (NIST SP 800-53), since log correlation and SOC
+    response capabilities are identical regardless of whether the monitored systems
+    include AI workloads.
+- sources:
+  - LOG-06
+  targets: []
+  gap_level: Full Gap
+  addendum: Clock synchronization should be referenced through complementary frameworks
+    (NIST SP 800-53) rather than expanded into either AI framework, since reliable
+    time sourcing is identical regardless of whether the systems run AI workloads.
+- sources:
+  - LOG-07
+  targets: []
+  gap_level: Full Gap
+  addendum: General logging scope definition should be referenced through complementary
+    frameworks (NIST SP 800-53), while AI-specific event monitoring (MANAGE 4.1) determines
+    which AI behavioral events are captured within that broader logging scope.
+- sources:
+  - LOG-08
+  targets: []
+  gap_level: Full Gap
+  addendum: Log sanitization should be referenced through complementary frameworks.
+    AI system logs (prompt logs, inference logs, RAG retrieval logs) frequently capture
+    sensitive data submitted to or generated by AI systems, making log sanitization
+    particularly relevant in AI contexts. However, the sanitization mechanism (detect,
+    scrub, tokenize) is identical regardless of log source, so this is a scope exclusion
+    deferring to complementary frameworks.
+- sources:
+  - LOG-09
+  targets: []
+  gap_level: Full Gap
+  addendum: Audit record generation should be referenced through complementary frameworks
+    (NIST SP 800-53), since generating security audit records is identical regardless
+    of whether the systems run AI workloads.
+- sources:
+  - LOG-10
+  targets: []
+  gap_level: Full Gap
+  addendum: Audit record protection should be referenced through complementary frameworks
+    (NIST SP 800-53).
+- sources:
+  - LOG-11
+  targets: []
+  gap_level: Full Gap
+  addendum: Cryptographic operations monitoring should be referenced through complementary
+    frameworks.
+- sources:
+  - LOG-12
+  targets: []
+  gap_level: Full Gap
+  addendum: Key lifecycle event logging should be referenced through complementary
+    frameworks (NIST SP 800-57, SP 800-53)
+- sources:
+  - LOG-13
+  targets: []
+  gap_level: Full Gap
+  addendum: Physical access logging should be referenced through complementary frameworks
+    (NIST SP 800-53) since physical access monitoring is identical regardless of whether
+    the facility houses AI infrastructure.
+- sources:
+  - LOG-14
+  targets: []
+  gap_level: Full Gap
+  addendum: Monitoring system failure reporting should be referenced through complementary
+    frameworks (NIST SP 800-53)
+- sources:
+  - LOG-15
+  targets: []
+  gap_level: Full Gap
+  addendum: Log and monitor all input events (content and metadata) to enable auditing
+    and reporting on the usage of AI models.
+- sources:
+  - LOG-16
+  targets: []
+  gap_level: Full Gap
+  addendum: Add an integrated AI audit logging capability covering generation, protection,
+    access control, and retention of AI interaction records.
+- sources:
+  - MDS-01
+  targets:
+  - GOVERN 1.2
+  - GOVERN 1.4
+  - GOVERN 1.5
+  - MEASURE 2.7
+  gap_level: Partial Gap
+  addendum: Add an AI-specific requirement to establish, implement, and maintain security
+    policies and technical measures for the training pipeline, covering the data ingestion,
+    preprocessing, training compute, and artifact generation stages
+- sources:
+  - MDS-02
+  targets:
+  - MP-2.3-005
+  - MEASURE 2.7
+  - MANAGE 2.2
+  - GOVERN 6.1
+  - GOVERN 1.5
+  gap_level: Partial Gap
+  addendum: Add an AI-specific requirement for model artifact scanning, detecting
+    vulnerabilities and tampering in model files at each stage of the model supply
+    chain and at every handover between parties.
+- sources:
+  - MDS-03
+  targets:
+  - MG-2.2-002
+  - MP-1.1-002
+  - MP-2.2-001
+  - MS-2.9-002
+  - MG-3.2-003
+  - MAP 1.1
+  - GOVERN 1.4
+  - MANAGE 2.2
+  - MEASURE 2.6
+  - GOVERN 1.5
+  - GOVERN 1.6
+  gap_level: Partial Gap
+  addendum: Add a requirement to establish formal model documentation (consolidating
+    model details, intended use, training data provenance, limitations, and performance
+    characteristics into a structured artefact such as a model card), with defined
+    approval, communication, and regular review obligations.
+- sources:
+  - MDS-04
+  targets:
+  - MS-2.9-002
+  - MAP 1.1
+  - GOVERN 1.4
+  - MANAGE 2.2
+  - MEASURE 2.6
+  - GOVERN 1.5
+  - GOVERN 1.6
+  gap_level: No Gap
+  addendum: N/A
+- sources:
+  - MDS-05
+  targets:
+  - MAP 1.1
+  - MEASURE 2.3
+  - MANAGE 1.1
+  - MANAGE 2.2
+  - MEASURE 2.6
+  - GOVERN 5.2
+  - MAP 2.3
+  gap_level: No Gap
+  addendum: N/A
+- sources:
+  - MDS-06
+  targets:
+  - GV-3.2-005
+  - MP-5.1-005
+  - MP-5.1-006
+  - MS-1.1-008
+  - MEASURE 2.7
+  - MANAGE 2.2
+  - MEASURE 2.6
+  - MANAGE 2.3
+  - GOVERN 4.1
+  gap_level: Partial Gap
+  addendum: Add a requirement for per-model adversarial threat assessment establishing
+    which adversarial attacks are relevant to each specific model based on its architecture,
+    training, and deployment context, building on the existing red-teaming controls
+    but requiring model-specific threat profiling.
+- sources:
+  - MDS-07
+  targets:
+  - MEASURE 2.7
+  - MANAGE 2.2
+  - MEASURE 2.6
+  - GOVERN 4.1
+  gap_level: Partial Gap
+  addendum: Add a requirement to implement model hardening measures that mitigate
+    the adversarial threats identified through adversarial threat assessment, closing
+    the loop between assessment (which the frameworks partially cover) and mitigation
+    (which they do not).
+- sources:
+  - MDS-08
+  targets:
+  - GV-4.3-001
+  - MS-2.7-005
+  gap_level: Partial Gap
+  addendum: Add an AI-specific requirement for model integrity verification (e.g.
+    cryptographic hashing of model checkpoints with regular comparison to detect tampering),
+    applied at defined intervals and at every change of custody.
+- sources:
+  - MDS-09
+  targets:
+  - MS-2.7-005
+  gap_level: Partial Gap
+  addendum: Add an AI-specific requirement for model signing and signature verification,
+    establishing cryptographic proof of model provenance and ownership, verified whenever
+    a model changes hands or is loaded from storage.
+- sources:
+  - MDS-10
+  targets:
+  - MG-4.2-001
+  - MS-2.3-001
+  - MAP 3.1
+  - MANAGE 2.1
+  - MANAGE 2.2
+  - MANAGE 2.4
+  gap_level: No Gap
+  addendum: N/A
+- sources:
+  - MDS-11
+  targets:
+  - GOVERN 1.5
+  - GOVERN 6.2
+  - MEASURE 2.6
+  - MEASURE 2.7
+  - MANAGE 2.3
+  gap_level: Partial Gap
+  addendum: Add an AI-specific requirement for risk-based model failure evaluation
+    covering both the model itself (degradation, drift, failure modes) and the model-serving
+    infrastructure (inference endpoint failure, scaling failure, latency degradation),
+    with mitigation measures evaluated across the lifecycle.
+- sources:
+  - MDS-12
+  targets:
+  - GOVERN 6.1
+  gap_level: Partial Gap
+  addendum: Add an AI-specific requirement to evaluate risks particular to open models,
+    building on existing third-party AI risk controls (GOVERN 6.1, MG-3.1-003) but
+    addressing the distinctive transparency, provenance, and tampering risks of openly
+    distributed model weights, with ongoing monitoring as open-model-specific vulnerabilities
+    emerge.
+- sources:
+  - MDS-13
+  targets: []
+  gap_level: Full Gap
+  addendum: Add an AI-specific requirement to adopt secure model serialization formats
+    and processes, and validating serialization security when loading models.
+- sources:
+  - SEF-01
+  targets:
+  - GV-4.3-002
+  - GOVERN 4.3
+  - GOVERN 1.5
+  gap_level: Partial Gap
+  addendum: Extend the incident management dimension to require a comprehensive AI
+    incident management policy, while e-discovery and forensics can be referenced
+    through complementary frameworks (SP 800-86, SP 800-61) since these are not AI-specific.
+    Review annually.
+- sources:
+  - SEF-02
+  targets:
+  - MG-2.4-002
+  - MG-2.4-003
+  - MS-2.7-006
+  - GOVERN 1.5
+  gap_level: Partial Gap
+  addendum: Add a requirement to establish and maintain comprehensive AI security
+    incident management policies, with defined timeliness requirements, full policy
+    lifecycle actions, and annual review. The AI-specific incident management foundation
+    exists in 600-1 (MG-2.4 controls); the gap is the policy framework consolidating
+    them and the RMF equivalent.
+- sources:
+  - SEF-03
+  targets:
+  - MG-2.3-001
+  - MG-2.4-003
+  - GV-6.2-003
+  - MANAGE 4.3
+  - MANAGE 2.3
+  gap_level: No Gap
+  addendum: N/A
+- sources:
+  - SEF-04
+  targets:
+  - GV-1.5-002
+  - MG-4.2-002
+  - MEASURE 2.6
+  gap_level: Partial Gap
+  addendum: Broaden the incident response exercise requirement beyond harmful content
+    incidents to cover all AI security incident types, with a defined exercise cadence
+    (planned intervals and significant-change triggers).
+- sources:
+  - SEF-05
+  targets:
+  - MS-2.7-004
+  - MS-2.7-006
+  - MEASURE 3.1
+  - MEASURE 3.2
+  - MEASURE 2.6
+  gap_level: No Gap
+  addendum: N/A
+- sources:
+  - SEF-06
+  targets:
+  - MANAGE 2.3
+  - MAP 5.1
+  - MEASURE 1.2
+  - MEASURE 2.2
+  - GOVERN 4.3
+  gap_level: Partial Gap
+  addendum: General security event triage should be referenced through complementary
+    frameworks (NIST SP 800-61), while also add an AI-specific dimension triaging
+    AI-specific security events (model anomalies, adversarial attack indicators, data
+    poisoning signals, AI output incidents) which require distinct triage criteria
+    from general security events.
+- sources:
+  - SEF-07
+  targets:
+  - MANAGE 1.2
+  - MANAGE 2.3
+  - MEASURE 2.6
+  - GOVERN 1.5
+  - GOVERN 4.3
+  gap_level: Partial Gap
+  addendum: Extend the existing AI incident procedures (MG-2.4-002/003) to include
+    severity-based response differentiation, technical incident response measures,
+    and annual testing, while general incident management capability is addressed
+    by NIST SP 800-61.
+- sources:
+  - SEF-08
+  targets:
+  - GV-2.1-001
+  - MG-2.3-001
+  - MG-4.3-003
+  - MANAGE 4.3
+  gap_level: Partial Gap
+  addendum: Extend the incident communication controls (GV-2.1-001, MG-2.3-001) to
+    address material breach determination, supply chain breach reporting, and alignment
+    with applicable SLA, legal, and regulatory breach notification obligations, (the
+    latter addressed through complementary compliance frameworks.)
+- sources:
+  - SEF-09
+  targets:
+  - GV-6.2-002
+  - MP-1.1-003
+  - MS-2.7-006
+  - MG-4.2-002
+  gap_level: Partial Gap
+  addendum: Add a requirement to maintain a secure incident records repository (general
+    secure storage addressed by NIST SP 800-53), combined with an AI-specific requirement
+    to systematically review accumulated AI incident records for patterns and systemic
+    vulnerabilities, extending the per-incident root cause analysis (MG-4.2-002) to
+    cross-incident pattern analysis.
+- sources:
+  - SEF-10
+  targets:
+  - MG-2.3-001
+  gap_level: Partial Gap
+  addendum: Extend the POC maintenance control (MG-2.3-001) beyond downstream AI actors
+    to include external regulatory, law enforcement, and jurisdictional authorities,
+    with a defined annual review cadence. The general external-authority coordination
+    is addressed by NIST SP 800-61.
+- sources:
+  - STA-01
+  targets:
+  - GV-4.1-001
+  - GV-4.1-003
+  - GV-6.1-004
+  - GOVERN 6.1
+  gap_level: Partial Gap
+  addendum: Extend GOVERN 6.1 to require the complete policy lifecycle for supply
+    chain risk management with mandatory annual review.
+- sources:
+  - STA-02
+  targets:
+  - GOVERN 1.4
+  - GOVERN 1.5
+  - GOVERN 2.1
+  - GOVERN 6.1
+  gap_level: Partial Gap
+  addendum: Extend third-party AI risk governance (GOVERN 6.1) to address explicit
+    shared responsibility allocation. NIST frameworks address third-party risk generally
+    but not the structured shared-responsibility model that the SSRM provides. The
+    SSRM concept itself (connecting to the v1.1 ownership reassignments documented
+    in the AICM v1.1 tab) is a CSA methodological contribution without direct NIST
+    equivalent.
+- sources:
+  - STA-03
+  targets:
+  - GV-6.1-004
+  - MEASURE 2.8
+  - GOVERN 1.5
+  - GOVERN 2.1
+  - GOVERN 6.1
+  gap_level: Partial Gap
+  addendum: Include control specification wording that addresses shared responsibility
+    throughout the supply chain.
+- sources:
+  - STA-04
+  targets:
+  - GV-6.1-004
+  gap_level: Partial Gap
+  addendum: Include control specification wording to address the provision of shared
+    responsibility to the service customer, throughout the supply chain, for all AI
+    infrastructure.
+- sources:
+  - STA-05
+  targets:
+  - GV-6.1-004
+  gap_level: Partial Gap
+  addendum: Require a formal shared responsibility model with control-level ownership
+    assignments across the AI value chain.
+- sources:
+  - STA-06
+  targets:
+  - GOVERN 1.5
+  gap_level: Partial Gap
+  addendum: Include requirement to review and validate the SSRM documentation.
+- sources:
+  - STA-07
+  targets:
+  - GV-6.1-004
+  - MEASURE 1.2
+  gap_level: Partial Gap
+  addendum: Include in control specification the implementation, operation, and auditing
+    or assessment of the portions of the SSRM which the organization is responsible
+    for.
+- sources:
+  - STA-08
+  targets:
+  - MAP 4.1
+  - MAP 4.2
+  - MANAGE 3.1
+  gap_level: Partial Gap
+  addendum: The NIST AI RMF should include in existing control specification wording
+    that SLAs are inventoried, not just the third-party components. The NIST 600-1
+    should include a control specification to include that SLAs are inventoried.
+- sources:
+  - STA-09
+  targets: []
+  gap_level: Full Gap
+  addendum: Establish a formal service supply chain Bill of Material, enumerating
+    not only the organization's models and data sources but the complete chain of
+    upstream components, third-party services, model dependencies, and datasets comprising
+    the AI service. The component inventory foundation exists in 600-1; the supply-chain-wide
+    BOM structure is the extension.
+- sources:
+  - STA-10
+  targets:
+  - GOVERN 6.1
+  - GOVERN 1.5
+  gap_level: No Gap
+  addendum: N/A
+- sources:
+  - STA-11
+  targets:
+  - GV-6.1-004
+  - GV-6.1-006
+  - GV-6.2-007
+  - GV-6.1-009
+  - GOVERN 6.1
+  - GOVERN 6.2
+  gap_level: Partial Gap
+  addendum: Include explicit requirements specifying mandatory contractual content
+    for AI service agreements covering all ten provision domains; particular attention
+    to scope and location documentation, change management obligations, logging and
+    monitoring commitments, and interoperability/portability rights which are entirely
+    absent; and a structural requirement that service agreements comprehensively document
+    the shared responsibility boundaries, not merely security requirements and evaluation
+    rights.
+- sources:
+  - STA-12
+  targets:
+  - GV-6.1-004
+  - GV-6.2-007
+  - GOVERN 1.5
+  - GOVERN 2.2
+  gap_level: Partial Gap
+  addendum: Include requirement to review SLAs at least annually, or upon significant
+    changes.
+- sources:
+  - STA-13
+  targets:
+  - GV-6.1-009
+  - MEASURE 1.2
+  - GOVERN 6.1
+  - GOVERN 1.5
+  gap_level: No Gap
+  addendum: N/A
+- sources:
+  - STA-14
+  targets:
+  - GV-6.1-004
+  - GV-6.1-006
+  - GV-6.1-010
+  - GOVERN 6.1
+  gap_level: Partial Gap
+  addendum: Implement policies requiring all service providers throughout the supply
+    chain.
+- sources:
+  - STA-15
+  targets:
+  - GV-1.3-002
+  - GOVERN 1.5
+  gap_level: Partial Gap
+  addendum: Ensure security control specification includes review of policies and
+    procedures of the whole lifecycle at least annually, or upon significant changes.
+- sources:
+  - STA-16
+  targets:
+  - GV-6.1-005
+  - GV-4.2-003
+  - GV-6.2-001
+  - MP-4.1-010
+  - MG-3.1-003
+  - GOVERN 6.1
+  - MAP 4.1
+  - MAP 4.2
+  - MANAGE 3.1
+  gap_level: No Gap
+  addendum: N/A
+- sources:
+  - TVM-01
+  targets:
+  - GV-6.1-005
+  - GV-4.2-003
+  - GV-6.2-001
+  - MP-4.1-010
+  - MG-3.1-003
+  - GOVERN 1.3
+  - GOVERN 1.4
+  - GOVERN 4.3
+  - GOVERN 6.1
+  - MAP 4
+  gap_level: Partial Gap
+  addendum: Include review of policy and procedures on an annual basis at least, or
+    upon significant changes.
+- sources:
+  - TVM-02
+  targets: []
+  gap_level: Full Gap
+  addendum: Require organizations to establish, document, and maintain policies and
+    procedures for protecting AI systems against adversarial instruction manipulation.
+    Include a mandatory review cadence and a significant-change trigger. Add a scoping
+    statement acknowledging that AI risk Management assumes baseline enterprise security
+    capabilities, including malware protection policy governance, are in place through
+    complementary frameworks such as NIST SP 800-53 or ISO 27001. This documents the
+    intentional scope boundary rather than leaving it as an undocumented gap.
+- sources:
+  - TVM-03
+  targets: []
+  gap_level: Full Gap
+  addendum: Explicitly state that AI risk management assumes organizations maintain
+    vulnerability detection capabilities on managed assets through complementary frameworks
+    such as NIST SP 800-53, and that AI-specific assets (model serving infrastructure,
+    training data repositories, inference endpoints) should be included in existing
+    vulnerability scanning programs rather than governed by a separate AI-specific
+    vulnerability detection requirement.
+- sources:
+  - TVM-04
+  targets:
+  - MS-2.7-001
+  - MS-2.7-007
+  - MP-5.1-006
+  gap_level: Partial Gap
+  addendum: Build threat models according to industry best practices to inform the
+    risk mitigation strategy.
+- sources:
+  - TVM-05
+  targets: []
+  gap_level: Full Gap
+  addendum: Define, implement and evaluate processes, procedures and technical measures
+    to update detection tools, threat signatures, and indicators of compromise on
+    a weekly, or more frequent basis.
+- sources:
+  - TVM-06
+  targets:
+  - GOVERN 6.1
+  - MANAGE 3.1
+  - MAP 4.1
+  - MAP 4.2
+  gap_level: Partial Gap
+  addendum: Identify updates for applications which use third party or open source
+    libraries according to the organization's vulnerability management policy.
+- sources:
+  - TVM-07
+  targets:
+  - MP-5.1-005
+  - MS-4.2-001
+  gap_level: Partial Gap
+  addendum: Perform penetration tests by independent third parties.
+- sources:
+  - TVM-08
+  targets:
+  - MANAGE 2.3
+  - MANAGE 1.3
+  gap_level: Partial Gap
+  addendum: Implement processes and procedures to identify risks to support emergency
+    responses to vulnerability identification.
+- sources:
+  - TVM-09
+  targets:
+  - MANAGE 1.2
+  - GOVERN 4.3
+  gap_level: Partial Gap
+  addendum: The NIST AI RMF and NIST 600-1 would need to define vulnerability, and
+    include into control specification wording - a process for tracking and reporting
+    vulnerability identification and remediation activities that includes stakeholder
+    notification.
+- sources:
+  - TVM-10
+  targets: []
+  gap_level: Full Gap
+  addendum: Use a risk-based method for the prioritization and mitigation of threats,
+    leveraging an industry-recognized framework to guide threat decision-making and
+    protection measures.
+- sources:
+  - TVM-11
+  targets:
+  - MS-3.2-001
+  - MEASURE 3
+  gap_level: Partial Gap
+  addendum: The NIST AI RMF and NIST 600-1 would need to define vulnerability, and
+    include into control specification wording regarding a process for tracking and
+    reporting vulnerability identification and remediation activities that includes
+    stakeholder notification.
+- sources:
+  - TVM-12
+  targets:
+  - MS-2.7-004
+  - GOVERN 4.3
+  - GOVERN 5.1
+  - GOVERN 6.2
+  - MEASURE 3.1
+  - MEASURE 3.2
+  - MEASURE 2.6
+  gap_level: Partial Gap
+  addendum: Adopt vulnerability as a distinct concept and require establishing, monitoring,
+    and reporting metrics specifically for vulnerability identification and remediation,
+    building on MS-2.7-004's security effectiveness metrics foundation but adding
+    the vulnerability-lifecycle-specific measurement (detection rates, remediation
+    timelines, recurrence rates, mean time to remediate) that vulnerability management
+    programs require. General vulnerability metrics are addressed by NIST SP 800-53
+    and SP 800-40 (patch management); the gap is the AI framework adoption of vulnerability-specific
+    measurement.
+- sources:
+  - TVM-13
+  targets:
+  - MS-2.5-006
+  - MEASURE 1.2
+  - MANAGE 2.2
+  - MEASURE 2.8
+  - MANAGE 3.1
+  - MAP 4.2
+  - MEASURE 2.8
+  gap_level: No Gap
+  addendum: N/A
+- sources:
+  - UEM-01
+  targets: []
+  gap_level: Full Gap
+  addendum: Endpoint device policy should be referenced through complementary frameworks,
+    e.g. AI systems must be governed through enterprise endpoint security policies
+    (SP 800-53) and those policies should be reviewed at least annually.
+- sources:
+  - UEM-02
+  targets:
+  - GV-1.4-002
+  - GV-3.2-003
+  - MEASURE 2.7
+  gap_level: Partial Gap
+  addendum: Endpoint application approval should be referenced through complementary
+    frameworks as both NIST AI RMF and NIST AI 600-1 scopes describe.
+- sources:
+  - UEM-03
+  targets: []
+  gap_level: Full Gap
+  addendum: Out of scope for NIST AI 600-1 and AI RMF. Validating endpoint device
+    compatibility with operating systems and applications is a general IT operations
+    function identical regardless of whether the device accesses AI systems. Organizations
+    should address UEM-03 through enterprise endpoint Management frameworks (e.g.
+    NIST SP 800) and standard IT operations processes. (Define and implement a process
+    for the validation of the endpoint device's compatibility with operating systems
+    and applications)
+- sources:
+  - UEM-04
+  targets:
+  - GOVERN 1.6
+  - MEASURE 2.7
+  gap_level: Partial Gap
+  addendum: Extend GOVERN 1.6 to clarify that AI system inventory includes the endpoint
+    access layer (e.g. the devices through which AI systems are accessed and AI data
+    is handled), while the comprehensive endpoint device inventory (all endpoints,
+    all company data) remains addressed through complementary IT asset management
+    frameworks (SP 800-53).
+- sources:
+  - UEM-05
+  targets: []
+  gap_level: Full Gap
+  addendum: Same scope exclusion as every other similar UEM control. Organizations
+    should address UEM-05 through enterprise endpoint management frameworks, NIST
+    SP 800-53, or mobile device management solutions.
+- sources:
+  - UEM-06
+  targets: []
+  gap_level: Full Gap
+  addendum: Automatic lock screen configuration is a basic IT endpoint security function
+    addressed by NIST SP 800-53 and enterprise endpoint management policies. Same
+    scope exclusion as other similar UEM controls.
+- sources:
+  - UEM-07
+  targets: []
+  gap_level: Full Gap
+  addendum: Out of scope for NIST AI 600-1 and AI RMF. Endpoint OS and application
+    patch management through change management processes is a standard IT operations
+    function addressed by NIST SP 800-53.
+- sources:
+  - UEM-08
+  targets: []
+  gap_level: Full Gap
+  addendum: Organizations can address UEM-08 through NIST SP 800-53. NIST AI RMF and
+    AI 600-1 frameworks could state that AI system security evaluation (MEASURE 2.7)
+    assumes and should verify that managed endpoints accessing AI systems are protected
+    through enterprise endpoint security capabilities including storage encryption
+    (UEM-08), anti-malware (UEM-09), and remote data deletion (UEM-13), implemented
+    through complementary frameworks such as NIST SP 800-53.
+- sources:
+  - UEM-09
+  targets: []
+  gap_level: Full Gap
+  addendum: Explicitly include evaluation of endpoint-layer security for devices accessing
+    AI systems, assessing whether endpoints that interact with AI systems are adequately
+    protected against malware that could compromise AI data, credentials, or operations.
+    Require organizations to configure anti-malware detection and prevention technology
+    on managed endpoints that access, develop, administer, or interact with GAI systems.
+    This would scope the requirement specifically to AI-related endpoints rather than
+    all managed devices, maintaining the AI-focused framing.
+- sources:
+  - UEM-10
+  targets:
+  - MEASURE 2.7
+  gap_level: Partial Gap
+  addendum: Endpoint software firewalls are addressed by NIST SP 800-53, and are outside
+    both AI frameworks' scope.
+- sources:
+  - UEM-11
+  targets:
+  - MS-2.7-001
+  - MEASURE 2.7
+  gap_level: Partial Gap
+  addendum: Endpoint DLP is addressed by NIST SP 800-53 (Prevent Exfiltration), and
+    is outside both AI frameworks' scope. The AI-data-exfiltration scoping consideration
+    (endpoints accessing AI systems may leak AI-sensitive data) remains a scoping
+    note, not a content-extension requirement, since the DLP technology itself is
+    general endpoint security.
+- sources:
+  - UEM-12
+  targets:
+  - GOVERN 1.1
+  - MEASURE 2.7
+  gap_level: Partial Gap
+  addendum: AI system security (MEASURE 2.7) assumes and should verify that endpoints
+    accessing AI systems are protected through enterprise mobility management capabilities,
+    including geo-location, remote wipe (UEM-13), are implemented through complementary
+    frameworks (SP 800-53), with legal compliance for those capabilities (GOVERN 1.1)
+    where they raise privacy/surveillance obligations.
+- sources:
+  - UEM-13
+  targets: []
+  gap_level: Full Gap
+  addendum: Remote wipe of managed endpoints is comprehensively addressed by NIST
+    SP 800-53 (Media Sanitization) and enterprise mobility management, the holistic
+    endpoint-layer scoping statement is the architecturally coherent closure, not
+    standalone endpoint requirements in the AI frameworks.
+- sources:
+  - UEM-14
+  targets:
+  - GV-6.1-004
+  - MG-3.1-001
+  - GOVERN 6.1
+  - MANAGE 3.1
+  gap_level: No Gap
+  addendum: N/A

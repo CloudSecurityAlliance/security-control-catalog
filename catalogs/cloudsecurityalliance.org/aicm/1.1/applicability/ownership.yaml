@@ -1,0 +1,2004 @@
+---
+dimension: ownership
+name: |-
+  Typical Control Applicability and Ownership
+  (GenAI Service Delivery Layers)
+value_type: string
+allowed_values:
+- Cloud Service Provider (CSP)
+- N/A
+- Owned by the Application Provider (AP)
+- Owned by the Cloud Service Provider (CSP)
+- Owned by the Customer (AIC)
+- Owned by the Model Provider (MP)
+- Owned by the Orchestrated Service Provider (OSP)
+- Shared Application Provider-AI Customer (Shared AP-AIC)
+- Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+- Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+- Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+- Shared across the supply chain
+categories:
+- title: Cloud/AI Processing Infrastructure (PI)
+  values:
+  - control: A&A-01
+    value: Shared across the supply chain
+  - control: A&A-02
+    value: Shared across the supply chain
+  - control: A&A-03
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: A&A-04
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: A&A-05
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: A&A-06
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: AIS-01
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: AIS-02
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: AIS-03
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: AIS-04
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: AIS-05
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: AIS-06
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: AIS-07
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: AIS-08
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: AIS-09
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: AIS-10
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: AIS-11
+    value: Shared across the supply chain
+  - control: AIS-12
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: AIS-13
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: AIS-14
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: AIS-15
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: BCR-01
+    value: Shared across the supply chain
+  - control: BCR-02
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: BCR-03
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: BCR-04
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: BCR-05
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: BCR-06
+    value: Shared across the supply chain
+  - control: BCR-07
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: BCR-08
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: BCR-09
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: BCR-10
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: BCR-11
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: CCC-01
+    value: Shared across the supply chain
+  - control: CCC-02
+    value: Shared across the supply chain
+  - control: CCC-03
+    value: Shared across the supply chain
+  - control: CCC-04
+    value: Shared across the supply chain
+  - control: CCC-05
+    value: Shared across the supply chain
+  - control: CCC-06
+    value: Shared across the supply chain
+  - control: CCC-07
+    value: Shared across the supply chain
+  - control: CCC-08
+    value: Shared across the supply chain
+  - control: CCC-09
+    value: Shared across the supply chain
+  - control: CEK-01
+    value: Shared across the supply chain
+  - control: CEK-02
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: CEK-03
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: CEK-04
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: CEK-05
+    value: Shared across the supply chain
+  - control: CEK-06
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: CEK-07
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: CEK-08
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: CEK-09
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: CEK-10
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: CEK-11
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: CEK-12
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: CEK-13
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: CEK-14
+    value: Shared across the supply chain
+  - control: CEK-15
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: CEK-16
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: CEK-17
+    value: Shared across the supply chain
+  - control: CEK-18
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: CEK-19
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: CEK-20
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: CEK-21
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: DCS-01
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DCS-02
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DCS-03
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DCS-04
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DCS-05
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DCS-06
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DCS-07
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DCS-08
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DCS-09
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DCS-10
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DCS-11
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DCS-12
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DCS-13
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DCS-14
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DCS-15
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DCS-16
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DCS-17
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DCS-18
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DSP-01
+    value: Shared across the supply chain
+  - control: DSP-02
+    value: Shared across the supply chain
+  - control: DSP-03
+    value: Shared across the supply chain
+  - control: DSP-04
+    value: Shared across the supply chain
+  - control: DSP-05
+    value: Shared across the supply chain
+  - control: DSP-06
+    value: Shared across the supply chain
+  - control: DSP-07
+    value: Shared across the supply chain
+  - control: DSP-08
+    value: Shared across the supply chain
+  - control: DSP-09
+    value: Shared across the supply chain
+  - control: DSP-10
+    value: Shared across the supply chain
+  - control: DSP-11
+    value: Shared across the supply chain
+  - control: DSP-12
+    value: Shared across the supply chain
+  - control: DSP-13
+    value: Shared across the supply chain
+  - control: DSP-14
+    value: Shared across the supply chain
+  - control: DSP-15
+    value: Owned by the Customer (AIC)
+  - control: DSP-16
+    value: Shared across the supply chain
+  - control: DSP-17
+    value: Shared across the supply chain
+  - control: DSP-18
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DSP-19
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: DSP-20
+    value: Shared across the supply chain
+  - control: DSP-21
+    value: N/A
+  - control: DSP-22
+    value: Shared across the supply chain
+  - control: DSP-23
+    value: N/A
+  - control: DSP-24
+    value: N/A
+  - control: GRC-01
+    value: Cloud Service Provider (CSP)
+  - control: GRC-02
+    value: Cloud Service Provider (CSP)
+  - control: GRC-03
+    value: Cloud Service Provider (CSP)
+  - control: GRC-04
+    value: Cloud Service Provider (CSP)
+  - control: GRC-05
+    value: Cloud Service Provider (CSP)
+  - control: GRC-06
+    value: Cloud Service Provider (CSP)
+  - control: GRC-07
+    value: Cloud Service Provider (CSP)
+  - control: GRC-08
+    value: Cloud Service Provider (CSP)
+  - control: GRC-09
+    value: Owned by the Customer (AIC)
+  - control: GRC-10
+    value: Owned by the Customer (AIC)
+  - control: GRC-11
+    value: Owned by the Customer (AIC)
+  - control: GRC-12
+    value: Owned by the Customer (AIC)
+  - control: GRC-13
+    value: Owned by the Customer (AIC)
+  - control: GRC-14
+    value: Owned by the Customer (AIC)
+  - control: GRC-15
+    value: Owned by the Customer (AIC)
+  - control: HRS-01
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-02
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-03
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-04
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-05
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-06
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-07
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-08
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-09
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-10
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-11
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-12
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-13
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-14
+    value: Owned by the Customer (AIC)
+  - control: HRS-15
+    value: Owned by the Customer (AIC)
+  - control: IAM-01
+    value: Shared across the supply chain
+  - control: IAM-02
+    value: Shared across the supply chain
+  - control: IAM-03
+    value: Shared across the supply chain
+  - control: IAM-04
+    value: Shared across the supply chain
+  - control: IAM-05
+    value: Shared across the supply chain
+  - control: IAM-06
+    value: Shared across the supply chain
+  - control: IAM-07
+    value: Shared across the supply chain
+  - control: IAM-08
+    value: Shared across the supply chain
+  - control: IAM-09
+    value: Shared across the supply chain
+  - control: IAM-10
+    value: Shared across the supply chain
+  - control: IAM-11
+    value: Shared across the supply chain
+  - control: IAM-12
+    value: Shared across the supply chain
+  - control: IAM-13
+    value: Shared across the supply chain
+  - control: IAM-14
+    value: Shared across the supply chain
+  - control: IAM-15
+    value: Shared across the supply chain
+  - control: IAM-16
+    value: Shared across the supply chain
+  - control: IAM-17
+    value: Shared across the supply chain
+  - control: IAM-18
+    value: Shared across the supply chain
+  - control: IPY-01
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: IPY-02
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: IPY-03
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: IPY-04
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: I&S-01
+    value: Shared across the supply chain
+  - control: I&S-02
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: I&S-03
+    value: Shared across the supply chain
+  - control: I&S-04
+    value: Shared across the supply chain
+  - control: I&S-05
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: I&S-06
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: I&S-07
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: I&S-08
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: I&S-09
+    value: Shared across the supply chain
+  - control: LOG-01
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: LOG-02
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: LOG-03
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: LOG-04
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: LOG-05
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: LOG-06
+    value: Shared across the supply chain
+  - control: LOG-07
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: LOG-08
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: LOG-09
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: LOG-10
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: LOG-11
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: LOG-12
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: LOG-13
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: LOG-14
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: LOG-15
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: LOG-16
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: MDS-01
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: MDS-02
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: MDS-03
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: MDS-04
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: MDS-05
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: MDS-06
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: MDS-07
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: MDS-08
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: MDS-09
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: MDS-10
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: MDS-11
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: MDS-12
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: MDS-13
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: SEF-01
+    value: Shared across the supply chain
+  - control: SEF-02
+    value: Shared across the supply chain
+  - control: SEF-03
+    value: Shared across the supply chain
+  - control: SEF-04
+    value: Shared across the supply chain
+  - control: SEF-05
+    value: Shared across the supply chain
+  - control: SEF-06
+    value: Shared across the supply chain
+  - control: SEF-07
+    value: Shared across the supply chain
+  - control: SEF-08
+    value: Shared across the supply chain
+  - control: SEF-09
+    value: Shared across the supply chain
+  - control: SEF-10
+    value: Shared across the supply chain
+  - control: STA-01
+    value: Shared across the supply chain
+  - control: STA-02
+    value: Shared across the supply chain
+  - control: STA-03
+    value: Shared across the supply chain
+  - control: STA-04
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: STA-05
+    value: Shared across the supply chain
+  - control: STA-06
+    value: Shared across the supply chain
+  - control: STA-07
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: STA-08
+    value: Shared across the supply chain
+  - control: STA-09
+    value: Owned by the Customer (AIC)
+  - control: STA-10
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: STA-11
+    value: Shared across the supply chain
+  - control: STA-12
+    value: Shared across the supply chain
+  - control: STA-13
+    value: Shared across the supply chain
+  - control: STA-14
+    value: Shared across the supply chain
+  - control: STA-15
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: STA-16
+    value: Shared across the supply chain
+  - control: TVM-01
+    value: Shared across the supply chain
+  - control: TVM-02
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: TVM-03
+    value: Shared across the supply chain
+  - control: TVM-04
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: TVM-05
+    value: Shared across the supply chain
+  - control: TVM-06
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: TVM-07
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: TVM-08
+    value: Shared across the supply chain
+  - control: TVM-09
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: TVM-10
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: TVM-11
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: TVM-12
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: TVM-13
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: UEM-01
+    value: Shared across the supply chain
+  - control: UEM-02
+    value: Shared across the supply chain
+  - control: UEM-03
+    value: Shared across the supply chain
+  - control: UEM-04
+    value: Shared across the supply chain
+  - control: UEM-05
+    value: Shared across the supply chain
+  - control: UEM-06
+    value: Shared across the supply chain
+  - control: UEM-07
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: UEM-08
+    value: Shared across the supply chain
+  - control: UEM-09
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: UEM-10
+    value: Shared across the supply chain
+  - control: UEM-11
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: UEM-12
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: UEM-13
+    value: Shared across the supply chain
+  - control: UEM-14
+    value: Shared across the supply chain
+- title: Model
+  values:
+  - control: A&A-01
+    value: Owned by the Model Provider (MP)
+  - control: A&A-02
+    value: Owned by the Model Provider (MP)
+  - control: A&A-03
+    value: Owned by the Model Provider (MP)
+  - control: A&A-04
+    value: Owned by the Model Provider (MP)
+  - control: A&A-05
+    value: Owned by the Model Provider (MP)
+  - control: A&A-06
+    value: Owned by the Model Provider (MP)
+  - control: AIS-01
+    value: Owned by the Model Provider (MP)
+  - control: AIS-02
+    value: Owned by the Model Provider (MP)
+  - control: AIS-03
+    value: Owned by the Model Provider (MP)
+  - control: AIS-04
+    value: Owned by the Model Provider (MP)
+  - control: AIS-05
+    value: Owned by the Model Provider (MP)
+  - control: AIS-06
+    value: Owned by the Model Provider (MP)
+  - control: AIS-07
+    value: Owned by the Model Provider (MP)
+  - control: AIS-08
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: AIS-09
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: AIS-10
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: AIS-11
+    value: Owned by the Model Provider (MP)
+  - control: AIS-12
+    value: Owned by the Model Provider (MP)
+  - control: AIS-13
+    value: Owned by the Model Provider (MP)
+  - control: AIS-14
+    value: Owned by the Model Provider (MP)
+  - control: AIS-15
+    value: Owned by the Model Provider (MP)
+  - control: BCR-01
+    value: Owned by the Model Provider (MP)
+  - control: BCR-02
+    value: Owned by the Model Provider (MP)
+  - control: BCR-03
+    value: Owned by the Model Provider (MP)
+  - control: BCR-04
+    value: Owned by the Model Provider (MP)
+  - control: BCR-05
+    value: Owned by the Model Provider (MP)
+  - control: BCR-06
+    value: Owned by the Model Provider (MP)
+  - control: BCR-07
+    value: Owned by the Model Provider (MP)
+  - control: BCR-08
+    value: Owned by the Model Provider (MP)
+  - control: BCR-09
+    value: Owned by the Model Provider (MP)
+  - control: BCR-10
+    value: Owned by the Model Provider (MP)
+  - control: BCR-11
+    value: Owned by the Model Provider (MP)
+  - control: CCC-01
+    value: Owned by the Model Provider (MP)
+  - control: CCC-02
+    value: Owned by the Model Provider (MP)
+  - control: CCC-03
+    value: Owned by the Model Provider (MP)
+  - control: CCC-04
+    value: Owned by the Model Provider (MP)
+  - control: CCC-05
+    value: Owned by the Model Provider (MP)
+  - control: CCC-06
+    value: Owned by the Model Provider (MP)
+  - control: CCC-07
+    value: Owned by the Model Provider (MP)
+  - control: CCC-08
+    value: Owned by the Model Provider (MP)
+  - control: CCC-09
+    value: Owned by the Model Provider (MP)
+  - control: CEK-01
+    value: Owned by the Model Provider (MP)
+  - control: CEK-02
+    value: Owned by the Model Provider (MP)
+  - control: CEK-03
+    value: Owned by the Model Provider (MP)
+  - control: CEK-04
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: CEK-05
+    value: Owned by the Model Provider (MP)
+  - control: CEK-06
+    value: Owned by the Model Provider (MP)
+  - control: CEK-07
+    value: Owned by the Model Provider (MP)
+  - control: CEK-08
+    value: Owned by the Model Provider (MP)
+  - control: CEK-09
+    value: Owned by the Model Provider (MP)
+  - control: CEK-10
+    value: Owned by the Model Provider (MP)
+  - control: CEK-11
+    value: Owned by the Model Provider (MP)
+  - control: CEK-12
+    value: Owned by the Model Provider (MP)
+  - control: CEK-13
+    value: Owned by the Model Provider (MP)
+  - control: CEK-14
+    value: Owned by the Model Provider (MP)
+  - control: CEK-15
+    value: Owned by the Model Provider (MP)
+  - control: CEK-16
+    value: Owned by the Model Provider (MP)
+  - control: CEK-17
+    value: Owned by the Model Provider (MP)
+  - control: CEK-18
+    value: Owned by the Model Provider (MP)
+  - control: CEK-19
+    value: Owned by the Model Provider (MP)
+  - control: CEK-20
+    value: Owned by the Model Provider (MP)
+  - control: CEK-21
+    value: Owned by the Model Provider (MP)
+  - control: DCS-01
+    value: Owned by the Model Provider (MP)
+  - control: DCS-02
+    value: Owned by the Model Provider (MP)
+  - control: DCS-03
+    value: Owned by the Model Provider (MP)
+  - control: DCS-04
+    value: Owned by the Model Provider (MP)
+  - control: DCS-05
+    value: Owned by the Model Provider (MP)
+  - control: DCS-06
+    value: Owned by the Model Provider (MP)
+  - control: DCS-07
+    value: Owned by the Model Provider (MP)
+  - control: DCS-08
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: DCS-09
+    value: Owned by the Model Provider (MP)
+  - control: DCS-10
+    value: Owned by the Model Provider (MP)
+  - control: DCS-11
+    value: Owned by the Model Provider (MP)
+  - control: DCS-12
+    value: Owned by the Model Provider (MP)
+  - control: DCS-13
+    value: Owned by the Model Provider (MP)
+  - control: DCS-14
+    value: Owned by the Model Provider (MP)
+  - control: DCS-15
+    value: Owned by the Model Provider (MP)
+  - control: DCS-16
+    value: Owned by the Model Provider (MP)
+  - control: DCS-17
+    value: Owned by the Model Provider (MP)
+  - control: DCS-18
+    value: Owned by the Model Provider (MP)
+  - control: DSP-01
+    value: Shared across the supply chain
+  - control: DSP-02
+    value: Shared across the supply chain
+  - control: DSP-03
+    value: Shared across the supply chain
+  - control: DSP-04
+    value: Shared across the supply chain
+  - control: DSP-05
+    value: Shared across the supply chain
+  - control: DSP-06
+    value: Shared across the supply chain
+  - control: DSP-07
+    value: Shared across the supply chain
+  - control: DSP-08
+    value: Shared across the supply chain
+  - control: DSP-09
+    value: Shared across the supply chain
+  - control: DSP-10
+    value: Shared across the supply chain
+  - control: DSP-11
+    value: Shared across the supply chain
+  - control: DSP-12
+    value: Shared across the supply chain
+  - control: DSP-13
+    value: Shared across the supply chain
+  - control: DSP-14
+    value: Shared across the supply chain
+  - control: DSP-15
+    value: Shared across the supply chain
+  - control: DSP-16
+    value: Shared across the supply chain
+  - control: DSP-17
+    value: Shared across the supply chain
+  - control: DSP-18
+    value: Owned by the Model Provider (MP)
+  - control: DSP-19
+    value: Owned by the Model Provider (MP)
+  - control: DSP-20
+    value: Shared across the supply chain
+  - control: DSP-21
+    value: Owned by the Model Provider (MP)
+  - control: DSP-22
+    value: Owned by the Model Provider (MP)
+  - control: DSP-23
+    value: Owned by the Model Provider (MP)
+  - control: DSP-24
+    value: Owned by the Model Provider (MP)
+  - control: GRC-01
+    value: Owned by the Model Provider (MP)
+  - control: GRC-02
+    value: Owned by the Model Provider (MP)
+  - control: GRC-03
+    value: Owned by the Model Provider (MP)
+  - control: GRC-04
+    value: Owned by the Model Provider (MP)
+  - control: GRC-05
+    value: Owned by the Model Provider (MP)
+  - control: GRC-06
+    value: Owned by the Model Provider (MP)
+  - control: GRC-07
+    value: Owned by the Model Provider (MP)
+  - control: GRC-08
+    value: Owned by the Model Provider (MP)
+  - control: GRC-09
+    value: Owned by the Model Provider (MP)
+  - control: GRC-10
+    value: Owned by the Model Provider (MP)
+  - control: GRC-11
+    value: Owned by the Model Provider (MP)
+  - control: GRC-12
+    value: Owned by the Model Provider (MP)
+  - control: GRC-13
+    value: Owned by the Model Provider (MP)
+  - control: GRC-14
+    value: Owned by the Model Provider (MP)
+  - control: GRC-15
+    value: Owned by the Model Provider (MP)
+  - control: HRS-01
+    value: Owned by the Model Provider (MP)
+  - control: HRS-02
+    value: Owned by the Model Provider (MP)
+  - control: HRS-03
+    value: Owned by the Model Provider (MP)
+  - control: HRS-04
+    value: Owned by the Model Provider (MP)
+  - control: HRS-05
+    value: Owned by the Model Provider (MP)
+  - control: HRS-06
+    value: Owned by the Model Provider (MP)
+  - control: HRS-07
+    value: Owned by the Model Provider (MP)
+  - control: HRS-08
+    value: Owned by the Model Provider (MP)
+  - control: HRS-09
+    value: Owned by the Model Provider (MP)
+  - control: HRS-10
+    value: Owned by the Model Provider (MP)
+  - control: HRS-11
+    value: Owned by the Model Provider (MP)
+  - control: HRS-12
+    value: Owned by the Model Provider (MP)
+  - control: HRS-13
+    value: Owned by the Model Provider (MP)
+  - control: HRS-14
+    value: Owned by the Model Provider (MP)
+  - control: HRS-15
+    value: Owned by the Model Provider (MP)
+  - control: IAM-01
+    value: Owned by the Model Provider (MP)
+  - control: IAM-02
+    value: Owned by the Model Provider (MP)
+  - control: IAM-03
+    value: Owned by the Model Provider (MP)
+  - control: IAM-04
+    value: Owned by the Model Provider (MP)
+  - control: IAM-05
+    value: Owned by the Model Provider (MP)
+  - control: IAM-06
+    value: Owned by the Model Provider (MP)
+  - control: IAM-07
+    value: Owned by the Model Provider (MP)
+  - control: IAM-08
+    value: Owned by the Model Provider (MP)
+  - control: IAM-09
+    value: Owned by the Model Provider (MP)
+  - control: IAM-10
+    value: Owned by the Model Provider (MP)
+  - control: IAM-11
+    value: Owned by the Model Provider (MP)
+  - control: IAM-12
+    value: Owned by the Model Provider (MP)
+  - control: IAM-13
+    value: Owned by the Model Provider (MP)
+  - control: IAM-14
+    value: Owned by the Model Provider (MP)
+  - control: IAM-15
+    value: Owned by the Model Provider (MP)
+  - control: IAM-16
+    value: Owned by the Model Provider (MP)
+  - control: IAM-17
+    value: Owned by the Model Provider (MP)
+  - control: IAM-18
+    value: Owned by the Model Provider (MP)
+  - control: IPY-01
+    value: Owned by the Model Provider (MP)
+  - control: IPY-02
+    value: Owned by the Model Provider (MP)
+  - control: IPY-03
+    value: Owned by the Model Provider (MP)
+  - control: IPY-04
+    value: Owned by the Cloud Service Provider (CSP)
+  - control: I&S-01
+    value: Owned by the Model Provider (MP)
+  - control: I&S-02
+    value: Owned by the Model Provider (MP)
+  - control: I&S-03
+    value: Owned by the Model Provider (MP)
+  - control: I&S-04
+    value: Owned by the Model Provider (MP)
+  - control: I&S-05
+    value: Owned by the Model Provider (MP)
+  - control: I&S-06
+    value: Owned by the Model Provider (MP)
+  - control: I&S-07
+    value: Owned by the Model Provider (MP)
+  - control: I&S-08
+    value: Owned by the Model Provider (MP)
+  - control: I&S-09
+    value: Owned by the Model Provider (MP)
+  - control: LOG-01
+    value: Owned by the Model Provider (MP)
+  - control: LOG-02
+    value: Owned by the Model Provider (MP)
+  - control: LOG-03
+    value: Owned by the Model Provider (MP)
+  - control: LOG-04
+    value: Owned by the Model Provider (MP)
+  - control: LOG-05
+    value: Owned by the Model Provider (MP)
+  - control: LOG-06
+    value: Owned by the Model Provider (MP)
+  - control: LOG-07
+    value: Owned by the Model Provider (MP)
+  - control: LOG-08
+    value: Owned by the Model Provider (MP)
+  - control: LOG-09
+    value: Owned by the Model Provider (MP)
+  - control: LOG-10
+    value: Owned by the Model Provider (MP)
+  - control: LOG-11
+    value: Owned by the Model Provider (MP)
+  - control: LOG-12
+    value: Owned by the Model Provider (MP)
+  - control: LOG-13
+    value: Owned by the Model Provider (MP)
+  - control: LOG-14
+    value: Owned by the Model Provider (MP)
+  - control: LOG-15
+    value: Owned by the Model Provider (MP)
+  - control: LOG-16
+    value: Owned by the Model Provider (MP)
+  - control: MDS-01
+    value: Owned by the Model Provider (MP)
+  - control: MDS-02
+    value: Owned by the Model Provider (MP)
+  - control: MDS-03
+    value: Owned by the Model Provider (MP)
+  - control: MDS-04
+    value: Owned by the Model Provider (MP)
+  - control: MDS-05
+    value: Owned by the Model Provider (MP)
+  - control: MDS-06
+    value: Owned by the Model Provider (MP)
+  - control: MDS-07
+    value: Owned by the Model Provider (MP)
+  - control: MDS-08
+    value: Owned by the Model Provider (MP)
+  - control: MDS-09
+    value: Owned by the Model Provider (MP)
+  - control: MDS-10
+    value: Owned by the Model Provider (MP)
+  - control: MDS-11
+    value: Owned by the Model Provider (MP)
+  - control: MDS-12
+    value: Owned by the Model Provider (MP)
+  - control: MDS-13
+    value: Owned by the Model Provider (MP)
+  - control: SEF-01
+    value: Owned by the Model Provider (MP)
+  - control: SEF-02
+    value: Owned by the Model Provider (MP)
+  - control: SEF-03
+    value: Owned by the Model Provider (MP)
+  - control: SEF-04
+    value: Owned by the Model Provider (MP)
+  - control: SEF-05
+    value: Owned by the Model Provider (MP)
+  - control: SEF-06
+    value: Owned by the Model Provider (MP)
+  - control: SEF-07
+    value: Owned by the Model Provider (MP)
+  - control: SEF-08
+    value: Shared across the supply chain
+  - control: SEF-09
+    value: Shared across the supply chain
+  - control: SEF-10
+    value: Owned by the Model Provider (MP)
+  - control: STA-01
+    value: Owned by the Model Provider (MP)
+  - control: STA-02
+    value: Owned by the Model Provider (MP)
+  - control: STA-03
+    value: Owned by the Model Provider (MP)
+  - control: STA-04
+    value: Owned by the Model Provider (MP)
+  - control: STA-05
+    value: Owned by the Model Provider (MP)
+  - control: STA-06
+    value: Owned by the Model Provider (MP)
+  - control: STA-07
+    value: Owned by the Model Provider (MP)
+  - control: STA-08
+    value: Owned by the Model Provider (MP)
+  - control: STA-09
+    value: Owned by the Model Provider (MP)
+  - control: STA-10
+    value: Owned by the Model Provider (MP)
+  - control: STA-11
+    value: Owned by the Model Provider (MP)
+  - control: STA-12
+    value: Shared across the supply chain
+  - control: STA-13
+    value: Owned by the Model Provider (MP)
+  - control: STA-14
+    value: Owned by the Model Provider (MP)
+  - control: STA-15
+    value: Owned by the Model Provider (MP)
+  - control: STA-16
+    value: Owned by the Model Provider (MP)
+  - control: TVM-01
+    value: Owned by the Model Provider (MP)
+  - control: TVM-02
+    value: Owned by the Model Provider (MP)
+  - control: TVM-03
+    value: Owned by the Model Provider (MP)
+  - control: TVM-04
+    value: Owned by the Model Provider (MP)
+  - control: TVM-05
+    value: Owned by the Model Provider (MP)
+  - control: TVM-06
+    value: Owned by the Model Provider (MP)
+  - control: TVM-07
+    value: Owned by the Model Provider (MP)
+  - control: TVM-08
+    value: Owned by the Model Provider (MP)
+  - control: TVM-09
+    value: Owned by the Model Provider (MP)
+  - control: TVM-10
+    value: Owned by the Model Provider (MP)
+  - control: TVM-11
+    value: Owned by the Model Provider (MP)
+  - control: TVM-12
+    value: Owned by the Model Provider (MP)
+  - control: TVM-13
+    value: Owned by the Model Provider (MP)
+  - control: UEM-01
+    value: Owned by the Model Provider (MP)
+  - control: UEM-02
+    value: Owned by the Model Provider (MP)
+  - control: UEM-03
+    value: Owned by the Model Provider (MP)
+  - control: UEM-04
+    value: Owned by the Model Provider (MP)
+  - control: UEM-05
+    value: Owned by the Model Provider (MP)
+  - control: UEM-06
+    value: Owned by the Model Provider (MP)
+  - control: UEM-07
+    value: Owned by the Model Provider (MP)
+  - control: UEM-08
+    value: Owned by the Model Provider (MP)
+  - control: UEM-09
+    value: Owned by the Model Provider (MP)
+  - control: UEM-10
+    value: Owned by the Model Provider (MP)
+  - control: UEM-11
+    value: Owned by the Model Provider (MP)
+  - control: UEM-12
+    value: Owned by the Model Provider (MP)
+  - control: UEM-13
+    value: Owned by the Model Provider (MP)
+  - control: UEM-14
+    value: Owned by the Model Provider (MP)
+- title: Orchestrated Services
+  values:
+  - control: A&A-01
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: A&A-02
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: A&A-03
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: A&A-04
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: A&A-05
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: A&A-06
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: AIS-01
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: AIS-02
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: AIS-03
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: AIS-04
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: AIS-05
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: AIS-06
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: AIS-07
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: AIS-08
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: AIS-09
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: AIS-10
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: AIS-11
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: AIS-12
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: AIS-13
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: AIS-14
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: AIS-15
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: BCR-01
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: BCR-02
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: BCR-03
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: BCR-04
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: BCR-05
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: BCR-06
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: BCR-07
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: BCR-08
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: BCR-09
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: BCR-10
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: BCR-11
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CCC-01
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CCC-02
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: CCC-03
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CCC-04
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CCC-05
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CCC-06
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: CCC-07
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CCC-08
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CCC-09
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CEK-01
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CEK-02
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: CEK-03
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CEK-04
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: CEK-05
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CEK-06
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: CEK-07
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CEK-08
+    value: Shared across the supply chain
+  - control: CEK-09
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CEK-10
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CEK-11
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CEK-12
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CEK-13
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: CEK-14
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CEK-15
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: CEK-16
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: CEK-17
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CEK-18
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CEK-19
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: CEK-20
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: CEK-21
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: DCS-01
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: DCS-02
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: DCS-03
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: DCS-04
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: DCS-05
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: DCS-06
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: DCS-07
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: DCS-08
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: DCS-09
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: DCS-10
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: DCS-11
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: DCS-12
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: DCS-13
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: DCS-14
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: DCS-15
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: DCS-16
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: DCS-17
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: DCS-18
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: DSP-01
+    value: Shared across the supply chain
+  - control: DSP-02
+    value: Shared across the supply chain
+  - control: DSP-03
+    value: Shared across the supply chain
+  - control: DSP-04
+    value: Shared across the supply chain
+  - control: DSP-05
+    value: Shared across the supply chain
+  - control: DSP-06
+    value: Shared across the supply chain
+  - control: DSP-07
+    value: Shared across the supply chain
+  - control: DSP-08
+    value: Shared across the supply chain
+  - control: DSP-09
+    value: Shared across the supply chain
+  - control: DSP-10
+    value: Shared across the supply chain
+  - control: DSP-11
+    value: Shared across the supply chain
+  - control: DSP-12
+    value: Shared across the supply chain
+  - control: DSP-13
+    value: Shared across the supply chain
+  - control: DSP-14
+    value: Shared across the supply chain
+  - control: DSP-15
+    value: Shared across the supply chain
+  - control: DSP-16
+    value: Shared across the supply chain
+  - control: DSP-17
+    value: Shared across the supply chain
+  - control: DSP-18
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: DSP-19
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: DSP-20
+    value: Shared across the supply chain
+  - control: DSP-21
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: DSP-22
+    value: Shared across the supply chain
+  - control: DSP-23
+    value: N/A
+  - control: DSP-24
+    value: N/A
+  - control: GRC-01
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: GRC-02
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: GRC-03
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: GRC-04
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: GRC-05
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: GRC-06
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: GRC-07
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: GRC-08
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: GRC-09
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: GRC-10
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: GRC-11
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: GRC-12
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: GRC-13
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: GRC-14
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: GRC-15
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: HRS-01
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-02
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-03
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-04
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-05
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-06
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-07
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-08
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-09
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-10
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-11
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-12
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-13
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-14
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: HRS-15
+    value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
+  - control: IAM-01
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: IAM-02
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: IAM-03
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: IAM-04
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: IAM-05
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: IAM-06
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: IAM-07
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: IAM-08
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: IAM-09
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: IAM-10
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: IAM-11
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: IAM-12
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: IAM-13
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: IAM-14
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: IAM-15
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: IAM-16
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: IAM-17
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: IAM-18
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: IPY-01
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: IPY-02
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: IPY-03
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: IPY-04
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: I&S-01
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: I&S-02
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: I&S-03
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: I&S-04
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: I&S-05
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: I&S-06
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: I&S-07
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: I&S-08
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: I&S-09
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: LOG-01
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: LOG-02
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: LOG-03
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: LOG-04
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: LOG-05
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: LOG-06
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: LOG-07
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: LOG-08
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: LOG-09
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: LOG-10
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: LOG-11
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: LOG-12
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: LOG-13
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: LOG-14
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: LOG-15
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: LOG-16
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: MDS-01
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: MDS-02
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: MDS-03
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: MDS-04
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: MDS-05
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: MDS-06
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: MDS-07
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: MDS-08
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: MDS-09
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: MDS-10
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: MDS-11
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: MDS-12
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: MDS-13
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: SEF-01
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: SEF-02
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: SEF-03
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: SEF-04
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: SEF-05
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: SEF-06
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: SEF-07
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: SEF-08
+    value: Shared across the supply chain
+  - control: SEF-09
+    value: Shared across the supply chain
+  - control: SEF-10
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: STA-01
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: STA-02
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: STA-03
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: STA-04
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: STA-05
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: STA-06
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: STA-07
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: STA-08
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: STA-09
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: STA-10
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: STA-11
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: STA-12
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: STA-13
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: STA-14
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: STA-15
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: STA-16
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: TVM-01
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: TVM-02
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: TVM-03
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: TVM-04
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: TVM-05
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: TVM-06
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: TVM-07
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: TVM-08
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: TVM-09
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: TVM-10
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: TVM-11
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: TVM-12
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: TVM-13
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: UEM-01
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: UEM-02
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: UEM-03
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: UEM-04
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: UEM-05
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: UEM-06
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: UEM-07
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: UEM-08
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: UEM-09
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: UEM-10
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: UEM-11
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: UEM-12
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+  - control: UEM-13
+    value: Owned by the Orchestrated Service Provider (OSP)
+  - control: UEM-14
+    value: Shared Model Provider-Orchestrated Service Provider (Shared MP-OSP)
+- title: Application
+  values:
+  - control: A&A-01
+    value: Owned by the Application Provider (AP)
+  - control: A&A-02
+    value: Owned by the Application Provider (AP)
+  - control: A&A-03
+    value: Owned by the Application Provider (AP)
+  - control: A&A-04
+    value: Owned by the Application Provider (AP)
+  - control: A&A-05
+    value: Owned by the Application Provider (AP)
+  - control: A&A-06
+    value: Owned by the Application Provider (AP)
+  - control: AIS-01
+    value: Owned by the Application Provider (AP)
+  - control: AIS-02
+    value: Owned by the Application Provider (AP)
+  - control: AIS-03
+    value: Owned by the Application Provider (AP)
+  - control: AIS-04
+    value: Owned by the Application Provider (AP)
+  - control: AIS-05
+    value: Owned by the Application Provider (AP)
+  - control: AIS-06
+    value: Owned by the Application Provider (AP)
+  - control: AIS-07
+    value: Owned by the Application Provider (AP)
+  - control: AIS-08
+    value: Owned by the Application Provider (AP)
+  - control: AIS-09
+    value: Owned by the Application Provider (AP)
+  - control: AIS-10
+    value: Owned by the Application Provider (AP)
+  - control: AIS-11
+    value: Owned by the Application Provider (AP)
+  - control: AIS-12
+    value: Owned by the Application Provider (AP)
+  - control: AIS-13
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: AIS-14
+    value: Owned by the Application Provider (AP)
+  - control: AIS-15
+    value: Owned by the Application Provider (AP)
+  - control: BCR-01
+    value: Owned by the Application Provider (AP)
+  - control: BCR-02
+    value: Owned by the Application Provider (AP)
+  - control: BCR-03
+    value: Owned by the Application Provider (AP)
+  - control: BCR-04
+    value: Owned by the Application Provider (AP)
+  - control: BCR-05
+    value: Owned by the Application Provider (AP)
+  - control: BCR-06
+    value: Owned by the Application Provider (AP)
+  - control: BCR-07
+    value: Owned by the Application Provider (AP)
+  - control: BCR-08
+    value: Owned by the Application Provider (AP)
+  - control: BCR-09
+    value: Owned by the Application Provider (AP)
+  - control: BCR-10
+    value: Owned by the Application Provider (AP)
+  - control: BCR-11
+    value: Owned by the Application Provider (AP)
+  - control: CCC-01
+    value: Owned by the Application Provider (AP)
+  - control: CCC-02
+    value: Owned by the Application Provider (AP)
+  - control: CCC-03
+    value: Owned by the Application Provider (AP)
+  - control: CCC-04
+    value: Owned by the Application Provider (AP)
+  - control: CCC-05
+    value: Owned by the Application Provider (AP)
+  - control: CCC-06
+    value: Owned by the Application Provider (AP)
+  - control: CCC-07
+    value: Owned by the Application Provider (AP)
+  - control: CCC-08
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: CCC-09
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: CEK-01
+    value: Owned by the Application Provider (AP)
+  - control: CEK-02
+    value: Owned by the Application Provider (AP)
+  - control: CEK-03
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: CEK-04
+    value: Owned by the Application Provider (AP)
+  - control: CEK-05
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: CEK-06
+    value: Owned by the Application Provider (AP)
+  - control: CEK-07
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: CEK-08
+    value: Owned by the Application Provider (AP)
+  - control: CEK-09
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: CEK-10
+    value: Owned by the Application Provider (AP)
+  - control: CEK-11
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: CEK-12
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: CEK-13
+    value: Owned by the Application Provider (AP)
+  - control: CEK-14
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: CEK-15
+    value: Owned by the Application Provider (AP)
+  - control: CEK-16
+    value: Owned by the Application Provider (AP)
+  - control: CEK-17
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: CEK-18
+    value: Owned by the Application Provider (AP)
+  - control: CEK-19
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: CEK-20
+    value: Owned by the Application Provider (AP)
+  - control: CEK-21
+    value: Owned by the Application Provider (AP)
+  - control: DCS-01
+    value: Owned by the Application Provider (AP)
+  - control: DCS-02
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: DCS-03
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: DCS-04
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: DCS-05
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: DCS-06
+    value: Owned by the Application Provider (AP)
+  - control: DCS-07
+    value: Owned by the Application Provider (AP)
+  - control: DCS-08
+    value: Owned by the Application Provider (AP)
+  - control: DCS-09
+    value: Owned by the Application Provider (AP)
+  - control: DCS-10
+    value: Owned by the Application Provider (AP)
+  - control: DCS-11
+    value: Owned by the Application Provider (AP)
+  - control: DCS-12
+    value: Owned by the Application Provider (AP)
+  - control: DCS-13
+    value: Owned by the Application Provider (AP)
+  - control: DCS-14
+    value: Owned by the Application Provider (AP)
+  - control: DCS-15
+    value: Owned by the Application Provider (AP)
+  - control: DCS-16
+    value: Owned by the Application Provider (AP)
+  - control: DCS-17
+    value: Owned by the Application Provider (AP)
+  - control: DCS-18
+    value: Owned by the Application Provider (AP)
+  - control: DSP-01
+    value: Shared across the supply chain
+  - control: DSP-02
+    value: Shared across the supply chain
+  - control: DSP-03
+    value: Shared across the supply chain
+  - control: DSP-04
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: DSP-05
+    value: Shared across the supply chain
+  - control: DSP-06
+    value: Shared across the supply chain
+  - control: DSP-07
+    value: Shared across the supply chain
+  - control: DSP-08
+    value: Shared across the supply chain
+  - control: DSP-09
+    value: Shared across the supply chain
+  - control: DSP-10
+    value: Shared across the supply chain
+  - control: DSP-11
+    value: Shared across the supply chain
+  - control: DSP-12
+    value: Shared across the supply chain
+  - control: DSP-13
+    value: Shared across the supply chain
+  - control: DSP-14
+    value: Shared across the supply chain
+  - control: DSP-15
+    value: Shared across the supply chain
+  - control: DSP-16
+    value: Shared across the supply chain
+  - control: DSP-17
+    value: Shared across the supply chain
+  - control: DSP-18
+    value: Owned by the Application Provider (AP)
+  - control: DSP-19
+    value: Owned by the Application Provider (AP)
+  - control: DSP-20
+    value: Shared across the supply chain
+  - control: DSP-21
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: DSP-22
+    value: Shared across the supply chain
+  - control: DSP-23
+    value: Shared across the supply chain
+  - control: DSP-24
+    value: Shared across the supply chain
+  - control: GRC-01
+    value: Owned by the Customer (AIC)
+  - control: GRC-02
+    value: Owned by the Customer (AIC)
+  - control: GRC-03
+    value: Owned by the Customer (AIC)
+  - control: GRC-04
+    value: Owned by the Customer (AIC)
+  - control: GRC-05
+    value: Owned by the Customer (AIC)
+  - control: GRC-06
+    value: Owned by the Customer (AIC)
+  - control: GRC-07
+    value: Owned by the Customer (AIC)
+  - control: GRC-08
+    value: Owned by the Customer (AIC)
+  - control: GRC-09
+    value: Owned by the Customer (AIC)
+  - control: GRC-10
+    value: Owned by the Customer (AIC)
+  - control: GRC-11
+    value: Owned by the Customer (AIC)
+  - control: GRC-12
+    value: Owned by the Customer (AIC)
+  - control: GRC-13
+    value: Owned by the Customer (AIC)
+  - control: GRC-14
+    value: Owned by the Customer (AIC)
+  - control: GRC-15
+    value: Owned by the Customer (AIC)
+  - control: HRS-01
+    value: Shared across the supply chain
+  - control: HRS-02
+    value: Shared across the supply chain
+  - control: HRS-03
+    value: Shared across the supply chain
+  - control: HRS-04
+    value: Shared across the supply chain
+  - control: HRS-05
+    value: Shared across the supply chain
+  - control: HRS-06
+    value: Shared across the supply chain
+  - control: HRS-07
+    value: Shared across the supply chain
+  - control: HRS-08
+    value: Shared across the supply chain
+  - control: HRS-09
+    value: Shared across the supply chain
+  - control: HRS-10
+    value: Shared across the supply chain
+  - control: HRS-11
+    value: Shared across the supply chain
+  - control: HRS-12
+    value: Shared across the supply chain
+  - control: HRS-13
+    value: Shared across the supply chain
+  - control: HRS-14
+    value: Shared across the supply chain
+  - control: HRS-15
+    value: Shared across the supply chain
+  - control: IAM-01
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: IAM-02
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: IAM-03
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: IAM-04
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: IAM-05
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: IAM-06
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: IAM-07
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: IAM-08
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: IAM-09
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: IAM-10
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: IAM-11
+    value: Owned by the Application Provider (AP)
+  - control: IAM-12
+    value: Owned by the Application Provider (AP)
+  - control: IAM-13
+    value: Owned by the Application Provider (AP)
+  - control: IAM-14
+    value: Owned by the Application Provider (AP)
+  - control: IAM-15
+    value: Owned by the Application Provider (AP)
+  - control: IAM-16
+    value: Owned by the Application Provider (AP)
+  - control: IAM-17
+    value: Owned by the Application Provider (AP)
+  - control: IAM-18
+    value: Owned by the Application Provider (AP)
+  - control: IPY-01
+    value: Owned by the Application Provider (AP)
+  - control: IPY-02
+    value: Owned by the Application Provider (AP)
+  - control: IPY-03
+    value: Owned by the Application Provider (AP)
+  - control: IPY-04
+    value: Owned by the Application Provider (AP)
+  - control: I&S-01
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: I&S-02
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: I&S-03
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: I&S-04
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: I&S-05
+    value: Owned by the Application Provider (AP)
+  - control: I&S-06
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: I&S-07
+    value: Owned by the Application Provider (AP)
+  - control: I&S-08
+    value: Owned by the Application Provider (AP)
+  - control: I&S-09
+    value: Owned by the Application Provider (AP)
+  - control: LOG-01
+    value: Owned by the Application Provider (AP)
+  - control: LOG-02
+    value: Owned by the Application Provider (AP)
+  - control: LOG-03
+    value: Owned by the Application Provider (AP)
+  - control: LOG-04
+    value: Owned by the Application Provider (AP)
+  - control: LOG-05
+    value: Owned by the Application Provider (AP)
+  - control: LOG-06
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: LOG-07
+    value: Owned by the Application Provider (AP)
+  - control: LOG-08
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: LOG-09
+    value: Owned by the Application Provider (AP)
+  - control: LOG-10
+    value: Owned by the Application Provider (AP)
+  - control: LOG-11
+    value: Owned by the Application Provider (AP)
+  - control: LOG-12
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: LOG-13
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: LOG-14
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: LOG-15
+    value: Owned by the Application Provider (AP)
+  - control: LOG-16
+    value: Owned by the Application Provider (AP)
+  - control: MDS-01
+    value: Owned by the Application Provider (AP)
+  - control: MDS-02
+    value: Owned by the Application Provider (AP)
+  - control: MDS-03
+    value: Owned by the Application Provider (AP)
+  - control: MDS-04
+    value: Owned by the Application Provider (AP)
+  - control: MDS-05
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: MDS-06
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: MDS-07
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: MDS-08
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: MDS-09
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: MDS-10
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: MDS-11
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: MDS-12
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: MDS-13
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: SEF-01
+    value: Owned by the Application Provider (AP)
+  - control: SEF-02
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: SEF-03
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: SEF-04
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: SEF-05
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: SEF-06
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: SEF-07
+    value: Owned by the Application Provider (AP)
+  - control: SEF-08
+    value: Shared across the supply chain
+  - control: SEF-09
+    value: Shared across the supply chain
+  - control: SEF-10
+    value: Owned by the Application Provider (AP)
+  - control: STA-01
+    value: Owned by the Application Provider (AP)
+  - control: STA-02
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: STA-03
+    value: Owned by the Application Provider (AP)
+  - control: STA-04
+    value: Owned by the Application Provider (AP)
+  - control: STA-05
+    value: Owned by the Application Provider (AP)
+  - control: STA-06
+    value: Owned by the Application Provider (AP)
+  - control: STA-07
+    value: Owned by the Application Provider (AP)
+  - control: STA-08
+    value: Owned by the Application Provider (AP)
+  - control: STA-09
+    value: Owned by the Customer (AIC)
+  - control: STA-10
+    value: Owned by the Application Provider (AP)
+  - control: STA-11
+    value: Owned by the Application Provider (AP)
+  - control: STA-12
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: STA-13
+    value: Owned by the Application Provider (AP)
+  - control: STA-14
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: STA-15
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: STA-16
+    value: Owned by the Application Provider (AP)
+  - control: TVM-01
+    value: Owned by the Application Provider (AP)
+  - control: TVM-02
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: TVM-03
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: TVM-04
+    value: Owned by the Application Provider (AP)
+  - control: TVM-05
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: TVM-06
+    value: Owned by the Application Provider (AP)
+  - control: TVM-07
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: TVM-08
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: TVM-09
+    value: Owned by the Application Provider (AP)
+  - control: TVM-10
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: TVM-11
+    value: Owned by the Application Provider (AP)
+  - control: TVM-12
+    value: Owned by the Application Provider (AP)
+  - control: TVM-13
+    value: Owned by the Application Provider (AP)
+  - control: UEM-01
+    value: Owned by the Application Provider (AP)
+  - control: UEM-02
+    value: Shared Application Provider-AI Customer (Shared AP-AIC)
+  - control: UEM-03
+    value: Owned by the Application Provider (AP)
+  - control: UEM-04
+    value: Owned by the Customer (AIC)
+  - control: UEM-05
+    value: Owned by the Application Provider (AP)
+  - control: UEM-06
+    value: Owned by the Application Provider (AP)
+  - control: UEM-07
+    value: Owned by the Application Provider (AP)
+  - control: UEM-08
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: UEM-09
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: UEM-10
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: UEM-11
+    value: Owned by the Application Provider (AP)
+  - control: UEM-12
+    value: Shared Orchestrated Service Provider-Application Provider (Shared OSP-AP)
+  - control: UEM-13
+    value: Owned by the Application Provider (AP)
+  - control: UEM-14
+    value: Owned by the Application Provider (AP)

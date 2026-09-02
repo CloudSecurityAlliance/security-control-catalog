@@ -1,0 +1,6158 @@
+---
+dimension: lifecycle-relevance
+name: Lifecycle Relevance
+value_type: string[]
+allowed_values:
+- AI Services supply chain
+- AI applications
+- Archiving
+- Continuous improvement
+- Continuous monitoring
+- Data collection
+- Data curation
+- Data deletion
+- Data storage
+- Design
+- Evaluation
+- Guardrails
+- Maintenance
+- Model disposal
+- N/A
+- Operations
+- Orchestration
+- Re-evaluation
+- Resource provisioning
+- Supply Chain
+- Team and expertise
+- Training
+- Validation/Red Teaming
+categories:
+- title: Preparation
+  values:
+  - control: A&A-01
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+  - control: A&A-02
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+  - control: A&A-03
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+  - control: A&A-04
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+  - control: A&A-05
+    value:
+    - N/A
+  - control: A&A-06
+    value:
+    - N/A
+  - control: AIS-01
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+  - control: AIS-02
+    value:
+    - Data storage
+    - Data curation
+    - Data collection
+  - control: AIS-03
+    value:
+    - Resource provisioning
+  - control: AIS-04
+    value:
+    - Resource provisioning
+    - Team and expertise
+  - control: AIS-05
+    value:
+    - Resource provisioning
+    - Team and expertise
+  - control: AIS-06
+    value:
+    - Resource provisioning
+    - Team and expertise
+  - control: AIS-07
+    value:
+    - Resource provisioning
+    - Team and expertise
+  - control: AIS-08
+    value:
+    - Data collection
+    - Data curation
+  - control: AIS-09
+    value:
+    - N/A
+  - control: AIS-10
+    value:
+    - Team and expertise
+    - Resource provisioning
+  - control: AIS-11
+    value:
+    - Data collection
+    - Data storage
+    - Resource provisioning
+  - control: AIS-12
+    value:
+    - Team and expertise
+  - control: AIS-13
+    value:
+    - Resource provisioning
+    - Team and expertise
+  - control: AIS-14
+    value:
+    - N/A
+  - control: AIS-15
+    value:
+    - N/A
+  - control: BCR-01
+    value:
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: BCR-02
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: BCR-03
+    value:
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: BCR-04
+    value:
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: BCR-05
+    value:
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: BCR-06
+    value:
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: BCR-07
+    value:
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: BCR-08
+    value:
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: BCR-09
+    value:
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: BCR-10
+    value:
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: BCR-11
+    value:
+    - Resource provisioning
+  - control: CCC-01
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: CCC-02
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: CCC-03
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+  - control: CCC-04
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: CCC-05
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: CCC-06
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: CCC-07
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+  - control: CCC-08
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: CCC-09
+    value:
+    - Data curation
+    - Data storage
+    - Resource provisioning
+  - control: CEK-01
+    value:
+    - Data storage
+  - control: CEK-02
+    value:
+    - Data curation
+    - Data storage
+    - Team and expertise
+  - control: CEK-03
+    value:
+    - Data curation
+    - Data storage
+  - control: CEK-04
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+  - control: CEK-05
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: CEK-06
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: CEK-07
+    value:
+    - Data storage
+  - control: CEK-08
+    value:
+    - Data storage
+  - control: CEK-09
+    value:
+    - Data storage
+  - control: CEK-10
+    value:
+    - Data storage
+  - control: CEK-11
+    value:
+    - Data storage
+  - control: CEK-12
+    value:
+    - Data storage
+  - control: CEK-13
+    value:
+    - Data storage
+  - control: CEK-14
+    value:
+    - Data storage
+  - control: CEK-15
+    value:
+    - Data storage
+  - control: CEK-16
+    value:
+    - Data storage
+  - control: CEK-17
+    value:
+    - Data storage
+  - control: CEK-18
+    value:
+    - Data storage
+  - control: CEK-19
+    value:
+    - Data storage
+  - control: CEK-20
+    value:
+    - Data storage
+  - control: CEK-21
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+  - control: DCS-01
+    value:
+    - Data collection
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: DCS-02
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+  - control: DCS-03
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: DCS-04
+    value:
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: DCS-05
+    value:
+    - Data storage
+  - control: DCS-06
+    value:
+    - Data curation
+    - Resource provisioning
+  - control: DCS-07
+    value:
+    - Resource provisioning
+  - control: DCS-08
+    value:
+    - Data storage
+  - control: DCS-09
+    value:
+    - N/A
+  - control: DCS-10
+    value:
+    - N/A
+  - control: DCS-11
+    value:
+    - N/A
+  - control: DCS-12
+    value:
+    - Team and expertise
+  - control: DCS-13
+    value:
+    - N/A
+  - control: DCS-14
+    value:
+    - N/A
+  - control: DCS-15
+    value:
+    - N/A
+  - control: DCS-16
+    value:
+    - N/A
+  - control: DCS-17
+    value:
+    - N/A
+  - control: DCS-18
+    value:
+    - Resource provisioning
+    - Team and expertise
+  - control: DSP-01
+    value:
+    - Data curation
+    - Data storage
+    - Team and expertise
+  - control: DSP-02
+    value:
+    - Data storage
+  - control: DSP-03
+    value:
+    - Data storage
+    - Data collection
+  - control: DSP-04
+    value:
+    - Data collection
+    - Data storage
+  - control: DSP-05
+    value:
+    - Data collection
+    - Resource provisioning
+  - control: DSP-06
+    value:
+    - Team and expertise
+  - control: DSP-07
+    value:
+    - Resource provisioning
+    - Team and expertise
+  - control: DSP-08
+    value:
+    - Data collection
+    - Resource provisioning
+  - control: DSP-09
+    value:
+    - Data collection
+    - Data curation
+    - Team and expertise
+  - control: DSP-10
+    value:
+    - Resource provisioning
+    - Team and expertise
+  - control: DSP-11
+    value:
+    - Team and expertise
+    - Data curation
+  - control: DSP-12
+    value:
+    - Data collection
+    - Resource provisioning
+  - control: DSP-13
+    value:
+    - Resource provisioning
+    - Team and expertise
+  - control: DSP-14
+    value:
+    - Resource provisioning
+    - Team and expertise
+  - control: DSP-15
+    value:
+    - Team and expertise
+  - control: DSP-16
+    value:
+    - Data collection
+    - Data storage
+  - control: DSP-17
+    value:
+    - Data collection
+    - Data storage
+  - control: DSP-18
+    value:
+    - Team and expertise
+  - control: DSP-19
+    value:
+    - Data collection
+    - Data storage
+    - Resource provisioning
+  - control: DSP-20
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+  - control: DSP-21
+    value:
+    - Data collection
+    - Data curation
+  - control: DSP-22
+    value:
+    - Data collection
+    - Data storage
+  - control: DSP-23
+    value:
+    - Data curation
+    - Data storage
+  - control: DSP-24
+    value:
+    - Data collection
+    - Data storage
+    - Data curation
+  - control: GRC-01
+    value:
+    - Team and expertise
+  - control: GRC-02
+    value:
+    - Team and expertise
+  - control: GRC-03
+    value:
+    - Team and expertise
+  - control: GRC-04
+    value:
+    - Team and expertise
+  - control: GRC-05
+    value:
+    - Team and expertise
+  - control: GRC-06
+    value:
+    - Team and expertise
+  - control: GRC-07
+    value:
+    - Team and expertise
+  - control: GRC-08
+    value:
+    - Team and expertise
+  - control: GRC-09
+    value:
+    - Resource provisioning
+    - Data collection
+  - control: GRC-10
+    value:
+    - Team and expertise
+  - control: GRC-11
+    value:
+    - Team and expertise
+  - control: GRC-12
+    value:
+    - Team and expertise
+  - control: GRC-13
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Team and expertise
+  - control: GRC-14
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Team and expertise
+  - control: GRC-15
+    value:
+    - Data storage
+  - control: HRS-01
+    value:
+    - Team and expertise
+  - control: HRS-02
+    value:
+    - Team and expertise
+  - control: HRS-03
+    value:
+    - Team and expertise
+  - control: HRS-04
+    value:
+    - Team and expertise
+  - control: HRS-05
+    value:
+    - Team and expertise
+  - control: HRS-06
+    value:
+    - Team and expertise
+  - control: HRS-07
+    value:
+    - Team and expertise
+  - control: HRS-08
+    value:
+    - Team and expertise
+  - control: HRS-09
+    value:
+    - Team and expertise
+  - control: HRS-10
+    value:
+    - Team and expertise
+  - control: HRS-11
+    value:
+    - Team and expertise
+  - control: HRS-12
+    value:
+    - Team and expertise
+  - control: HRS-13
+    value:
+    - Team and expertise
+  - control: HRS-14
+    value:
+    - Team and expertise
+  - control: HRS-15
+    value:
+    - Team and expertise
+  - control: IAM-01
+    value:
+    - Data collection
+    - Data storage
+    - Team and expertise
+  - control: IAM-02
+    value:
+    - Data collection
+    - Data storage
+    - Team and expertise
+  - control: IAM-03
+    value:
+    - Data collection
+    - Data storage
+    - Team and expertise
+  - control: IAM-04
+    value:
+    - Team and expertise
+    - Resource provisioning
+  - control: IAM-05
+    value:
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: IAM-06
+    value:
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: IAM-07
+    value:
+    - Team and expertise
+    - Data storage
+    - Resource provisioning
+    - Data curation
+  - control: IAM-08
+    value:
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+    - Data curation
+  - control: IAM-09
+    value:
+    - Data curation
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: IAM-10
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: IAM-11
+    value:
+    - Data storage
+    - Data collection
+  - control: IAM-12
+    value:
+    - Data collection
+    - Resource provisioning
+  - control: IAM-13
+    value:
+    - Data collection
+    - Resource provisioning
+  - control: IAM-14
+    value:
+    - Data collection
+    - Resource provisioning
+  - control: IAM-15
+    value:
+    - Resource provisioning
+    - Team and expertise
+  - control: IAM-16
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+  - control: IAM-17
+    value:
+    - Resource provisioning
+    - Data collection
+  - control: IAM-18
+    value:
+    - N/A
+  - control: IPY-01
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+  - control: IPY-02
+    value:
+    - Data storage
+  - control: IPY-03
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+  - control: IPY-04
+    value:
+    - Data storage
+  - control: I&S-01
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: I&S-02
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: I&S-03
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: I&S-04
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: I&S-05
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: I&S-06
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: I&S-07
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: I&S-08
+    value:
+    - Resource provisioning
+    - Data storage
+  - control: I&S-09
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: LOG-01
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: LOG-02
+    value:
+    - Data storage
+  - control: LOG-03
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: LOG-04
+    value:
+    - Data storage
+    - Team and expertise
+  - control: LOG-05
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: LOG-06
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+  - control: LOG-07
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+  - control: LOG-08
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+  - control: LOG-09
+    value:
+    - Data storage
+  - control: LOG-10
+    value:
+    - Data storage
+  - control: LOG-11
+    value:
+    - Data storage
+  - control: LOG-12
+    value:
+    - Data storage
+  - control: LOG-13
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: LOG-14
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: LOG-15
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+  - control: LOG-16
+    value:
+    - Data storage
+  - control: MDS-01
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+  - control: MDS-02
+    value:
+    - Team and expertise
+  - control: MDS-03
+    value:
+    - Team and expertise
+  - control: MDS-04
+    value:
+    - Team and expertise
+  - control: MDS-05
+    value:
+    - Data collection
+    - Data curation
+  - control: MDS-06
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Team and expertise
+  - control: MDS-07
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Team and expertise
+  - control: MDS-08
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+  - control: MDS-09
+    value:
+    - Team and expertise
+  - control: MDS-10
+    value:
+    - Resource provisioning
+  - control: MDS-11
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: MDS-12
+    value:
+    - Resource provisioning
+    - Team and expertise
+  - control: MDS-13
+    value:
+    - Team and expertise
+  - control: SEF-01
+    value:
+    - Data storage
+  - control: SEF-02
+    value:
+    - Data storage
+  - control: SEF-03
+    value:
+    - Data storage
+  - control: SEF-04
+    value:
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: SEF-05
+    value:
+    - Data storage
+  - control: SEF-06
+    value:
+    - Data storage
+  - control: SEF-07
+    value:
+    - Data storage
+  - control: SEF-08
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+  - control: SEF-09
+    value:
+    - Data collection
+    - Data storage
+  - control: SEF-10
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: STA-01
+    value:
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: STA-02
+    value:
+    - Data storage
+    - Team and expertise
+  - control: STA-03
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+  - control: STA-04
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+  - control: STA-05
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+  - control: STA-06
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: STA-07
+    value:
+    - Data storage
+  - control: STA-08
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: STA-09
+    value:
+    - Resource provisioning
+  - control: STA-10
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: STA-11
+    value:
+    - Data storage
+  - control: STA-12
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: STA-13
+    value:
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: STA-14
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+  - control: STA-15
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+  - control: STA-16
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+  - control: TVM-01
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: TVM-02
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: TVM-03
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: TVM-04
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+  - control: TVM-05
+    value:
+    - N/A
+  - control: TVM-06
+    value:
+    - N/A
+  - control: TVM-07
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: TVM-08
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+  - control: TVM-09
+    value:
+    - Resource provisioning
+  - control: TVM-10
+    value:
+    - Data curation
+    - Data storage
+    - Resource provisioning
+    - Team and expertise
+  - control: TVM-11
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: TVM-12
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+  - control: TVM-13
+    value:
+    - Data storage
+  - control: UEM-01
+    value:
+    - Resource provisioning
+  - control: UEM-02
+    value:
+    - Data storage
+  - control: UEM-03
+    value:
+    - N/A
+  - control: UEM-04
+    value:
+    - Data storage
+  - control: UEM-05
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+  - control: UEM-06
+    value:
+    - N/A
+  - control: UEM-07
+    value:
+    - Resource provisioning
+  - control: UEM-08
+    value:
+    - Data storage
+    - Resource provisioning
+  - control: UEM-09
+    value:
+    - Resource provisioning
+  - control: UEM-10
+    value:
+    - Resource provisioning
+  - control: UEM-11
+    value:
+    - Data storage
+  - control: UEM-12
+    value:
+    - Data collection
+  - control: UEM-13
+    value:
+    - Data storage
+  - control: UEM-14
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+    - Resource provisioning
+- title: Development
+  values:
+  - control: A&A-01
+    value:
+    - Design
+    - Guardrails
+    - Training
+  - control: A&A-02
+    value:
+    - Design
+    - Training
+    - Guardrails
+  - control: A&A-03
+    value:
+    - Design
+    - Training
+    - Guardrails
+  - control: A&A-04
+    value:
+    - Design
+    - Training
+    - Guardrails
+  - control: A&A-05
+    value:
+    - Guardrails
+  - control: A&A-06
+    value:
+    - Design
+    - Training
+    - Guardrails
+  - control: AIS-01
+    value:
+    - Training
+    - Design
+    - Guardrails
+  - control: AIS-02
+    value:
+    - Design
+    - Guardrails
+    - Supply Chain
+    - Training
+  - control: AIS-03
+    value:
+    - Guardrails
+    - Design
+  - control: AIS-04
+    value:
+    - Guardrails
+    - Supply Chain
+    - Design
+  - control: AIS-05
+    value:
+    - Guardrails
+    - Training
+    - Supply Chain
+  - control: AIS-06
+    value:
+    - Guardrails
+    - Design
+  - control: AIS-07
+    value:
+    - Guardrails
+    - Supply Chain
+    - Design
+  - control: AIS-08
+    value:
+    - Guardrails
+    - Training
+  - control: AIS-09
+    value:
+    - Guardrails
+    - Design
+  - control: AIS-10
+    value:
+    - Guardrails
+    - Design
+  - control: AIS-11
+    value:
+    - Training
+  - control: AIS-12
+    value:
+    - Design
+    - Supply Chain
+    - Guardrails
+  - control: AIS-13
+    value:
+    - Design
+    - Guardrails
+    - Training
+  - control: AIS-14
+    value:
+    - Design
+    - Guardrails
+  - control: AIS-15
+    value:
+    - Design
+    - Guardrails
+  - control: BCR-01
+    value:
+    - N/A
+  - control: BCR-02
+    value:
+    - N/A
+  - control: BCR-03
+    value:
+    - N/A
+  - control: BCR-04
+    value:
+    - N/A
+  - control: BCR-05
+    value:
+    - N/A
+  - control: BCR-06
+    value:
+    - N/A
+  - control: BCR-07
+    value:
+    - N/A
+  - control: BCR-08
+    value:
+    - N/A
+  - control: BCR-09
+    value:
+    - N/A
+  - control: BCR-10
+    value:
+    - N/A
+  - control: BCR-11
+    value:
+    - N/A
+  - control: CCC-01
+    value:
+    - Design
+    - Training
+    - Guardrails
+  - control: CCC-02
+    value:
+    - Training
+    - Design
+    - Guardrails
+    - Supply Chain
+  - control: CCC-03
+    value:
+    - Design
+    - Training
+    - Guardrails
+  - control: CCC-04
+    value:
+    - Training
+    - Design
+    - Guardrails
+    - Supply Chain
+  - control: CCC-05
+    value:
+    - Training
+  - control: CCC-06
+    value:
+    - Design
+    - Training
+    - Guardrails
+    - Supply Chain
+  - control: CCC-07
+    value:
+    - Design
+    - Training
+    - Guardrails
+  - control: CCC-08
+    value:
+    - Design
+    - Training
+    - Guardrails
+  - control: CCC-09
+    value:
+    - Training
+    - Guardrails
+  - control: CEK-01
+    value:
+    - N/A
+  - control: CEK-02
+    value:
+    - N/A
+  - control: CEK-03
+    value:
+    - Training
+  - control: CEK-04
+    value:
+    - Training
+  - control: CEK-05
+    value:
+    - Guardrails
+  - control: CEK-06
+    value:
+    - Guardrails
+  - control: CEK-07
+    value:
+    - Guardrails
+  - control: CEK-08
+    value:
+    - N/A
+  - control: CEK-09
+    value:
+    - Guardrails
+  - control: CEK-10
+    value:
+    - N/A
+  - control: CEK-11
+    value:
+    - Guardrails
+  - control: CEK-12
+    value:
+    - N/A
+  - control: CEK-13
+    value:
+    - Guardrails
+  - control: CEK-14
+    value:
+    - N/A
+  - control: CEK-15
+    value:
+    - N/A
+  - control: CEK-16
+    value:
+    - N/A
+  - control: CEK-17
+    value:
+    - Training
+  - control: CEK-18
+    value:
+    - N/A
+  - control: CEK-19
+    value:
+    - N/A
+  - control: CEK-20
+    value:
+    - N/A
+  - control: CEK-21
+    value:
+    - Training
+  - control: DCS-01
+    value:
+    - Resource provisioning
+  - control: DCS-02
+    value:
+    - Design
+    - Training
+    - Supply Chain
+  - control: DCS-03
+    value:
+    - N/A
+  - control: DCS-04
+    value:
+    - N/A
+  - control: DCS-05
+    value:
+    - N/A
+  - control: DCS-06
+    value:
+    - N/A
+  - control: DCS-07
+    value:
+    - N/A
+  - control: DCS-08
+    value:
+    - N/A
+  - control: DCS-09
+    value:
+    - N/A
+  - control: DCS-10
+    value:
+    - N/A
+  - control: DCS-11
+    value:
+    - N/A
+  - control: DCS-12
+    value:
+    - N/A
+  - control: DCS-13
+    value:
+    - N/A
+  - control: DCS-14
+    value:
+    - N/A
+  - control: DCS-15
+    value:
+    - N/A
+  - control: DCS-16
+    value:
+    - N/A
+  - control: DCS-17
+    value:
+    - N/A
+  - control: DCS-18
+    value:
+    - Design
+  - control: DSP-01
+    value:
+    - Design
+    - Guardrails
+  - control: DSP-02
+    value:
+    - Guardrails
+  - control: DSP-03
+    value:
+    - Design
+  - control: DSP-04
+    value:
+    - Design
+    - Guardrails
+  - control: DSP-05
+    value:
+    - Design
+  - control: DSP-06
+    value:
+    - Guardrails
+  - control: DSP-07
+    value:
+    - Design
+    - Guardrails
+  - control: DSP-08
+    value:
+    - Design
+    - Guardrails
+  - control: DSP-09
+    value:
+    - Design
+    - Guardrails
+  - control: DSP-10
+    value:
+    - Design
+    - Guardrails
+  - control: DSP-11
+    value:
+    - Design
+    - Guardrails
+  - control: DSP-12
+    value:
+    - Design
+    - Guardrails
+  - control: DSP-13
+    value:
+    - Design
+    - Guardrails
+  - control: DSP-14
+    value:
+    - Design
+    - Guardrails
+  - control: DSP-15
+    value:
+    - Design
+    - Guardrails
+  - control: DSP-16
+    value:
+    - Design
+    - Guardrails
+  - control: DSP-17
+    value:
+    - Design
+    - Guardrails
+  - control: DSP-18
+    value:
+    - Design
+    - Guardrails
+  - control: DSP-19
+    value:
+    - Design
+    - Guardrails
+  - control: DSP-20
+    value:
+    - Design
+  - control: DSP-21
+    value:
+    - Training
+    - Supply Chain
+  - control: DSP-22
+    value:
+    - Design
+    - Training
+  - control: DSP-23
+    value:
+    - Training
+    - Guardrails
+  - control: DSP-24
+    value:
+    - Design
+    - Training
+    - Guardrails
+  - control: GRC-01
+    value:
+    - Guardrails
+  - control: GRC-02
+    value:
+    - Guardrails
+  - control: GRC-03
+    value:
+    - Guardrails
+  - control: GRC-04
+    value:
+    - Guardrails
+  - control: GRC-05
+    value:
+    - Guardrails
+    - Design
+  - control: GRC-06
+    value:
+    - Guardrails
+  - control: GRC-07
+    value:
+    - Guardrails
+  - control: GRC-08
+    value:
+    - Design
+    - Guardrails
+  - control: GRC-09
+    value:
+    - Design
+    - Guardrails
+  - control: GRC-10
+    value:
+    - Guardrails
+  - control: GRC-11
+    value:
+    - Guardrails
+  - control: GRC-12
+    value:
+    - Guardrails
+  - control: GRC-13
+    value:
+    - Design
+    - Training
+    - Guardrails
+    - Supply Chain
+  - control: GRC-14
+    value:
+    - Design
+    - Training
+    - Guardrails
+    - Supply Chain
+  - control: GRC-15
+    value:
+    - Guardrails
+  - control: HRS-01
+    value:
+    - Supply Chain
+  - control: HRS-02
+    value:
+    - Supply Chain
+  - control: HRS-03
+    value:
+    - Supply Chain
+  - control: HRS-04
+    value:
+    - Supply Chain
+  - control: HRS-05
+    value:
+    - Supply Chain
+  - control: HRS-06
+    value:
+    - Supply Chain
+  - control: HRS-07
+    value:
+    - Supply Chain
+  - control: HRS-08
+    value:
+    - Supply Chain
+  - control: HRS-09
+    value:
+    - Supply Chain
+  - control: HRS-10
+    value:
+    - Supply Chain
+  - control: HRS-11
+    value:
+    - Supply Chain
+  - control: HRS-12
+    value:
+    - Supply Chain
+  - control: HRS-13
+    value:
+    - Supply Chain
+  - control: HRS-14
+    value:
+    - Supply Chain
+  - control: HRS-15
+    value:
+    - Supply Chain
+  - control: IAM-01
+    value:
+    - Design
+    - Supply Chain
+  - control: IAM-02
+    value:
+    - Design
+    - Supply Chain
+  - control: IAM-03
+    value:
+    - Design
+    - Training
+    - Guardrails
+    - Supply Chain
+  - control: IAM-04
+    value:
+    - Design
+    - Supply Chain
+    - Guardrails
+  - control: IAM-05
+    value:
+    - Design
+    - Supply Chain
+    - Guardrails
+  - control: IAM-06
+    value:
+    - Training
+    - Guardrails
+    - Supply Chain
+  - control: IAM-07
+    value:
+    - Training
+    - Guardrails
+    - Supply Chain
+  - control: IAM-08
+    value:
+    - Training
+    - Guardrails
+    - Supply Chain
+  - control: IAM-09
+    value:
+    - Training
+    - Guardrails
+    - Supply Chain
+  - control: IAM-10
+    value:
+    - Design
+    - Supply Chain
+  - control: IAM-11
+    value:
+    - Design
+    - Supply Chain
+  - control: IAM-12
+    value:
+    - Design
+    - Supply Chain
+  - control: IAM-13
+    value:
+    - Design
+    - Supply Chain
+    - Guardrails
+  - control: IAM-14
+    value:
+    - Design
+    - Guardrails
+    - Supply Chain
+  - control: IAM-15
+    value:
+    - Design
+    - Supply Chain
+    - Training
+    - Guardrails
+  - control: IAM-16
+    value:
+    - Design
+    - Supply Chain
+  - control: IAM-17
+    value:
+    - Supply Chain
+    - Design
+  - control: IAM-18
+    value:
+    - Design
+    - Guardrails
+  - control: IPY-01
+    value:
+    - Design
+    - Training
+  - control: IPY-02
+    value:
+    - Design
+    - Guardrails
+  - control: IPY-03
+    value:
+    - Design
+    - Guardrails
+  - control: IPY-04
+    value:
+    - N/A
+  - control: I&S-01
+    value:
+    - Training
+  - control: I&S-02
+    value:
+    - Training
+  - control: I&S-03
+    value:
+    - Guardrails
+  - control: I&S-04
+    value:
+    - Training
+  - control: I&S-05
+    value:
+    - Training
+    - Design
+    - Guardrails
+  - control: I&S-06
+    value:
+    - Design
+    - Guardrails
+  - control: I&S-07
+    value:
+    - Design
+  - control: I&S-08
+    value:
+    - N/A
+  - control: I&S-09
+    value:
+    - Training
+  - control: LOG-01
+    value:
+    - Training
+  - control: LOG-02
+    value:
+    - Training
+  - control: LOG-03
+    value:
+    - Guardrails
+  - control: LOG-04
+    value:
+    - Guardrails
+  - control: LOG-05
+    value:
+    - Guardrails
+  - control: LOG-06
+    value:
+    - Design
+    - Training
+  - control: LOG-07
+    value:
+    - Design
+    - Training
+    - Guardrails
+  - control: LOG-08
+    value:
+    - Data collection
+    - Data curation
+    - Data storage
+  - control: LOG-09
+    value:
+    - Training
+    - Guardrails
+  - control: LOG-10
+    value:
+    - Training
+  - control: LOG-11
+    value:
+    - Training
+  - control: LOG-12
+    value:
+    - Training
+  - control: LOG-13
+    value:
+    - Design
+    - Training
+    - Guardrails
+    - Supply Chain
+  - control: LOG-14
+    value:
+    - Design
+    - Training
+    - Guardrails
+    - Supply Chain
+  - control: LOG-15
+    value:
+    - Training
+  - control: LOG-16
+    value:
+    - Guardrails
+  - control: MDS-01
+    value:
+    - Training
+    - Supply Chain
+    - Design
+  - control: MDS-02
+    value:
+    - Design
+    - Training
+    - Supply Chain
+  - control: MDS-03
+    value:
+    - Design
+    - Supply Chain
+  - control: MDS-04
+    value:
+    - Design
+    - Supply Chain
+  - control: MDS-05
+    value:
+    - Design
+    - Training
+  - control: MDS-06
+    value:
+    - Design
+    - Training
+    - Guardrails
+  - control: MDS-07
+    value:
+    - Design
+    - Training
+  - control: MDS-08
+    value:
+    - Training
+    - Design
+  - control: MDS-09
+    value:
+    - Training
+  - control: MDS-10
+    value:
+    - Design
+  - control: MDS-11
+    value:
+    - Design
+    - Training
+  - control: MDS-12
+    value:
+    - Training
+    - Guardrails
+  - control: MDS-13
+    value:
+    - Design
+    - Guardrails
+  - control: SEF-01
+    value:
+    - Guardrails
+    - Supply Chain
+  - control: SEF-02
+    value:
+    - Guardrails
+    - Supply Chain
+  - control: SEF-03
+    value:
+    - Guardrails
+    - Supply Chain
+  - control: SEF-04
+    value:
+    - Guardrails
+  - control: SEF-05
+    value:
+    - Guardrails
+  - control: SEF-06
+    value:
+    - Guardrails
+  - control: SEF-07
+    value:
+    - Guardrails
+  - control: SEF-08
+    value:
+    - Training
+    - Guardrails
+  - control: SEF-09
+    value:
+    - Guardrails
+    - Supply Chain
+  - control: SEF-10
+    value:
+    - Supply Chain
+    - Guardrails
+    - Training
+    - Design
+  - control: STA-01
+    value:
+    - Design
+    - Training
+    - Guardrails
+  - control: STA-02
+    value:
+    - Guardrails
+  - control: STA-03
+    value:
+    - Guardrails
+    - Supply Chain
+  - control: STA-04
+    value:
+    - Guardrails
+    - Supply Chain
+  - control: STA-05
+    value:
+    - Supply Chain
+  - control: STA-06
+    value:
+    - Supply Chain
+  - control: STA-07
+    value:
+    - Supply Chain
+  - control: STA-08
+    value:
+    - Supply Chain
+  - control: STA-09
+    value:
+    - Design
+    - Guardrails
+  - control: STA-10
+    value:
+    - Supply Chain
+  - control: STA-11
+    value:
+    - Supply Chain
+  - control: STA-12
+    value:
+    - Supply Chain
+  - control: STA-13
+    value:
+    - Design
+    - Training
+    - Guardrails
+  - control: STA-14
+    value:
+    - Design
+    - Training
+    - Guardrails
+  - control: STA-15
+    value:
+    - Design
+    - Training
+    - Guardrails
+  - control: STA-16
+    value:
+    - Guardrails
+  - control: TVM-01
+    value:
+    - Training
+  - control: TVM-02
+    value:
+    - Training
+  - control: TVM-03
+    value:
+    - Training
+  - control: TVM-04
+    value:
+    - Design
+    - Training
+    - Guardrails
+  - control: TVM-05
+    value:
+    - Guardrails
+  - control: TVM-06
+    value:
+    - Guardrails
+  - control: TVM-07
+    value:
+    - Guardrails
+  - control: TVM-08
+    value:
+    - Design
+    - Training
+  - control: TVM-09
+    value:
+    - Design
+    - Training
+  - control: TVM-10
+    value:
+    - Design
+    - Training
+    - Guardrails
+  - control: TVM-11
+    value:
+    - Training
+  - control: TVM-12
+    value:
+    - Design
+    - Training
+  - control: TVM-13
+    value:
+    - Guardrails
+  - control: UEM-01
+    value:
+    - Design
+    - Training
+    - Guardrails
+    - Supply Chain
+  - control: UEM-02
+    value:
+    - Guardrails
+  - control: UEM-03
+    value:
+    - N/A
+  - control: UEM-04
+    value:
+    - Design
+    - Guardrails
+  - control: UEM-05
+    value:
+    - Design
+    - Training
+    - Guardrails
+  - control: UEM-06
+    value:
+    - N/A
+  - control: UEM-07
+    value:
+    - Training
+  - control: UEM-08
+    value:
+    - Training
+  - control: UEM-09
+    value:
+    - Guardrails
+  - control: UEM-10
+    value:
+    - N/A
+  - control: UEM-11
+    value:
+    - Guardrails
+  - control: UEM-12
+    value:
+    - Design
+    - Training
+    - Guardrails
+    - Supply Chain
+  - control: UEM-13
+    value:
+    - N/A
+  - control: UEM-14
+    value:
+    - Training
+- title: Evaluation/ Validation
+  values:
+  - control: A&A-01
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: A&A-02
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: A&A-03
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: A&A-04
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: A&A-05
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: A&A-06
+    value:
+    - Re-evaluation
+    - Validation/Red Teaming
+    - Evaluation
+  - control: AIS-01
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: AIS-02
+    value:
+    - Validation/Red Teaming
+    - Evaluation
+    - Re-evaluation
+  - control: AIS-03
+    value:
+    - Validation/Red Teaming
+    - Evaluation
+    - Re-evaluation
+  - control: AIS-04
+    value:
+    - Validation/Red Teaming
+    - Evaluation
+    - Re-evaluation
+  - control: AIS-05
+    value:
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: AIS-06
+    value:
+    - Validation/Red Teaming
+  - control: AIS-07
+    value:
+    - Validation/Red Teaming
+  - control: AIS-08
+    value:
+    - Validation/Red Teaming
+  - control: AIS-09
+    value:
+    - Validation/Red Teaming
+  - control: AIS-10
+    value:
+    - Validation/Red Teaming
+  - control: AIS-11
+    value:
+    - Validation/Red Teaming
+  - control: AIS-12
+    value:
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: AIS-13
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: AIS-14
+    value:
+    - Validation/Red Teaming
+  - control: AIS-15
+    value:
+    - Validation/Red Teaming
+  - control: BCR-01
+    value:
+    - N/A
+  - control: BCR-02
+    value:
+    - N/A
+  - control: BCR-03
+    value:
+    - N/A
+  - control: BCR-04
+    value:
+    - N/A
+  - control: BCR-05
+    value:
+    - N/A
+  - control: BCR-06
+    value:
+    - N/A
+  - control: BCR-07
+    value:
+    - N/A
+  - control: BCR-08
+    value:
+    - N/A
+  - control: BCR-09
+    value:
+    - N/A
+  - control: BCR-10
+    value:
+    - N/A
+  - control: BCR-11
+    value:
+    - N/A
+  - control: CCC-01
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: CCC-02
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: CCC-03
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: CCC-04
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: CCC-05
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: CCC-06
+    value:
+    - Validation/Red Teaming
+    - Evaluation
+    - Re-evaluation
+  - control: CCC-07
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: CCC-08
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: CCC-09
+    value:
+    - Re-evaluation
+  - control: CEK-01
+    value:
+    - N/A
+  - control: CEK-02
+    value:
+    - N/A
+  - control: CEK-03
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: CEK-04
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: CEK-05
+    value:
+    - N/A
+  - control: CEK-06
+    value:
+    - Re-evaluation
+  - control: CEK-07
+    value:
+    - N/A
+  - control: CEK-08
+    value:
+    - N/A
+  - control: CEK-09
+    value:
+    - Re-evaluation
+  - control: CEK-10
+    value:
+    - N/A
+  - control: CEK-11
+    value:
+    - N/A
+  - control: CEK-12
+    value:
+    - N/A
+  - control: CEK-13
+    value:
+    - N/A
+  - control: CEK-14
+    value:
+    - N/A
+  - control: CEK-15
+    value:
+    - N/A
+  - control: CEK-16
+    value:
+    - N/A
+  - control: CEK-17
+    value:
+    - N/A
+  - control: CEK-18
+    value:
+    - N/A
+  - control: CEK-19
+    value:
+    - N/A
+  - control: CEK-20
+    value:
+    - N/A
+  - control: CEK-21
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: DCS-01
+    value:
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: DCS-02
+    value:
+    - Evaluation
+    - Re-evaluation
+    - Validation/Red Teaming
+  - control: DCS-03
+    value:
+    - N/A
+  - control: DCS-04
+    value:
+    - N/A
+  - control: DCS-05
+    value:
+    - N/A
+  - control: DCS-06
+    value:
+    - N/A
+  - control: DCS-07
+    value:
+    - N/A
+  - control: DCS-08
+    value:
+    - N/A
+  - control: DCS-09
+    value:
+    - N/A
+  - control: DCS-10
+    value:
+    - N/A
+  - control: DCS-11
+    value:
+    - N/A
+  - control: DCS-12
+    value:
+    - N/A
+  - control: DCS-13
+    value:
+    - N/A
+  - control: DCS-14
+    value:
+    - N/A
+  - control: DCS-15
+    value:
+    - N/A
+  - control: DCS-16
+    value:
+    - N/A
+  - control: DCS-17
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: DCS-18
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: DSP-01
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: DSP-02
+    value:
+    - Evaluation
+  - control: DSP-03
+    value:
+    - Evaluation
+  - control: DSP-04
+    value:
+    - Evaluation
+  - control: DSP-05
+    value:
+    - Evaluation
+  - control: DSP-06
+    value:
+    - Evaluation
+  - control: DSP-07
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: DSP-08
+    value:
+    - Evaluation
+  - control: DSP-09
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: DSP-10
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: DSP-11
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: DSP-12
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: DSP-13
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: DSP-14
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: DSP-15
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: DSP-16
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: DSP-17
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: DSP-18
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: DSP-19
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: DSP-20
+    value:
+    - Validation/Red Teaming
+  - control: DSP-21
+    value:
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: DSP-22
+    value:
+    - Validation/Red Teaming
+  - control: DSP-23
+    value:
+    - Validation/Red Teaming
+  - control: DSP-24
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: GRC-01
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: GRC-02
+    value:
+    - Validation/Red Teaming
+    - Evaluation
+  - control: GRC-03
+    value:
+    - Evaluation
+  - control: GRC-04
+    value:
+    - Evaluation
+  - control: GRC-05
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: GRC-06
+    value:
+    - Validation/Red Teaming
+    - Evaluation
+  - control: GRC-07
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: GRC-08
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: GRC-09
+    value:
+    - Re-evaluation
+    - Validation/Red Teaming
+  - control: GRC-10
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: GRC-11
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: GRC-12
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: GRC-13
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: GRC-14
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: GRC-15
+    value:
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: HRS-01
+    value:
+    - N/A
+  - control: HRS-02
+    value:
+    - N/A
+  - control: HRS-03
+    value:
+    - N/A
+  - control: HRS-04
+    value:
+    - N/A
+  - control: HRS-05
+    value:
+    - N/A
+  - control: HRS-06
+    value:
+    - N/A
+  - control: HRS-07
+    value:
+    - N/A
+  - control: HRS-08
+    value:
+    - N/A
+  - control: HRS-09
+    value:
+    - N/A
+  - control: HRS-10
+    value:
+    - N/A
+  - control: HRS-11
+    value:
+    - N/A
+  - control: HRS-12
+    value:
+    - N/A
+  - control: HRS-13
+    value:
+    - N/A
+  - control: HRS-14
+    value:
+    - N/A
+  - control: HRS-15
+    value:
+    - N/A
+  - control: IAM-01
+    value:
+    - Evaluation
+  - control: IAM-02
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: IAM-03
+    value:
+    - Evaluation
+    - Re-evaluation
+  - control: IAM-04
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: IAM-05
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: IAM-06
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: IAM-07
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: IAM-08
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: IAM-09
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: IAM-10
+    value:
+    - Validation/Red Teaming
+  - control: IAM-11
+    value:
+    - Validation/Red Teaming
+  - control: IAM-12
+    value:
+    - Validation/Red Teaming
+  - control: IAM-13
+    value:
+    - Validation/Red Teaming
+  - control: IAM-14
+    value:
+    - Validation/Red Teaming
+  - control: IAM-15
+    value:
+    - Validation/Red Teaming
+    - Evaluation
+  - control: IAM-16
+    value:
+    - Validation/Red Teaming
+    - Evaluation
+    - Re-evaluation
+  - control: IAM-17
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: IAM-18
+    value:
+    - Validation/Red Teaming
+  - control: IPY-01
+    value:
+    - Validation/Red Teaming
+  - control: IPY-02
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: IPY-03
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: IPY-04
+    value:
+    - N/A
+  - control: I&S-01
+    value:
+    - N/A
+  - control: I&S-02
+    value:
+    - Re-evaluation
+    - Evaluation
+  - control: I&S-03
+    value:
+    - Re-evaluation
+    - Evaluation
+  - control: I&S-04
+    value:
+    - N/A
+  - control: I&S-05
+    value:
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: I&S-06
+    value:
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: I&S-07
+    value:
+    - N/A
+  - control: I&S-08
+    value:
+    - N/A
+  - control: I&S-09
+    value:
+    - Validation/Red Teaming
+  - control: LOG-01
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: LOG-02
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: LOG-03
+    value:
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: LOG-04
+    value:
+    - Re-evaluation
+    - Validation/Red Teaming
+  - control: LOG-05
+    value:
+    - Re-evaluation
+    - Validation/Red Teaming
+  - control: LOG-06
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: LOG-07
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: LOG-08
+    value:
+    - Evaluation
+    - Re-evaluation
+    - Validation/Red Teaming
+  - control: LOG-09
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: LOG-10
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: LOG-11
+    value:
+    - Re-evaluation
+  - control: LOG-12
+    value:
+    - Re-evaluation
+  - control: LOG-13
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: LOG-14
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: LOG-15
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: LOG-16
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: MDS-01
+    value:
+    - Validation/Red Teaming
+  - control: MDS-02
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: MDS-03
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: MDS-04
+    value:
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: MDS-05
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: MDS-06
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: MDS-07
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: MDS-08
+    value:
+    - Validation/Red Teaming
+    - Evaluation
+    - Re-evaluation
+  - control: MDS-09
+    value:
+    - Validation/Red Teaming
+  - control: MDS-10
+    value:
+    - Re-evaluation
+    - Evaluation
+  - control: MDS-11
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: MDS-12
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: MDS-13
+    value:
+    - Validation/Red Teaming
+  - control: SEF-01
+    value:
+    - Re-evaluation
+  - control: SEF-02
+    value:
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: SEF-03
+    value:
+    - Validation/Red Teaming
+  - control: SEF-04
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: SEF-05
+    value:
+    - Re-evaluation
+  - control: SEF-06
+    value:
+    - Re-evaluation
+  - control: SEF-07
+    value:
+    - Re-evaluation
+  - control: SEF-08
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: SEF-09
+    value:
+    - Evaluation
+    - Re-evaluation
+  - control: SEF-10
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: STA-01
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: STA-02
+    value:
+    - Re-evaluation
+  - control: STA-03
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: STA-04
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: STA-05
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: STA-06
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: STA-07
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: STA-08
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: STA-09
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+  - control: STA-10
+    value:
+    - Re-evaluation
+    - Validation/Red Teaming
+    - Evaluation
+  - control: STA-11
+    value:
+    - Validation/Red Teaming
+  - control: STA-12
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: STA-13
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: STA-14
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: STA-15
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: STA-16
+    value:
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: TVM-01
+    value:
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: TVM-02
+    value:
+    - Re-evaluation
+  - control: TVM-03
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: TVM-04
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: TVM-05
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: TVM-06
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: TVM-07
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: TVM-08
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: TVM-09
+    value:
+    - Re-evaluation
+  - control: TVM-10
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: TVM-11
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: TVM-12
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: TVM-13
+    value:
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: UEM-01
+    value:
+    - N/A
+  - control: UEM-02
+    value:
+    - N/A
+  - control: UEM-03
+    value:
+    - Validation/Red Teaming
+  - control: UEM-04
+    value:
+    - N/A
+  - control: UEM-05
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: UEM-06
+    value:
+    - N/A
+  - control: UEM-07
+    value:
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: UEM-08
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: UEM-09
+    value:
+    - Evaluation
+  - control: UEM-10
+    value:
+    - N/A
+  - control: UEM-11
+    value:
+    - N/A
+  - control: UEM-12
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+  - control: UEM-13
+    value:
+    - N/A
+  - control: UEM-14
+    value:
+    - Evaluation
+    - Validation/Red Teaming
+    - Re-evaluation
+- title: Deployment
+  values:
+  - control: A&A-01
+    value:
+    - AI Services supply chain
+  - control: A&A-02
+    value:
+    - AI Services supply chain
+    - AI applications
+    - Orchestration
+  - control: A&A-03
+    value:
+    - AI Services supply chain
+    - AI applications
+  - control: A&A-04
+    value:
+    - AI Services supply chain
+    - AI applications
+  - control: A&A-05
+    value:
+    - AI Services supply chain
+    - AI applications
+  - control: A&A-06
+    value:
+    - AI applications
+    - AI Services supply chain
+  - control: AIS-01
+    value:
+    - AI Services supply chain
+    - AI applications
+    - Orchestration
+  - control: AIS-02
+    value:
+    - AI Services supply chain
+    - AI applications
+  - control: AIS-03
+    value:
+    - AI applications
+    - AI Services supply chain
+  - control: AIS-04
+    value:
+    - AI applications
+    - AI Services supply chain
+    - Orchestration
+  - control: AIS-05
+    value:
+    - AI applications
+    - AI Services supply chain
+  - control: AIS-06
+    value:
+    - AI applications
+    - Orchestration
+  - control: AIS-07
+    value:
+    - AI applications
+    - AI Services supply chain
+    - Orchestration
+  - control: AIS-08
+    value:
+    - Orchestration
+    - AI applications
+  - control: AIS-09
+    value:
+    - Orchestration
+    - AI applications
+  - control: AIS-10
+    value:
+    - AI applications
+    - Orchestration
+  - control: AIS-11
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: AIS-12
+    value:
+    - N/A
+  - control: AIS-13
+    value:
+    - Orchestration
+    - AI applications
+  - control: AIS-14
+    value:
+    - Orchestration
+    - AI applications
+  - control: AIS-15
+    value:
+    - Orchestration
+    - AI applications
+  - control: BCR-01
+    value:
+    - AI applications
+    - Orchestration
+  - control: BCR-02
+    value:
+    - AI applications
+    - Orchestration
+  - control: BCR-03
+    value:
+    - AI Services supply chain
+    - AI applications
+  - control: BCR-04
+    value:
+    - AI applications
+    - Orchestration
+  - control: BCR-05
+    value:
+    - AI Services supply chain
+    - AI applications
+  - control: BCR-06
+    value:
+    - AI applications
+    - Orchestration
+  - control: BCR-07
+    value:
+    - AI applications
+    - Orchestration
+  - control: BCR-08
+    value:
+    - AI applications
+    - Orchestration
+  - control: BCR-09
+    value:
+    - AI applications
+    - Orchestration
+  - control: BCR-10
+    value:
+    - AI applications
+    - Orchestration
+  - control: BCR-11
+    value:
+    - AI applications
+    - Orchestration
+  - control: CCC-01
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CCC-02
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CCC-03
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CCC-04
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CCC-05
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CCC-06
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CCC-07
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CCC-08
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CCC-09
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CEK-01
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CEK-02
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CEK-03
+    value:
+    - AI Services supply chain
+    - AI applications
+  - control: CEK-04
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CEK-05
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CEK-06
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CEK-07
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CEK-08
+    value:
+    - N/A
+  - control: CEK-09
+    value:
+    - AI Services supply chain
+    - AI applications
+  - control: CEK-10
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CEK-11
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CEK-12
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CEK-13
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CEK-14
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CEK-15
+    value:
+    - N/A
+  - control: CEK-16
+    value:
+    - AI Services supply chain
+  - control: CEK-17
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CEK-18
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CEK-19
+    value:
+    - N/A
+  - control: CEK-20
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: CEK-21
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: DCS-01
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: DCS-02
+    value:
+    - AI Services supply chain
+  - control: DCS-03
+    value:
+    - AI Services supply chain
+    - AI applications
+  - control: DCS-04
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DCS-05
+    value:
+    - AI Services supply chain
+  - control: DCS-06
+    value:
+    - N/A
+  - control: DCS-07
+    value:
+    - AI Services supply chain
+    - AI applications
+  - control: DCS-08
+    value:
+    - N/A
+  - control: DCS-09
+    value:
+    - N/A
+  - control: DCS-10
+    value:
+    - N/A
+  - control: DCS-11
+    value:
+    - N/A
+  - control: DCS-12
+    value:
+    - N/A
+  - control: DCS-13
+    value:
+    - N/A
+  - control: DCS-14
+    value:
+    - N/A
+  - control: DCS-15
+    value:
+    - N/A
+  - control: DCS-16
+    value:
+    - N/A
+  - control: DCS-17
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DCS-18
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-01
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-02
+    value:
+    - AI Services supply chain
+  - control: DSP-03
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-04
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-05
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-06
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-07
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-08
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-09
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-10
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-11
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-12
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-13
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-14
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-15
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-16
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-17
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-18
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-19
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-20
+    value:
+    - Orchestration
+  - control: DSP-21
+    value:
+    - AI Services supply chain
+  - control: DSP-22
+    value:
+    - AI Services supply chain
+    - AI applications
+  - control: DSP-23
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: DSP-24
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: GRC-01
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: GRC-02
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: GRC-03
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: GRC-04
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: GRC-05
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: GRC-06
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: GRC-07
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: GRC-08
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: GRC-09
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: GRC-10
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: GRC-11
+    value:
+    - AI applications
+    - Orchestration
+  - control: GRC-12
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: GRC-13
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: GRC-14
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: GRC-15
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: HRS-01
+    value:
+    - AI Services supply chain
+  - control: HRS-02
+    value:
+    - AI Services supply chain
+  - control: HRS-03
+    value:
+    - AI Services supply chain
+  - control: HRS-04
+    value:
+    - AI Services supply chain
+  - control: HRS-05
+    value:
+    - AI Services supply chain
+  - control: HRS-06
+    value:
+    - AI Services supply chain
+  - control: HRS-07
+    value:
+    - AI Services supply chain
+  - control: HRS-08
+    value:
+    - AI Services supply chain
+  - control: HRS-09
+    value:
+    - AI Services supply chain
+  - control: HRS-10
+    value:
+    - AI Services supply chain
+  - control: HRS-11
+    value:
+    - AI Services supply chain
+  - control: HRS-12
+    value:
+    - AI Services supply chain
+  - control: HRS-13
+    value:
+    - AI Services supply chain
+  - control: HRS-14
+    value:
+    - AI Services supply chain
+  - control: HRS-15
+    value:
+    - AI Services supply chain
+  - control: IAM-01
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: IAM-02
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: IAM-03
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: IAM-04
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: IAM-05
+    value:
+    - AI Services supply chain
+    - Orchestration
+    - AI applications
+  - control: IAM-06
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: IAM-07
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: IAM-08
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: IAM-09
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: IAM-10
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: IAM-11
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: IAM-12
+    value:
+    - AI Services supply chain
+  - control: IAM-13
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: IAM-14
+    value:
+    - AI Services supply chain
+    - Orchestration
+  - control: IAM-15
+    value:
+    - AI Services supply chain
+    - Orchestration
+    - AI applications
+  - control: IAM-16
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: IAM-17
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: IAM-18
+    value:
+    - Orchestration
+    - AI applications
+  - control: IPY-01
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: IPY-02
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: IPY-03
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: IPY-04
+    value:
+    - N/A
+  - control: I&S-01
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: I&S-02
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: I&S-03
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: I&S-04
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: I&S-05
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: I&S-06
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: I&S-07
+    value:
+    - Orchestration
+    - AI applications
+  - control: I&S-08
+    value:
+    - Orchestration
+    - AI applications
+    - AI Services supply chain
+  - control: I&S-09
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: LOG-01
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: LOG-02
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: LOG-03
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: LOG-04
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: LOG-05
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: LOG-06
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: LOG-07
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: LOG-08
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: LOG-09
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: LOG-10
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: LOG-11
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: LOG-12
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: LOG-13
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: LOG-14
+    value:
+    - AI Services supply chain
+    - AI applications
+  - control: LOG-15
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: LOG-16
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: MDS-01
+    value:
+    - Orchestration
+  - control: MDS-02
+    value:
+    - AI Services supply chain
+    - AI applications
+  - control: MDS-03
+    value:
+    - AI Services supply chain
+    - AI applications
+  - control: MDS-04
+    value:
+    - AI Services supply chain
+    - AI applications
+  - control: MDS-05
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: MDS-06
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: MDS-07
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: MDS-08
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: MDS-09
+    value:
+    - AI Services supply chain
+    - Orchestration
+    - AI applications
+  - control: MDS-10
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: MDS-11
+    value:
+    - Orchestration
+    - AI applications
+  - control: MDS-12
+    value:
+    - AI Services supply chain
+    - AI applications
+  - control: MDS-13
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: SEF-01
+    value:
+    - AI applications
+    - Orchestration
+  - control: SEF-02
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: SEF-03
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: SEF-04
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: SEF-05
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: SEF-06
+    value:
+    - AI Services supply chain
+    - AI applications
+  - control: SEF-07
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: SEF-08
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: SEF-09
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: SEF-10
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: STA-01
+    value:
+    - AI applications
+    - AI Services supply chain
+    - Orchestration
+  - control: STA-02
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: STA-03
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: STA-04
+    value:
+    - AI Services supply chain
+    - AI applications
+    - Orchestration
+  - control: STA-05
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: STA-06
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: STA-07
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: STA-08
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: STA-09
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: STA-10
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: STA-11
+    value:
+    - AI Services supply chain
+  - control: STA-12
+    value:
+    - Orchestration
+    - AI Services supply chain
+  - control: STA-13
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: STA-14
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: STA-15
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: STA-16
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: TVM-01
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: TVM-02
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: TVM-03
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: TVM-04
+    value:
+    - AI Services supply chain
+    - AI applications
+  - control: TVM-05
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: TVM-06
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: TVM-07
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: TVM-08
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: TVM-09
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: TVM-10
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: TVM-11
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: TVM-12
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: TVM-13
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: UEM-01
+    value:
+    - Orchestration
+    - AI applications
+  - control: UEM-02
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: UEM-03
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: UEM-04
+    value:
+    - Orchestration
+    - AI applications
+  - control: UEM-05
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: UEM-06
+    value:
+    - N/A
+  - control: UEM-07
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: UEM-08
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: UEM-09
+    value:
+    - Orchestration
+    - AI applications
+  - control: UEM-10
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+  - control: UEM-11
+    value:
+    - AI applications
+  - control: UEM-12
+    value:
+    - AI applications
+  - control: UEM-13
+    value:
+    - AI applications
+  - control: UEM-14
+    value:
+    - Orchestration
+    - AI Services supply chain
+    - AI applications
+- title: Delivery
+  values:
+  - control: A&A-01
+    value:
+    - Continuous improvement
+  - control: A&A-02
+    value:
+    - Continuous monitoring
+    - Continuous improvement
+    - Operations
+    - Maintenance
+  - control: A&A-03
+    value:
+    - Continuous improvement
+  - control: A&A-04
+    value:
+    - Operations
+    - Maintenance
+    - Continuous improvement
+  - control: A&A-05
+    value:
+    - Continuous improvement
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: A&A-06
+    value:
+    - Continuous improvement
+  - control: AIS-01
+    value:
+    - Continuous monitoring
+    - Continuous improvement
+    - Maintenance
+    - Operations
+  - control: AIS-02
+    value:
+    - Continuous monitoring
+    - Continuous improvement
+    - Maintenance
+    - Operations
+  - control: AIS-03
+    value:
+    - Continuous monitoring
+    - Continuous improvement
+    - Operations
+  - control: AIS-04
+    value:
+    - Continuous monitoring
+    - Continuous improvement
+    - Operations
+    - Maintenance
+  - control: AIS-05
+    value:
+    - Continuous improvement
+    - Operations
+    - Maintenance
+  - control: AIS-06
+    value:
+    - Maintenance
+    - Continuous improvement
+    - Operations
+    - Continuous monitoring
+  - control: AIS-07
+    value:
+    - Continuous improvement
+    - Maintenance
+  - control: AIS-08
+    value:
+    - Continuous monitoring
+    - Operations
+  - control: AIS-09
+    value:
+    - Operations
+    - Continuous monitoring
+  - control: AIS-10
+    value:
+    - Continuous monitoring
+    - Maintenance
+    - Operations
+  - control: AIS-11
+    value:
+    - Continuous monitoring
+  - control: AIS-12
+    value:
+    - Maintenance
+  - control: AIS-13
+    value:
+    - Operations
+    - Continuous monitoring
+  - control: AIS-14
+    value:
+    - Operations
+    - Maintenance
+  - control: AIS-15
+    value:
+    - Operations
+    - Continuous monitoring
+  - control: BCR-01
+    value:
+    - Operations
+    - Continuous monitoring
+    - Maintenance
+  - control: BCR-02
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: BCR-03
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: BCR-04
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: BCR-05
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: BCR-06
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: BCR-07
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: BCR-08
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: BCR-09
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: BCR-10
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: BCR-11
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: CCC-01
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: CCC-02
+    value:
+    - Continuous monitoring
+    - Continuous improvement
+    - Maintenance
+    - Operations
+  - control: CCC-03
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: CCC-04
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: CCC-05
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: CCC-06
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: CCC-07
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: CCC-08
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: CCC-09
+    value:
+    - Maintenance
+    - Continuous improvement
+  - control: CEK-01
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: CEK-02
+    value:
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: CEK-03
+    value:
+    - Maintenance
+    - Continuous improvement
+  - control: CEK-04
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: CEK-05
+    value:
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: CEK-06
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: CEK-07
+    value:
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: CEK-08
+    value:
+    - N/A
+  - control: CEK-09
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: CEK-10
+    value:
+    - Maintenance
+    - Continuous monitoring
+  - control: CEK-11
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: CEK-12
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: CEK-13
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: CEK-14
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: CEK-15
+    value:
+    - Maintenance
+  - control: CEK-16
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: CEK-17
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: CEK-18
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: CEK-19
+    value:
+    - Maintenance
+  - control: CEK-20
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: CEK-21
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: DCS-01
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: DCS-02
+    value:
+    - Operations
+    - Maintenance
+  - control: DCS-03
+    value:
+    - Operations
+    - Maintenance
+  - control: DCS-04
+    value:
+    - Operations
+    - Maintenance
+  - control: DCS-05
+    value:
+    - N/A
+  - control: DCS-06
+    value:
+    - Operations
+  - control: DCS-07
+    value:
+    - Operations
+  - control: DCS-08
+    value:
+    - Operations
+  - control: DCS-09
+    value:
+    - Operations
+  - control: DCS-10
+    value:
+    - Operations
+  - control: DCS-11
+    value:
+    - Operations
+  - control: DCS-12
+    value:
+    - Operations
+  - control: DCS-13
+    value:
+    - Operations
+  - control: DCS-14
+    value:
+    - Operations
+  - control: DCS-15
+    value:
+    - Operations
+  - control: DCS-16
+    value:
+    - Operations
+  - control: DCS-17
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: DCS-18
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: DSP-01
+    value:
+    - Operations
+    - Continuous monitoring
+    - Continuous improvement
+  - control: DSP-02
+    value:
+    - Operations
+    - Maintenance
+  - control: DSP-03
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: DSP-04
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: DSP-05
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: DSP-06
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: DSP-07
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: DSP-08
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: DSP-09
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: DSP-10
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: DSP-11
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: DSP-12
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: DSP-13
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: DSP-14
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: DSP-15
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: DSP-16
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: DSP-17
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: DSP-18
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: DSP-19
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: DSP-20
+    value:
+    - Operations
+    - Continuous improvement
+  - control: DSP-21
+    value:
+    - Continuous improvement
+  - control: DSP-22
+    value:
+    - Operations
+    - Continuous improvement
+  - control: DSP-23
+    value:
+    - Operations
+    - Continuous monitoring
+  - control: DSP-24
+    value:
+    - Operations
+    - Continuous monitoring
+    - Continuous improvement
+  - control: GRC-01
+    value:
+    - Operations
+    - Continuous monitoring
+    - Continuous improvement
+  - control: GRC-02
+    value:
+    - Continuous monitoring
+    - Continuous improvement
+    - Operations
+    - Maintenance
+  - control: GRC-03
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: GRC-04
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: GRC-05
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: GRC-06
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: GRC-07
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: GRC-08
+    value:
+    - Continuous monitoring
+    - Maintenance
+  - control: GRC-09
+    value:
+    - Continuous improvement
+    - Continuous monitoring
+    - Operations
+    - Maintenance
+  - control: GRC-10
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: GRC-11
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: GRC-12
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: GRC-13
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: GRC-14
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: GRC-15
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: HRS-01
+    value:
+    - N/A
+  - control: HRS-02
+    value:
+    - N/A
+  - control: HRS-03
+    value:
+    - N/A
+  - control: HRS-04
+    value:
+    - N/A
+  - control: HRS-05
+    value:
+    - N/A
+  - control: HRS-06
+    value:
+    - N/A
+  - control: HRS-07
+    value:
+    - N/A
+  - control: HRS-08
+    value:
+    - N/A
+  - control: HRS-09
+    value:
+    - N/A
+  - control: HRS-10
+    value:
+    - N/A
+  - control: HRS-11
+    value:
+    - N/A
+  - control: HRS-12
+    value:
+    - N/A
+  - control: HRS-13
+    value:
+    - N/A
+  - control: HRS-14
+    value:
+    - N/A
+  - control: HRS-15
+    value:
+    - N/A
+  - control: IAM-01
+    value:
+    - Operations
+    - Maintenance
+    - Continuous improvement
+  - control: IAM-02
+    value:
+    - Operations
+    - Maintenance
+    - Continuous improvement
+  - control: IAM-03
+    value:
+    - Operations
+    - Maintenance
+    - Continuous improvement
+  - control: IAM-04
+    value:
+    - Operations
+    - Maintenance
+    - Continuous improvement
+    - Continuous monitoring
+  - control: IAM-05
+    value:
+    - Operations
+    - Maintenance
+  - control: IAM-06
+    value:
+    - Operations
+    - Maintenance
+  - control: IAM-07
+    value:
+    - Operations
+    - Maintenance
+  - control: IAM-08
+    value:
+    - Operations
+    - Maintenance
+  - control: IAM-09
+    value:
+    - Operations
+    - Maintenance
+  - control: IAM-10
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: IAM-11
+    value:
+    - Operations
+    - Maintenance
+  - control: IAM-12
+    value:
+    - Operations
+    - Maintenance
+  - control: IAM-13
+    value:
+    - Operations
+    - Maintenance
+  - control: IAM-14
+    value:
+    - Maintenance
+    - Operations
+  - control: IAM-15
+    value:
+    - Operations
+    - Maintenance
+  - control: IAM-16
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: IAM-17
+    value:
+    - Operations
+    - Maintenance
+  - control: IAM-18
+    value:
+    - Operations
+    - Continuous monitoring
+  - control: IPY-01
+    value:
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: IPY-02
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: IPY-03
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: IPY-04
+    value:
+    - N/A
+  - control: I&S-01
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: I&S-02
+    value:
+    - Operations
+    - Continuous monitoring
+    - Continuous improvement
+  - control: I&S-03
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: I&S-04
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: I&S-05
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: I&S-06
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: I&S-07
+    value:
+    - Operations
+  - control: I&S-08
+    value:
+    - Operations
+    - Continuous monitoring
+    - Maintenance
+  - control: I&S-09
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: LOG-01
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: LOG-02
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: LOG-03
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: LOG-04
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: LOG-05
+    value:
+    - Operations
+    - Continuous monitoring
+    - Continuous improvement
+  - control: LOG-06
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: LOG-07
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: LOG-08
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: LOG-09
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: LOG-10
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: LOG-11
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: LOG-12
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: LOG-13
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: LOG-14
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: LOG-15
+    value:
+    - Operations
+    - Continuous monitoring
+    - Continuous improvement
+  - control: LOG-16
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: MDS-01
+    value:
+    - Operations
+    - Maintenance
+  - control: MDS-02
+    value:
+    - Operations
+    - Maintenance
+  - control: MDS-03
+    value:
+    - Operations
+    - Continuous improvement
+  - control: MDS-04
+    value:
+    - Operations
+    - Continuous improvement
+  - control: MDS-05
+    value:
+    - Operations
+    - Maintenance
+    - Continuous improvement
+  - control: MDS-06
+    value:
+    - Operations
+    - Maintenance
+    - Continuous improvement
+    - Continuous monitoring
+  - control: MDS-07
+    value:
+    - Operations
+    - Maintenance
+    - Continuous improvement
+  - control: MDS-08
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: MDS-09
+    value:
+    - Operations
+    - Maintenance
+  - control: MDS-10
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: MDS-11
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: MDS-12
+    value:
+    - Operations
+    - Maintenance
+    - Continuous improvement
+  - control: MDS-13
+    value:
+    - Maintenance
+  - control: SEF-01
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: SEF-02
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: SEF-03
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: SEF-04
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: SEF-05
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: SEF-06
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: SEF-07
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: SEF-08
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: SEF-09
+    value:
+    - Operations
+    - Maintenance
+  - control: SEF-10
+    value:
+    - Operations
+    - Continuous monitoring
+  - control: STA-01
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: STA-02
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: STA-03
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: STA-04
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: STA-05
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: STA-06
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: STA-07
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: STA-08
+    value:
+    - Maintenance
+  - control: STA-09
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: STA-10
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: STA-11
+    value:
+    - Operations
+    - Continuous monitoring
+    - Continuous improvement
+  - control: STA-12
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: STA-13
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: STA-14
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: STA-15
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: STA-16
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: TVM-01
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: TVM-02
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: TVM-03
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: TVM-04
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: TVM-05
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: TVM-06
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: TVM-07
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: TVM-08
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: TVM-09
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: TVM-10
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: TVM-11
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: TVM-12
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: TVM-13
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: UEM-01
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: UEM-02
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: UEM-03
+    value:
+    - Operations
+    - Continuous monitoring
+  - control: UEM-04
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: UEM-05
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: UEM-06
+    value:
+    - N/A
+  - control: UEM-07
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: UEM-08
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: UEM-09
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: UEM-10
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: UEM-11
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+  - control: UEM-12
+    value:
+    - Continuous monitoring
+  - control: UEM-13
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+  - control: UEM-14
+    value:
+    - Operations
+    - Maintenance
+    - Continuous monitoring
+    - Continuous improvement
+- title: Service Retirement
+  values:
+  - control: A&A-01
+    value:
+    - Data deletion
+    - Archiving
+    - Model disposal
+  - control: A&A-02
+    value:
+    - Data deletion
+    - Model disposal
+    - Archiving
+  - control: A&A-03
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: A&A-04
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: A&A-05
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: A&A-06
+    value:
+    - Model disposal
+    - Data deletion
+    - Archiving
+  - control: AIS-01
+    value:
+    - Archiving
+    - Model disposal
+    - Data deletion
+  - control: AIS-02
+    value:
+    - Archiving
+  - control: AIS-03
+    value:
+    - Archiving
+  - control: AIS-04
+    value:
+    - Archiving
+  - control: AIS-05
+    value:
+    - N/A
+  - control: AIS-06
+    value:
+    - N/A
+  - control: AIS-07
+    value:
+    - N/A
+  - control: AIS-08
+    value:
+    - N/A
+  - control: AIS-09
+    value:
+    - N/A
+  - control: AIS-10
+    value:
+    - Archiving
+  - control: AIS-11
+    value:
+    - Data deletion
+  - control: AIS-12
+    value:
+    - N/A
+  - control: AIS-13
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: AIS-14
+    value:
+    - Data deletion
+  - control: AIS-15
+    value:
+    - N/A
+  - control: BCR-01
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: BCR-02
+    value:
+    - Archiving
+    - Model disposal
+    - Data deletion
+  - control: BCR-03
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: BCR-04
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: BCR-05
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: BCR-06
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: BCR-07
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: BCR-08
+    value:
+    - Archiving
+  - control: BCR-09
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: BCR-10
+    value:
+    - Archiving
+  - control: BCR-11
+    value:
+    - Archiving
+  - control: CCC-01
+    value:
+    - Data deletion
+    - Model disposal
+  - control: CCC-02
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: CCC-03
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: CCC-04
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: CCC-05
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: CCC-06
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: CCC-07
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: CCC-08
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: CCC-09
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: CEK-01
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: CEK-02
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: CEK-03
+    value:
+    - Archiving
+    - Data deletion
+  - control: CEK-04
+    value:
+    - Archiving
+    - Data deletion
+  - control: CEK-05
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: CEK-06
+    value:
+    - Data deletion
+    - Model disposal
+  - control: CEK-07
+    value:
+    - Data deletion
+    - Model disposal
+  - control: CEK-08
+    value:
+    - Data deletion
+  - control: CEK-09
+    value:
+    - Data deletion
+  - control: CEK-10
+    value:
+    - Data deletion
+  - control: CEK-11
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: CEK-12
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: CEK-13
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: CEK-14
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: CEK-15
+    value:
+    - Archiving
+    - Model disposal
+  - control: CEK-16
+    value:
+    - Archiving
+  - control: CEK-17
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: CEK-18
+    value:
+    - Archiving
+    - Model disposal
+  - control: CEK-19
+    value:
+    - Data deletion
+  - control: CEK-20
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: CEK-21
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: DCS-01
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: DCS-02
+    value:
+    - Data deletion
+    - Model disposal
+  - control: DCS-03
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: DCS-04
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: DCS-05
+    value:
+    - Archiving
+  - control: DCS-06
+    value:
+    - N/A
+  - control: DCS-07
+    value:
+    - N/A
+  - control: DCS-08
+    value:
+    - N/A
+  - control: DCS-09
+    value:
+    - N/A
+  - control: DCS-10
+    value:
+    - N/A
+  - control: DCS-11
+    value:
+    - N/A
+  - control: DCS-12
+    value:
+    - N/A
+  - control: DCS-13
+    value:
+    - N/A
+  - control: DCS-14
+    value:
+    - N/A
+  - control: DCS-15
+    value:
+    - N/A
+  - control: DCS-16
+    value:
+    - N/A
+  - control: DCS-17
+    value:
+    - Archiving
+  - control: DCS-18
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: DSP-01
+    value:
+    - Data deletion
+    - Model disposal
+  - control: DSP-02
+    value:
+    - Data deletion
+    - Model disposal
+  - control: DSP-03
+    value:
+    - Data deletion
+  - control: DSP-04
+    value:
+    - Data deletion
+    - Archiving
+  - control: DSP-05
+    value:
+    - Archiving
+    - Data deletion
+  - control: DSP-06
+    value:
+    - Data deletion
+    - Model disposal
+  - control: DSP-07
+    value:
+    - Model disposal
+  - control: DSP-08
+    value:
+    - Data deletion
+    - Model disposal
+  - control: DSP-09
+    value:
+    - Data deletion
+    - Archiving
+  - control: DSP-10
+    value:
+    - Data deletion
+    - Archiving
+  - control: DSP-11
+    value:
+    - Data deletion
+  - control: DSP-12
+    value:
+    - Data deletion
+    - Archiving
+  - control: DSP-13
+    value:
+    - Data deletion
+  - control: DSP-14
+    value:
+    - Data deletion
+  - control: DSP-15
+    value:
+    - Data deletion
+    - Archiving
+  - control: DSP-16
+    value:
+    - Archiving
+    - Data deletion
+  - control: DSP-17
+    value:
+    - Data deletion
+    - Archiving
+  - control: DSP-18
+    value:
+    - Data deletion
+    - Archiving
+  - control: DSP-19
+    value:
+    - Data deletion
+    - Archiving
+  - control: DSP-20
+    value:
+    - Archiving
+    - Data deletion
+  - control: DSP-21
+    value:
+    - N/A
+  - control: DSP-22
+    value:
+    - N/A
+  - control: DSP-23
+    value:
+    - Data deletion
+    - Archiving
+  - control: DSP-24
+    value:
+    - Data deletion
+    - Archiving
+  - control: GRC-01
+    value:
+    - Archiving
+    - Data deletion
+  - control: GRC-02
+    value:
+    - Data deletion
+  - control: GRC-03
+    value:
+    - Archiving
+    - Data deletion
+  - control: GRC-04
+    value:
+    - Archiving
+    - Data deletion
+  - control: GRC-05
+    value:
+    - Archiving
+    - Data deletion
+  - control: GRC-06
+    value:
+    - Archiving
+    - Data deletion
+  - control: GRC-07
+    value:
+    - Archiving
+    - Data deletion
+  - control: GRC-08
+    value:
+    - Data deletion
+    - Archiving
+  - control: GRC-09
+    value:
+    - Data deletion
+    - Archiving
+  - control: GRC-10
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: GRC-11
+    value:
+    - Data deletion
+    - Archiving
+  - control: GRC-12
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: GRC-13
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: GRC-14
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: GRC-15
+    value:
+    - N/A
+  - control: HRS-01
+    value:
+    - N/A
+  - control: HRS-02
+    value:
+    - N/A
+  - control: HRS-03
+    value:
+    - N/A
+  - control: HRS-04
+    value:
+    - N/A
+  - control: HRS-05
+    value:
+    - N/A
+  - control: HRS-06
+    value:
+    - N/A
+  - control: HRS-07
+    value:
+    - N/A
+  - control: HRS-08
+    value:
+    - N/A
+  - control: HRS-09
+    value:
+    - N/A
+  - control: HRS-10
+    value:
+    - N/A
+  - control: HRS-11
+    value:
+    - N/A
+  - control: HRS-12
+    value:
+    - N/A
+  - control: HRS-13
+    value:
+    - N/A
+  - control: HRS-14
+    value:
+    - N/A
+  - control: HRS-15
+    value:
+    - N/A
+  - control: IAM-01
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: IAM-02
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: IAM-03
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: IAM-04
+    value:
+    - Archiving
+    - Data deletion
+  - control: IAM-05
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: IAM-06
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: IAM-07
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: IAM-08
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: IAM-09
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: IAM-10
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: IAM-11
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: IAM-12
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: IAM-13
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: IAM-14
+    value:
+    - N/A
+  - control: IAM-15
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: IAM-16
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: IAM-17
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: IAM-18
+    value:
+    - N/A
+  - control: IPY-01
+    value:
+    - N/A
+  - control: IPY-02
+    value:
+    - Data deletion
+  - control: IPY-03
+    value:
+    - Data deletion
+  - control: IPY-04
+    value:
+    - Data deletion
+  - control: I&S-01
+    value:
+    - Data deletion
+  - control: I&S-02
+    value:
+    - N/A
+  - control: I&S-03
+    value:
+    - Data deletion
+  - control: I&S-04
+    value:
+    - Data deletion
+  - control: I&S-05
+    value:
+    - Data deletion
+  - control: I&S-06
+    value:
+    - N/A
+  - control: I&S-07
+    value:
+    - N/A
+  - control: I&S-08
+    value:
+    - N/A
+  - control: I&S-09
+    value:
+    - Data deletion
+  - control: LOG-01
+    value:
+    - Archiving
+    - Data deletion
+  - control: LOG-02
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: LOG-03
+    value:
+    - Archiving
+    - Data deletion
+  - control: LOG-04
+    value:
+    - Archiving
+    - Data deletion
+  - control: LOG-05
+    value:
+    - N/A
+  - control: LOG-06
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: LOG-07
+    value:
+    - Data deletion
+  - control: LOG-08
+    value:
+    - Data deletion
+  - control: LOG-09
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: LOG-10
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: LOG-11
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: LOG-12
+    value:
+    - Archiving
+  - control: LOG-13
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: LOG-14
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: LOG-15
+    value:
+    - Data deletion
+  - control: LOG-16
+    value:
+    - Archiving
+    - Data deletion
+  - control: MDS-01
+    value:
+    - N/A
+  - control: MDS-02
+    value:
+    - Model disposal
+  - control: MDS-03
+    value:
+    - Model disposal
+  - control: MDS-04
+    value:
+    - Model disposal
+  - control: MDS-05
+    value:
+    - N/A
+  - control: MDS-06
+    value:
+    - Data deletion
+    - Model disposal
+  - control: MDS-07
+    value:
+    - Model disposal
+    - Data deletion
+  - control: MDS-08
+    value:
+    - Archiving
+    - Model disposal
+  - control: MDS-09
+    value:
+    - Model disposal
+  - control: MDS-10
+    value:
+    - Data deletion
+  - control: MDS-11
+    value:
+    - Archiving
+    - Model disposal
+  - control: MDS-12
+    value:
+    - Archiving
+    - Model disposal
+  - control: MDS-13
+    value:
+    - Model disposal
+  - control: SEF-01
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: SEF-02
+    value:
+    - Data deletion
+    - Archiving
+    - Model disposal
+  - control: SEF-03
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: SEF-04
+    value:
+    - Archiving
+  - control: SEF-05
+    value:
+    - Data deletion
+  - control: SEF-06
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: SEF-07
+    value:
+    - Data deletion
+  - control: SEF-08
+    value:
+    - Data deletion
+  - control: SEF-09
+    value:
+    - Archiving
+  - control: SEF-10
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: STA-01
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: STA-02
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: STA-03
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: STA-04
+    value:
+    - Data deletion
+    - Model disposal
+    - Archiving
+  - control: STA-05
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: STA-06
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: STA-07
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: STA-08
+    value:
+    - Data deletion
+  - control: STA-09
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: STA-10
+    value:
+    - Data deletion
+  - control: STA-11
+    value:
+    - Data deletion
+  - control: STA-12
+    value:
+    - Data deletion
+  - control: STA-13
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: STA-14
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: STA-15
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: STA-16
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: TVM-01
+    value:
+    - Data deletion
+  - control: TVM-02
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: TVM-03
+    value:
+    - Data deletion
+    - Model disposal
+  - control: TVM-04
+    value:
+    - Data deletion
+  - control: TVM-05
+    value:
+    - Data deletion
+    - Model disposal
+  - control: TVM-06
+    value:
+    - Data deletion
+    - Model disposal
+  - control: TVM-07
+    value:
+    - Data deletion
+    - Model disposal
+  - control: TVM-08
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: TVM-09
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: TVM-10
+    value:
+    - Data deletion
+    - Model disposal
+  - control: TVM-11
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: TVM-12
+    value:
+    - Data deletion
+    - Model disposal
+  - control: TVM-13
+    value:
+    - N/A
+  - control: UEM-01
+    value:
+    - Data deletion
+    - Model disposal
+    - Archiving
+  - control: UEM-02
+    value:
+    - Data deletion
+  - control: UEM-03
+    value:
+    - N/A
+  - control: UEM-04
+    value:
+    - Data deletion
+  - control: UEM-05
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: UEM-06
+    value:
+    - N/A
+  - control: UEM-07
+    value:
+    - N/A
+  - control: UEM-08
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal
+  - control: UEM-09
+    value:
+    - N/A
+  - control: UEM-10
+    value:
+    - N/A
+  - control: UEM-11
+    value:
+    - Data deletion
+  - control: UEM-12
+    value:
+    - N/A
+  - control: UEM-13
+    value:
+    - Data deletion
+  - control: UEM-14
+    value:
+    - Archiving
+    - Data deletion
+    - Model disposal

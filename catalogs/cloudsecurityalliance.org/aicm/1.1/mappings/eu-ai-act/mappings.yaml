@@ -1,0 +1,2324 @@
+---
+target_resource: "/catalogs/europa.eu/ai-act/2024/catalog.yaml"
+name: EU AI Act
+entries:
+- sources:
+  - A&A-01
+  targets:
+  - Recital 81
+  - Recital 123
+  - Recital 125
+  - Article 17 (1) (a)
+  - Article 43 (1)
+  - Article 43 (2)
+  - Article 43 (3)
+  - Article 43 (4)
+  - Annex VI
+  - Annex VII
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - A&A-02
+  targets:
+  - Article 21 (1)
+  - Article 43 (2)
+  - Article 43 (3)
+  - Article 93 (1)
+  gap_level: Partial Gap
+  analysis: "For A&A-02: Conduct independent audit and assurance assessments according to relevant standards at least annually.\n\nThis is partially covered by EU AI Act with: \n- Article 21 (1) - High-Risk AI Systems\n- Article 43 (2,3) - High-Risk AI Systems\n- Article 93 (1) - General-Purpose AI Models & General-Purpose AI Models with Systemic-Risks\n\nThe bodies providing the independent reviews are the Commission and the AI Office that can be considered independent of the organizations being evaluated. However, the EU AI Act does not specify a cadence to these reviews as the A&A-02 topics does of annually. Additionally, the EU AI Act \"...enables the product manufacturer to opt out from a third-party conformity assessment...\" if manufacturer can show harmonized standards were applied."
+  addendum: Require annual audits, independent post-market monitoring, reference to recognized audit or assurance standards.
+- sources:
+  - A&A-03
+  targets:
+  - Article 9 (2)
+  - Article 9 (6)
+  - Article 43 (1)
+  - Article 43 (4)
+  - Article 93
+  - Article 17
+  gap_level: Partial Gap
+  analysis: "EU AI Act supports ongoing, risk-triggered evaluations and structured planning via QMS and post-market monitoring but does not mandate independent internal audits unless third-party conformity is required.\n\n- Article 9 talks about risks management and testing systems, but there is no mention of independent audit and assurance assessments. \n- Article 9 (2), (6) can be considered as partial matches as they talk about: High-risk AI systems shall be tested for the purpose of identifying the most appropriate and targeted risk management measures.\n- Article 43 (4) provided a full alignment on conducting new conformity assessment in the event of substantial modification."
+  addendum: Include structured, procedural, or independent assurance mechanisms.
+- sources:
+  - A&A-04
+  targets:
+  - Article 8
+  - Article 43
+  - Article 53
+  - Article 55
+  gap_level: No Gap
+  analysis: Full Aligned
+  addendum: N/A
+- sources:
+  - A&A-05
+  targets:
+  - Article 17 (1)
+  - Annex VI
+  gap_level: Partial Gap
+  analysis: "For A&A-05: Define and implement an Audit Management process to support audit planning, risk analysis, security control assessment, conclusion, remediation schedules, report generation, and review of past reports and supporting evidence.\n\nThis is partially covered by EU AI Act with: \n- Article 17 - High-Risk AI Systems\n\nFor High-Risk AI Systems, Article 17 (1) requires, \"Providers of high-risk AI systems shall put a quality management system in place that ensures compliance with this regulation.\" However, there is no requirement of this nature for General-Purpose AI Models and General-Purpose AI Models with Systemic Risk."
+  addendum: Mandate that providers and deployers of high-risk AI systems establish a documented audit management process aligned with recognized standards. Require organizations to develop an annual (or more frequent) audit plan, aligned to risk priorities and operational needs. Require that audits are planned based on risk analysis outcomes, ensuring higher scrutiny where risk exposure is greatest. Require that the audit process includes evaluation of both security controls and compliance measures, covering both operational and technical aspects. Mandate that findings are addressed with corrective actions and follow-up audits or checks are performed to ensure remediation is effective. Require formal, documented audit reports and management reviews of past reports and evidence to ensure continual improvement. Clarify that the audit management process is part of the Quality Management System (Article 17) and that evidence is recorded in the technical documentation.
+- sources:
+  - A&A-06
+  targets:
+  - Article 20 (1)
+  - Article 20 (2)
+  - Article 53
+  - Article 55
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - AIS-01
+  targets:
+  - Article 15 (1)
+  - Article 15 (2)
+  - Article 15 (3)
+  - Article 15 (4)
+  - Article 15 (5)
+  - Article 17 (1)
+  - Article 53 (1) (c)
+  - Article 55 (1) (d)
+  - Article 56
+  gap_level: Partial Gap
+  analysis: |-
+    For AIS-01: Establish, document, approve, communicate, apply, evaluate and maintain policies and procedures for application security. Review and update the policies and procedures at least annually or after significant system changes.
+
+    This is partially covered by the EU AI Act with the following articles that require security measures, procedures, and codes of practice to meet security measures, as applicable to the classification of the High-Risk AI Systems, General-Purpose AI Models and General-Purpose AI Models with Systemic-Risk:
+
+    - Article 15 (1-5)
+    - Article 17 (1)
+    - Article 53 (1) (c)
+    - Article 55 (1) (d)
+    - Article 56
+
+    However, the EU AI Act does not specifically speak to the AIS-01 topic of annual review of policies and procedures by the organization, nor do the articles that require independent review of the Commission or AI Office give specific cadence to these reviews, which could include the review of policies and procedures.
+  addendum: At least annual review of policies and procedures by the organization.
+- sources:
+  - AIS-02
+  targets:
+  - Article 11
+  - Article 15 (1)
+  - Article 53
+  - Annex XI
+  - Article 55
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - AIS-03
+  targets:
+  - Article 15 (2)
+  - Article 15 (3)
+  - Article 53
+  - Annex XI
+  - Article 55
+  - Article 74
+  - Article 75
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - AIS-04
+  targets:
+  - Article 9 (6)
+  - Article 9 (7)
+  - Article 9 (8)
+  - Article 17 (1)
+  - Annex XI
+  - Annex XI (Section 2)
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - AIS-05
+  targets:
+  - Article 17 (1) (d)
+  - Article 17 (1) (h)
+  - Article 53
+  - Article 54
+  - Article 55
+  - Article 60
+  - Annex XI
+  - Annex XI (Section 2)
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - AIS-06
+  targets:
+  - Article 9 (6)
+  - Article 9 (7)
+  - Article 9 (8)
+  - Article 26
+  - Article 50
+  - Article 53
+  - Annex XI
+  - Article 55
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - AIS-07
+  targets:
+  - Article 15 (4)
+  - Article 15 (5)
+  - Article 53
+  - Article 55 (1)
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - AIS-08
+  targets:
+  - Article 15 (5)
+  - Article 53
+  - Annex XI
+  - Article 55
+  gap_level: No Gap
+  analysis: |-
+    EU AI Act does not require or define the specific technical and operational controls that AIS-08 expects.
+
+    The relevant articles for input validation would be:
+    - Article 10 (2) (b), (f), and (g) would be applicable for input validation in this case for bias.
+    - Article 15 (5) covers aspects on input validation as it requires high-risk AI systems shall be resilient against attempts by unauthorised third parties to alter their use, outputs, or performance by exploiting system vulnerabilities.
+
+    To summarize: The Act never mandates input validation or adversarial filtering in operational, prescriptive terms. It does not define runtime input filtering logic, sandboxing, or sanitization controls. Input validation for GenAI prompts or interactive user input is not covered at all.
+  addendum: N/A
+- sources:
+  - AIS-09
+  targets:
+  - Recital 76
+  - Recital 77
+  - Article 9 (2)
+  - Article 10 (2) (b)
+  - Article 10 (2) (f)
+  - Article 10 (2) (g)
+  - Article 10 (3)
+  - Article 15
+  gap_level: Partial Gap
+  analysis: Full Alignment
+  addendum: |-
+    Input validation pipelines: schema checks, whitelisting, input filtering
+
+    Adversarial pattern detection: anomaly detection, adversarial example mitigation
+
+    Live input blocking: reject-on-failure logic, policy-based access control
+
+    Monitoring for prompt injection / model exploitation attempts
+
+    Post-deployment input auditing and update procedures
+
+    The technical solutions for AI should include measures to prevent, detect, and respond to threats such as data poisoning, model poisoning, adversarial inputs, confidentiality attacks, and other model flaws.
+- sources:
+  - AIS-10
+  targets:
+  - Article 15 (4)
+  - Article 15 (5)
+  - Article 53
+  - Article 55 (1)
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - AIS-11
+  targets: []
+  gap_level: Full Gap
+  analysis: |-
+    EU AI Act does not speak to the AIS-11 topic of security boundaries for agents, for both AI System and AI Model, as defined in Article 3.
+
+    The best possible alignment in the EU AI Act might come from:
+    - Article 15 - Cybersecurity and robustness (general system-level).
+    - Annex IV - Documentation of system architecture (optional inclusion of agent interactions).
+
+    But per the CSA's mapping methodology: These do not explicitly require security boundaries for agents, and there is no mention of “agents,” boundaries, logical separation, or architectural constraints at the agent level. Thus, none of the security objectives of AIS-11 are met directly or partially.
+  addendum: Include security boundaries for agents, for both AI System and AI Model, in Article 3.
+- sources:
+  - AIS-12
+  targets:
+  - Article 17 (1) (c)
+  - Article 17 (1) (d)
+  - Annex IV (1) (a)
+  - Annex IV (1) (c)
+  gap_level: Partial Gap
+  analysis: "For AIS-12: Implement source code management practices, such as version control, code review, and static code analysis, aligning with the SDLC process. \n\nThis is partially covered by the EU AI Act because it does not specifically speak to the AIS-12 topic of \"version control, code review, and static code analysis.\""
+  addendum: EU AI Act does not speak to "version control, code review, and static code analysis."
+- sources:
+  - AIS-13
+  targets: []
+  gap_level: Full Gap
+  analysis: 'The EU AI Act does not provide requirements related to AIS-13: Implement sandboxing techniques to execute AI tools and plugins.'
+  addendum: 'The EU AI Act does not provide requirements related to AIS-13: Implement sandboxing techniques to execute AI tools and plugins.'
+- sources:
+  - AIS-14
+  targets: []
+  gap_level: Full Gap
+  analysis: |-
+    For AIS-14: Implement security measures to protect caches in GenAI systems and services.
+
+    This is partially covered by the EU AI Act with the following articles for security measures:
+    - Article 15 (5), Article 53, Article 55 (1).
+
+    However, the EU AI Act does not specifically speak to the AIS-14 topic of "protect cache systems in LLMs." It applies to high-risk systems only (most GenAI systems are not high-risk by default). It mentions cybersecurity generically, without specificity about memory or cache protections. It does not mention GenAI, caching layers, runtime environments, or prompt-level controls.
+
+    So, no clause in the EU AI Act mentions cache protection, runtime memory, prompt data, or session-level state security. No mention of GenAI-specific memory or model inference hardening. Therefore, per the CSA methodology, this is a full gap.
+  addendum: Requirements for protecting runtime memory and caching mechanisms used in GenAI systems. This includes safeguarding prompts, tokens, inference outputs, and contextual memory from unauthorized access or leakage. Such provisions should apply regardless of risk classification, be based on a data sensitivity assessment, and be integrated into both documentation and lifecycle management.
+- sources:
+  - AIS-15
+  targets: []
+  gap_level: Full Gap
+  analysis: 'The EU AI Act does not provide requirements for AIS-15: Implement mechanisms to clearly distinguish user-provided input instructions from data and system instructions (prompt differentiation).'
+  addendum: 'The EU AI Act does not provide requirements for AIS-15: Implement mechanisms to clearly distinguish user-provided input instructions from data and system instructions (prompt differentiation).'
+- sources:
+  - BCR-01
+  targets:
+  - Article 15 (4)
+  - Article 17
+  gap_level: Partial Gap
+  analysis: Article 15(4) of the EU AI Act partially addresses business continuity by requiring providers to implement cybersecurity measures that ensure the continuity and availability of AI systems. Article 17 and Annex VII, while focused on Quality Management Systems and conformity assessments, could implicitly support operational resilience efforts. Recitals 15 and 51 promote system safety and risk mitigation, reinforcing the spirit of BCR-01. However, the EU AI Act lacks explicit requirements for establishing or reviewing formal BCM policies, testing plans, or disaster recovery procedures, resulting in a partial gap.
+  addendum: Providers of high-risk AI systems shall establish, document, and maintain business continuity management and operational resilience policies and procedures to ensure the continued availability, integrity, and recoverability of the high-risk AI system.
+- sources:
+  - BCR-02
+  targets:
+  - Article 9
+  gap_level: Partial Gap
+  analysis: Article 9 (just for high-risk AI systems) sets up risk management, which must include natural and man-made disasters. The impact in the EU AI Act is seen to critical infrastructures and people, more than in the organization itself that uses AI. In other words, focus on the customers/users.
+  addendum: Determine the impact of business disruptions and risks to establish criteria for developing business continuity and operational resilience strategies and capabilities.
+- sources:
+  - BCR-03
+  targets:
+  - Article 9 (2) (d)
+  - Article 9 (5)
+  gap_level: Partial Gap
+  analysis: Article 9 (2) (d) and (5) describe measures to reduce/withstand and recover from risks that actually materialize. Again, the BCR control has a business continuity focus (e.g., a secondary site or critical equipment redundancy can be identified as strategies to address collectively multiple business disruptions). Risk management in the EU AI Act applies solely to high-risk AI systems. So, continuity strategies may be lacking for the other AI systems.
+  addendum: Continuity strategy.
+- sources:
+  - BCR-04
+  targets:
+  - Article 9
+  - Article 15
+  - Article 17
+  - Article 16
+  - Article 93
+  gap_level: Partial Gap
+  analysis: |-
+    The EU AI Act promotes system-level robustness and risk mitigation but does not address business continuity planning, organizational response, or operational resilience strategy, which are all essential for this control.
+    - Technical Resilience: Article 15 mandates robustness against errors and cybersecurity threats
+    - Documentation: Article 17 requires complete technical documentation of continuity measures
+    - Testing and Validation: Articles 9 and 16 require testing of systems against potential risks
+  addendum: "Explicit requirements for business continuity \nplanning, testing, or recovery capabilities"
+- sources:
+  - BCR-05
+  targets: []
+  gap_level: Full Gap
+  analysis: "The EU AI Act requires documentation in certain areas, but it does not fully address the scope, purpose, and operational use of documentation as defined in the control.\n\n- Article 17 requires complete technical documentation of continuity measures.\n- Article 17 would apply in the aspect of risk management, such as conducting a business impact analysis that would feed into business continuity and operational resilience programs, but it does not fulfill the control as business continuity would require that in the event of any disaster, whether natural, man-made or cyber, AI systems and the related processes, people, and technology can continue to operate. \n- Article 15 (4) mandates that high-risk AI systems shall be as resilient as possible regarding errors, faults, or inconsistencies that may occur within the system or the environment in which the system operates, which covers operational resilience but not business continuity, hence a partial gap."
+  addendum: Providers of high-risk AI systems shall develop, identify, and where necessary acquire documentation relevant to supporting business continuity and operational resilience for the high-risk AI system.
+- sources:
+  - BCR-06
+  targets:
+  - Article 9
+  - Article 15
+  gap_level: Partial Gap
+  analysis: |-
+    Article 17 (1) (d) refers to testing, although it is geared to doing no harm as a result of AI operation.
+
+    These articles partially addresses the control:
+    - Testing and Validation: Articles 9 and 16 require testing of systems against potential risks.
+  addendum: |-
+    Develop business continuity and operational resilience plans, conduct regular and event-driven exercises, include these in the QMS and technical documentation, and track lessons learned and updates.
+    Add explicit requirements for testing continuity mechanisms.
+- sources:
+  - BCR-07
+  targets:
+  - Article 17 (1) (i)
+  - Article 55 (1) (c)
+  - Article 73
+  gap_level: Partial Gap
+  analysis: The EU AI Act, like other EU regulations/directives (e.g., GDPR, Anti-Bribery, NIS2), has mandatory reporting articles (e.g., to national authority), so the partial gap was chosen because of reporting serious incidents, which may include business disruptions (e.g., rendering customer business inoperative).
+  addendum: Establish communication with stakeholders and participants in the course of business continuity and resilience procedures.
+- sources:
+  - BCR-08
+  targets:
+  - Article 15 (1)
+  - Article 9 (2)
+  - Article 9 (6)
+  - Article 17
+  - Annex IV
+  - Recital 51
+  gap_level: Partial Gap
+  analysis: The EU AI Act contains high-level expectations for resilience and data protection but lacks operational backup procedures, restoration testing, and lifecycle policies, resulting in a partial gap with BCR-08.
+  addendum: Periodically backup data stored in the cloud. Ensure the confidentiality, integrity, and availability of the backup, and verify data restoration from backup for resiliency.
+- sources:
+  - BCR-09
+  targets:
+  - Article 15 (4)
+  gap_level: Partial Gap
+  analysis: |-
+    Article 15 (4) has considerations on robustness, but there's no integration nor explicit business continuity (like ISO 22301) focus with risk management (9) and quality management system (17) articles, which together could address most of BCR domain controls.
+
+    Similar analysis as BCR-01.
+  addendum: Establish, document, approve, communicate, apply, evaluate, and maintain a disaster response plan to recover from natural and man-made disasters. Update the plan at least annually or upon significant changes.
+- sources:
+  - BCR-10
+  targets:
+  - Article 9 (2)
+  - Article 9 (6)
+  - Article 15 (1)
+  - Article 17 (1) (d)
+  - Article 93
+  gap_level: Partial Gap
+  analysis: |-
+    The EU AU Act offers partial conceptual support for risk mitigation and resilience but lacks any exercise, validation, or disaster readiness planning requirements. This is a really weak Partial Gap, which could also be considered nearly a Full Gap.
+
+    - Article 9 (2), (6): Risk control and updates after changes (partial support)
+    - Article 15 (1): System resilience and fault tolerance (indirect support for continuity)
+    - Article 17 (1) (d): Allows procedures under QMS but does not mandate exercises
+    - Article 93: Post-market monitoring (doesn’t require disaster simulation)
+  addendum: Exercise the disaster response plan annually or upon significant changes, including, if possible, local emergency authorities.
+- sources:
+  - BCR-11
+  targets:
+  - Article 15 (4)
+  gap_level: Partial Gap
+  analysis: Article 15 (4) includes redundancy of infrastructure, but Article 15 addresses redundant equipment. It's not scoped for business continuity.
+  addendum: Independently located at a reasonable minimum distance in accordance with applicable industry standards.
+- sources:
+  - CCC-01
+  targets:
+  - Article 17
+  gap_level: Partial Gap
+  analysis: "For CCC-01: Establish, document, approve, communicate, apply, evaluate, and maintain policies and procedures for managing the risks associated with applying changes to assets owned, controlled, or used by the organization. Review and update the policies and procedures at least annually, or upon significant changes.\n\nThis is partially covered, where the EU AI Act does mention the CCC-01 to establish change management policies and procedures via Article 17 in that a quality management system must be in place for high-risk AI system and the topics included are to maintain an AI system after deployment. \n\nHowever, the EU AI Act does not cover CCC-01 topic for General-Purpose AI Models or General Purpose AI Models with Systemic Risks."
+  addendum: The EU AI Act does not cover CCC-01 topic for General-Purpose AI Models or General Purpose AI Models with Systemic Risks.
+- sources:
+  - CCC-02
+  targets:
+  - Article 17
+  gap_level: Partial Gap
+  analysis: "For CCC-02: Establish, maintain, and implement a defined quality change control, approval and testing process incorporating baselines, testing, and release standards.\n\nThis is partially covered, where the EU AI Act does mention the CCC-02 to establish quality control and testing for changes via Article 17 in that a quality management system must be in place for high-risk AI system and the topics included are to maintain an AI system after deployment. \n\nHowever, the EU AI Act does not cover CCC-01 topic for General-Purpose AI Models or General Purpose AI Models with Systemic Risks."
+  addendum: The EU AI Act does not cover CCC-02 topic for General-Purpose AI Models or General Purpose AI Models with Systemic Risks.
+- sources:
+  - CCC-03
+  targets:
+  - Article 17
+  gap_level: Partial Gap
+  analysis: "For CCC-03: Implement a change management procedure to manage the risks associated with applying changes to assets owned, controlled, or used by the organization.\n\nThis is partially covered, where the EU AI Act does mention the CCC-03 topic to implement change management procedures via Article 17 in that a quality management system must be in place for a high-risk AI system and the topics included are to maintain an AI system after deployment. \n\nHowever, the EU AI Act does not cover CCC-03 topic for General-Purpose AI Models or General Purpose AI Models with Systemic Risks."
+  addendum: The EU AI Act does not cover CCC-03 topic for General-Purpose AI Models or General Purpose AI Models with Systemic Risks.
+- sources:
+  - CCC-04
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not cover the CCC-04 topic, "Implement and enforce a procedure to prevent unauthorized addition, removal, update, and management of assets, owned, controlled, or used by the organization," for any of the AI structures defined within the EU AI Act.
+  addendum: The EU AI Act does not cover the CCC-04 topic, "Implement and enforce a procedure to prevent unauthorized addition, removal, update, and management of assets, owned, controlled, or used by the organization," for any of the AI structures defined within the EU AI Act.
+- sources:
+  - CCC-05
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not cover the CCC-05 topic, "Include provisions limiting changes directly impacting customer-owned environments/tenants to explicitly authorized requests within service level agreements," for any of the AI structures defined within the EU AI Act.
+  addendum: The EU AI Act does not cover the CCC-05 topic, "Include provisions limiting changes directly impacting customer-owned environments/tenants to explicitly authorized requests within service level agreements," for any of the AI structures defined within the EU AI Act.
+- sources:
+  - CCC-06
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not cover the CCC-06 topic, "Establish change management baselines for all relevant authorized changes on organization assets," nor times of review for any of the AI structures defined within the EU AI Act.
+  addendum: The EU AI Act does not cover the CCC-06 topic, "Establish change management baselines for all relevant authorized changes on organization assets," nor times of review for any of the AI structures defined within the EU AI Act.
+- sources:
+  - CCC-07
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not cover the CCC-07 topic, "Implement detection measures with proactive notification in case of changes deviating from the established baseline," for any of the AI structures defined within the EU AI Act.
+  addendum: The EU AI Act does not cover the CCC-07 topic, "Implement detection measures with proactive notification in case of changes deviating from the established baseline," for any of the AI structures defined within the EU AI Act.
+- sources:
+  - CCC-08
+  targets: []
+  gap_level: Full Gap
+  analysis: 'The EU AI Act does not cover the CCC-08 topic, "Implement a procedure for the management of exceptions, including emergencies, in the change and configuration process. Align the procedure with the requirements of GRC-04: Policy Exception Process," for any of the AI structures defined within the EU AI Act.'
+  addendum: 'The EU AI Act does not cover the CCC-08 topic, "Implement a procedure for the management of exceptions, including emergencies, in the change and configuration process. Align the procedure with the requirements of GRC-04: Policy Exception Process," for any of the AI structures defined within the EU AI Act.'
+- sources:
+  - CCC-09
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not cover the CCC-09 topic, "Define and implement a process to proactively roll back changes to a previous known good state in case of errors or security concerns," for any of the AI structures defined within the EU AI Act.
+  addendum: The EU AI Act does not cover the CCC-09 topic, "Define and implement a process to proactively roll back changes to a previous known good state in case of errors or security concerns," for any of the AI structures defined within the EU AI Act.
+- sources:
+  - CEK-01
+  targets:
+  - Article 17
+  gap_level: Partial Gap
+  analysis: "Article 17 - Quality Management System. That system shall be documented in a systematic and orderly manner in the form of written policies, procedures, and instructions. \n\nArticle 17 does not mention frequency of review, cryptography, encryption, or key management. This is a Partial Gap because the EU AI Act does not address: 1) having policies and procedures specific to cryptography, encryption, and key management, and 2) frequency of review and update of policies/procedures."
+  addendum: |-
+    Policies and procedures specific to cryptography, encryption and key management.
+
+    Frequency of review and update of policies and procedures.
+- sources:
+  - CEK-02
+  targets:
+  - Article 17
+  gap_level: Partial Gap
+  analysis: Article 17 does not mention cryptographic, encryption, and key management when related to accountability/responsibilities. This is a Partial Gap because this article doesn't specify that roles/responsibilities must be defined for cryptographic, encryption, and key management.
+  addendum: Cryptographic, encryption, and key management roles and responsibilities.
+- sources:
+  - CEK-03
+  targets:
+  - Recital 69
+  gap_level: Partial Gap
+  analysis: This section does not mention cryptographic libraries nor the requirement of only using those certified to approved standards. This is a Partial Gap because there is no verbiage on the use of cryptographic libraries that have been certified to approved standards.
+  addendum: There is no verbiage on the use of cryptographic libraries that have been certified to approved standards.
+- sources:
+  - CEK-04
+  targets:
+  - Recital 69
+  gap_level: No Gap
+  analysis: |-
+    There is No Gap because: 1) data protection by design covers data protection and in order to protect that data, it must be classified in accordance with the risk level of the data if it were to be exposed, and 2) measures...include...encryption, but also the use of technology that permits algorithms.
+
+    Appears to cover the nature and intent of CEK-04.
+  addendum: N/A
+- sources:
+  - CEK-05
+  targets:
+  - Article 17 (1) (a)
+  gap_level: Partial Gap
+  analysis: |-
+    Lack of a section that has requirements related to cryptographic, encryption, and key management technology changes. A Partial Gap was identified because Article 17 covers having written policies, procedures, and instruction on managing modification.
+
+    However, there is no EU AI Act coverage for "cryptographic, encryption, and key management technology changes."
+  addendum: There is no EU AI Act coverage for "cryptographic, encryption, and key management technology changes."
+- sources:
+  - CEK-06
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not have coverage that is specific to changes to cryptography, encryption, and key management systems. There is no coverage of upstream/downstream dependencies. A Full Gap has been selected as there is no section of the EU AI Act that is specific to the changes to cryptography, encryption, and key management. Additionally, there is no coverage of performing a risk assessment to account for upstream/downstream effects.
+  addendum: Cover changes to cryptography, encryption, and key management systems (including policies and procedures) that fully account for downstream effects of proposed changes, including residual risk, cost, and benefits analysis.
+- sources:
+  - CEK-07
+  targets:
+  - Article 9 (1)
+  - Article 9 (2) (a)
+  - Article 9 (2) (b)
+  - Article 9 (2) (c)
+  - Article 9 (2) (d)
+  gap_level: Partial Gap
+  analysis: |-
+    There is no coverage specific to encryption and key management.
+
+    A Partial Gap has been selected since the EU AI Act does not specifically cover a risk program for encryption and key management.
+
+    Article 9: Risk Management System, 1-2 was selected for inclusion because it is specific to building/implementing a risk management program.
+  addendum: Cover an encryption and key management risk program.
+- sources:
+  - CEK-08
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not provide any requirements for encryption key management.
+  addendum: Providers must provide the capability for customers to manage their own data encryption keys.
+- sources:
+  - CEK-09
+  targets:
+  - Annex VII
+  gap_level: Partial Gap
+  analysis: The selected EU AI Act section does discuss periodic audits by a notified body. However, the EU AI Act does not provide the level of specificity for performing an audit of encryption and key management systems.
+  addendum: "Include: \nAn explicit requirement for auditing cryptographic controls (technical and procedural),\nA clause for regular (e.g., annual) and event-triggered audit cycles,\nA risk-based audit frequency model,\nInclusion of organizational processes and policies related to encryption and key handling,\nReference to or alignment with established international encryption audit standards."
+- sources:
+  - CEK-10
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not provide requirements related to keys and the management of the lifecycle of keys.
+  addendum: Cover the AICM control.
+- sources:
+  - CEK-11
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not provide requirements related to keys and the management of the lifecycle of keys.
+  addendum: Cover the AICM control.
+- sources:
+  - CEK-12
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not provide requirements related to keys and the management of the lifecycle of keys.
+  addendum: Cover the AICM control.
+- sources:
+  - CEK-13
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not provide requirements related to keys and the management of the lifecycle of keys.
+  addendum: Cover the AICM control.
+- sources:
+  - CEK-14
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not provide requirements related to keys and the management of the lifecycle of keys.
+  addendum: Cover the AICM control.
+- sources:
+  - CEK-15
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not provide requirements related to keys and the management of the lifecycle of keys.
+  addendum: Cover the AICM control.
+- sources:
+  - CEK-16
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not provide requirements related to keys and the management of the lifecycle of keys.
+  addendum: Cover the AICM control.
+- sources:
+  - CEK-17
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not provide requirements related to keys and the management of the lifecycle of keys.
+  addendum: Cover the AICM control.
+- sources:
+  - CEK-18
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not provide requirements related to keys and the management of the lifecycle of keys.
+  addendum: Cover the AICM control.
+- sources:
+  - CEK-19
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not provide requirements related to keys and the management of the lifecycle of keys.
+  addendum: Cover the AICM control.
+- sources:
+  - CEK-20
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not provide requirements related to keys and the management of the lifecycle of keys.
+  addendum: Cover the AICM control.
+- sources:
+  - CEK-21
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not provide requirements related to keys and the management of the lifecycle of keys.
+  addendum: Cover the AICM control.
+- sources:
+  - DCS-01
+  targets: []
+  gap_level: Full Gap
+  analysis: The specific obligations of DCS-01—documented and approved disposal procedures, secure destruction of data on decommissioned equipment, and annual reviews—are completely outside the scope of the EU AI Act. Article 15 mentions protecting systems from unauthorized alteration, but this refers to operational AI systems, not to equipment disposal. Risk management (Article 9) is general and might, at best, encourage implementers to consider physical risks, but the Act itself never mentions equipment, destruction, or reuse/disposal policies.
+  addendum: Mandate organizations to establish, document, approve, communicate, apply, evaluate and maintain policies and procedures for physical and environmental security. Review and update the policies and procedures at least annually, or upon significant changes.
+- sources:
+  - DCS-02
+  targets: []
+  gap_level: Full Gap
+  analysis: |-
+    The Act does not contain requirements for offsite transfer policies, written or cryptographic authorization, nor periodic review of such procedures. Article 9 (Risk Management) obliges organizations to identify and mitigate risks over the lifecycle of the AI system, which may, in practice, lead some organizations to define procedures for safe transfer of data or hardware. Article 15 (Cybersecurity) obliges organizations to protect against unauthorized access or manipulation, which could also imply securing transfers.
+
+    However, neither Article specifies these procedural or operational controls. So while the spirit of security and risk reduction is present in the Act, the specific requirements of DCS-02 are not explicitly or even strongly implied.
+  addendum: Mandate organizations to establish documented, approved, and communicated policies for secure disposal of off-site equipment. Require procedures to ensure irretrievable destruction of data on equipment prior to disposal or reuse. Require periodic (at least annual) review and updating of these policies.
+- sources:
+  - DCS-03
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act has no requirement for periodic review of secure area procedures. There is no explicit mandate in the EU AI Act for physical facility security policies. No specific provision on administrative lifecycle of secure area policies. Physical access threats may be implied in risk management or cybersecurity obligations, but no detail is provided.
+  addendum: Mandate that organizations have documented and approved policies and procedures for relocation/transfer of hardware, software, or data to offsite/alternate locations, with verifiable (written or cryptographic) authorization for each relocation/transfer request and regular (at least annual) review and update of these policies and procedures.
+- sources:
+  - DCS-04
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act only partially addresses the intent of DCS-04 through the broad language of Article 9 (risk management) and Article 15 (cybersecurity), which could imply the importance of secure media handling. However, the Act does not require documented, approved, or communicated policies for media transportation, nor does it mandate periodic review, evaluation, or enforcement of such procedures. As a result, this control is only weakly covered and represents a significant operational security gap.
+  addendum: The AICM DCS-03 control is not covered in the EU AI Act
+- sources:
+  - DCS-05
+  targets:
+  - Article 9
+  - Article 15
+  gap_level: Partial Gap
+  analysis: |-
+    The EU AI Act implies knowledge of components in Annex IV and Article 9, but it does not require an enterprise-wide or centralized asset inventory. Logical Asset Management (e.g., codebases, APIs, datasets) is implied in technical documentation and risk management, but there are no structured classification or controls around logical asset inventory.
+
+    The EU AI Act does not explicitly address the DCS-05 control related to Asset Classification. While high-risk AI systems are expected to manage risk—implying some awareness of system components—this is not equivalent to a business-risk-based classification of all organizational assets. The Act focuses on AI lifecycle and system-level compliance rather than broader organizational IT or information security practices.
+  addendum: 'Require: Documented and approved policies for secure transportation of physical media containing data relevant to high-risk AI systems, procedures communicated to staff and applied in practice, periodic (at least annual) review and update of these policies, and integration into risk management and technical documentation.'
+- sources:
+  - DCS-06
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not explicitly require organizations to maintain a centralized catalog or track physical and logical assets (e.g., hardware, software, infrastructure) at all CSP sites. While the Act expects system documentation (Article 9, Annex IV), it focuses on AI system-level components not full infrastructure-level asset tracking, or no requirement exists for a secured system to manage asset inventories.
+  addendum: Classify and document all relevant physical and logical assets supporting such systems, based on their associated business risk. These classifications should be reviewed and updated at least annually, or whenever significant changes occur.
+- sources:
+  - DCS-07
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act never explicitly mentions physical access, physical facilities, or perimeters. Even Article 15 and Article 9 focus entirely on system robustness and risk management without ever acknowledging the physical dimension.
+  addendum: Maintain a secured, up-to-date catalog of all relevant physical and logical assets located at all sites where such systems operate. The catalog should be reviewed and updated at least annually, or whenever significant changes occur, and shall be made available to demonstrate compliance.
+- sources:
+  - DCS-08
+  targets: []
+  gap_level: Full Gap
+  analysis: "DCS-08 supports risk management by enabling traceability and control over equipment, which aids in identifying, assessing, and mitigating risks. \n\nArticle 9 also covers broader risk lifecycle processes (e.g., data bias, human oversight) that go beyond just equipment controls. \n\nArticle 15 also includes requirements for algorithmic robustness, fault tolerance, and adversarial resilience, which DCS-08 only indirectly supports.\n\nThe Act may support the intent in a broad and indirect way by requiring secure design and risk mitigation but this is not sufficient to meet DCS-08, thus a Full Gap has been identified:\n- Articles 9 and 15 provide general obligations for risk management and cybersecurity in high-risk AI systems.\n- They do not fully satisfy the requirement for using equipment identification for connection authentication.\n- Article 15 allows such mechanisms but does not require or describe them.\n- There is no explicit requirement for equipment identification as a method for connection authentication."
+  addendum: Ensure that all locations where high-risk AI systems, their supporting infrastructure, and sensitive data are housed are protected by controlled physical access points. Restrict access to authorized personnel only. List physical threats and access controls as factors to consider when identifying, assessing, and mitigating risks to the AI system.
+- sources:
+  - DCS-09
+  targets: []
+  gap_level: Full Gap
+  analysis: The mapping of DCS-09 to the EU AI Act is a Full Gap, especially under Article 15 and Article 16, which require that technical documentation, logs, and access to the system are secure and monitored. Organizations should combine DCS-09 with other controls (e.g., audit logging, identity verification, secure configuration management) for full alignment with the EU AI Act.
+  addendum: The EU AI Act should require additional controls in areas such as algorithm testing, data governance, human oversight, and resilience design. Require equipment/device-level authentication. Require assessing risks from unauthorized devices and documenting mitigation controls such as device authentication mechanisms. Document the equipment identification/authentication mechanisms implemented. List approved/authorized device identities and describe how they are managed and updated.
+- sources:
+  - DCS-10
+  targets: []
+  gap_level: Full Gap
+  analysis: The Act’s focus is entirely on ensuring AI system integrity, not on facility-level monitoring or detection of unauthorized ingress/egress, including surveillance systems. Organizations might voluntarily include surveillance as part of their broader risk mitigation strategy, but the Act does not require it or even suggest it.
+  addendum: The EU AI Act does not cover the DCS-09 control related to Secure Area Authorization. While the Act emphasizes AI system security and risk management, it lacks explicit requirements for formal authorization processes controlling access to secure physical areas housing AI infrastructure. Such authorization protocols are critical for preventing unauthorized physical access but are outside the scope of the EU AI Act.
+- sources:
+  - DCS-11
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not satisfy DCS-11 directly and only very weakly (if at all) supports its intent through a broad concept of risk management.
+  addendum: Require providers and deployers of high-risk AI systems to implement, maintain, and operate surveillance systems covering the external perimeter and all ingress and egress points of facilities housing such systems. These requirements should include regular maintenance and testing, integration into risk management, and documentation of implemented measures as part of compliance evidence.
+- sources:
+  - DCS-12
+  targets: []
+  gap_level: Full Gap
+  analysis: The Act never names or suggests cabling as a risk factor. There is no expectation in the Act that implementers should consider infrastructure-level physical security. Thus, any connection is weak, indirect, and left entirely to implementer discretion.
+  addendum: The Act would need to require that organizations operating high-risk AI systems ensure datacenter staff are trained to recognize and respond to adverse physical security events. Documented training programs. Regular review and refresh of training. Training should tie into the organization’s risk management system and incident response procedures already required under Article 9 and Article 15, expanding their scope to include personnel and physical security events. Require that training records be maintained and included in the technical documentation.
+- sources:
+  - DCS-13
+  targets: []
+  gap_level: Full Gap
+  analysis: |-
+    Even though an implementer might choose to consider environmental risks as part of their internal risk management system (Article 9), the EU AI Act does not reasonably or clearly cover the intent or risk area of DCS-13.
+
+    Environmental monitoring and control is completely outside the EU AI Act's scope. Even though some may argue it could be part of ensuring system robustness, that is up to implementers and is not prescribed.
+  addendum: Explicitly require risk-based evaluation of physical infrastructure risks to AI systems, including cabling. Mandate implementing protective processes and technical measures against interception, interference, or damage. Include cabling security as part of the required documentation. Require regular evaluation and improvement of these measures.
+- sources:
+  - DCS-14
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not address the DCS-14 control related to securing, monitoring, maintaining, and testing utility services (e.g., power, water, HVAC, backup systems) that support AI infrastructure. While the Act emphasizes cybersecurity, risk management, and resilience at the AI system level, it does not include specific requirements for ensuring the integrity and availability of underlying utility services critical to operational continuity.
+  addendum: Add an explicit requirement to implement environmental control systems. Mandate continual monitoring of environmental conditions to detect deviations and respond promptly. Mandate scheduled maintenance and testing of environmental systems to ensure their effectiveness. Explicitly reference or align to recognized environmental standards (e.g., ASHRAE guidelines, ISO/IEC 27001 Annex A.11) as benchmarks for acceptable conditions.
+- sources:
+  - DCS-15
+  targets: []
+  gap_level: Full Gap
+  analysis: The AICM DCS-15 topic, "Keep business-critical equipment away from locations subject to high probability for environmental risk events," is not covered by the EU AI Act. While the EU AI Act requires risk management and robustness of high-risk AI systems, it does not mandate organizations to assess environmental risks of physical locations or to keep business-critical equipment away from high-risk areas.
+  addendum: Require documented procedures to secure, monitor, maintain, and test utility services supporting AI systems; periodic reviews and tests to ensure utility services remain effective and resilient; and integration of utility continuity risks into the risk management framework.
+- sources:
+  - DCS-16
+  targets: []
+  gap_level: Full Gap
+  analysis: ''
+  addendum: Require organizations to assess environmental risks to facilities housing business-critical equipment and to ensure such equipment is placed in low-risk locations. This should be integrated into the risk management obligations (Article 9), documented in the technical documentation (Annex IV), and reviewed periodically to reflect changes in environmental risk profiles.
+- sources:
+  - DCS-17
+  targets: []
+  gap_level: Full Gap
+  analysis: ''
+  addendum: Require organizations to Establish, monitor and report datacenter security metrics to secure data center assets and services.
+- sources:
+  - DCS-18
+  targets: []
+  gap_level: Full Gap
+  analysis: ''
+  addendum: Require organizations to define, implement and evaluate processes, procedures and technical measures to ensure continuous operations.
+- sources:
+  - DSP-01
+  targets:
+  - Article 10
+  - Article 17
+  gap_level: Partial Gap
+  analysis: The EU AI Act has specific data governance requirements but focuses primarily on training, validation, and testing data.
+  addendum: Annual review requirement and broader data classification aspects not explicitly covered in EU AI Act. Article 10 covers data governance requirements but doesn't specify annual review cycles or comprehensive data classification.
+- sources:
+  - DSP-02
+  targets:
+  - Article 10
+  - Article 18
+  gap_level: Partial Gap
+  analysis: The EU AI Act addresses data retention but not specific disposal methods.
+  addendum: Industry accepted methods specification for secure disposal. Article 18 covers documentation keeping but lacks specific secure disposal requirements.
+- sources:
+  - DSP-03
+  targets:
+  - Article 10 (2)
+  - Article 11 (1)
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - DSP-04
+  targets:
+  - Article 10 (2)
+  - Article 11
+  gap_level: Partial Gap
+  analysis: Specific sensitivity level classifications are not detailed in the EU AI Act.
+  addendum: Classify data according to its type and sensitivity level. While the EU AI Act requires data documentation, it doesn't mandate specific classification schemes.
+- sources:
+  - DSP-05
+  targets:
+  - Article 11 (1)
+  - Article 10 (2) (e)
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - DSP-06
+  targets:
+  - Article 10 (2)
+  - Article 11
+  gap_level: Partial Gap
+  analysis: An annual review requirement is not specified in the EU AI Act.
+  addendum: While ownership documentation is covered, periodic review cycles aren't specified.
+- sources:
+  - DSP-07
+  targets:
+  - Article 10 (2) (a)
+  - Article 14
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - DSP-08
+  targets:
+  - Article 10
+  - Article 52 (1)
+  gap_level: Partial Gap
+  analysis: Specific privacy settings and configuration requirements.
+  addendum: While under Article 10 (2) (a) privacy principles are covered, default setting specifications aren't detailed.
+- sources:
+  - DSP-09
+  targets:
+  - Article 9
+  - Article 27
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - DSP-10
+  targets:
+  - Article 10 (2) (e)
+  - Article 23
+  gap_level: Partial Gap
+  analysis: Technical measures for transfer protection are not fully specified.
+  addendum: Data transfer is mentioned but specific technical protection measures for data transfer are missing.
+- sources:
+  - DSP-11
+  targets:
+  - Article 10 (2)
+  - Article 52 (2)
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - DSP-12
+  targets:
+  - Article 10 (2)
+  - Article 52
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - DSP-13
+  targets:
+  - Article 10
+  - Article 23
+  - Article 24
+  gap_level: Partial Gap
+  analysis: Specific procedural requirements for sub-processing are not covered.
+  addendum: Supply chain responsibilities are covered but sub-processing procedures are not detailed.
+- sources:
+  - DSP-14
+  targets:
+  - Article 23
+  - Article 24
+  - Article 25
+  - Article 28
+  gap_level: Partial Gap
+  analysis: Specific detailed disclosure requirements before processing begins are not covered.
+  addendum: While EU AI Act covers supply chain responsibilities and transparency, specific timing requirement for "prior to initiation" is missing.
+- sources:
+  - DSP-15
+  targets:
+  - Article 10
+  - Article 16
+  - Article 17
+  - Article 28
+  - Article 29
+  gap_level: Partial Gap
+  analysis: Production to non-production environment controls and detailed replication procedures are not covered.
+  addendum: The EU AI Act covers data governance and risk management broadly but doesn't specifically address environment-specific risk management and non-production environment data usage is not specifically addressed.
+- sources:
+  - DSP-16
+  targets:
+  - Article 18
+  - Article 19
+  - Article 53
+  gap_level: Partial Gap
+  analysis: The EU AI Act's focus is narrower than the AICM control, which covers broader data lifecycle management.
+  addendum: Business-driven requirements and comprehensive archiving is not covered.
+- sources:
+  - DSP-17
+  targets:
+  - Article 10 (2)
+  - Article 15
+  gap_level: Partial Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - DSP-18
+  targets:
+  - Article 21
+  - Article 64
+  gap_level: Partial Gap
+  analysis: Specific CSP notification procedures to AICs are not covered in detail.
+  addendum: Law enforcement disclosure is covered but CSP-to-AIC notification is not detailed.
+- sources:
+  - DSP-19
+  targets:
+  - Article 11 (1)
+  - Article 10 (2)
+  gap_level: Partial Gap
+  analysis: Physical location documentation requirements are not covered in detail.
+  addendum: Data processing documentation is covered but physical location specifics and backup location documentation is not detailed.
+- sources:
+  - DSP-20
+  targets:
+  - Article 10 (2)
+  - Article 11 (1)
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - DSP-21
+  targets:
+  - Article 9
+  - Article 10 (2)
+  - Article 15
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - DSP-22
+  targets:
+  - Article 10 (2) (f)
+  - Article 15
+  gap_level: Partial Gap
+  analysis: Specific privacy enhancing technology recommendations are not covered in detail.
+  addendum: Privacy protection is required, but there is no specific mention of "differential privacy and federated learning," so specific technologies are not detailed.
+- sources:
+  - DSP-23
+  targets:
+  - Article 10 (2)
+  - Article 11 (1)
+  - Article 15
+  - Recital 67
+  gap_level: No Gap
+  analysis: |-
+    Articles 10 and 15 of the EU AI Act ensure data integrity by requiring robust data governance, quality assurance, and cybersecurity measures to prevent unauthorized changes and maintain dataset reliability. Recital 67 reinforces this by emphasizing the importance of high-quality data and allowing for third-party verification of dataset integrity and governance practices.
+    Versioning, validation, and data integrity are inherently addressed through the Act's provisions on data governance, robustness, and protection against unauthorized alterations.
+
+    Although data integrity checks are covered, as the EU AI Act explicitly requires providers to ensure data quality and documentation to ensure data integrity for high-risk AI systems (Article 10), it lacks the additional control requirements of dataset version control and to prevent unauthorized changes and validations at intervals.
+  addendum: N/A
+- sources:
+  - DSP-24
+  targets:
+  - Article 10 (2)
+  - Article 10 (3)
+  - Article 15
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - GRC-01
+  targets:
+  - Article 9
+  - Article 16
+  - Article 17
+  - Article 19
+  gap_level: Partial Gap
+  analysis: While the EU AI Act covers governance requirements, it lacks specific requirements for annual reviews and leadership sponsorship structure.
+  addendum: Review and update the policies and procedures at least annually, and require sponsorship by the leadership of the organization. Policy approval and communication.
+- sources:
+  - GRC-02
+  targets:
+  - Article 9
+  - Article 15 (4)
+  - Article 15 (5)
+  - Article 16 (c)
+  - Article 17 (1) (g)
+  - Article 17 (1) (m)
+  - Article 27 (1)
+  - Article 27 (3)
+  gap_level: Partial Gap
+  analysis: The EU AI Act partially satisfies GRC-02 control through Articles 9, 17, and 27, with strong support for risk identification, evaluation, treatment, and documentation, but it lacks essential governance elements like leadership sponsorship, risk ownership, and formal risk acceptance.
+  addendum: Require leadership sponsorship, formal risk ownership, risk acceptance procedures, and explicit AIRM program structure.
+- sources:
+  - GRC-03
+  targets:
+  - Article 17
+  - Article 53
+  gap_level: No Gap
+  analysis: Not Applicable
+  addendum: N/A
+- sources:
+  - GRC-04
+  targets:
+  - Article 9
+  - Article 17 (4)
+  - Article 25
+  - Article 28
+  gap_level: Partial Gap
+  analysis: The EU AI Act does not specifically mandate documentation and approval processes for policy deviations.
+  addendum: Establish and follow an approved exception process that outlines the formal approval and documentation procedures for exceptions and specific governance requirements for policy deviations.
+- sources:
+  - GRC-05
+  targets:
+  - Article 15
+  gap_level: Partial Gap
+  analysis: While cybersecurity is addressed, comprehensive information security program requirements are not fully covered.
+  addendum: Programs for all the relevant domains of the AI-CM and comprehensive security program structure.
+- sources:
+  - GRC-06
+  targets:
+  - Article 16
+  - Article 23
+  - Article 24
+  - Article 25
+  - Article 26
+  - Article 27
+  - Article 28
+  - Article 29
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - GRC-07
+  targets:
+  - Article 11
+  - Annex IV
+  - Article 16
+  gap_level: Partial Gap
+  analysis: The EU AI Act mandates documentation of applied standards (Article 11, Annex IV), but it does not cover contractual, statutory, or national regulatory requirements, nor does it require periodic or change-triggered reviews.
+  addendum: |-
+    Implement an internal compliance register. Include:
+    - All relevant regulations, contracts, and standards
+    - An annual and event-based review policy (upon substantial change)
+    - Assigned ownership for keeping the register current.
+- sources:
+  - GRC-08
+  targets:
+  - Article 72
+  gap_level: Partial Gap
+  analysis: The EU AI Act focuses on regulatory bodies and national authorities rather than industry engagement. It doesn't specifically require organizations to establish and maintain contact with special interest groups.
+  addendum: Establish and maintain contact with cloud-related special interest groups, in line with business context and proactive engagement requirements with industry groups.
+- sources:
+  - GRC-09
+  targets:
+  - Article 29
+  - Article 52
+  gap_level: Partial Gap
+  analysis: Covers usage requirements but lacks specific continuous assessment details.
+  addendum: Continuous risk assessments and details of reviews and human oversight.
+- sources:
+  - GRC-10
+  targets:
+  - Article 9
+  - Article 27
+  - Article 55
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - GRC-11
+  targets:
+  - Article 10 (2) (f)
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - GRC-12
+  targets:
+  - Article 14
+  - Article 47
+  - Article 63
+  gap_level: Partial Gap
+  analysis: None of these articles specifically require establishing an internal ethics committee. The organizational structure for ethical review is not mandated. The EU AI Act focuses on outcomes rather than mandating specific governance structure. Article 47 in particular refers to EU-level bodies rather than organizational committees. It doesn't require individual organizations to establish their own ethics committees, and the focus is on regulatory expertise rather than organizational values alignment.
+  addendum: Establish an ethics committee, Review AI applications, Organizational values.
+- sources:
+  - GRC-13
+  targets:
+  - Article 13
+  - Article 52
+  gap_level: Partial Gap
+  analysis: While transparency requirements exist, specific explainability levels aren't detailed.
+  addendum: Degree of explainability needed and specific documentation requirements for explainability levels.
+- sources:
+  - GRC-14
+  targets:
+  - Article 11 (1)
+  - Article 13
+  - Article 52
+  gap_level: Partial Gap
+  analysis: The EU AI Act provides transparency requirements but does not specify evaluation methodologies.
+  addendum: Evaluate the "degree of explainability" and "including possible limitations and exceptions."
+- sources:
+  - GRC-15
+  targets:
+  - Article 14
+  - Article 15
+  - Article 17
+  gap_level: No Gap
+  analysis: The EU AI Act fully covers processes, procedures, and technical measures for oversight, compliance with regulatory requirements, risk-based oversight context (organizational risk management), evaluation, and assessment of oversight effectiveness.
+  addendum: N/A
+- sources:
+  - HRS-01
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not specify any policies or process around topics related to the management, screening, or employment lifecycle of employees.
+  addendum: A clause requiring background screening proportional to data/system sensitivity; applicability to employees, remote workers, contractors, and third-party personnel; requirements for policy documentation, approval, communication, and review cycles; and flexibility to align with local labor laws, ethics, and contractual framework.
+- sources:
+  - HRS-02
+  targets:
+  - Article 53 (1)
+  - Annex XI
+  - Annex XII
+  gap_level: Partial Gap
+  analysis: The EU AI Act mentions that acceptable use policies should be documented in regards to AI but does not specify any guidelines as to the creation or maintenance of such policies or related procedures. So there is support on policy and procedural framework for high-risk AI system monitoring and management but no coverage on organization-wide policies on acceptable use of managed assets. There is also a lack of requirements for communication, role-based enforcement, and annual review cycles.
+  addendum: Coverage on organization-wide policies on acceptable use of managed assets, and requirements for communication, role-based enforcement, and annual review cycles.
+- sources:
+  - HRS-03
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not mention physical security within its guidance.
+  addendum: Establish, document, approve, communicate, apply, evaluate, and maintain policies and procedures that require unattended workspaces to not have openly visible confidential data. Review and update the policies and procedures at least annually.
+- sources:
+  - HRS-04
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not specify any policies or process around topics related to the management, screening, or employment lifecycle of employees.
+  addendum: Establish, document, approve, communicate, apply, evaluate, and maintain policies and procedures to protect information accessed, processed, or stored at remote sites and locations. Review and update the policies and procedures at least annually.
+- sources:
+  - HRS-05
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not specify any policies or process around topics related to the management, screening, or employment lifecycle of employees.
+  addendum: Establish and document procedures for the return of organization-owned assets by terminated employees.
+- sources:
+  - HRS-06
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not specify any policies or process around topics related to the management, screening, or employment lifecycle of employees.
+  addendum: Establish, document, and communicate to all personnel the procedures outlining the roles and responsibilities concerning changes in employment.
+- sources:
+  - HRS-07
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not specify any policies or process around topics related to the management, screening, or employment lifecycle of employees.
+  addendum: Employees sign the employee agreement prior to being granted access to organizational information systems, resources, and assets.
+- sources:
+  - HRS-08
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not specify any policies or process around topics related to the management, screening, or employment lifecycle of employees.
+  addendum: The organization includes within the employment agreements provisions and/or terms for adherence to established information governance and security policies.
+- sources:
+  - HRS-09
+  targets:
+  - Article 17 (1) (m)
+  - Article 4
+  gap_level: Partial Gap
+  analysis: The EU AI Act QMS section dictates that an accountability framework for those responsible for security and regulatory is defined but does not specify a training or communication requirement.
+  addendum: and communicate
+- sources:
+  - HRS-10
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not specify any policies or process around topics related to the management, screening, or employment lifecycle of employees.
+  addendum: Identify, document, and review, at planned intervals, requirements for non-disclosure/confidentiality agreements reflecting the organization's needs for the protection of data and operational details.
+- sources:
+  - HRS-11
+  targets:
+  - Article 4
+  - Article 17
+  gap_level: Partial Gap
+  analysis: |-
+    Partially support a training program by requiring that personnel handling high-risk AI systems are adequately trained.
+
+    Does not require a comprehensive, documented, and regularly updated organization-wide security awareness program.
+  addendum: There is no comprehensive, documented, and regularly updated organization-wide security awareness program in the EU AI Act.
+- sources:
+  - HRS-12
+  targets:
+  - Article 4
+  - Article 17
+  gap_level: Partial Gap
+  analysis: |-
+    EU AI Act Articles 4 and 17:
+
+    Support limited training requirements for roles directly involved in high-risk AI system oversight.
+
+    Do not mandate organization-wide training or procedural updates.
+
+    Do not cover access to sensitive data more broadly (e.g., personal data, trade secrets).
+  addendum: The EU AI Act is missing organization-wide training or procedural updates. It does not cover access to sensitive data more broadly (e.g., personal data, trade secrets).
+- sources:
+  - HRS-13
+  targets:
+  - Article 17 (1) (m)
+  gap_level: Partial Gap
+  analysis: The EU AI Act QMS section dictates that an accountability framework for those responsible for security and regulatory is defined but does not specify a training or communication requirement.
+  addendum: Make employees aware of their roles and responsibilities for maintaining awareness and compliance.
+- sources:
+  - HRS-14
+  targets:
+  - Recital 91
+  - Article 4
+  gap_level: Partial Gap
+  analysis: |-
+    Recital 91 supports the principle of role-based AI training, but it is a recital, not a binding article.
+    It does not mandate organizations to establish, document, or update formal training programs.
+    It applies only to high-risk AI system personnel, not all relevant personnel.
+
+    Article 4 implies that personnel must have a baseline level of competence to carry out oversight responsibilities,
+    but there is no requirement to establish or maintain a formal AI training program.
+    No documentation, communication, or evaluation of training programs is required.
+    No cadence (e.g., regular updates) is prescribed.
+  addendum: |-
+    The EU AI Act does not mandate organizations to establish, document, or update formal training programs.
+    It applies only to high-risk AI system personnel, not all relevant personnel.
+    It does not include requirements to establish or maintain a formal AI training program.
+    No documentation, communication, or evaluation of training programs is required.
+    No cadence (e.g., regular updates) is prescribed.
+- sources:
+  - HRS-15
+  targets:
+  - Article 11
+  - Article 53 (1)
+  gap_level: Partial Gap
+  analysis: Articles 11 and 53 (1) support internal procedural documentation for managing high-risk AI systems, but they do not require organization-wide acceptable use policies or their communication to all personnel.
+  addendum: No organization-wide acceptable use policies or their communication to all personnel.
+- sources:
+  - IAM-01
+  targets:
+  - Article 9
+  - Article 10
+  - Article 12
+  gap_level: Partial Gap
+  analysis: The EU AI Act covers all aspects of risk management from Articles 9 and 10 but there is no specific mention of time period of review.
+  addendum: Add specific time period of review for Article 12.
+- sources:
+  - IAM-02
+  targets:
+  - Annex IV
+  - Article 8
+  - Article 9
+  - Article 15
+  gap_level: Partial Gap
+  analysis: |-
+    The Act does not require formal password policies, complexity rules, review cycles, or technical enforcement, making this a partial match.
+    The EU AI Act has no specific mention about a requirement to review and update password policies annually in Article 9. Annex IV makes it optional and up to the provider, based on system-specific risks, to use a strong password policy and it is not mandatory.
+  addendum: |-
+    Mandatory strong password standards.
+    Annual review and update of password policies.
+    Authentication controls for staff/admins.
+    Password lifecycle or approval processes.
+- sources:
+  - IAM-03
+  targets:
+  - Article 8
+  - Article 9
+  - Article 10
+  gap_level: Partial Gap
+  analysis: |-
+    The EU AI Act provides partial support for the concept of managing and controlling access (and by extension, possibly identities), but it does not mandate identity inventory, storage, or periodic review.
+
+    Article 8 - Not directly relevant to identity inventory or access monitoring.
+    Article 9 - Leaves the specifics to the provider, so an identity inventory could be part of this if the risk assessment calls for it. Could justify IAM practices, but does not require them.
+    Article 10 - Mentions access control, which may involve identity management.
+
+    However, it does not mandate maintaining an identity inventory or review cycles. Focus is on data governance, not full infrastructure IAM. Lacks operational IAM mandates.
+  addendum: Add operational identity management requirements.
+- sources:
+  - IAM-04
+  targets:
+  - Article 9
+  - Article 10
+  - Article 14
+  - Article 15
+  gap_level: Partial Gap
+  analysis: |-
+    The EU AI Act has no specific mention of the Separation of Duties (SoD) principle that can be added to Article 9.
+    SoD may emerge from the risk mitigation strategy but is not explicitly required.
+    Article 10 encourages controlled access to data but does not mandate role-based separation or dual control.
+    Article 15 has SoD as a recognized strategy to reduce internal threat surface but is not specified.
+    Article 14 partially aligns with oversight responsibility separation but not focused on access control or technical enforcement.
+  addendum: Specific technical and procedural requirements that define full compliance with the Separation of Duties control.
+- sources:
+  - IAM-05
+  targets:
+  - Article 9
+  - Article 10
+  - Article 15
+  gap_level: Partial Gap
+  analysis: |-
+    The EU AI Act supports the principle indirectly through risk-based access control obligations and cybersecurity expectations.
+    Article 9 includes risk-based justification, but it is not required.
+    Article 10 has access control, which supports least privilege.
+    Article 15 supports implementation goals of least privilege.
+  addendum: Mandate the use of the least privilege principle, and require ongoing review, access right minimization, or role-based enforcement.
+- sources:
+  - IAM-06
+  targets:
+  - Article 8
+  - Article 9
+  - Article 10
+  - Article 12
+  gap_level: Partial Gap
+  analysis: The EU AI Act has provision of provisioning information to deployers.
+  addendum: In the EU AI Act, the specific word "deprovisioning" is not mentioned explicitly in Article 13.
+- sources:
+  - IAM-07
+  targets:
+  - Article 8
+  - Article 9
+  - Article 10
+  - Article 13
+  - Article 20
+  gap_level: Partial Gap
+  analysis: The EU AI Act has provision of provisioning information to deployers.
+  addendum: In the EU AI Act, the specific word "deprovisioning" is not mentioned explicitly in Article 20.
+- sources:
+  - IAM-08
+  targets:
+  - Article 8
+  - Article 9
+  - Article 14
+  - Article 15
+  gap_level: Partial Gap
+  analysis: The EU AI Act has no specific mention about time frames for risk management.
+  addendum: Article 9 can be modified to add the specific entry on a specified/specific time-frame, as per needs of the organization.
+- sources:
+  - IAM-09
+  targets:
+  - Article 11
+  - Article 13
+  - Article 14
+  gap_level: Partial Gap
+  analysis: The EU AI Act has no specific mention about privileged access management or roles, as well as distinctiveness of logging capabilities.
+  addendum: The EU AI Act doesn't fully cover the AICM control.
+- sources:
+  - IAM-10
+  targets:
+  - Article 9
+  - Article 10
+  - Article 14 (1)
+  - Article 14 (4)
+  - Article 15
+  - Article 26 (2)
+  - Annex IV
+  gap_level: Partial Gap
+  analysis: The EU AI Act has no mention of privileged access or privileged roles and just-in-time access. It establishes high-level principles—such as access control, risk mitigation, and human oversight—but it does not include specific operational requirements for managing privileged access roles, such as time limits, privilege separation, or access lifecycle enforcement.
+  addendum: 'Add concrete technical and procedural controls to fully meet the privileged access management control. This includes: defining and limiting privileges, enforcing time-based access, preventing role overlap, and auditing privileged activity.'
+- sources:
+  - IAM-11
+  targets:
+  - Article 9
+  - Article 10
+  - Article 23
+  - Annex IV
+  gap_level: Partial Gap
+  analysis: The EU AI Act has no mention of privileged access or privileged roles and does not mandate customer participation in privileged access decisions.
+  addendum: |-
+    1. Evidence of Consumer Approval: Verify that consumer approval was obtained for AI provider requests requiring elevated permissions, particularly for training or deploying sensitive models.
+    2. Include procedural or contractual linkage to external party access governance.
+- sources:
+  - IAM-12
+  targets:
+  - Article 9
+  - Article 14
+  - Article 15
+  - Article 17
+  - Annex IV
+  gap_level: Partial Gap
+  analysis: The EU AI Act has no mention of privileged access; however, the Act mentions proper reasoned request for access to the generated logs. Also, the logs of the processing of personal data in the context of the sandbox are kept for the duration of the participation in the sandbox.
+  addendum: 'Add a requirement for: unique user IDs, restrictions on shared accounts, identity traceability in audit logs, or identity lifecycle governance.'
+- sources:
+  - IAM-13
+  targets:
+  - Article 9
+  - Article 10
+  - Article 15
+  - Article 17
+  - Annex IV
+  gap_level: Partial Gap
+  analysis: 'The EU AI Act allows for uniquely identifiable user controls through its expectations on access management, oversight, and documentation, but does not require or define: unique user IDs, restrictions on shared accounts, identity traceability in audit logs, or identity lifecycle governance.'
+  addendum: MFA Requirement, Digital Certificate Guidance, Authentication Governance, Credential Lifecycle Controls, System-to-System Authentication, Evaluation/Audit of Authentication Controls
+- sources:
+  - IAM-14
+  targets:
+  - Article 9
+  - Article 11
+  - Article 15
+  - Article 16
+  - Article 29
+  gap_level: No Gap
+  analysis: |-
+    The EU AI Act provides the organizational scaffolding and intent for secure access and risk management, but it does not require or define strong authentication mechanisms such as MFA, certificate-based identity, or technical authentication procedures. It supports the "why" of strong authentication (security, oversight, risk reduction), but omits the "how" (no enforcement of technologies, no operational requirements).
+
+    The EU AI Act is more focused on biometric authentication and not multi-factor authentication.
+
+    Identity Verification: Check if user and service accounts accessing AI models have identity verification enforced (e.g., MFA usage, token-based authentication) and that all changes to AI permissions are authorized.
+
+    Log Examination: Assess logs for successful and failed login attempts to AI platforms and verify that anomalies (e.g., repeated failed attempts) trigger alerts and response actions.
+
+    Role and Privilege Verification: Evaluate the roles and permissions assigned to AI users, ensuring proper segregation of duties and consistent application of least privilege.
+
+    Configuration Validation: Verify that authentication mechanisms (federated identities, certificates, or tokens) have been correctly configured and regularly tested against known vulnerabilities.
+  addendum: N/A
+- sources:
+  - IAM-15
+  targets:
+  - Article 9
+  - Article 15
+  - Article 16
+  - Article 17
+  - Article 29
+  gap_level: Partial Gap
+  analysis: |-
+    Full Alignment
+
+    IAM-15 is fully aligned with the EU AI Act, covering Articles 9, 11, 15, 16, and 29.
+  addendum: Include specific access control design, enforcement, monitoring, and audit requirements.
+- sources:
+  - IAM-16
+  targets:
+  - Article 9
+  - Article 11
+  - Article 15
+  - Article 16
+  - Article 29
+  gap_level: Partial Gap
+  analysis: While several articles (Articles 9, 15, 16, 17, and 29) support the general intent of secure and accountable access, the Act does not explicitly require organizations to define, implement, and regularly evaluate formal authorization processes for access to systems and data. Specifically, the Act lacks concrete mandates for technical access controls like role-based or attribute-based access, systematic identity verification, or periodic access reviews.
+  addendum: The AICM IAM-17 control is partially covered in the EU AI Act, with strong alignment on risk, security, and incident management, but only partial coverage regarding quality management and post-market monitoring.
+- sources:
+  - IAM-17
+  targets:
+  - Article 9
+  - Article 14
+  - Article 15
+  - Article 16
+  - Article 17
+  - Annex IV
+  gap_level: Partial Gap
+  analysis: |-
+    Full Alignment. IAM-17 is fully aligned with the EU AI Act for Articles 9, 15, and 16.
+
+    Partial Gap. There is partial alignment with Article 11 (Quality Management System) and Article 29 (Post-Market Monitoring) because IAM-17 contributes to these, but it does not fully address the broader requirements.
+  addendum: The AICM IAM-18 control is partially covered in the EU AI Act through general security and risk management principles but lacks explicit requirements for privileged access management.
+- sources:
+  - IAM-18
+  targets: []
+  gap_level: Full Gap
+  analysis: |-
+    The EU AI Act covers the intent of secure, role-based control over AI system behavior, including the potential for output manipulation but it does not explicitly require the creation of special roles, access controls, or privileged authorization flows for modifying AI-generated outputs.
+
+    Article 9 - Supports access control as a mitigation strategy, but doesn’t define roles or controls.
+    Article 14 - Supports role-based oversight, but no link to output modification rights or authorization steps.
+    Article 15 - Has no operational access rules or special authorization details.
+    Article 16-17 - Can support custom access workflows but no requirement to include output editing as a role or to limit access.
+    Annex IV: Could include output editing logs but not mandatory or scoped to outputs.
+  addendum: 'Require: Enforcing least privilege and need-to-know principles when granting access to AI systems and their components, restricting agent access to only the tools/plugins required for their specific activity/use case, and documenting access controls and policies as part of the technical documentation.'
+- sources:
+  - IPY-01
+  targets:
+  - Article 11 (1)
+  - Annex IV (1) (b)
+  - Article 50 (2)
+  - Article 53 (1) (b)
+  - Annex XI (Section 2)
+  gap_level: Partial Gap
+  analysis: |-
+    The EU AI Act does require technical documentation concerning the topic of AICM IPY-01 (interoperability and portability) that must be kept up to date, using:
+
+    For general-purpose AI models:
+    - Article 53 (1)(b)
+    - Annex XI (2)(3)
+
+    For high-risk AI systems:
+    - Article 11 (1)
+    - Article 50 (2)
+    - Annex IV (1)(b)
+
+    However, the EU AI Act does not speak specifically to creating policies or procedures for the AICM IPY-01 topic (interoperability and portability).
+  addendum: Create policies or procedures for interoperability and portability.
+- sources:
+  - IPY-02
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not cover the IPY-02 topic, "Provide application interface(s) to AICs so that they programmatically retrieve their data to enable interoperability and portability."
+  addendum: The EU AI Act does not cover the IPY-02 topic, "Provide application interface(s) to AICs so that they programmatically retrieve their data to enable interoperability and portability."
+- sources:
+  - IPY-03
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not cover the IPY-03 topic, "Implement cryptographically secure and standardized network protocols for the management, import, and export of data."
+  addendum: The EU AI Act does not cover the IPY-03 topic, "Implement cryptographically secure and standardized network protocols for the management, import, and export of data."
+- sources:
+  - IPY-04
+  targets:
+  - Article 11 (1)
+  - Annex IV
+  - Article 17 (1) (f)
+  - Article 25 (4)
+  - Article 50 (2)
+  - Article 53 (1) (b)
+  - Annex XII
+  - Annex XI (Section 1)
+  - Annex XII (1) (g)
+  gap_level: Partial Gap
+  analysis: "The EU AI Act does require written agreements (that could be considered contractual) for what is needed, including \"technical access\" for a provider to \"fully comply with obligation set out in this regulation,\" which aligns with the AICM IPY-04 (contract termination), with the following: \n\nFor general-purpose AI models: \n- Article 53 (1)(b)\n- Annex XII\n- Annex XI Section 1 (1)(e)\n- Annex XII (1)(g\n\nFor high-risk AI systems:\n- Article 11 (1)\n- Annex IV\n- Article 17 (1)(f)\n- Article 25 (4)\n- Article 50 (2)\n\nHowever, EU AI Act Article 25 covers IPY-04 topic of \"by written agreement\" for high-risk AI systems only; there is no article for general-purpose AI systems or general-purpose AI models with systemic risk."
+  addendum: Include article for general-purpose AI systems or general-purpose AI models with systemic risk.
+- sources:
+  - I&S-01
+  targets: []
+  gap_level: Full Gap
+  analysis: "The EU AI Act does not address infrastructure security nor does it call for virtualization policies/procedures. \n\nThe EU AI Act does not address infrastructure security specifically and just makes general suggestions about having a cybersecurity program in place."
+  addendum: Full control would have to be added because the EU AI Act does not address these concerns. Add, "Establish, document, approve, communicate, apply, evaluate, and maintain policies and procedures for infrastructure and virtualization security. Review and update the policies and procedures at least annually."
+- sources:
+  - I&S-02
+  targets: []
+  gap_level: Full Gap
+  analysis: |-
+    The EU AI Act does not address infrastructure security nor planning needs.
+
+    The EU AI Act does not address infrastructure security specifically and just makes general suggestions about having a cybersecurity program in place.
+  addendum: Full control would have to be added because the EU AI Act does not address these concerns. Add, "Plan and monitor the availability, quality, and adequate capacity of resources in order to deliver the required system performance as determined by the business."
+- sources:
+  - I&S-03
+  targets: []
+  gap_level: Full Gap
+  analysis: "The EU AI Act does not address infrastructure security, monitoring, communications restrictions, nor encryption. \n\nThe EU AI Act does not address infrastructure security specifically and just makes general suggestions about having a cybersecurity program in place."
+  addendum: Full control would have to be added because the EU AI Act does not address these concerns. Add, "Monitor, encrypt, and restrict communications between environments to only authenticated and authorized connections, as justified by the business. Review these configurations at least annually, and support them by a documented justification of all allowed services, protocols, ports, and compensating controls."
+- sources:
+  - I&S-04
+  targets:
+  - Article 15
+  gap_level: Partial Gap
+  analysis: The EU AI Act does not address infrastructure security nor hardening but does call generically for resilience against cyber attacks.
+  addendum: Full control would have to be added because the EU AI Act does not address these concerns. Add, "Harden host and guest OS, hypervisor or infrastructure control plane according to their respective best practices, and supported by technical controls, as part of a security baseline."
+- sources:
+  - I&S-05
+  targets: []
+  gap_level: Full Gap
+  analysis: |-
+    The EU AI Act does not address infrastructure security.
+
+    The EU AI Act does not address infrastructure security specifically and just makes general suggestions about having a cybersecurity program in place.
+  addendum: Full control would have to be added because the EU AI Act does not address these concerns. Add, "Separate production and non-production environments."
+- sources:
+  - I&S-06
+  targets:
+  - Article 15
+  gap_level: Partial Gap
+  analysis: "The EU AI Act does not address infrastructure security, user access, nor intra-tenant concerns but generically calls for cybersecurity. \n\nThe EU AI Act does not address infrastructure security specifically and just makes general suggestions about having a cybersecurity program in place.\n\nArticle 15 - Establishes technical rules for the design of high-risk AI systems to achieve accuracy, robustness,  and cybersecurity throughout their lifecycle."
+  addendum: Full control would have to be added because the EU AI Act does not address these concerns. Add, "Design, develop, deploy and configure applications and infrastructures such that CSP and AIC (tenant) user access and intra-tenant access is appropriately segmented and segregated, monitored and restricted from other tenants."
+- sources:
+  - I&S-07
+  targets: []
+  gap_level: Full Gap
+  analysis: "The EU AI Act does not address infrastructure security, server migrations, nor encryption. \n\nThe EU AI Act does not address infrastructure security specifically and just makes general suggestions about having a cybersecurity program in place."
+  addendum: Full control would have to be added because the EU AI Act does not address these concerns. Add, "Use secure and encrypted communication channels when migrating servers, services, applications, or data to cloud environments. Such channels must include only up-to-date and approved protocols."
+- sources:
+  - I&S-08
+  targets:
+  - Article 11
+  gap_level: No Gap
+  analysis: |-
+    Article 11 fully aligns the I&S-08 control on Network Architecture documentation.
+
+    Article 11 - Establishes requirements for the drawing up of technical documentation before a high-risk AI system can be placed on the market.
+  addendum: Very similar controls. No change needed.
+- sources:
+  - I&S-09
+  targets:
+  - Article 15
+  gap_level: Partial Gap
+  analysis: The EU AI Act does not address infrastructure security, defense in depth techniques, nor incident response but generically calls for cybersecurity.
+  addendum: Full control would have to be added because the EU AI Act does not address these concerns. Add, "Define, implement, and evaluate processes, procedures, and defense-in-depth techniques for protection, detection, and timely response to network-based attacks."
+- sources:
+  - LOG-01
+  targets:
+  - Article 17 (1)
+  gap_level: Partial Gap
+  analysis: A partial gap has been identified as a partial correspondence between the requirements established by the AICM control and the EU AI Act has been observed. Similarly to the AICM control, the EU AI Act includes provisions regarding the establishment of policies, procedures, and instructions in the domain of logging and record-keeping. Nevertheless, no further details regarding the policies and procedures lifecycle (establishment, documentation, approval, communication, implementation, evaluation, and maintenance) are provided in the European regulation. Both the control and the EU AI Act establish requirements in the domain of logging. Nevertheless, the European regulation does not set the explicit requirement of establishing, documenting, approving, communicating, implementing, assessing, and maintaining policies and procedures for logging and monitoring. On the contrary, it states the generic need for providers of high-risk AI systems to put a "quality management system" in place to ensure compliance with the regulation. As per the latter, such system should document "in the form of written policies, procedures, and instructions [...] systems and procedures for record-keeping of all relevant documentation and information."
+  addendum: Explicitly set the requirement of formalizing (and hence periodically reviewing) policies and procedures of logging and monitoring.
+- sources:
+  - LOG-02
+  targets:
+  - Article 12
+  - Article 13
+  - Article 26
+  gap_level: Partial Gap
+  analysis: |-
+    A partial gap has been identified as a partial correspondence between the requirements established by the AICM control and the EU AI Act has been observed.
+
+    The EU AI Act does not provide for the definition, implementation, and evaluation of policies, procedures, and technical measures to ensure the security of audit logs. It seems to be focused on the latter's retention.
+  addendum: The EU AI Act merely states that "providers of high-risk AI systems shall keep [...] logs [...] to the extent such logs are under their control," and sets, among others, guidelines for logs' retention. Nevertheless, the European regulation does not delve into the specific requirement of defining, implementing, and evaluating policies and procedures in the domain of logging security and retention.
+- sources:
+  - LOG-03
+  targets: []
+  gap_level: Full Gap
+  analysis: No explicit gap has been identified here. Both the AICM control and the EU AI Act provide for the gathering and monitoring of alerts and corresponding logs, both prior to and following the placing of AI systems on the market. Contrarily to the AICM control that provides an increased level of detail, the EU AI Act establishes more general security principles and requirements that encompass the aspects tackled in the control.
+  addendum: Include provisions for operational security monitoring, infrastructure scope, alerting system, stakeholder notification, or metrics-based triggers.
+- sources:
+  - LOG-04
+  targets:
+  - Article 17 (1)
+  gap_level: Partial Gap
+  analysis: A partial gap has been identified as a partial correspondence between the requirements established by the AICM control and the EU AI Act has been observed. Contrarily to the control, the EU AI Act does not explicitly set the requirement of establishing mechanisms to restrict audit logs access to authorized personnel and monitor their correct implementation. Nevertheless, it refers to a more generic "quality management system" including policies, procedures, and instructions to regulate "systems and procedures for record-keeping of all relevant documentation and information" that may be interpreted as encompassing the specific requirements established by the control.
+  addendum: Contrarily to the AICM control that provides an increased level of detail, the EU AI Act establishes more general security principles and requirements that encompass the aspects tackled in the control.
+- sources:
+  - LOG-05
+  targets:
+  - Article 14 (4)
+  - Article 72 (1)
+  - Article 72 (2)
+  gap_level: Partial Gap
+  analysis: |-
+    A partial gap has been identified as a partial correspondence between the requirements established by the AICM control and the EU AI Act has been observed.
+
+    The EU AI Act does not explicitly provide for the monitoring of security logs to detect activity outside of typical or unexpected patterns. Nevertheless, it establishes a more general requirement to ensure human oversight over AI systems during the period in which they are in use. More precisely, the regulation states that such mechanisms aim at guaranteeing that "natural persons [...] are enabled [...] to properly understand the relevant capacities and limitations of the high-risk AI system and be able to duly monitor its operation, including in view of detecting and addressing anomalies, dysfunctions, and unexpected performance." The control's dispositions are, thus, encompassed within the broader scope of the EU AI Act.
+  addendum: Contrarily to the AICM control that provides an increased level of detail, the EU AI Act establishes more general requirements that encompass the aspects tackled in the control. Some aspects detailed in the control are not explicitly mentioned in the European regulation (e.g., monitoring of security audit logs, establishment and implementation of a defined process to review and timely detect anomalies on AI systems).
+- sources:
+  - LOG-06
+  targets: []
+  gap_level: Full Gap
+  analysis: |-
+    A full gap has been identified as no correspondence between the requirements established by the AICM control and the EU AI Act has been observed. The latter does not include provisions related to clock synchronization in the domain of logging and monitoring.
+    Whilst setting requirements in the domain of logging (e.g., retention policies), the EU AI Act does not explicitly provide for the use of a unique, reliable time source across all relevant information processing systems to ensure accurate event correlation and analysis.
+  addendum: No explicit mention to the use of a reliable time source across information processing systems is made in the European regulation, nor does it set broader requirements that may be interpreted as encompassing the one defined by the control.
+- sources:
+  - LOG-07
+  targets:
+  - Article 12
+  gap_level: Partial Gap
+  analysis: A partial gap has been identified as a partial correspondence between the requirements established by the AICM control and the EU AI Act has been observed. Both the control and the EU AI Act address the question of AI systems' logging capabilities. Nevertheless, contrarily to the control, the European regulation sets general requirements concerning macro-categories of events that should be recorded but it does not specifically state the need for establishing, documenting, implementing, and periodically reviewing the scope of logging capabilities.
+  addendum: Contrarily to the AICM control that provides an increased level of detail, the EU AI Act establishes more general requirements that may be interpreted as encompassing the aspects tackled in the control.
+- sources:
+  - LOG-08
+  targets: []
+  gap_level: Full Gap
+  analysis: Both the control and the EU AI Act provide for the requirement of generating audit records containing relevant information to ensure traceability of the appropriate and secure functioning of AI systems. In comparison to the control, the EU AI Act adds a level of detail by defining a set of macro-categories of events whose recording logging capabilities are recommended to enable given their relevance for security purposes.
+  addendum: Require organizations to define, implement and evaluate technical measures for service customers to detect and scrub or tokenize sensitive data from logs to prevent unauthorized exposure, as per applicable laws and regulations.
+- sources:
+  - LOG-09
+  targets:
+  - Article 12 (2)
+  gap_level: No Gap
+  analysis: A full gap has been identified as no correspondence between the requirements established by the AICM control and the EU AI Act has been observed. The latter does include general provisions related to logging and monitoring but it does not explicitly refer to the specific requirement of ensuring that information systems protect audit records from unauthorized access, modification and deletion. Whilst setting requirements in the domain of logging (e.g., retention policies), the EU AI Act does not explicitly provide for the implementation of security measures to protect audit records from unauthorized access, modification, and deletion. By focusing on log collection and accurate retention, the European regulation seems to overlook the security of audit logs.
+  addendum: N/A
+- sources:
+  - LOG-10
+  targets: []
+  gap_level: Full Gap
+  analysis: A full gap has been identified as no correspondence between the requirements established by the AICM control and the EU AI Act has been observed. The latter does not include explicit provisions related to encryption monitoring and reporting. The EU AI Act does not provide for the monitoring of the use of encryption keys and/or cryptographic operations.
+  addendum: No implicit/explicit mention is made in the EU AI Act to the requirements set by the control.
+- sources:
+  - LOG-11
+  targets: []
+  gap_level: Full Gap
+  analysis: A full gap has been identified as no correspondence between the requirements established by the AICM control and the EU AI Act has been observed. None of the latter's articles sets the requirement of logging and monitoring key lifecycle management to audit and report on the usage of cryptographic keys. The EU AI Act does not provide for the monitoring of the use of encryption keys and/or cryptographic operations.
+  addendum: Monitoring of the use of encryption keys and/or cryptographic operations.
+- sources:
+  - LOG-12
+  targets: []
+  gap_level: Full Gap
+  analysis: A full gap has been identified as no correspondence between the requirements established by the AICM control and the EU AI Act has been observed. None of the articles of the European regulation sets the requirement of monitoring and logging physical accesses. The EU AI Act does not provide for the monitoring and logging of physical access.
+  addendum: The EU AI Act does not provide for the monitoring of the use of encryption keys and/or cryptographic operations.
+- sources:
+  - LOG-13
+  targets: []
+  gap_level: Full Gap
+  analysis: |-
+    No mention is made in the EU AI Act.
+
+    A full gap has been identified as no correspondence between the requirements established by the AICM control and the EU AI Act has been observed. None of the articles of the European regulation sets the requirement of defining, implementing, and evaluating processes, procedures, and/or technical measures for reporting anomalies and failures in the monitoring system.
+  addendum: Monitoring and logging of physical access.
+- sources:
+  - LOG-14
+  targets: []
+  gap_level: Full Gap
+  analysis: |-
+    A partial gap has been identified as a partial correspondence between the requirements established by the AICM control and the EU AI Act has been observed.
+
+    The EU AI Act does not explicitly set the requirement of logging and monitoring input events (content and metadata) to guarantee auditing and reporting on the correct usage of AI models. Nevertheless, it establishes more general requirements that may be interpreted as encompassing the one defined by the control. As an illustration, the European regulation requires that AI systems include instructions for use containing, among other, specifications regarding input data. Similarly, it requires the implementation of "measures to prevent, detect, respond to, resolve, and control for attacks trying to manipulate [...] inputs designed to cause the AI model to make a mistake" and to "ensure that input data is relevant and sufficiently representative in view of the intended purpose of the [...] AI system." Such measures necessarily entail logging and monitoring of input events.
+  addendum: No mention is made in the EU AI Act.
+- sources:
+  - LOG-15
+  targets:
+  - Article 13 (3)
+  - Article 15 (5)
+  - Article 26 (1)
+  - Article 26 (4)
+  gap_level: Partial Gap
+  analysis: |-
+    A partial gap has been identified as a partial correspondence between the requirements established by the AICM control and the EU AI Act has been observed.
+
+    The EU AI Act does not explicitly refer to logging and monitoring of output events to guarantee auditing and reporting on the correct usage of AI models. Nevertheless, it states that "AI systems shall be resilient against attempts by unauthorized third parties to alter their [...] outputs [...] by exploiting system vulnerabilities" and sets the requirement of putting adequate technical solutions in place. The requirement set by the control is, hence, interpreted as falling within the scope of the European regulation's general provision.
+  addendum: Contrarily to the AICM control that provides an increased level of detail, the EU AI Act establishes more general requirements that may be interpreted as encompassing the aspects tackled in the control.
+- sources:
+  - LOG-16
+  targets:
+  - Article 15 (5)
+  gap_level: Partial Gap
+  analysis: ''
+  addendum: Contrarily to the AICM control that provides an increased level of detail, the EU AI Act establishes more general requirements that may be interpreted as encompassing the aspects tackled in the control.
+- sources:
+  - MDS-01
+  targets:
+  - Article 15 (1)
+  - Article 15 (5)
+  gap_level: No Gap
+  analysis: A proper gap has not been identified. Whilst it does not explicitly refer to the definition, implementation, and evaluation of processes, procedures, and technical measures to secure the training pipeline, the EU AI Act establishes more general security principles of accuracy and robustness that encompass the specific AICM control in question.
+  addendum: N/A
+- sources:
+  - MDS-02
+  targets:
+  - Article 15 (5)
+  gap_level: No Gap
+  analysis: A proper gap has not been identified. Whilst it does not explicitly refer to the definition, implementation, and evaluation of processes, procedures, and technical measures for the periodic scanning of model artifacts (given its focus on technical solutions), the EU AI Act establishes more general security principles of accuracy and robustness that encompass the specific AICM control in question.
+  addendum: N/A
+- sources:
+  - MDS-03
+  targets:
+  - Article 11 (1)
+  - Article 11 (2)
+  - Article 13
+  gap_level: No Gap
+  analysis: Whilst the article in question does not explicitly refer to model cards, the EU AI Act states the latter's definition and implementation as a best practice in the initial considerations. The legislation refers to "technical documentation of [...] high-risk AI system[s]" and the elaboration, communication, and maintenance of model documentation may be assumed from the requirement of ensuring the model's transparency towards deployers (i.e., provide "concise, complete, correct, and clear information").
+  addendum: N/A
+- sources:
+  - MDS-04
+  targets:
+  - Article 13 (2)
+  - Article 13 (3)
+  gap_level: No Gap
+  analysis: Whilst the article in question does not explicitly refer to model cards, the EU AI Act states the latter's definition and implementation as a best practice in the initial considerations. The legislation refers to "technical documentation of [...] high-risk AI system[s]."
+  addendum: N/A
+- sources:
+  - MDS-05
+  targets:
+  - Article 13 (2)
+  - Article 13 (3)
+  gap_level: No Gap
+  analysis: Whilst the article in question does not explicitly refer to model cards, the EU AI Act states the latter's definition and implementation as a best practice in the initial considerations. The legislation refers to "technical documentation of [...] high-risk AI system[s]" and the elaboration, communication, and maintenance of model documentation may be assumed from the requirement of ensuring the model's transparency towards deployers (i.e., provide "concise, complete, correct, and clear information").
+  addendum: N/A
+- sources:
+  - MDS-06
+  targets:
+  - Article 15 (1)
+  - Article 15 (5)
+  gap_level: No Gap
+  analysis: Whilst not formally requesting the execution of periodic assessments of threats specific to AI models, the EU AI Act emphasizes the criticality of adopting resilient design principles to mitigate risks. No explicit mention to the conduction of threat analyses has been detected in the legislative framework. Nevertheless, the latter provides for the implementation of measures to "prevent [...] attacks," hence the assumption of the necessity to conduct a threat analysis in the first place.
+  addendum: N/A
+- sources:
+  - MDS-07
+  targets:
+  - Article 15 (5)
+  gap_level: No Gap
+  analysis: No explicit mention to the conduction of threat analyses has been detected in the legislative framework. Nevertheless, the latter provides for the implementation of measures to "prevent [...] attacks," hence the assumption of the necessity to conduct a threat analysis in the first place. The EU AI Act establishes more general principles and, contrarily to the AICM control in question, focuses on technical solutions (rather than on processes and procedures).
+  addendum: N/A
+- sources:
+  - MDS-08
+  targets:
+  - Article 15 (5)
+  gap_level: No Gap
+  analysis: Contrarily to the AICM control that provides an increased level of technical detail, the EU AI Act establishes more general security principles that encompass the aspects tackled in the control.
+  addendum: N/A
+- sources:
+  - MDS-09
+  targets:
+  - Article 15 (1)
+  - Article 15 (5)
+  gap_level: No Gap
+  analysis: The EU AI Act focuses on technical measures, rather than on processes and procedures.
+  addendum: N/A
+- sources:
+  - MDS-10
+  targets:
+  - Article 15 (2)
+  - Article 15 (3)
+  gap_level: No Gap
+  analysis: The control provides a clear focus on the definition and implementation of performance metrics and technical monitoring.
+  addendum: N/A
+- sources:
+  - MDS-11
+  targets:
+  - Article 15 (4)
+  gap_level: No Gap
+  analysis: The EU AI Act emphasizes the risk evaluation and mitigation for high-risk AI systems but does not provide an explicit framework for model failure evaluation. However, it covers the broader principles of addressing vulnerabilities and risks across the lifecycle of AI systems.
+  addendum: N/A
+- sources:
+  - MDS-12
+  targets:
+  - Article 9
+  gap_level: No Gap
+  analysis: Contrarily to the AICM control that provides an increased level of technical detail, the EU AI Act establishes more general security principles that encompass the aspects tackled in the control.
+  addendum: N/A
+- sources:
+  - MDS-13
+  targets:
+  - Article 15 (1)
+  - Article 15 (4)
+  - Article 15 (5)
+  gap_level: No Gap
+  analysis: Contrarily to the AICM control that provides an increased level of technical detail, the EU AI Act establishes more general security principles that encompass the aspects tackled in the control.
+  addendum: N/A
+- sources:
+  - SEF-01
+  targets:
+  - Article 15
+  - Article 17
+  - Article 26
+  - Article 72
+  - Article 73
+  gap_level: Partial Gap
+  analysis: 'The EU AI Act partially satisfies the AICM control through Articles 17, 15, and 72. Articles 26 and 73 cover the serious incident reporting. These provide support for incident management procedures and record-keeping but do not establish a complete governance framework for: e-discovery, forensics, policy approval, or lifecycle review.'
+  addendum: Approval, communication, or scheduled review of security-related procedures; requirement to establish, operate, and maintain formal response programs; support for legal discovery, investigation workflows, or digital evidence integrity; identify policy ownership, designate roles, or tie responsibilities to leadership or specific stakeholders.
+- sources:
+  - SEF-02
+  targets: []
+  gap_level: Full Gap
+  analysis: "The AICM requirement (SEF-01) can be concisely stated as: \"Establish, document, approve, communicate, and maintain policies and procedures for Security Incident Management, E-Discovery, Cloud Forensics, and AI forensics, with annual reviews and updates.\"\n\nThe EU AI Act does not contain requirements that directly match the comprehensive scope of SEF-01, which specifically calls for policies and procedures covering Security Incident Management, E-Discovery, Cloud Forensics, and AI forensics with annual reviews. While there are several partial matches related to incident reporting, monitoring, risk management, and cybersecurity, none explicitly require the full range of documentation and review processes specified in the AICM requirement. \n\nThe closest match is Article 73 Reporting of Serious Incidents: \"Providers of high-risk AI systems placed on the Union market shall report any serious incident to the market surveillance authorities of the Member States where that incident occurred.\" This addresses incident reporting obligations but doesn't explicitly require policies and procedures documentation or annual reviews."
+  addendum: Include requirements for policies and procedures covering Security Incident Management, E-Discovery, Cloud Forensics, and AI forensics with annual reviews.
+- sources:
+  - SEF-03
+  targets: []
+  gap_level: Full Gap
+  analysis: "The AICM requirement (SEF-03) can be concisely stated as: \"Establish, document, approve, communicate, apply, evaluate, and maintain a comprehensive security incident response plan that addresses relevant internal departments, impacted AICs, and critical business relationships.\"\n\nNone of the requirements in the EU AI Regulation provide a direct match to the comprehensive incident response planning required by SEF-03. While the regulation addresses aspects of incident reporting, investigation, and corrective actions, it doesn't explicitly require establishing a formal incident response plan that specifically addresses internal departments, impacted AICs (Assets, Inventory, and Configuration), and critical business relationships such as supply chain. \n\nThe closest match is Article 73 Reporting of Serious Incidents: \"Providers of high-risk AI systems placed on the Union market shall report any serious incident to the market surveillance authorities of the Member States where that incident occurred.\" This addresses incident reporting obligations but doesn't explicitly require a comprehensive incident response plan.\n\nArticle 73 (5): Initial Incident Reporting Process: \"Where necessary to ensure timely reporting, the provider or, where applicable, the deployer, may submit an initial report that is incomplete, followed by a complete report.\" This addresses part of incident response reporting but doesn't cover the full scope of a response plan."
+  addendum: The EU AI Act doesn't explicitly require establishing a formal incident response plan that specifically addresses internal departments, impacted AICs (Assets, Inventory, and Configuration), and critical business relationships such as supply chain.
+- sources:
+  - SEF-04
+  targets: []
+  gap_level: Full Gap
+  analysis: |-
+    The AICM requirement (SEF-04) can be concisely stated as: "Test and update incident response plans at planned intervals or after significant organizational or environmental changes to ensure their effectiveness."
+
+    None of the requirements in the EU AI Regulation provides a direct match to the specific requirement for testing and updating incident response plans at planned intervals or after significant changes. While the regulation addresses various aspects of testing, monitoring, and updating systems and procedures, it lacks specific provisions for incident response plan testing as outlined in the AICM requirement SEF-04.
+
+    The closest match is Article 9 (2) Risk Management System as a Continuous Process: "The risk management system shall be understood as a continuous iterative process planned and run throughout the entire lifecycle of a high-risk AI system, requiring regular systematic review and updating." This article Requires regular reviews and updates of risk management systems but doesn't specifically address incident response plan testing.
+
+    Article 73 (6) Incident Investigation Requirements: "Following the reporting of a serious incident, the provider shall, without delay, perform the necessary investigations in relation to the serious incident and the AI system concerned. This shall include a risk assessment of the incident, and corrective action." This addresses investigation and response actions but doesn't require defining incident categories or severity levels.
+  addendum: Include specific requirement for testing and updating incident response plans at planned intervals or after significant changes.
+- sources:
+  - SEF-05
+  targets: []
+  gap_level: Full Gap
+  analysis: |-
+    The AICM requirement (SEF-05) can be concisely stated as: "Establish and monitor information security incident metrics for AI systems."
+
+    None of the requirements in the EU AI Act provides a direct match to the AICM requirement for establishing and monitoring information security incident metrics. While the regulation contains provisions about monitoring, reporting, and performance metrics, they aren't specifically focused on security incident metrics as required by SEF-05.
+  addendum: No requirement for the full range of documentation and review processes specified in the AICM requirement.
+- sources:
+  - SEF-06
+  targets: []
+  gap_level: Full Gap
+  analysis: |-
+    The AICM requirement (SEF-06) can be concisely stated as: "Define, implement, and evaluate processes, procedures, and technical measures for triaging security-related events in AI systems."
+
+    None of the requirements in the EU AI Act provides a direct match to the AICM requirement for defining, implementing, and evaluating processes for triaging security-related events. While the regulation addresses aspects of incident reporting, logging, investigation, and risk assessment, it doesn't specifically require comprehensive security event triage processes as outlined in SEF-06.
+
+    The closest match is Article 12 Record-Keeping: "High-risk AI systems shall technically allow for the automatic recording of events (logs) over the lifetime of the system...enabling the recording of events relevant for identifying situations that may result in the high-risk AI system presenting a risk." This addresses logging of events that could present risks but doesn't cover the complete triage process for security events.
+
+    Article 15 (5) Cybersecurity Measures: "Cyberattacks against AI systems can leverage AI specific assets, such as training data sets or trained models... To ensure a level of cybersecurity appropriate to the risks, suitable measures, such as security controls, should therefore be taken by the providers of high-risk AI systems." This addresses cybersecurity measures but doesn't specifically cover event triage processes.
+  addendum: Include requirement for defining, implementing, and evaluating processes for triaging security-related events.
+- sources:
+  - SEF-07
+  targets: []
+  gap_level: Full Gap
+  analysis: |-
+    The AICM requirement (SEF-07) can be concisely stated as: "Define and implement processes, procedures, and technical measures for security breach notifications, including reporting breaches and supply chain breaches according to applicable SLAs, laws, and regulations."
+
+    None of the requirements in the EU AI Act provides a direct match to the AICM requirement for defining and implementing comprehensive security breach notification processes. While the regulation contains numerous provisions about reporting serious incidents, notifying nonconformities, and informing relevant parties, it doesn't specifically require establishing comprehensive processes for security breach notifications as outlined in SEF-07, particularly regarding coordination with internal and external stakeholders and public communication aspects.
+
+    Here are the relevant EU AI Act requirements that partially match the AICM requirement:
+
+    Article 73 (1-2) Reporting of Serious Incidents: covers incident reporting obligations but focuses on reporting to authorities rather than comprehensive breach notification processes.
+
+    Article 73 (3) Immediate Reporting of Widespread Infringements: addresses timeframes for reporting serious incidents but doesn't cover the full scope of breach notification processes.
+
+    Article 20 Corrective Actions and Duty of Information: addresses notification of nonconformities to relevant parties but doesn't fully cover security breach notifications.
+
+    Article 73 (7) Market Surveillance Authority Notification: addresses coordination of notification among authorities but doesn't cover comprehensive breach notification processes.
+
+    Article 24 (4) Distributor Notification Obligations: covers notification obligations for distributors but focuses on non-compliance rather than security breaches.
+
+    Article 55 (1)(c) Obligations for Providers of General-Purpose AI Models with Systemic Risk: addresses reporting of serious incidents for AI models with systemic risk but doesn't cover comprehensive breach notification processes.
+
+    Article 73 (6) Incident Investigation Requirements: addresses investigation and response actions but doesn't require defining incident categories or severity levels.
+  addendum: Define incident categories and severity levels for AI systems and determining response procedures.Specifically require the establishment of a comprehensive framework for categorizing incidents and determining appropriate response procedures as outlined in the ''Incident Management and Response' control..
+- sources:
+  - SEF-08
+  targets:
+  - Article 20
+  - Article 24 (4)
+  - Article 55 (1) (c)
+  - Article 73 (1)
+  - Article 73 (2)
+  - Article 73 (3)
+  - Article 73 (7)
+  - Article 73 (6)
+  gap_level: Partial Gap
+  analysis: |-
+    The AICM requirement (SEF-08) can be concisely stated as: "Maintain points of contact for applicable regulation authorities, national and local law enforcement, and other legal jurisdictional authorities."
+
+    None of the requirements in the EU AI Act provides a direct match to the AICM requirement for maintaining points of contact with regulatory authorities, law enforcement, and legal jurisdictional authorities. While the regulation contains provisions about designating representatives, establishing contact points, and providing contact information, these requirements are generally focused on market access, Board representation, and Member State obligations rather than the specific requirement to maintain contacts with authorities as outlined in SEF-08.
+  addendum: Require establishing comprehensive processes for security breach notifications as outlined in the 'Security Breach Notification' control, particularly regarding coordination with internal and external stakeholders and public communication aspects.
+- sources:
+  - SEF-09
+  targets: []
+  gap_level: Full Gap
+  analysis: |-
+    None of the requirements in the EU AI Act provides a direct match to the AICM requirement for defining incident categories and severity levels for AI systems and determining response procedures. While the regulation defines serious incidents, acknowledges different levels of severity, establishes reporting timeframes, and requires investigation and corrective actions, it doesn't specifically require the establishment of a comprehensive framework for categorizing incidents and determining appropriate response procedures as outlined in SEF-09.
+
+    The closest match is Article 3 (49) Definition of Serious Incident: "Serious incident means an incident or malfunctioning of an AI system that directly or indirectly leads to any of the following: (a) the death of a person, or serious harm to a person's health; (b) a serious and irreversible disruption of the management or operation of critical infrastructure; (c) the infringement of obligations under Union law intended to protect fundamental rights; (d) serious harm to property or the environment." This provides categorization of serious incidents but doesn't address severity levels or response procedures.
+
+    Article 73 (6) Incident Investigation Requirements: "Following the reporting of a serious incident, the provider shall, without delay, perform the necessary investigations in relation to the serious incident and the AI system concerned. This shall include a risk assessment of the incident, and corrective action." This addresses investigation and response actions but doesn't require defining incident categories or severity levels.
+
+    Article 3 (49) and reporting procedures in Articles 73, 72, and 26 very narrowly cover "serious incidents."
+  addendum: Require organizations to Establish and maintain a secure repository of security incident records. Regularly review the incident records to identify patterns, root causes, and systemic vulnerabilities, and implement relevant corrective measures.
+- sources:
+  - SEF-10
+  targets: []
+  gap_level: Full Gap
+  analysis: ''
+  addendum: Maintain points of contact with regulatory authorities, law enforcement, and legal jurisdictional authorities.
+- sources:
+  - STA-01
+  targets:
+  - Article 17 (1) (l)
+  - Article 25
+  - Article 53
+  - Article 55
+  - Article 56
+  - Article 72
+  gap_level: Partial Gap
+  analysis: |-
+    Article 17 – For QMS-based procedural documentation and application
+    Article 25 – For supply chain accountability and contractual transparency
+    Article 56 – For update/maintenance suggestions in voluntary Codes of Practice
+
+    The EU AI Act has no article that requires policy sign-off by leadership or board-level sponsorship, does not mandate to communicate or train stakeholders on supply chain procedures, or set review/update cadence defined (except as a suggestion in Article 56 codes of practice), and there is no obligation to assign clear accountability for supply chain risk governance.
+  addendum: Formal, leadership-backed governance program, and mandate policy review schedules or approval workflows.
+- sources:
+  - STA-02
+  targets:
+  - Article 17 (1) (l)
+  - Annex VII
+  - Article 25
+  gap_level: Partial Gap
+  analysis: |-
+    The EU AI Act encourages internal quality management and risk procedures, especially for high-risk AI providers, but it:
+    does not establish SSRM as a concept; lacks mandates to document, review, and update shared security responsibilities; and does not require formal policies or review cycles tied to security roles across actors.
+  addendum: Define or reference a Shared Security Responsibility Model (SSRM) framework, require formal policy and procedure management (documentation, approval, review), and mandate periodic review cycles and cross-actor communication of those roles.
+- sources:
+  - STA-03
+  targets:
+  - Article 17
+  - Article 25
+  gap_level: Partial Gap
+  analysis: 'The EU AI Act supports the principles of shared responsibility and documentation at the actor level (especially for high-risk AI systems), but it does not require organizations to: apply a structured SSRM program across the supply chain, document and manage SSRM controls collaboratively, or define roles and ownership of SSRM processes across actors.'
+  addendum: Assess third-party risk, implement SSRM controls end-to-end across supply chains, maintain shared documentation and governance of SSRM practices, and include oversight or auditability of how SSRM responsibilities are fulfilled throughout the chain.
+- sources:
+  - STA-04
+  targets:
+  - Article 13 (1)
+  - Article 13 (2)
+  - Article 13 (3)
+  - Article 25 (4)
+  gap_level: Partial Gap
+  analysis: The EU AI Act supports the idea of transparency and cross-actor cooperation, but it does not mandate that SSRM-specific guidance be delivered to the customer, nor does it define what such guidance should include.
+  addendum: Formal guidance to customers about SSRM applicability across the supply chain.
+- sources:
+  - STA-05
+  targets:
+  - Article 17
+  - Article 25
+  - Article 28
+  gap_level: Partial Gap
+  analysis: The EU AI Act defines high-level roles and assigns obligations to different actors in the AI value chain, but it does not delineate ownership of specific security and resilience controls. It leaves SSRM control ownership undocumented and unstructured.
+  addendum: Create a RACI matrix for SSRM-related controls (e.g., access control, logging, backup, monitoring), and ensure it is embedded in the QMS and supplier agreements.
+- sources:
+  - STA-06
+  targets:
+  - Article 15
+  - Article 17
+  - Article 28
+  - Annex IV (2) (f)
+  - Annex VII
+  gap_level: Full Gap
+  analysis: 'The EU AI Act supports the idea of having and managing documentation related to security and resilience (SSRM), especially through the QMS and technical documentation, but it does not explicitly require a review and validation process, nor does it: define review frequency, require stakeholder validation, mandate application beyond high-risk AI providers, or use or define SSRM as a structured documentation concept.'
+  addendum: Mandate a dedicated SSRM documentation structure, a formal review or validation cycle, and specific review responsibilities across different actors (e.g., provider vs. deployer).
+- sources:
+  - STA-07
+  targets:
+  - Article 15
+  - Article 16
+  - Article 17
+  - Article 18
+  - Article 19
+  - Article 20
+  - Article 21
+  - Article 22
+  - Article 23
+  - Article 24
+  - Article 25
+  - Article 26
+  - Article 27
+  - Annex VI
+  gap_level: Partial Gap
+  analysis: |-
+    While the EU AI Act supports the underlying responsibilities of SSRM through legal assignments, it does not explicitly mandate:
+
+    The documentation of SSRM scopes,
+    Formal delegation or shared control agreements (like RACI),
+    Regular auditing of shared responsibilities across entities.
+  addendum: |-
+    Implement a formal SSRM policy that defines the division of responsibilities among all stakeholders (e.g., providers, deployers, third parties), including:
+
+    A responsibility matrix (e.g., RACI),
+    Documented shared controls and their ownership,
+    A policy for periodic review and reassessment,
+    A mechanism for auditing or attesting to SSRM adherence, particularly after significant system changes or incidents.
+- sources:
+  - STA-08
+  targets: []
+  gap_level: Full Gap
+  analysis: While it requires risk management (Article 9), a quality management system (Article 17), and technical documentation (Annex IV), none of these provisions impose an obligation to develop and maintain an inventory of supply chain relationships, and the EU AI Act only weakly aligns with STA-08's intent. This constitutes a full gap.
+  addendum: Require providers and deployers of high-risk AI systems to identify, document, and maintain an up-to-date inventory of all supply chain relationships, review and update this inventory periodically, and integrate it into their risk management system and technical documentation. As currently written, the Act does not impose such obligations.
+- sources:
+  - STA-09
+  targets:
+  - Article 11
+  - Article 13
+  - Article 25
+  - Article 51
+  - Article 52
+  gap_level: Partial Gap
+  analysis: Although Article 9 covers risk management and states that it must be "continuous," the EU AI Act does not explicitly state the requirement to "periodically review risk factors associated with the supply chain."
+  addendum: There is currently no formal definition of a Bill of Material (BoM), obligation for mandatory BoM creation process, enforcement mechanisms for a BoM process, lifecycle review/update requirement, visibility of all subcomponents or third-party software/services, or inclusion of a component inventory or BoM.
+- sources:
+  - STA-10
+  targets:
+  - Article 9
+  gap_level: Partial Gap
+  analysis: The EU AI Act does not require service agreements to contain these provisions. It supports some of the operational goals through Articles 9, 15, 17, 53, and Annex IV but only from a regulatory obligation, not contractual enforcement. Article 25 (4) mandates that providers and third parties enter into written agreements specifying necessary information and assistance, but it does not define the exact provisions or terms that must be included in such agreements.
+  addendum: The EU AI Act does not explicitly state the requirement to "periodically review risk factors associated with the supply chain."
+- sources:
+  - STA-11
+  targets:
+  - Article 9
+  - Article 13
+  - Annex IV
+  - Article 15
+  - Article 17
+  - Article 25 (4)
+  - Article 53 (1)
+  gap_level: Partial Gap
+  analysis: |-
+    The EU AI Act does not specify a fixed review period, the ongoing nature of this requirement implies that regular evaluations, potentially on an annual basis, would be necessary to ensure compliance. The Act supports cooperation and compliance coordination across the AI value chain, but it does not explicitly require the review of supply chain agreements, especially not with defined frequency or triggers.
+    Article 25 supports value chain alignment and risk communication, but it does not mandate the review or update of supply chain agreements.
+  addendum: Draft appropriate service agreement clauses, extend internal governance policies to their vendors, and ensure contractual alignment with EU AI Act–driven operational responsibilities.
+- sources:
+  - STA-12
+  targets:
+  - Article 9 (6)
+  - Article 16
+  - Article 17
+  - Article 25
+  gap_level: Partial Gap
+  analysis: |-
+    The EU AI Act supports the framework for internal compliance assessments, but it does not mandate their timing, supply chain scope, or SLA focus, which are essential to fully meeting STA-12. "Periodic audit" is considered similar to "annually." However, the EU AI Act periodic audit requirement is only for high-risk AI systems.
+
+    Annex VII 5.3 stipulates that "[T]he notified body shall carry out periodic audits to make sure that the [high-risk AI systems] provider maintains and applies the quality management system."
+
+    According to Article 17, the quality management system "ensures compliance with this Regulation" and the quality management system "shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions."
+
+    Article 17 (a) requires such system to include "a strategy for regulatory compliance, including compliance with conformity assessment procedures..."
+
+    However, no fixed assessment frequency is stated, an assessment of service level agreements is also missing, and the requirement is only for high-risk AI systems.
+  addendum: Implement a formal process to review AI supplier agreements annually or when major changes occur.
+- sources:
+  - STA-13
+  targets:
+  - Article 9 (2)
+  - Article 17
+  - Annex VII
+  gap_level: Partial Gap
+  analysis: |-
+    The EU AI Act implies value chain accountability, but it does not mandate enforceable service agreements or supplier compliance with technical and organizational controls.
+
+    - The controls in the supply chain are more focused to high-risk AI systems
+    - For non-high-risk AI systems there will be fewer controls or it can be none
+    - Personnel policy on the provider side is lacking in the EU AI Act (the Act only mentions personnel on the regulator side)
+    - Service level requirements in some cases could be implied from obligations between roles as required by the Act but it is not explicit
+  addendum: 'Define a formal internal audit program that includes: supplier and SLA performance reviews, security/privacy policy compliance, a documented process within the QMS or compliance framework, a review schedule (e.g., annually or per risk/event triggers), and confirmation that reviews are extended to all relevant actors, not just high-risk providers.'
+- sources:
+  - STA-14
+  targets:
+  - Article 16
+  - Article 17
+  - Article 22
+  - Article 23
+  - Article 24
+  - Article 25
+  - Article 26
+  - Article 53
+  - Article 54
+  - Article 55
+  gap_level: Partial Gap
+  analysis: |-
+    The EU AI Act lacks the full operational requirements of STA-14.
+
+    Article 17 make a reference to requirements in Section 2, which also include governance procedures like data governance (Article 9) and cybersecurity (Article 15). From that, it can be understood to implicitly mean that the provider has to periodically review its partners' governance policies and procedures.
+
+    Article 25 (1) also mentions, "Any distributor, importer, deployer, or other third-party shall be considered to be a provider of a high-risk AI system for the purposes of this Regulation," so the "supply chain partners" in the value chain could be considered providers and thus obliged to obligations in Section 2, including Article 17, as well, if the conditions in Article 25 (1) are met.
+
+    However, "IT governance" can be broader than requirements in Section 2. See also the gap analysis for STA-11 for the periodic nature.
+  addendum: Contractual Clauses in Supplier Agreements, Extend Internal QMS/Risk Programs to Suppliers, Mandate Third-Party Compliance With Standards, Create a Third-Party Governance Policy, Monitor and Enforce Compliance.
+- sources:
+  - STA-15
+  targets:
+  - Article 17
+  - Article 25 (1)
+  - Article 28 (1)
+  - Annex VII
+  gap_level: Partial Gap
+  analysis: |-
+    Article 42 (Presumption of conformity with certain requirements) stipulates that the high-risk AI system that certified under a cybersecurity scheme pursuant to Regulation (EU) 2019/881 "shall be presumed to comply with the cybersecurity requirements set out in Article 15" in the EU AI Act. The AICM is focused on all organizations participating in the supply chain, whereas the EU AI Act focuses more on audits.
+
+    See also the gap analysis for STA-11 for the periodic nature.
+  addendum: Vendor risk assessments and audits, contractual clauses requiring governance transparency, third-party security attestation reviews (e.g., ISO 27001, SOC 2), and a schedule for periodic supply chain risk reviews.
+- sources:
+  - STA-16
+  targets:
+  - Article 15
+  - Article 17
+  - Annex VII
+  gap_level: Partial Gap
+  analysis: |-
+    Technical documentation required but not as comprehensive as BOM requirements.
+
+    Article 13 on Transparency for High-Risk AI - Supports system documentation practices
+    Article 25 on Supplier/Subcontractor Obligations - Enables contract-level supply chain clarity
+    Article 52 on Transparency for Certain Systems - Only indirectly relevant via disclosure expectations
+  addendum: Require providers of AI systems (not necessarily only high-risk organizations) to define and implement a process for conducting periodic, risk-based security assessments of all third-party organizations in their supply chain. This process should be integrated into the quality and risk management systems, documented for oversight, and include clear scope and frequency guidelines.
+- sources:
+  - TVM-01
+  targets:
+  - Article 15 (4)
+  - Article 15 (5)
+  gap_level: Partial Gap
+  analysis: The EU AI Act provides for the implementation of technical measures to guarantee the cybersecurity of AI systems. Nevertheless, it does not include specific requirements regarding Threat and Vulnerability Management (VM). It does not explicitly require the definition of policies and procedures to guide the VM process. Hence, contrarily to the AICM control, it does not delve into the latter's phases (e.g., identification and prioritization of remediations) and does not set a specific frequency for the review of such policies and procedures.
+  addendum: Contrarily to the AICM control that provides an increased level of technical details, the EU AI Act establishes more general security principles that encompass the aspects tackled in the control.
+- sources:
+  - TVM-02
+  targets:
+  - Article 15 (4)
+  - Article 15 (5)
+  gap_level: Partial Gap
+  analysis: The EU AI Act provides for the implementation of technical measures to guarantee the cybersecurity of AI systems. Nevertheless, it does not include specific requirements regarding the latter's protection against malware. It does not explicitly require the definition of policies and procedures to guide the malware protection efforts and related processes. Contrarily to the AICM control, it does not even set a specific frequency for the review of such policies and procedures.
+  addendum: Explicitly mention the concept of malware protection. Establish a specific frequency for the review or evaluation and monitoring of the efficacy of technical measures.
+- sources:
+  - TVM-03
+  targets:
+  - Article 15 (5)
+  gap_level: Partial Gap
+  analysis: Both the control in question and the EU AI Act affirm the importance of implementing technical measures to protect AI systems against vulnerabilities. Nevertheless, the AI Act does not explicitly establish the requirement to define, implement, and evaluate processes and procedures as well. The European regulation does not delve into the vulnerability management process and does not mention the need to prioritize remediation actions based on risks. Nevertheless, it includes "relevant circumstances and risks" as factors to be considered in the implementation of adequate technical measures to guarantee AI systems' cybersecurity.
+  addendum: Explicit mention of vulnerability response and explicit distinction between remedial actions (e.g., scheduled vs. emergency responses to vulnerabilities).
+- sources:
+  - TVM-04
+  targets:
+  - Article 9 (1)
+  - Article 9 (2)
+  - Article 15 (1)
+  - Annex IV (2) (f)
+  gap_level: Partial Gap
+  analysis: A partial gap has been identified as a partial correspondence between the requirements established by the AICM control and the EU AI Act has been observed. Both the control in question and the EU AI Act establish the requirement of implementing measures to detect vulnerabilities within AI systems. Nevertheless, the EU AI Act does not explicitly mention the need for defining, implementing, and evaluating processes, procedures, and technical measures to update such measures (detailed in the control as technical tools, threat signatures, and indicators of compromise).
+  addendum: Define or require the use of threat modeling frameworks to include cloud-specific risks or shared responsibility models, periodic review or update of threat models based on evolving threats or real-world incidents, and embedding threat modeling during system architecture or lifecycle stages.
+- sources:
+  - TVM-05
+  targets:
+  - Article 15 (5)
+  gap_level: Partial Gap
+  analysis: While the AICM specifically mentions open source, the EU AI Act states, "the versions of relevant software or firmware, and any requirements related to version updates" (Annex IV (1) (c)). Unless there is a need to single out open source, the EU AI Act covers this control.
+  addendum: Specific detection tools, and specify frequency to update such measures.
+- sources:
+  - TVM-06
+  targets:
+  - Article 15
+  - Annex IV (1) (c)
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - TVM-07
+  targets:
+  - Article 43
+  gap_level: No Gap
+  analysis: While AICM TVM-06 recommends to run it monthly, EU AI Act Article 9 does not specify periodicity beyond "continuously."
+  addendum: N/A
+- sources:
+  - TVM-08
+  targets:
+  - Article 9 (2)
+  - Article 72
+  - Annex IV (3)
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: Specify "at least monthly."
+- sources:
+  - TVM-09
+  targets:
+  - Article 3
+  - Article 9 (1)
+  - Article 41
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - TVM-10
+  targets:
+  - Article 9 (2)
+  gap_level: Partial Gap
+  analysis: Full Alignment
+  addendum: Provide framework guidance for decision-making, explicit framework or standard reference, and structured decision-making process for threats, and define or categorize threats like adversarial attacks, supply chain compromises, or vulnerabilities in AI tooling.
+- sources:
+  - TVM-11
+  targets:
+  - Article 72 (2)
+  - Article 73
+  gap_level: No Gap
+  analysis: Full Alignment
+  addendum: N/A
+- sources:
+  - TVM-12
+  targets:
+  - Article 72
+  - Article 15 (1)
+  - Article 15 (2)
+  - Article 15 (3)
+  - Annex IV (2) (g)
+  - Annex XI (Section 2)
+  gap_level: No Gap
+  analysis: |-
+    The EU AI Act supports risk and threat identification, but it does not require threat modeling methodologies, cloud threat assessments, or structured threat update cycles. Article 26 (5) mentions monitoring of the high-risk AI system but does not mention threat analysis and procedure. The most relevant article would be Article 9 on risk management specifically:
+
+    - Article 9 (1) mandates that a risk management system shall be established, implemented, documented, and maintained
+    - Article 9 (2) mandates that the risk management system shall be understood as a continuous iterative process planned and run throughout the entire lifecycle of a high-risk AI system
+
+    There is no mention of building threat models according to industry practices, hence a partial gap.
+  addendum: For the purpose of satisfying the "defined intervals" requirements, TVM-10's wording is close enough to TVM-07's, so Article 9 (2) is an appropriate mapping.
+- sources:
+  - TVM-13
+  targets:
+  - Article 9 (5) (a)
+  - Article 15 (1)
+  - Article 15 (2)
+  gap_level: No Gap
+  analysis: 'The EU AI Act uniformly applies a tiered risk approach as it requires post-market monitoring and adaptation of mitigation as risks evolve, supporting dynamic threat management. This reflects a risk-prioritized governance approach, though it doesn’t enforce a specific framework. It mandates a lifecycle-based, risk-oriented threat management approach (via Article 9), but: does not require using a defined, recognized framework; leaves the choice of methodology to providers; and there is no mention of using a risk-based method for prioritization of threats. Article 9 (2) (a) mentions the identification and analysis of risks that the high-risk AI system can pose to health, safety, or fundamental rights.'
+  addendum: N/A
+- sources:
+  - UEM-01
+  targets: []
+  gap_level: Full Gap
+  analysis: For UEM 1-7, any items related to endpoint security are only covered in a way that is likely too abstract to not be a full gap. Any items related to the management of data are slightly covered by Article 17 (f) QMS, but there is a gap for the management of systems that contain the data. The EU AI Act is not prescriptive for how to manage endpoints and only alludes to it at a high level.
+  addendum: Establish, document, approve, communicate, apply, evaluate, and maintain policies and procedures for all endpoints. Review and update the policies and procedures at least annually.
+- sources:
+  - UEM-02
+  targets: []
+  gap_level: Full Gap
+  analysis: The quality management system expects process for acquisition of data including storage and tracking, but it does not specify the tracking of services and applications.
+  addendum: Define, document, apply, and evaluate a list of approved services.
+- sources:
+  - UEM-03
+  targets: []
+  gap_level: Full Gap
+  analysis: Annex IV states that an organization must document how the different software components interact with one another, and an assumption can be made that the process would require some level of validation of systems for compatibility.
+  addendum: Define and implement a process for the validation of the endpoint device's compatibility with operating systems and applications.
+- sources:
+  - UEM-04
+  targets:
+  - Article 11
+  - Annex IV (1)
+  - Annex IV (4)
+  gap_level: Partial Gap
+  analysis: 'The EU AI Act partially supports endpoint awareness, but it does not require organizations to track, classify, or maintain an inventory of all devices used to process or store company data. Article 11 mandates maintaining technical documentation, as noted in Annex IV,  such as a general and detailed description of the AI system to include hardware like endpoint devices that are storing and processing data. Annex IV (4) provides an indirect match: logging obligations may assist visibility but only for runtime behavior, not full endpoint coverage.'
+  addendum: Extend to infrastructure or asset-level visibility required to maintain an accurate endpoint inventory.
+- sources:
+  - UEM-05
+  targets: []
+  gap_level: Full Gap
+  analysis: The quality management system expects process for acquisition of data including storage and tracking, but it does not specify any requirements for process or technical measures for endpoint management.
+  addendum: Define, implement, and evaluate processes, procedures, and technical measures to enforce policies and controls for all endpoints.
+- sources:
+  - UEM-06
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act is not prescriptive for how to secure endpoints, whereas AICM is prescriptive with some types of endpoint security, including the lock screen requirement.
+  addendum: Configure all relevant interactive-use endpoints to require an automatic lock screen.
+- sources:
+  - UEM-07
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act is not prescriptive for how to secure endpoints, whereas AICM is prescriptive with some types of endpoint security, including vulnerability and change management.
+  addendum: Manage changes to endpoint operating systems, patch levels, and/or applications through the company's change management processes.
+- sources:
+  - UEM-08
+  targets:
+  - Recital 69
+  - Article 10
+  - Article 15
+  - Article 17
+  gap_level: Partial Gap
+  analysis: "- Recital 69 - States that the right to privacy and protection of personal data must be guaranteed throughout the AI system’s lifecycle, requiring measures such as encryption to uphold the principles of data minimization and data protection by design and default.\n- Article 10 - Requires providers of high-risk AI systems to ensure data integrity but does not specify encryption methods.\n- Article 15 (5) - High-risk AI systems must be resilient against unauthorized access and system alterations. While the provision focuses on AI-specific cybersecurity threats (e.g., adversarial attacks, data/model poisoning), confidentiality attacks are mentioned, indirectly implying the importance of encryption to protect stored data from unauthorized access. \n- Article 17 (f) - Requires providers of high-risk AI systems to establish a quality management system that ensures regulatory compliance, including data storage procedures. While encryption is not explicitly mentioned, protecting stored data is implied as part of systematic data management for AI lifecycle security."
+  addendum: Amend the Act, or provide a technical annex, to specify that all managed endpoint devices storing or processing high-risk AI data must implement strong encryption mechanisms.
+- sources:
+  - UEM-09
+  targets:
+  - Recital 76
+  - Article 15
+  gap_level: Partial Gap
+  analysis: |-
+    - Recital 76 - Emphasizes the importance of cybersecurity and suggests that appropriate security controls are necessary, yet it does not specify mandatory anti‑malware solutions for endpoints.
+
+    - Article 15 (5) - High-risk AI systems must be resilient against unauthorized access and manipulation. Technical solutions should include measures to prevent, detect, respond to, resolve, and control attacks, including model evasion, data poisoning, and confidentiality breaches, implicitly calling for robust malware prevention mechanisms.
+  addendum: Amend Article 15, or provide a technical annex, to mandate industry-standard anti-malware detection and prevention for endpoints supporting high-risk AI systems.
+- sources:
+  - UEM-10
+  targets:
+  - Recital 76
+  - Article 9
+  - Article 15
+  - Article 17
+  - Annex IV
+  gap_level: Partial Gap
+  analysis: |-
+    - Recital 76 - Emphasizes the importance of cybersecurity and suggests that appropriate security controls are necessary, yet it does not specify properly configured software firewalls for endpoints.
+    - Article 15 (5) - High-risk AI systems must be resilient against unauthorized access and manipulation. Technical solutions should include measures to prevent, detect, respond to, resolve, and control attacks, including model evasion, data poisoning, and confidentiality breaches.
+
+    The EU AI Act sets high‑level cybersecurity and resilience requirements but does not explicitly address or mandate the use of software firewalls for endpoints.
+  addendum: Introduce an amendment or technical annex within the EU AI Act that explicitly requires the implementation of industry‑standard software firewalls for endpoints and systems critical to high‑risk AI operations.
+- sources:
+  - UEM-11
+  targets: []
+  gap_level: Full Gap
+  analysis: The EU AI Act does not address UEM-11 (Data Loss Prevention). While it requires risk management (Article 9) and cybersecurity measures (Article 15) for high-risk AI systems, it does not impose obligations to configure managed endpoints with DLP technologies or define DLP rules based on a risk assessment. This constitutes a full gap.
+  addendum: Amend Article 10, or issue a technical annex, to specify that Data Loss Prevention (DLP) technologies must be implemented for endpoints handling high-risk AI data.
+- sources:
+  - UEM-12
+  targets: []
+  gap_level: Full Gap
+  analysis: No provisions for remote geo-location on endpoints.
+  addendum: Include a technical annex specifying that remote geo-location must be implemented for endpoints handling high-risk AI data.
+- sources:
+  - UEM-13
+  targets: []
+  gap_level: Full Gap
+  analysis: No provisions for remote data wipe on endpoints.
+  addendum: Include a technical annex specifying that remote data wipe capabilities must be implemented for endpoints handling high-risk AI data.
+- sources:
+  - UEM-14
+  targets:
+  - Article 25
+  gap_level: Partial Gap
+  analysis: While Article 25 requires that responsibilities, technical access, and support be defined through written agreements, it does not include explicit technical requirements or specifications for the security posture of third-party endpoints. Article 25 establishes a framework in which the relationship and responsibilities between primary providers and their third-party suppliers are defined through contractual agreements. It aims to ensure that all parties involved support compliance with the regulation.
+  addendum: Amend Article 25, or issue a technical annex, to mandate clear, enforceable security requirements for third-party endpoints.

@@ -1,0 +1,574 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://cloudsecurityalliance.org/schemas/scc/catalog.schema.json",
+  "title": "SCC catalog.yaml",
+  "description": "Schema for a Security Control Catalog (SCC) catalog.yaml file, as described in STRUCTURE.md. This schema validates the catalog AFTER all `$include` directives have been resolved/expanded — it does not attempt to validate the raw, pre-include source tree, since `$include` can appear in place of almost any value and modeling that generically would make the schema far harder to read. A separate, lightweight pass (or a preprocessing step before schema validation) should check that every `$include` value is a valid relative or repository-absolute path.",
+  "type": "object",
+  "required": ["name", "acronym", "version", "url", "components"],
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "The full name of the framework."
+    },
+    "acronym": {
+      "type": "string",
+      "description": "The acronym or short name of the framework."
+    },
+    "version": {
+      "type": "string",
+      "description": "The full version of the framework, including revision number when necessary."
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "description": "A URL that references the framework."
+    },
+    "components": {
+      "type": "array",
+      "description": "The hierarchical content of the catalog (domains, controls, articles, questions, etc.).",
+      "items": { "$ref": "#/$defs/component" }
+    },
+    "prop_definitions": {
+      "type": "array",
+      "description": "Declares the closed vocabulary of keys allowed in any component's `props` map. If present, only listed keys are valid in `props`; cross-field enforcement requires a secondary validation pass beyond JSON Schema.",
+      "items": { "$ref": "#/$defs/propDefinition" }
+    },
+    "acknowledgments": {
+      "type": "array",
+      "description": "Named groups of contributors.",
+      "items": { "$ref": "#/$defs/acknowledgmentGroup" }
+    },
+    "applicability": {
+      "type": "array",
+      "description": "One or more classification dimensions applied to controls (e.g. ownership, architectural relevance, lifecycle relevance, threat category).",
+      "items": { "$ref": "#/$defs/applicabilityDimension" }
+    },
+    "assessment_questionnaire": { "$ref": "#/$defs/assessmentQuestionnaire" },
+    "auditing_guidelines": { "$ref": "#/$defs/actorGuidelines" },
+    "implementation_guidelines": { "$ref": "#/$defs/actorGuidelines" },
+    "change_log": { "$ref": "#/$defs/changeLog" },
+    "documentation": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/documentationEntry" }
+    },
+    "output": { "$ref": "#/$defs/output" },
+    "mappings": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/mappingSet" }
+    },
+    "taxonomy": { "$ref": "#/$defs/taxonomy" }
+  },
+
+  "$defs": {
+
+    "componentReference": {
+      "type": "string",
+      "description": "A short reference (a component `id` unique within the current framework/version) or a fully qualified reference (a repository-absolute path built from the target catalog.yaml's path plus the chain of component ids, e.g. /catalogs/cloudsecurityalliance.org/ccm/4.1/A&A/A&A-03)."
+    },
+
+    "component": {
+      "type": "object",
+      "required": ["id", "class"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "A part identifier (e.g. a control id), unique within the whole catalog/version tree."
+        },
+        "class": {
+          "type": "string",
+          "description": "The part type, e.g. \"domain\", \"control\", \"article\", \"question\". Validation of allowed classes and of parent/child class constraints (e.g. \"control\" only nested within \"domain\") is deferred to a later, framework-specific refinement of this schema."
+        },
+        "title": {
+          "type": "string",
+          "description": "The title of the part."
+        },
+        "content": {
+          "type": "string",
+          "description": "The content of the part (e.g. a control's specification text, or a question body)."
+        },
+        "label": {
+          "type": "string",
+          "description": "A human-readable identifier of the part, used as an alternative to `id` in generated documentation."
+        },
+        "props": {
+          "type": "object",
+          "description": "Key-value pairs representing context-specific attributes of the part (e.g. control_type, lite). When `prop_definitions` is present in the catalog, only keys declared there are valid and their value types and allowed values apply; cross-field enforcement requires a secondary validation pass.",
+          "additionalProperties": true
+        },
+        "components": {
+          "type": "array",
+          "description": "Nested child components.",
+          "items": { "$ref": "#/$defs/component" }
+        }
+      }
+    },
+
+    "propDefinition": {
+      "type": "object",
+      "required": ["key", "value_type"],
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "type": "string",
+          "description": "The prop key name, used as-is in each component's `props` map."
+        },
+        "value_type": {
+          "type": "string",
+          "enum": ["boolean", "string", "string[]"],
+          "description": "The shape of the value — boolean, string, or string[]. Uses the same vocabulary as applicability dimension value_type."
+        },
+        "allowed_values": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Closed set of valid values for string/string[] keys. If omitted, any value of the declared type is accepted."
+        }
+      }
+    },
+
+    "acknowledgmentGroup": {
+      "type": "object",
+      "required": ["name", "content"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "The name of the acknowledgment group (e.g. \"AICM 1.1\", \"AI-CAIQ 1.1.2\"). Framework-specific; often corresponds to a framework/questionnaire version whose contributors are being acknowledged."
+        },
+        "content": {
+          "type": "array",
+          "description": "The sections of the group, each listing the individuals in a given role (Authors, Contributors, Reviewers, etc.).",
+          "items": { "$ref": "#/$defs/acknowledgmentSection" }
+        }
+      }
+    },
+
+    "acknowledgmentSection": {
+      "type": "object",
+      "required": ["title", "names"],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "The role/section within the group (e.g. \"Authors\", \"Contributors\", \"Reviewers\", \"Editorial Team\"). Framework-specific, not a fixed enum."
+        },
+        "names": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Ordered list of individual names, optionally with a free-text parenthetical annotation (e.g. \"Marina Bregkou (CSA)\")."
+        }
+      }
+    },
+
+    "applicabilityValue": {
+      "description": "The value recorded for one control within one applicability category. Its shape depends on the dimension's `value_type`: a boolean flag, a single enumerated string, or a list of strings.",
+      "oneOf": [
+        { "type": "boolean" },
+        { "type": "string" },
+        { "type": "array", "items": { "type": "string" } }
+      ]
+    },
+
+    "applicabilityDimension": {
+      "type": "object",
+      "required": ["dimension", "name", "categories"],
+      "additionalProperties": false,
+      "properties": {
+        "dimension": {
+          "type": "string",
+          "description": "Short machine identifier for the classification axis (e.g. \"ownership\", \"architectural-relevance\", \"lifecycle-relevance\", \"threat-category\")."
+        },
+        "name": {
+          "type": "string",
+          "description": "Human-readable title of the dimension."
+        },
+        "description": {
+          "type": "string"
+        },
+        "value_type": {
+          "type": "string",
+          "enum": ["boolean", "string", "string[]"],
+          "description": "Declares the shape of `value` used throughout this dimension's categories."
+        },
+        "allowed_values": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Closed vocabulary that `value` must be drawn from, for string/string[] dimensions (e.g. the SSRM ownership roles, or the lifecycle stage names)."
+        },
+        "categories": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["title", "values"],
+            "additionalProperties": false,
+            "properties": {
+              "title": {
+                "type": "string",
+                "description": "The row grouping within the dimension (a stack layer, a threat name, a lifecycle phase, a deployment model, etc.)."
+              },
+              "values": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["control", "value"],
+                  "additionalProperties": false,
+                  "properties": {
+                    "control": { "$ref": "#/$defs/componentReference" },
+                    "value": { "$ref": "#/$defs/applicabilityValue" }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "assessmentQuestionnaire": {
+      "type": "object",
+      "required": ["name", "acronym", "version", "questions"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "acronym": { "type": "string" },
+        "version": {
+          "type": "string",
+          "description": "The questionnaire's own version, which may differ from the enclosing catalog's `version` (e.g. AICM 1.1.1 shipping AI-CAIQ 1.1.0)."
+        },
+        "questions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "control_id", "body"],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "description": "Short reference for the question, conventionally <control-id>.<n> (e.g. A&A-01.1)."
+              },
+              "control_id": { "$ref": "#/$defs/componentReference" },
+              "body": {
+                "type": "string",
+                "description": "The question text."
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "actor": {
+      "type": "object",
+      "required": ["label", "name"],
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "type": "string",
+          "description": "Short machine identifier for the actor/role (e.g. csp, csc, MP, OSP, AP, AIC, CSP)."
+        },
+        "name": {
+          "type": "string",
+          "description": "Human-readable name of the actor/role."
+        }
+      }
+    },
+
+    "actorGuidelines": {
+      "description": "Shape shared by auditing_guidelines and implementation_guidelines: a declared actor vocabulary plus per-control guidance entries, each grouping one or more per-actor content blocks.",
+      "type": "object",
+      "required": ["actors", "guidelines"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Optional human-readable name for the guidelines section (e.g. \"CCM 4.1 Auditing Guidelines\")."
+        },
+        "actors": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/actor" }
+        },
+        "guidelines": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["control_id", "entries"],
+            "additionalProperties": false,
+            "properties": {
+              "control_id": { "$ref": "#/$defs/componentReference" },
+              "entries": {
+                "type": "array",
+                "minItems": 1,
+                "description": "Per-actor guidance blocks for this control. A control with no guidance for any actor is omitted from `guidelines` entirely rather than appearing with an empty `entries` list.",
+                "items": {
+                  "type": "object",
+                  "required": ["actor", "content"],
+                  "additionalProperties": false,
+                  "properties": {
+                    "actor": {
+                      "type": "string",
+                      "description": "Must match one of the `label` values declared in `actors`. Cross-field enum validation is deferred to a later refinement of this schema."
+                    },
+                    "content": {
+                      "type": "string",
+                      "description": "Guidance text for this actor and control, in Markdown."
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "changeLog": {
+      "type": "object",
+      "required": ["name", "releases"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "releases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["version", "date", "changes"],
+            "additionalProperties": false,
+            "properties": {
+              "version": {
+                "type": "string",
+                "description": "Full release string, which may include the revision number (e.g. \"AICM v1.1.1\")."
+              },
+              "date": {
+                "type": "string",
+                "format": "date",
+                "description": "ISO 8601 date (YYYY-MM-DD)."
+              },
+              "changes": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["description", "component"],
+                  "additionalProperties": false,
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "description": "Markdown description of the change."
+                    },
+                    "component": {
+                      "type": "string",
+                      "description": "Which part of the catalog changed. Recommended to be constrained to this document's top-level section keys (components, mappings, auditing_guidelines, assessment_questionnaire, etc.) rather than left as free text."
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "documentationEntry": {
+      "type": "object",
+      "required": ["label", "content"],
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "type": "string",
+          "description": "Unique string identifier for the documentation element (e.g. \"introduction\")."
+        },
+        "content": {
+          "type": "string",
+          "description": "Documentation content, in Markdown."
+        }
+      }
+    },
+
+    "output": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "spreadsheet": { "$ref": "#/$defs/outputSheetSet" },
+        "submission_template": { "$ref": "#/$defs/outputSheetSet" }
+      }
+    },
+
+    "outputSheetSet": {
+      "type": "object",
+      "required": ["sheets"],
+      "additionalProperties": false,
+      "properties": {
+        "sheets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "headers"],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "description": "Short machine identifier for the sheet/tab."
+              },
+              "title": {
+                "type": "string",
+                "description": "Display title of the tab."
+              },
+              "meta": {
+                "type": "object",
+                "description": "Additional sheet-level rendering hints (e.g. default width).",
+                "additionalProperties": true
+              },
+              "headers": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["label"],
+                  "additionalProperties": false,
+                  "properties": {
+                    "label": {
+                      "type": "string",
+                      "description": "Column header text. May be empty for a reserved/unused column."
+                    },
+                    "width": {
+                      "type": "number",
+                      "description": "Numeric width hint for spreadsheet generation."
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "input": {
+                      "type": "object",
+                      "description": "Present on data-entry columns (e.g. a vendor-facing submission template): declares an Excel data-validation dropdown.",
+                      "required": ["required"],
+                      "additionalProperties": false,
+                      "properties": {
+                        "required": { "type": "boolean" },
+                        "values": {
+                          "type": "array",
+                          "items": { "type": "string" },
+                          "description": "Closed set of allowed values for this column."
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "taxonomy": {
+      "type": "object",
+      "required": ["name", "categories"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Display name of the taxonomy (e.g. \"LLM Taxonomy\")."
+        },
+        "categories": {
+          "type": "array",
+          "description": "Top-level vocabulary categories (e.g. Lifecycle, Control Type, Threat Category).",
+          "items": {
+            "type": "object",
+            "required": ["title", "definitions"],
+            "additionalProperties": false,
+            "properties": {
+              "title": { "type": "string" },
+              "definitions": {
+                "type": "array",
+                "items": { "$ref": "#/$defs/taxonomyEntry" }
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "taxonomyEntry": {
+      "type": "object",
+      "required": ["title"],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "The term name."
+        },
+        "description": {
+          "type": "string",
+          "description": "Definition text, in Markdown."
+        },
+        "definitions": {
+          "type": "array",
+          "description": "Nested sub-terms, following the same shape recursively.",
+          "items": { "$ref": "#/$defs/taxonomyEntry" }
+        }
+      }
+    },
+
+    "mappingSet": {
+      "type": "object",
+      "required": ["target_resource", "entries"],
+      "additionalProperties": false,
+      "properties": {
+        "target_resource": {
+          "type": "string",
+          "format": "uri-reference",
+          "description": "Fully qualified reference to the destination catalog. Must correspond to an existing catalog in the SCC."
+        },
+        "source_resource": {
+          "type": "string",
+          "format": "uri-reference",
+          "description": "Fully qualified reference to the source catalog. Optional: defaults to the enclosing catalog."
+        },
+        "name": {
+          "type": "string",
+          "description": "Human-readable name of the target framework."
+        },
+        "note": {
+          "type": "string",
+          "description": "Free-text note providing context for this mapping set (e.g. scope limitations)."
+        },
+        "entries": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/mappingEntry" }
+        }
+      }
+    },
+
+    "mappingEntry": {
+      "type": "object",
+      "required": ["sources", "targets", "gap_level"],
+      "additionalProperties": false,
+      "properties": {
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/componentReference" },
+          "description": "Component references belonging to source_resource."
+        },
+        "targets": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/componentReference" },
+          "description": "Component references belonging to target_resource. Note: some legacy mapping citations (e.g. compound or ranged clause references such as \"Article 43 (2 - 4)\") do not currently correspond to a real component id in any existing catalog.yaml; such mappings cannot be strictly validated against this field until the target framework is itself modeled with matching granularity."
+        },
+        "gap_level": {
+          "type": "string",
+          "enum": ["No Gap", "Partial Gap", "Full Gap"],
+          "description": "The CSA gap vocabulary: No Gap (source fully covered by target), Partial Gap (partially covered), Full Gap (no coverage in target)."
+        },
+        "analysis": {
+          "type": "string",
+          "description": "Narrative rationale for the mapping, from a short label (e.g. \"Full Alignment\") to several paragraphs."
+        },
+        "addendum": {
+          "type": "string",
+          "description": "Short, actionable recommendation to close or clarify the gap, or \"N/A\"."
+        }
+      }
+    }
+  }
+}

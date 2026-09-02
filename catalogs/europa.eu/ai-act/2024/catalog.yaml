@@ -1,0 +1,24 @@
+name: Regulation (EU) 2024/1689 of the European Parliament and of the Council on
+  Artificial Intelligence (Artificial Intelligence Act)
+acronym: EU AI Act
+version: "2024"
+url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689
+
+components:
+  - id: Recitals
+    class: section
+    title: Recitals
+    components:
+      $include: recitals.yaml
+
+  - id: Articles
+    class: section
+    title: Articles
+    components:
+      $include: articles.yaml
+
+  - id: Annexes
+    class: section
+    title: Annexes
+    components:
+      $include: annexes.yaml

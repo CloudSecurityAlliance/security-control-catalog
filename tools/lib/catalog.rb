@@ -1,0 +1,96 @@
+require 'set'
+require_relative './yaml_include'
+require_relative './workflow'
+require_relative './allowed_values_validator'
+require_relative './reference'
+require_relative './reference_validator'
+require 'json_schemer'
+require 'byebug'
+
+class Catalog
+  attr_reader :filename,
+    :organization,
+    :version,
+    :name,
+    :content,
+    :locations,
+    :errors
+
+  def self.from_path(filename)
+    _, organization, name, version, _ = filename.split('/')
+    unless organization && name && version
+      raise ArgumentError.new("Bad catalog filename: #{filename}")
+    end
+    new(filename, organizaton: organization, name: name, version: version)
+  end
+
+  def initialize(filename, organizaton:, name:, version:)
+    @filename = filename
+    @organization = organizaton
+    @name = name
+    @version = version
+  end
+
+  def load
+    @content, @locations = YamlInclude.load_file_with_locations(filename)
+  rescue YamlInclude::IncludeError => error
+    error.chain.each do |source|
+      if source == error.chain.first
+        Log.error(error.primary_message, file: source[:file], line: source[:line], col: source[:column])
+      else
+        Log.error("  inclcuded from", file: source[:file], line: source, col: source[:column])
+      end
+    end
+  end
+
+  def validate
+    validate_schema &&
+      validate_version &&
+      validate_references &&
+      validate_allowed_values
+  end
+
+  def validate_schema
+    schema = JSON.parse(File.read("schema/catalog.schema.json"))
+    errors = JSONSchemer.schema(schema).validate(self.content)
+    errors.each do |error|
+      path = YamlInclude.path_from_json_pointer(error['data_pointer'])
+      loc  = YamlInclude.locate(locations, path)
+
+      Log.error error['error'], file: loc[:file], line: loc[:line], col: loc[:column]
+    end
+    errors.none?
+  rescue Errno::ENOENT => error
+    Log.error error.message
+  end
+
+  def validate_version
+    return true if content['version'] == version
+    return true if content['version'].start_with?(version)
+    loc = YamlInclude.locate(locations, ["version"])
+    Log.error "version in file path (#{version}) does not match version in catalog (#{content['version']})",
+      file: loc[:file], line: loc[:line], col: loc[:column]
+    false
+  end
+
+  def validate_references
+    ReferenceValidator.new(self).validate
+  end
+
+  def validate_allowed_values
+    AllowedValuesValidator.new(content, locations).validate
+  end
+
+  def component_ids
+    @component_ids ||= collect_ids(content['components'] || [])
+  end
+
+  private
+
+  def collect_ids(components)
+    components.each_with_object(Set.new) do |c, ids|
+      ids << c['id'] if c['id']
+      ids.merge(collect_ids(c['components'] || []))
+    end
+  end
+end
