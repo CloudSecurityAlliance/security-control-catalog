@@ -32,11 +32,14 @@ module Workflow
     private
 
     def log(level, message, **params)
+      location_parts = [params[:file], params[:line]].compact
+      location_prefix = location_parts.empty? ? '' : "#{location_parts.join(':')}: "
+
       extras = params.compact.map { |key, value| "#{key}=#{value}" }
       if extras.any?
-        puts "::#{level.to_s} #{extras.join(',')}::#{message}"
+        puts "::#{level} #{extras.join(',')}::#{location_prefix}#{message}"
       else
-        puts "::#{level.to_s}::#{message}"
+        puts "::#{level}::#{message}"
       end
     end
   end
