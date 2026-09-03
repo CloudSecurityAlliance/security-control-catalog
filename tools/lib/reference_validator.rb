@@ -73,20 +73,12 @@ class ReferenceValidator
     if catalog.includes_component_id?(ref_str)
       true
     else
-      log_with_chain("Unknown control reference '#{ref_str}'", loc)
+      Log.log_with_chain("Unknown control reference '#{ref_str}'", loc)
       false
     end
   end
 
   def child_loc(loc, key)
     loc&.[](:children)&.[](key)
-  end
-
-  def log_with_chain(message, loc)
-    return Log.error(message) unless loc
-    Log.error(message, file: loc[:file], line: loc[:line], col: loc[:column])
-    (loc[:chain] || []).each do |frame|
-      Log.error("  included from", file: frame[:file], line: frame[:line], col: frame[:column])
-    end
   end
 end

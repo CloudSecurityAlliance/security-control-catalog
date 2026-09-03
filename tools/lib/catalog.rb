@@ -46,6 +46,7 @@ class Catalog
   def validate
     validate_schema &&
       validate_version &&
+      validate_unique_ids &&
       validate_references &&
       validate_allowed_values
   end
@@ -73,6 +74,22 @@ class Catalog
     false
   end
 
+  def validate_unique_ids
+    seen = {}
+    valid = true
+    each_component_id(content['components'] || [], locations&.dig(:children, 'components')) do |id, loc|
+      if seen[id]
+        Log.log_with_chain "Duplicate component id '#{id}'", loc
+        first_loc = seen[id]
+        Log.error "  first seen here", file: first_loc[:file], line: first_loc[:line], col: first_loc[:column]
+        valid = false
+      else
+        seen[id] = loc
+      end
+    end
+    valid
+  end
+
   def validate_references
     ReferenceValidator.new(self).validate
   end
@@ -95,6 +112,14 @@ class Catalog
     components.each_with_object(Set.new) do |c, ids|
       ids << c['id'] if c['id']
       ids.merge(collect_ids(c['components'] || []))
+    end
+  end
+
+  def each_component_id(components, components_loc, &block)
+    components.each_with_index do |component, index|
+      component_loc = components_loc&.dig(:children, index)
+      yield component['id'], component_loc&.dig(:children, 'id') if component['id']
+      each_component_id(component['components'] || [], component_loc&.dig(:children, 'components'), &block)
     end
   end
 end

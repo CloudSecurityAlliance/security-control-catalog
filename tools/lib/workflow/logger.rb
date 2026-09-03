@@ -5,7 +5,7 @@ module Workflow
     end
 
     def notice(message, title: nil, file: nil, line: nil, col: nil)
-      log(:info, message, title: title, file: file, line: line, col: col)
+      log(:notice, message, title: title, file: file, line: line, col: col)
     end
 
     def warning(message, title: nil, file: nil, line: nil, col: nil)
@@ -14,6 +14,14 @@ module Workflow
 
     def error(message, title: nil, file: nil, line: nil, col: nil)
       log(:error, message, title: title, file: file, line: line, col: col)
+    end
+
+    def log_with_chain(message, loc)
+      return error(message) unless loc
+      error(message, file: loc[:file], line: loc[:line], col: loc[:column])
+      (loc[:chain] || []).each do |frame|
+        error("  included from", file: frame[:file], line: frame[:line], col: frame[:column])
+      end
     end
 
     def fatal(message, title: nil, file: nil, line: nil, col: nil)

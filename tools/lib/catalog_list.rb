@@ -50,7 +50,7 @@ class CatalogList
         unless target_catalog.includes_component_id?(target_ref)
           loc = YamlInclude.locate(source_catalog.locations,
             ['mappings', mapping_set_index, 'entries', entry_index, 'targets', target_index])
-          log_with_chain "Unknown target reference '#{target_ref}' in #{target_catalog.filename}", loc
+          Log.log_with_chain "Unknown target reference '#{target_ref}' in #{target_catalog.filename}", loc
           valid = false
         end
       end
@@ -76,7 +76,7 @@ class CatalogList
         unless alias_separator
           loc = YamlInclude.locate(source_catalog.locations,
             ['mappings', mapping_set_index, 'entries', entry_index, 'targets', target_index])
-          log_with_chain "Target '#{target_ref}' missing alias prefix (expected 'alias:id')", loc
+          Log.log_with_chain "Target '#{target_ref}' missing alias prefix (expected 'alias:id')", loc
           valid = false
           next
         end
@@ -88,7 +88,7 @@ class CatalogList
         unless target_catalog
           loc = YamlInclude.locate(source_catalog.locations,
             ['mappings', mapping_set_index, 'entries', entry_index, 'targets', target_index])
-          log_with_chain "Unknown alias '#{alias_name}' in target '#{target_ref}'", loc
+          Log.log_with_chain "Unknown alias '#{alias_name}' in target '#{target_ref}'", loc
           valid = false
           next
         end
@@ -96,7 +96,7 @@ class CatalogList
         unless target_catalog.includes_component_id?(component_id)
           loc = YamlInclude.locate(source_catalog.locations,
             ['mappings', mapping_set_index, 'entries', entry_index, 'targets', target_index])
-          log_with_chain "Unknown component '#{component_id}' in #{target_catalog.filename} (alias '#{alias_name}')", loc
+          Log.log_with_chain "Unknown component '#{component_id}' in #{target_catalog.filename} (alias '#{alias_name}')", loc
           valid = false
         end
       end
@@ -104,11 +104,4 @@ class CatalogList
     valid
   end
 
-  def log_with_chain(message, loc)
-    return Log.error(message) unless loc
-    Log.error(message, file: loc[:file], line: loc[:line], col: loc[:column])
-    (loc[:chain] || []).each do |frame|
-      Log.error("  included from", file: frame[:file], line: frame[:line], col: frame[:column])
-    end
-  end
 end
