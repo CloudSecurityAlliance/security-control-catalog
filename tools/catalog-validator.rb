@@ -7,27 +7,30 @@ include Workflow
 
 catalog_list    = CatalogList.new
 catalog_results = {}
+mappings_valid  = false
 
-Dir.glob("catalogs/*/*/*/catalog.*").sort.each do |yaml_catalog|
-  catalog = Catalog.from_path(yaml_catalog)
-  Log.notice "Validating #{yaml_catalog}"
+begin
+  Dir.glob("catalogs/*/*/*/catalog.*").sort.each do |yaml_catalog|
+    catalog = Catalog.from_path(yaml_catalog)
+    Log.notice "Validating #{yaml_catalog}"
 
-  unless catalog.load
-    Log.error "Failed to load #{yaml_catalog}"
-    catalog_results[yaml_catalog] = false
-    next
+    unless catalog.load
+      Log.error "Failed to load #{yaml_catalog}"
+      catalog_results[yaml_catalog] = false
+      next
+    end
+
+    valid = catalog.validate
+    catalog_results[yaml_catalog] = valid
+    Log.error "Catalog #{yaml_catalog} failed validation" unless valid
+    catalog_list.add(catalog)
   end
 
-  valid = catalog.validate
-  catalog_results[yaml_catalog] = valid
-  Log.error "Catalog #{yaml_catalog} failed validation" unless valid
-  catalog_list.add(catalog)
+  mappings_valid = catalog_list.validate_mappings
+  Log.error "Cross-catalog mapping validation failed" unless mappings_valid
+ensure
+  Workflow::Summary.write(catalog_results, mappings_valid)
 end
-
-mappings_valid = catalog_list.validate_mappings
-Log.error "Cross-catalog mapping validation failed" unless mappings_valid
-
-Workflow::Summary.write(catalog_results, mappings_valid)
 
 all_valid = catalog_results.values.all? && mappings_valid
 if all_valid
