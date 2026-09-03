@@ -21,7 +21,6 @@ module Workflow
           end
         end
 
-        f.puts
         f.puts "| Cross-catalog mappings | #{mappings_valid ? '✅' : '❌'} |"
         f.puts
 
