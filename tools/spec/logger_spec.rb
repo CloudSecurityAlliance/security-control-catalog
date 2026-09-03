@@ -58,6 +58,36 @@ RSpec.describe Workflow::Logger do
     end
   end
 
+  describe '#group' do
+    it 'emits ::group:: with the title then ::endgroup:: after the block' do
+      out = capture { logger.group('My Section') { } }
+      expect(out).to eq("::group::My Section\n::endgroup::\n")
+    end
+
+    it 'yields to the block so inner output appears between the markers' do
+      out = capture { logger.group('G') { logger.error('inside') } }
+      expect(out.lines.map(&:strip)).to eq([
+        '::group::G',
+        '::error::inside',
+        '::endgroup::'
+      ])
+    end
+
+    it 'emits ::endgroup:: even when the block raises' do
+      io = StringIO.new
+      old_stdout = $stdout
+      $stdout = io
+      begin
+        logger.group('G') { raise 'boom' }
+      rescue RuntimeError
+        # expected
+      ensure
+        $stdout = old_stdout
+      end
+      expect(io.string).to include("::endgroup::")
+    end
+  end
+
   describe '#fatal' do
     it 'calls exit' do
       expect { logger.fatal('die') }.to raise_error(SystemExit)

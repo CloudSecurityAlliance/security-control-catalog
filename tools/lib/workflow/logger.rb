@@ -4,6 +4,13 @@ module Workflow
       puts "::debug::#{message}"
     end
 
+    def group(title)
+      puts "::group::#{title}"
+      yield
+    ensure
+      puts "::endgroup::"
+    end
+
     def notice(message, title: nil, file: nil, line: nil, col: nil)
       log(:notice, message, title: title, file: file, line: line, col: col)
     end
