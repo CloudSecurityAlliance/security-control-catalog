@@ -125,6 +125,67 @@ RSpec.describe CatalogList do
     end
   end
 
+  # ── gap_level / targets consistency ─────────────────────────────────────────
+
+  describe '#validate_mappings (gap consistency)' do
+    let(:target_path)  { '/catalogs/target.org/target/1/catalog.yaml' }
+    let(:source_path)  { '/catalogs/source.org/source/1/catalog.yaml' }
+
+    def single_mapping(gap_level:, targets:)
+      target = make_catalog(target_path, components: targets.map { |id| control(id) })
+      source = make_catalog(source_path, components: [], mappings: [{
+        'target_resource' => target_path,
+        'entries'         => [{ 'sources' => [], 'targets' => targets, 'gap_level' => gap_level }]
+      }])
+      list.add(target)
+      list.add(source)
+    end
+
+    it 'returns false when Full Gap has non-empty targets' do
+      single_mapping(gap_level: 'Full Gap', targets: ['T-01'])
+      expect(list.validate_mappings).to be false
+    end
+
+    it 'reports an error when Full Gap has non-empty targets' do
+      single_mapping(gap_level: 'Full Gap', targets: ['T-01'])
+      expect(Log).to receive(:log_with_chain).with(/'Full Gap' entry must have empty targets/, anything)
+      list.validate_mappings
+    end
+
+    it 'returns false when No Gap has empty targets' do
+      single_mapping(gap_level: 'No Gap', targets: [])
+      expect(list.validate_mappings).to be false
+    end
+
+    it 'reports an error when No Gap has empty targets' do
+      single_mapping(gap_level: 'No Gap', targets: [])
+      expect(Log).to receive(:log_with_chain).with(/'No Gap' entry must have at least one target/, anything)
+      list.validate_mappings
+    end
+
+    it 'returns false when Partial Gap has empty targets' do
+      single_mapping(gap_level: 'Partial Gap', targets: [])
+      expect(list.validate_mappings).to be false
+    end
+
+    it 'reports an error when Partial Gap has empty targets' do
+      single_mapping(gap_level: 'Partial Gap', targets: [])
+      expect(Log).to receive(:log_with_chain).with(/'Partial Gap' entry must have at least one target/, anything)
+      list.validate_mappings
+    end
+
+    it 'skips the check and returns true when gap_level is absent' do
+      target = make_catalog(target_path, components: [])
+      source = make_catalog(source_path, components: [], mappings: [{
+        'target_resource' => target_path,
+        'entries'         => [{ 'sources' => [], 'targets' => [] }]
+      }])
+      list.add(target)
+      list.add(source)
+      expect(list.validate_mappings).to be true
+    end
+  end
+
   # ── multi-target mappings ────────────────────────────────────────────────────
 
   describe '#validate_mappings (multi-target)' do

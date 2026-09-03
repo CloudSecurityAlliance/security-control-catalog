@@ -23,6 +23,24 @@ class CatalogList
 
   private
 
+  def validate_gap_consistency(gap_level, targets, entry_loc)
+    return true unless gap_level
+
+    if gap_level == 'Full Gap' && targets.any?
+      loc = entry_loc&.dig(:children, 'targets')
+      Log.log_with_chain "'Full Gap' entry must have empty targets (#{targets.size} found)", loc || entry_loc
+      return false
+    end
+
+    if gap_level != 'Full Gap' && targets.empty?
+      loc = entry_loc&.dig(:children, 'gap_level')
+      Log.log_with_chain "'#{gap_level}' entry must have at least one target", loc || entry_loc
+      return false
+    end
+
+    true
+  end
+
   def catalog_index
     @catalog_index ||= @catalogs.each_with_object({}) do |catalog, index|
       index[[catalog.organization, catalog.name, catalog.version]] = catalog
@@ -46,7 +64,11 @@ class CatalogList
 
     valid = true
     (mapping_set['entries'] || []).each_with_index do |entry, entry_index|
-      (entry['targets'] || []).each_with_index do |target_ref, target_index|
+      entry_loc = YamlInclude.locate(source_catalog.locations,
+        ['mappings', mapping_set_index, 'entries', entry_index])
+      targets = entry['targets'] || []
+      valid = false unless validate_gap_consistency(entry['gap_level'], targets, entry_loc)
+      targets.each_with_index do |target_ref, target_index|
         unless target_catalog.includes_component_id?(target_ref)
           loc = YamlInclude.locate(source_catalog.locations,
             ['mappings', mapping_set_index, 'entries', entry_index, 'targets', target_index])
@@ -71,7 +93,11 @@ class CatalogList
 
     valid = catalog_for_alias.values.none?(&:nil?)
     (mapping_set['entries'] || []).each_with_index do |entry, entry_index|
-      (entry['targets'] || []).each_with_index do |target_ref, target_index|
+      entry_loc = YamlInclude.locate(source_catalog.locations,
+        ['mappings', mapping_set_index, 'entries', entry_index])
+      targets = entry['targets'] || []
+      valid = false unless validate_gap_consistency(entry['gap_level'], targets, entry_loc)
+      targets.each_with_index do |target_ref, target_index|
         alias_separator = target_ref.index(':')
         unless alias_separator
           loc = YamlInclude.locate(source_catalog.locations,
