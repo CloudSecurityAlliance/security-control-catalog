@@ -1,0 +1,18 @@
+name: Validate Catalogs
+
+on:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+          bundler-cache: true
+
+      - name: Run catalog validator
+        run: bundle exec ruby tools/catalog-validator.rb
