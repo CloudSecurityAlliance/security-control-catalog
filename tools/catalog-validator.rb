@@ -9,16 +9,16 @@ catalog_list = CatalogList.new
 
 Dir.glob("catalogs/*/*/*/catalog.*") do |yaml_catalog|
   catalog = Catalog.from_path(yaml_catalog)
-  Log.debug "Exploring #{yaml_catalog}"
+  Log.notice "Exploring #{yaml_catalog}"
 
   if catalog.load
-    Log.debug "Loaded #{yaml_catalog}"
+    Log.notice "Loaded #{yaml_catalog}"
   else
     Log.fatal "Failed to load #{yaml_catalog}"
   end
 
   if catalog.validate
-    Log.debug "Validated #{yaml_catalog}"
+    Log.notice "Validated #{yaml_catalog}"
   else
     Log.fatal "Failed to validate #{yaml_catalog}"
   end
@@ -27,7 +27,9 @@ Dir.glob("catalogs/*/*/*/catalog.*") do |yaml_catalog|
 end
 
 if catalog_list.validate_mappings
-  Log.debug "Validated mappings accross catalogs"
+  Log.notice "Validated mappings accross catalogs"
 else
   Log.fatal "Could not validate mappings accross catalogs"
 end
+
+Log.notice "Done"
