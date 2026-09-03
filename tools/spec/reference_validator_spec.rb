@@ -1,0 +1,198 @@
+require 'spec_helper'
+
+RSpec.describe ReferenceValidator do
+  around(:each) do |example|
+    Dir.mktmpdir do |dir|
+      @dir = dir
+      example.run
+    end
+  end
+
+  def write_yaml(filename, content_hash)
+    path = File.join(@dir, filename)
+    FileUtils.mkdir_p(File.dirname(path))
+    File.write(path, content_hash.to_yaml)
+    path
+  end
+
+  def control(id)
+    { 'id' => id, 'class' => 'control', 'title' => id }
+  end
+
+  def make_catalog(content_hash)
+    path    = write_yaml('catalog.yaml', content_hash)
+    catalog = Catalog.new(path, organizaton: 'test.org', name: 'test', version: '1.0')
+    catalog.load
+    catalog
+  end
+
+  def validator_for(content_hash)
+    ReferenceValidator.new(make_catalog(content_hash))
+  end
+
+  def base_content(components: [], **extra)
+    {
+      'name'       => 'Test',
+      'acronym'    => 'T',
+      'version'    => '1.0',
+      'url'        => 'https://example.com',
+      'components' => components
+    }.merge(extra)
+  end
+
+  # ── no cross-references ──────────────────────────────────────────────────────
+
+  describe '#validate' do
+    it 'returns true for a catalog with no questionnaire, guidelines, or mappings' do
+      validator = validator_for(base_content)
+      expect(validator.validate).to be true
+    end
+
+    # ── questionnaire references ───────────────────────────────────────────────
+
+    context 'assessment_questionnaire references' do
+      it 'returns true when all control_ids exist in the catalog' do
+        content = base_content(
+          components: [control('A-01')],
+          'assessment_questionnaire' => {
+            'questions' => [{ 'control_id' => 'A-01', 'question' => 'Does it?' }]
+          }
+        )
+        expect(validator_for(content).validate).to be true
+      end
+
+      it 'returns false when a control_id does not exist' do
+        content = base_content(
+          'assessment_questionnaire' => {
+            'questions' => [{ 'control_id' => 'MISSING', 'question' => 'Does it?' }]
+          }
+        )
+        expect(validator_for(content).validate).to be false
+      end
+
+      it 'calls log_with_chain for an unknown control_id' do
+        content = base_content(
+          'assessment_questionnaire' => {
+            'questions' => [{ 'control_id' => 'MISSING', 'question' => 'Does it?' }]
+          }
+        )
+        expect(Log).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
+        validator_for(content).validate
+      end
+
+      it 'skips questions without a control_id' do
+        content = base_content(
+          'assessment_questionnaire' => {
+            'questions' => [{ 'question' => 'General question without a control?' }]
+          }
+        )
+        expect(validator_for(content).validate).to be true
+      end
+    end
+
+    # ── guidelines references ──────────────────────────────────────────────────
+
+    context 'auditing_guidelines references' do
+      it 'returns true when all control_ids exist in the catalog' do
+        content = base_content(
+          components: [control('A-01')],
+          'auditing_guidelines' => {
+            'guidelines' => [{ 'control_id' => 'A-01', 'guideline' => 'Check this.' }]
+          }
+        )
+        expect(validator_for(content).validate).to be true
+      end
+
+      it 'returns false when a guidelines control_id is missing' do
+        content = base_content(
+          'auditing_guidelines' => {
+            'guidelines' => [{ 'control_id' => 'MISSING', 'guideline' => 'Check this.' }]
+          }
+        )
+        expect(validator_for(content).validate).to be false
+      end
+
+      it 'calls log_with_chain for an unknown auditing guideline control_id' do
+        content = base_content(
+          'auditing_guidelines' => {
+            'guidelines' => [{ 'control_id' => 'MISSING', 'guideline' => 'Check this.' }]
+          }
+        )
+        expect(Log).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
+        validator_for(content).validate
+      end
+    end
+
+    context 'implementation_guidelines references' do
+      it 'returns false when an implementation_guidelines control_id is missing' do
+        content = base_content(
+          'implementation_guidelines' => {
+            'guidelines' => [{ 'control_id' => 'MISSING', 'guideline' => 'Implement this.' }]
+          }
+        )
+        expect(validator_for(content).validate).to be false
+      end
+
+      it 'calls log_with_chain for an unknown implementation guideline control_id' do
+        content = base_content(
+          'implementation_guidelines' => {
+            'guidelines' => [{ 'control_id' => 'MISSING', 'guideline' => 'Implement this.' }]
+          }
+        )
+        expect(Log).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
+        validator_for(content).validate
+      end
+    end
+
+    # ── mapping source references ──────────────────────────────────────────────
+
+    context 'mapping source references' do
+      it 'returns true when all mapping source ids exist in the catalog' do
+        content = base_content(
+          components: [control('A-01')],
+          'mappings' => [{
+            'target_resource' => '/catalogs/other.org/other/1/catalog.yaml',
+            'entries' => [{ 'sources' => ['A-01'], 'targets' => [], 'gap_level' => 'Full Gap' }]
+          }]
+        )
+        expect(validator_for(content).validate).to be true
+      end
+
+      it 'returns false when a mapping source id does not exist' do
+        content = base_content(
+          'mappings' => [{
+            'target_resource' => '/catalogs/other.org/other/1/catalog.yaml',
+            'entries' => [{ 'sources' => ['MISSING'], 'targets' => [], 'gap_level' => 'Full Gap' }]
+          }]
+        )
+        expect(validator_for(content).validate).to be false
+      end
+
+      it 'calls log_with_chain for an unknown mapping source' do
+        content = base_content(
+          'mappings' => [{
+            'target_resource' => '/catalogs/other.org/other/1/catalog.yaml',
+            'entries' => [{ 'sources' => ['MISSING'], 'targets' => [], 'gap_level' => 'Full Gap' }]
+          }]
+        )
+        expect(Log).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
+        validator_for(content).validate
+      end
+
+      it 'returns true when a mapping entry has no sources' do
+        content = base_content(
+          'mappings' => [{
+            'target_resource' => '/catalogs/other.org/other/1/catalog.yaml',
+            'entries' => [{ 'sources' => [], 'targets' => [], 'gap_level' => 'Full Gap' }]
+          }]
+        )
+        expect(validator_for(content).validate).to be true
+      end
+
+      it 'returns true when there are no mappings' do
+        content = base_content
+        expect(validator_for(content).validate).to be true
+      end
+    end
+  end
+end

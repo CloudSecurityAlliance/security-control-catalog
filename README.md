@@ -38,3 +38,11 @@ bundle exec ruby tools/catalog-validator.rb
 ```
 
 Errors are reported with the file name and line number of the offending entry.
+
+### Running the tests (optional)
+
+The tools have an [RSpec](https://rspec.info/) test suite. With Ruby and Bundler installed, run:
+
+```
+bundle exec rspec tools/spec/
+```
