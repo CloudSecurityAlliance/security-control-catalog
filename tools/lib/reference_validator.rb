@@ -25,10 +25,10 @@ class ReferenceValidator
     valid = true
     questions_loc = child_loc(child_loc(locations, 'assessment_questionnaire'), 'questions')
 
-    (aq['questions'] || []).each_with_index do |q, i|
-      next unless q['control_id']
-      ref_loc = child_loc(child_loc(questions_loc, i), 'control_id')
-      valid = false unless check_ref(q['control_id'], ref_loc)
+    (aq['questions'] || []).each_with_index do |question, index|
+      next unless question['control_id']
+      ref_loc = child_loc(child_loc(questions_loc, index), 'control_id')
+      valid = false unless check_ref(question['control_id'], ref_loc)
     end
     valid
   end
@@ -70,13 +70,12 @@ class ReferenceValidator
   end
 
   def check_ref(ref_str, loc)
-    ref = Reference.parse(ref_str)
-    # Full refs pointing to another catalog are validated by CatalogList, not here.
-    return true if ref.full? && !ref.same_catalog?(catalog)
-    return true if ref.resolve?(catalog)
-
-    log_with_chain("Unknown control reference '#{ref}'", loc)
-    false
+    if catalog.includes_component_id?(ref_str)
+      true
+    else
+      log_with_chain("Unknown control reference '#{ref_str}'", loc)
+      false
+    end
   end
 
   def child_loc(loc, key)

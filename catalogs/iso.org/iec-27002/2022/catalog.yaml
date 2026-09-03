@@ -1,0 +1,303 @@
+---
+name: ISO/IEC 27002:2022 — Information security, cybersecurity and privacy protection
+  — Information security controls
+acronym: ISO 27002
+version: '2022'
+url: https://www.iso.org/standard/75652.html
+components:
+- id: '5'
+  class: section
+  title: Organizational controls
+  components:
+  - id: '5.1'
+    class: control
+    title: Policies for information security
+  - id: '5.2'
+    class: control
+    title: Information security roles and responsibilities
+  - id: '5.3'
+    class: control
+    title: Segregation of duties
+  - id: '5.4'
+    class: control
+    title: Management responsibilities
+  - id: '5.5'
+    class: control
+    title: Contact with authorities
+  - id: '5.6'
+    class: control
+    title: Contact with special interest groups
+  - id: '5.7'
+    class: control
+    title: Threat intelligence
+  - id: '5.8'
+    class: control
+    title: Information security in project management
+  - id: '5.9'
+    class: control
+    title: Inventory of information and other associated assets
+  - id: '5.10'
+    class: control
+    title: Acceptable use of information and other associated assets
+  - id: '5.11'
+    class: control
+    title: Return of assets
+  - id: '5.12'
+    class: control
+    title: Classification of information
+  - id: '5.13'
+    class: control
+    title: Labelling of information
+  - id: '5.14'
+    class: control
+    title: Information transfer
+  - id: '5.15'
+    class: control
+    title: Access control
+  - id: '5.16'
+    class: control
+    title: Identity management
+  - id: '5.17'
+    class: control
+    title: Authentication information
+  - id: '5.18'
+    class: control
+    title: Access rights
+  - id: '5.19'
+    class: control
+    title: Information security in supplier relationships
+  - id: '5.20'
+    class: control
+    title: Addressing information security within supplier agreements
+  - id: '5.21'
+    class: control
+    title: Managing information security in the information and communication technology
+      (ICT) supply chain
+  - id: '5.22'
+    class: control
+    title: Monitoring, review and change management of supplier services
+  - id: '5.23'
+    class: control
+    title: Information security for use of cloud services
+  - id: '5.24'
+    class: control
+    title: Information security incident management planning and preparation
+  - id: '5.25'
+    class: control
+    title: Assessment and decision on information security events
+  - id: '5.26'
+    class: control
+    title: Response to information security incidents
+  - id: '5.27'
+    class: control
+    title: Learning from information security incidents
+  - id: '5.28'
+    class: control
+    title: Collection of evidence
+  - id: '5.29'
+    class: control
+    title: Information security during disruption
+  - id: '5.30'
+    class: control
+    title: ICT readiness for business continuity
+  - id: '5.31'
+    class: control
+    title: Legal, statutory, regulatory and contractual requirements
+  - id: '5.32'
+    class: control
+    title: Intellectual property rights
+  - id: '5.33'
+    class: control
+    title: Protection of records
+  - id: '5.34'
+    class: control
+    title: Privacy and protection of personally identifiable information (PII)
+  - id: '5.35'
+    class: control
+    title: Independent review of information security
+  - id: '5.36'
+    class: control
+    title: Compliance with policies, rules and standards for information security
+  - id: '5.37'
+    class: control
+    title: Documented operating procedures
+- id: '6'
+  class: section
+  title: People controls
+  components:
+  - id: '6.1'
+    class: control
+    title: Screening
+  - id: '6.2'
+    class: control
+    title: Terms and conditions of employment
+  - id: '6.3'
+    class: control
+    title: Information security awareness, education and training
+  - id: '6.4'
+    class: control
+    title: Disciplinary process
+  - id: '6.5'
+    class: control
+    title: Responsibilities after termination or change of employment
+  - id: '6.6'
+    class: control
+    title: Confidentiality or non-disclosure agreements
+  - id: '6.7'
+    class: control
+    title: Remote working
+  - id: '6.8'
+    class: control
+    title: Information security event reporting
+- id: '7'
+  class: section
+  title: Physical controls
+  components:
+  - id: '7.1'
+    class: control
+    title: Physical security perimeters
+  - id: '7.2'
+    class: control
+    title: Physical entry
+  - id: '7.3'
+    class: control
+    title: Securing offices, rooms and facilities
+  - id: '7.4'
+    class: control
+    title: Physical security monitoring
+  - id: '7.5'
+    class: control
+    title: Protecting against physical and environmental threats
+  - id: '7.6'
+    class: control
+    title: Working in secure areas
+  - id: '7.7'
+    class: control
+    title: Clear desk and clear screen
+  - id: '7.8'
+    class: control
+    title: Equipment siting and protection
+  - id: '7.9'
+    class: control
+    title: Security of assets off-premises
+  - id: '7.10'
+    class: control
+    title: Storage media
+  - id: '7.11'
+    class: control
+    title: Supporting utilities
+  - id: '7.12'
+    class: control
+    title: Cabling security
+  - id: '7.13'
+    class: control
+    title: Equipment maintenance
+  - id: '7.14'
+    class: control
+    title: Secure disposal or re-use of equipment
+- id: '8'
+  class: section
+  title: Technological controls
+  components:
+  - id: '8.1'
+    class: control
+    title: User endpoint devices
+  - id: '8.2'
+    class: control
+    title: Privileged access rights
+  - id: '8.3'
+    class: control
+    title: Information access restriction
+  - id: '8.4'
+    class: control
+    title: Access to source code
+  - id: '8.5'
+    class: control
+    title: Secure authentication
+  - id: '8.6'
+    class: control
+    title: Capacity management
+  - id: '8.7'
+    class: control
+    title: Protection against malware
+  - id: '8.8'
+    class: control
+    title: Management of technical vulnerabilities
+  - id: '8.9'
+    class: control
+    title: Configuration management
+  - id: '8.10'
+    class: control
+    title: Information deletion
+  - id: '8.11'
+    class: control
+    title: Data masking
+  - id: '8.12'
+    class: control
+    title: Data leakage prevention
+  - id: '8.13'
+    class: control
+    title: Information backup
+  - id: '8.14'
+    class: control
+    title: Redundancy of information processing facilities
+  - id: '8.15'
+    class: control
+    title: Logging
+  - id: '8.16'
+    class: control
+    title: Monitoring activities
+  - id: '8.17'
+    class: control
+    title: Clock synchronisation
+  - id: '8.18'
+    class: control
+    title: Use of privileged utility programs
+  - id: '8.19'
+    class: control
+    title: Installation of software on operational systems
+  - id: '8.20'
+    class: control
+    title: Networks security
+  - id: '8.21'
+    class: control
+    title: Security of network services
+  - id: '8.22'
+    class: control
+    title: Segregation of networks
+  - id: '8.23'
+    class: control
+    title: Web filtering
+  - id: '8.24'
+    class: control
+    title: Use of cryptography
+  - id: '8.25'
+    class: control
+    title: Secure development life cycle
+  - id: '8.26'
+    class: control
+    title: Application security requirements
+  - id: '8.27'
+    class: control
+    title: Secure system architecture and engineering principles
+  - id: '8.28'
+    class: control
+    title: Secure coding
+  - id: '8.29'
+    class: control
+    title: Security testing in development and acceptance
+  - id: '8.30'
+    class: control
+    title: Outsourced development
+  - id: '8.31'
+    class: control
+    title: Separation of development, test and production environments
+  - id: '8.32'
+    class: control
+    title: Change management
+  - id: '8.33'
+    class: control
+    title: Test information
+  - id: '8.34'
+    class: control
+    title: Protection of information systems during audit testing

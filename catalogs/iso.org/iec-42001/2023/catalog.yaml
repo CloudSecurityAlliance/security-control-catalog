@@ -1,0 +1,525 @@
+name: ISO/IEC 42001:2023 — Artificial intelligence — Management system
+acronym: ISO 42001
+version: "2023"
+url: https://www.iso.org/standard/81230.html
+components:
+  - id: "4"
+    class: clause
+    title: Context of the organization
+    components:
+      - id: "4.1"
+        class: clause
+        title: Understanding the organization and its context
+      - id: "4.2"
+        class: clause
+        title: Understanding the needs and expectations of interested parties
+      - id: "4.3"
+        class: clause
+        title: Determining the scope of the AI management system
+      - id: "4.4"
+        class: clause
+        title: AI management system
+
+  - id: "5"
+    class: clause
+    title: Leadership
+    components:
+      - id: "5.1"
+        class: clause
+        title: Leadership and commitment
+      - id: "5.2"
+        class: clause
+        title: AI policy
+      - id: "5.3"
+        class: clause
+        title: Organizational roles, responsibilities and authorities
+
+  - id: "6"
+    class: clause
+    title: Planning
+    components:
+      - id: "6.1"
+        class: clause
+        title: Actions to address risks and opportunities
+        components:
+          - id: "6.1.1"
+            class: clause
+            title: General
+          - id: "6.1.2"
+            class: clause
+            title: AI risk assessment
+          - id: "6.1.3"
+            class: clause
+            title: AI risk treatment
+          - id: "6.1.4"
+            class: clause
+            title: AI system impact assessment
+      - id: "6.2"
+        class: clause
+        title: AI objectives and planning to achieve them
+      - id: "6.3"
+        class: clause
+        title: Planning of changes
+
+  - id: "7"
+    class: clause
+    title: Support
+    components:
+      - id: "7.1"
+        class: clause
+        title: Resources
+      - id: "7.2"
+        class: clause
+        title: Competence
+      - id: "7.3"
+        class: clause
+        title: Awareness
+      - id: "7.4"
+        class: clause
+        title: Communication
+      - id: "7.5"
+        class: clause
+        title: Documented information
+        components:
+          - id: "7.5.1"
+            class: clause
+            title: General
+          - id: "7.5.2"
+            class: clause
+            title: Creating and updating documented information
+          - id: "7.5.3"
+            class: clause
+            title: Control of documented information
+
+  - id: "8"
+    class: clause
+    title: Operation
+    components:
+      - id: "8.1"
+        class: clause
+        title: Operational planning and control
+      - id: "8.2"
+        class: clause
+        title: AI risk assessment
+      - id: "8.3"
+        class: clause
+        title: AI risk treatment
+      - id: "8.4"
+        class: clause
+        title: AI system impact assessment
+
+  - id: "9"
+    class: clause
+    title: Performance evaluation
+    components:
+      - id: "9.1"
+        class: clause
+        title: Monitoring, measurement, analysis and evaluation
+      - id: "9.2"
+        class: clause
+        title: Internal audit
+        components:
+          - id: "9.2.1"
+            class: clause
+            title: General
+          - id: "9.2.2"
+            class: clause
+            title: Internal audit programme
+      - id: "9.3"
+        class: clause
+        title: Management review
+        components:
+          - id: "9.3.1"
+            class: clause
+            title: General
+          - id: "9.3.2"
+            class: clause
+            title: Management review inputs
+          - id: "9.3.3"
+            class: clause
+            title: Management review results
+
+  - id: "10"
+    class: clause
+    title: Improvement
+    components:
+      - id: "10.1"
+        class: clause
+        title: Continual improvement
+      - id: "10.2"
+        class: clause
+        title: Nonconformity and corrective action
+
+  - id: A
+    class: annex
+    title: "Annex A (normative) — Controls for organizations providing AI systems"
+    components:
+      - id: A.2
+        class: section
+        title: Policies for AI
+        components:
+          - id: A.2.2
+            class: control
+            title: AI policy
+          - id: A.2.3
+            class: control
+            title: Alignment with other organizational policies
+          - id: A.2.4
+            class: control
+            title: Review of the AI policy
+
+      - id: A.3
+        class: section
+        title: Internal organization
+        components:
+          - id: A.3.2
+            class: control
+            title: AI roles and responsibilities
+
+      - id: A.4
+        class: section
+        title: Resources for AI systems
+        components:
+          - id: A.4.2
+            class: control
+            title: Resource documentation
+          - id: A.4.3
+            class: control
+            title: Data resources
+          - id: A.4.4
+            class: control
+            title: Tooling resources
+          - id: A.4.5
+            class: control
+            title: System and computing resources
+          - id: A.4.6
+            class: control
+            title: Human resources
+
+      - id: A.5
+        class: section
+        title: Assessing impacts of AI systems
+        components:
+          - id: A.5.2
+            class: control
+            title: AI system impact assessment process
+          - id: A.5.3
+            class: control
+            title: Documentation of AI system impact assessments
+          - id: A.5.4
+            class: control
+            title: Assessing AI system impact on individuals or groups of individuals
+          - id: A.5.5
+            class: control
+            title: Assessing societal impacts of AI systems
+
+      - id: A.6
+        class: section
+        title: AI system life cycle
+        components:
+          - id: A.6.1
+            class: subsection
+            title: Risk assessment for AI systems
+            components:
+              - id: A.6.1.2
+                class: control
+                title: Objectives for responsible development of AI system
+              - id: A.6.1.3
+                class: control
+                title: Processes for responsible design and development of AI systems
+          - id: A.6.2
+            class: subsection
+            title: AI system development
+            components:
+              - id: A.6.2.1
+                class: control
+                title: Technical robustness and security
+              - id: A.6.2.2
+                class: control
+                title: AI system requirements and specification
+              - id: A.6.2.3
+                class: control
+                title: Documentation of AI system design and development
+              - id: A.6.2.4
+                class: control
+                title: AI system verification and validation
+              - id: A.6.2.5
+                class: control
+                title: AI system deployment
+              - id: A.6.2.6
+                class: control
+                title: AI system operation and monitoring
+              - id: A.6.2.7
+                class: control
+                title: AI system technical documentation
+              - id: A.6.2.8
+                class: control
+                title: AI system recording of event logs
+          - id: A.6.3
+            class: subsection
+            title: Planning of AI-specific controls
+            components:
+              - id: A.6.3.2
+                class: control
+                title: Planning of AI-specific controls
+
+      - id: A.7
+        class: section
+        title: Data for AI systems
+        components:
+          - id: A.7.2
+            class: control
+            title: Data for development and enhancement of AI system
+          - id: A.7.3
+            class: control
+            title: Acquisition of data
+          - id: A.7.4
+            class: control
+            title: Quality of data for AI systems
+          - id: A.7.5
+            class: control
+            title: Data provenance
+          - id: A.7.6
+            class: control
+            title: Data preparation
+
+      - id: A.8
+        class: section
+        title: Stakeholders
+        components:
+          - id: A.8.2
+            class: control
+            title: System documentation and information for users
+          - id: A.8.3
+            class: control
+            title: External reporting
+          - id: A.8.4
+            class: control
+            title: Communication of incidents
+          - id: A.8.5
+            class: control
+            title: Information for interested parties
+
+      - id: A.9
+        class: section
+        title: Responsible use of AI systems
+        components:
+          - id: A.9.2
+            class: control
+            title: Processes for responsible use of AI systems
+          - id: A.9.3
+            class: control
+            title: Objectives for responsible use of AI system
+          - id: A.9.4
+            class: control
+            title: Intended use of the AI system
+
+      - id: A.10
+        class: section
+        title: Third parties
+        components:
+          - id: A.10.2
+            class: control
+            title: Allocating responsibilities
+          - id: A.10.3
+            class: control
+            title: Suppliers
+          - id: A.10.4
+            class: control
+            title: Customers
+
+  - id: B
+    class: annex
+    title: "Annex B (normative) — Controls for organizations using AI systems"
+    components:
+      - id: B.2
+        class: section
+        title: Policies for AI
+        components:
+          - id: B.2.1
+            class: control
+            title: Organizational objectives for responsible AI
+          - id: B.2.2
+            class: control
+            title: AI policy
+          - id: B.2.3
+            class: control
+            title: Alignment with other organizational policies
+          - id: B.2.4
+            class: control
+            title: Review of the AI policy
+
+      - id: B.3
+        class: section
+        title: Internal organization
+        components:
+          - id: B.3.2
+            class: control
+            title: AI roles and responsibilities
+          - id: B.3.3
+            class: control
+            title: Reporting of concerns
+
+      - id: B.4
+        class: section
+        title: Resources for AI systems
+        components:
+          - id: B.4.2
+            class: control
+            title: Resource documentation
+          - id: B.4.3
+            class: control
+            title: Data resources
+          - id: B.4.4
+            class: control
+            title: Tooling resources
+          - id: B.4.5
+            class: control
+            title: System and computing resources
+          - id: B.4.6
+            class: control
+            title: Human resources
+
+      - id: B.5
+        class: section
+        title: Assessing impacts of AI systems
+        components:
+          - id: B.5.1
+            class: control
+            title: AI system risk assessment and treatment
+          - id: B.5.2
+            class: control
+            title: AI system impact assessment process
+          - id: B.5.3
+            class: control
+            title: Documentation of AI system impact assessments
+          - id: B.5.4
+            class: control
+            title: Assessing AI system impact on individuals or groups of individuals
+          - id: B.5.5
+            class: control
+            title: Assessing societal impacts of AI systems
+
+      - id: B.6
+        class: section
+        title: AI system life cycle
+        components:
+          - id: B.6.1
+            class: subsection
+            title: AI system development
+            components:
+              - id: B.6.1.2
+                class: control
+                title: Objectives for responsible development of AI system
+              - id: B.6.1.3
+                class: control
+                title: Processes for responsible design and development of AI systems
+              - id: B.6.1.4
+                class: control
+                title: Accountability and human oversight mechanisms
+          - id: B.6.2
+            class: subsection
+            title: AI system operation
+            components:
+              - id: B.6.2.1
+                class: control
+                title: Technical robustness and security
+              - id: B.6.2.2
+                class: control
+                title: AI system requirements and specification
+              - id: B.6.2.3
+                class: control
+                title: Documentation of AI system design and development
+              - id: B.6.2.4
+                class: control
+                title: AI system verification and validation
+              - id: B.6.2.5
+                class: control
+                title: AI system deployment
+              - id: B.6.2.6
+                class: control
+                title: AI system operation and monitoring
+              - id: B.6.2.7
+                class: control
+                title: AI system technical documentation
+              - id: B.6.2.8
+                class: control
+                title: AI system recording of event logs
+
+      - id: B.7
+        class: section
+        title: Data for AI systems
+        components:
+          - id: B.7.1
+            class: subsection
+            title: Monitoring and management of AI system data
+            components:
+              - id: B.7.1.1
+                class: control
+                title: Monitoring and review of AI system behavior
+              - id: B.7.1.2
+                class: control
+                title: Incident management for AI systems
+          - id: B.7.2
+            class: control
+            title: Data for development and enhancement of AI system
+          - id: B.7.3
+            class: control
+            title: Acquisition of data
+          - id: B.7.4
+            class: control
+            title: Quality of data for AI systems
+          - id: B.7.5
+            class: control
+            title: Data provenance
+          - id: B.7.6
+            class: control
+            title: Data preparation
+
+      - id: B.8
+        class: section
+        title: Stakeholders
+        components:
+          - id: B.8.2
+            class: control
+            title: System documentation and information for users
+          - id: B.8.3
+            class: control
+            title: External reporting
+          - id: B.8.4
+            class: control
+            title: Communication of incidents
+          - id: B.8.5
+            class: control
+            title: Information for interested parties
+
+      - id: B.9
+        class: section
+        title: Responsible use of AI systems
+        components:
+          - id: B.9.2
+            class: control
+            title: Processes for responsible use of AI systems
+          - id: B.9.3
+            class: control
+            title: Objectives for responsible use of AI system
+          - id: B.9.4
+            class: control
+            title: Intended use of the AI system
+
+      - id: B.10
+        class: section
+        title: Third parties
+        components:
+          - id: B.10.1
+            class: control
+            title: Scope of third-party relationships
+          - id: B.10.2
+            class: control
+            title: Allocating responsibilities
+          - id: B.10.3
+            class: control
+            title: Suppliers
+          - id: B.10.4
+            class: control
+            title: Customers

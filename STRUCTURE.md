@@ -158,37 +158,11 @@ There are many places where references to component are needed, for example each
 reference a component that corresponds to a control. Mappings will reference both components in a source framework 
 and in a destination framework. 
 
-A component reference can have two forms: a **short reference** and a **fully qualified reference**.
+A component reference is simply the `id` of the component within the current control framework/version.
+Because component identifiers are required to be unique within a framework, there is no ambiguity about
+which component is referenced, as long as the context (framework/version) is clear.
 
-The **short reference** simply corresponds to the `id` of the component within the current control framework/version, 
-defined by the current framework/version repository tree. Because component identifiers are required to be unique 
-within a framework, there is no ambiguity about which component is referenced, as long as the context is clear in 
-terms of framework/version. 
-
-The **fully qualified reference** is constructed by concatenating:
-
-1. The path to the `catalog.yaml` file in the repository, prefixed with `/`.
-2. The identifiers (`id` values) of all the components needed to reach the referenced component, each separated with a '/', starting from the most high-level component down to the referenced component itself.
-
-When no identifier is present for part 2, the component reference is considered as a reference to the catalog as a 
-whole.
-
-For example, given the CCM catalog in the example above, the following two component references correspond to the same
-component, namely control 'A&A-03', in the context of the CCM 4.1:
-
-- A&A-03
-- /catalogs/cloudsecurityalliance.org/ccm/4.1/A&A/A&A-03
-
-Additionally:
-
-- The 'A&A' domain has the following fully qualified reference: `/catalogs/cloudsecurityalliance.org/ccm/4.1/A&A`
-- The CCM 4.1 catalog has the following fully qualified reference: `/catalogs/cloudsecurityalliance.org/ccm/4.1`
-
-In almost all cases, using a short reference is the right choice. Fully qualified references are only needed in
-cases where context is required, such as in the description of sources and destination control frameworks in 
-mappings.
-
-> Note: Fully qualified references were inspired by the SecID construction proposed in the CSA STIX extension discussion. 
+For example, given the CCM catalog in the example above, the following is a valid component reference: `A&A-03`.
 
 ## Catalog content
 
@@ -668,14 +642,14 @@ In a `catalog.yaml` file, the current framework is the implicit source. `source_
 when needed (e.g. in a reverse-mapping file). The YAML structure takes inspiration from the legacy CCM repository
 with some important differences:
 
-- The destination mapping framework is referenced by a fully qualified reference that must correspond to an existing catalog in the SCC.
+- The destination mapping framework is referenced by a catalog path that must correspond to an existing catalog in the SCC.
 - The `gap_level` field retains the CSA gap vocabulary: `No Gap`, `Partial Gap`, and `Full Gap`.
 - More than one control can be specified as the source of a mapping via the `sources` list.
 
 Fields at the mapping-set level:
 
-- `target_resource` (required): fully qualified reference to the destination catalog.
-- `source_resource` (optional): fully qualified reference to the source catalog. Defaults to the enclosing catalog.
+- `target_resource` (required): path to the destination catalog (e.g. `/catalogs/europa.eu/ai-act/2024/catalog.yaml`).
+- `source_resource` (optional): path to the source catalog. Defaults to the enclosing catalog.
 - `name` (optional): human-readable name of the target framework.
 - `note` (optional): free-text note providing context for the mapping set (e.g. scope limitations).
 - `entries` (required): the list of individual mapping entries.

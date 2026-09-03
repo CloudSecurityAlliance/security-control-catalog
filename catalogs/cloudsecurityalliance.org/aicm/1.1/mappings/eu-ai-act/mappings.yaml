@@ -1052,8 +1052,8 @@ entries:
 - sources:
   - GRC-15
   targets:
-  - Article 14
-  - Article 15
+  - Article 14
+  - Article 15
   - Article 17
   gap_level: No Gap
   analysis: The EU AI Act fully covers processes, procedures, and technical measures for oversight, compliance with regulatory requirements, risk-based oversight context (organizational risk management), evaluation, and assessment of oversight effectiveness.

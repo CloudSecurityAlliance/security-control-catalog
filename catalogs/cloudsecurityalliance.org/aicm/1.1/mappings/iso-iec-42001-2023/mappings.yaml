@@ -1,48 +1,25 @@
 ---
-target_resource: "/catalogs/iso.org/iec-42001/2023/catalog.yaml"
+target_resources:
+  iso42001: "/catalogs/iso.org/iec-42001/2023/catalog.yaml"
+  iso27001: "/catalogs/iso.org/iec-27001/2022/catalog.yaml"
+  iso27002: "/catalogs/iso.org/iec-27002/2022/catalog.yaml"
 name: ISO/IEC 42001:2023
 entries:
 - sources:
   - A&A-01
-  targets:
-  - '42001: 9.2.1 General - Internal audit'
-  - '42001: 9.2.2 Internal audit program'
-  - '42001: 9.3 Management Review'
-  - '42001: A.2.2 AI policy'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.2.4 Review of the AI policy'
-  - '27001: 9.3 Management Review'
-  - '27001: 9.2.1 General - Internal Audit'
-  - '27001: 9.2.2 Internal audit programme'
-  - '27001: A.5.1 Policies for information security'
-  - '27002: 5.1 Policies for information security'
+  targets: []
   gap_level: No Gap
   analysis: "Fully Aligned if 42001 is complemented by 27001 \nand 27002."
   addendum: N/A
 - sources:
   - A&A-02
-  targets:
-  - '42001: 9.2.1 General  -  Internal audit'
-  - '42001: 9.2.2 Internal audit program'
-  - '27001: A.5.35 Independent review of information security'
-  - '27001: A.5.36 Compliance with policies rules and standards for information security'
-  - '27002: 5.35 Independent review of information security'
-  - '27002: 5.36 Compliance with policies rules and standards for information security'
+  targets: []
   gap_level: No Gap
   analysis: "Fully Aligned if 42001 is complemented by 27001 \nand 27002."
   addendum: N/A
 - sources:
   - A&A-03
-  targets:
-  - '42001: 9.2.1 General - Internal audit'
-  - '42001: 9.2.2 Internal audit program'
-  - '42001: 10.2 Nonconformity'
-  - '27001: 9.2.1 General - Internal audit'
-  - '27001: 9.2.2 Internal audit programme'
-  - '27001: A.5.35 Independent review of information security'
-  - '27001: A.5.36 Compliance with policies rules and standards for information security'
-  - '27002: 5.35 Independent review of information security'
-  - '27002: 5.36 Compliance with policies rules and standards for information security'
+  targets: []
   gap_level: Partial Gap
   analysis: "The combined coverage of ISO/IEC 42001, 27001, \nand 27002 fully satisfies
     A&A-03, with both proactive \nrisk-based planning and independent assurance \nmechanisms
@@ -58,48 +35,26 @@ entries:
     Until these enhancements are added, 42001 on its own presents a Partial Gap, which is closed when supplemented by ISO/IEC 27001 and 27002.
 - sources:
   - A&A-04
-  targets:
-  - '42001: 8.2.1(a) Compliance with legal and regulatory requirements'
-  - '42001: 9.2.1 General'
-  - '27001: 9.2.1 General'
-  - '27001: A 5.31 Legal statutory regulatory and contractual requirements'
-  - '27002: 5.31 Legal statutory regulatory and contractual requirements'
+  targets: []
   gap_level: No Gap
   analysis: "Fully Aligned if 42001 is complemented by 27001 \nand 27002."
   addendum: N/A
 - sources:
   - A&A-05
-  targets:
-  - '42001: 9.2.1 General'
-  - '42001: 9.2.2 Internal Audit Programme'
-  - '42001: 10.1 Non-Conformity and Corrective Action'
-  - '42001: 10.2 Continual Improvement'
-  - '27001: 9.2.1 General'
-  - '27001: 9.2.2 Internal audit programme'
+  targets: []
   gap_level: No Gap
   analysis: Fully Aligned if 42001 is complemented by 27001.
   addendum: N/A
 - sources:
   - A&A-06
-  targets:
-  - '42001: 9.2.1 General'
-  - '42001: 9.2.2 Internal audit programme'
-  - '42001: 9.3.2 Management Review Inputs'
-  - '42001: 9.3.3 Management Review Results'
-  - '42001: 10.2: Non-conformity and Corrective action'
-  - '27001: 9.2.2 Internal audit programme'
-  - '27001: 10.2 Nonconformity and corrective action'
+  targets: []
   gap_level: No Gap
   analysis: Fully Aligned if 42001 is complemented by 27001.
   addendum: N/A
 - sources:
   - AIS-01
   targets:
-  - '42001: B.6.1.3'
-  - '42001: A.6.2.1'
-  - '42001: Clause A.6'
-  - '27001: A.5.1'
-  - '27001: A.8.25'
+  - iso42001:A.6
   gap_level: Partial Gap
   analysis: "This is identified as a Partial gap because the \nprimary controls that
     fully match AIS-01 can be \nfound in 27001: A.5.1 and A.8.25 while the \n42001
@@ -115,13 +70,7 @@ entries:
     practices."
 - sources:
   - AIS-02
-  targets:
-  - '42001: 6.1.2'
-  - '42001: B.6.2.2'
-  - '42001: B.7.2'
-  - 27001:6.1.2
-  - 27001:6.1.3
-  - '27001: A.8.26'
+  targets: []
   gap_level: Partial Gap
   analysis: "The goal is to demonstrate ISO/IEC 42001 as the \nprimary standard, which
     contains a gap for \nAIS‑02.\nOnly the combination of 42001 + 27001 fully \ncovers
@@ -138,10 +87,7 @@ entries:
 - sources:
   - AIS-03
   targets:
-  - '42001: 9.1'
-  - '42001: B.6.2.6'
-  - '27001: 9.1'
-  - '27701: 5.7.1'
+  - iso27001:5.7.1
   gap_level: No Gap
   analysis: "Fully Aligned.\n42001: 9.1 – Monitoring, measurement, \nanalysis and
     evaluation, is fully aligned at the \nmanagement system level — ensuring \nmeasurable
@@ -149,17 +95,7 @@ entries:
   addendum: N/A
 - sources:
   - AIS-04
-  targets:
-  - '42001: B.6.1.3'
-  - '42001: B.6.2.3'
-  - '42001: A.6.2.4'
-  - '42001: A.6.2.5'
-  - '42001: A.6.2.6'
-  - '27001: A.8.25'
-  - '27001: A.8.27'
-  - '27001: A.8.28'
-  - '27001: A.8.29'
-  - '27001: A.8.30'
+  targets: []
   gap_level: Partial Gap
   analysis: "ISO/IEC 42001 provides strong support for \nAIS‑04 through controls that
     cover all lifecycle \nstages (design, validation, deployment, and \noperation).
@@ -170,13 +106,7 @@ entries:
     organizational \nsecurity and risk objectives."
 - sources:
   - AIS-05
-  targets:
-  - '42001: B.6.2.4'
-  - '27001: A.8.29'
-  - '27001: A.8.26'
-  - '27001: A.8.33'
-  - '27001: A.5.10'
-  - '27002: A.8.29 & A.8.33'
+  targets: []
   gap_level: Partial Gap
   analysis: "ISO/IEC 42001 lacks AI-specific requirements to test \nsecurity implications
     of prompts, models, or inference \nAPIs.\n\nNo control in either 27001 or 42001
@@ -188,16 +118,7 @@ entries:
     goals."
 - sources:
   - AIS-06
-  targets:
-  - '42001: 8.2'
-  - '42001: 8.3'
-  - '42001: 8.4'
-  - '42001: B.6.2.5'
-  - '42001: B.6.2.6'
-  - '27001: A.8.9'
-  - '27001: A.5.31'
-  - '27001: A.5.32'
-  - '27001: A.8.32'
+  targets: []
   gap_level: Partial Gap
   analysis: "42001 alone clearly covers secure & compliant \nAI system deployment
     through B.6.2.5, and \nsupports it with lifecycle & risk‑based planning \nclauses.\nEnsures
@@ -214,11 +135,7 @@ entries:
     \nof environments, record‑keeping for \ncompliance, and encouragement of \nautomation."
 - sources:
   - AIS-07
-  targets:
-  - '42001: B.6.2.4'
-  - '42001: A.6.2.6'
-  - '42001: A.8.4'
-  - '27001: A.8.8'
+  targets: []
   gap_level: Partial Gap
   analysis: "42001 is supportive, but not prescriptive.\nNo AI-specific or automation-enforced
     remediation \ncontrol in 42001.\n\nISO/IEC 27001:2022 fully satisfies AIS-07 through
@@ -227,16 +144,7 @@ entries:
   addendum: "A dedicated AI-app vulnerability management \ncontrol."
 - sources:
   - AIS-08
-  targets:
-  - '42001: 6.1 - Actions to address risks and opportunities'
-  - '27001: 6.1 - Actions to address risks and opportunities'
-  - '27001: A.5.15 - Access control'
-  - '27001: A.5.20 - Addressing information security within supplier agreements'
-  - '27001: A.5.21 Managing information security in the information and communication
-    technology (ICT) supply chain'
-  - '27001: A.8.21 - Security of network services'
-  - '27001: A.8.24 - Use of cryptography'
-  - '27001: A.8.26 - Application security requirements'
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     Only Clause 6.1 is weakly related from a risk perspective. There is no dedicated API security control in ISO/IEC 42001, which creates a partial gap.
@@ -246,11 +154,10 @@ entries:
 - sources:
   - AIS-09
   targets:
-  - '42001:  A.6.2.4 / B.6.2.4 – AI system verification and validation'
-  - '42001: A.7.4 / B.7.4 – Quality of data for AI systems'
-  - '42001: A7.6 – Data preparation'
-  - '42001: B6.2.3 Technical measures for AI reliability and resilience'
-  - '42001: A8.26 – Application security requirements'
+  - iso42001:A.6.2.4
+  - iso42001:B.6.2.4
+  - iso42001:A.7.4
+  - iso42001:B.7.4
   gap_level: Partial Gap
   analysis: |-
     The 42001 controls mapped collectively support the intent of AIS‑08, but none of them explicitly require or specify:
@@ -267,14 +174,10 @@ entries:
 - sources:
   - AIS-10
   targets:
-  - '42001: A.6.2.4 / B.6.2.4 - AI system verification and validation'
-  - '42001: A.6.2.6 – AI system operation and monitoring'
-  - '42001: B.6.2.6 – Monitoring and evaluation'
-  - '42001: B.6.2.1 – Technical robustness & security'
-  - '42001: A.7.4 / B.7.4 - Quality of data for AI systems'
-  - '27001: A.8.11 Data masking'
-  - '27001: A.8.26 – Application security requirements'
-  - '27001: A.8.29 – Security testing'
+  - iso42001:A.6.2.4
+  - iso42001:B.6.2.4
+  - iso42001:A.7.4
+  - iso42001:B.7.4
   gap_level: No Gap
   analysis: |-
     42001 controls A.6.2.4, A.6.2.6, and B.6.2.6 fully satisfy AIS‑09 as they address both pre-deployment and post-deployment output validation.
@@ -284,15 +187,7 @@ entries:
   addendum: N/A
 - sources:
   - AIS-11
-  targets:
-  - '42001: A.6.1.3 Processes for responsible AI system design and development'
-  - '42001: A.6.2.2 AI system requirements and specification'
-  - '42001: A.6.2.3 Documentation of AI system design and development'
-  - '42001: A.6.2.5 AI system deployment'
-  - '42001: A.6.2.7 AI system technical documentation'
-  - '27001: 8.26 Application security requirements'
-  - '27001: 8.27 Secure system architecture and engineering principles'
-  - '27001: A.5.18 Access rights'
+  targets: []
   gap_level: Partial Gap
   analysis: "ISO/IEC 42001 alone is a partial gap as it supports \nsecure design and
     deployment, but lacks specificity \non agent isolation/security boundaries.\n27001
@@ -304,13 +199,8 @@ entries:
 - sources:
   - AIS-12
   targets:
-  - '42001: A.4.4 - Tooling resources'
-  - '42001: A 6.2.3 - AI system design'
-  - '42001: A 6.2.4 - AI system verification and validation'
-  - '27001: A.5.18 - Access rights'
-  - '27001: A.8.4 - Access to source code'
-  - '27001: A.8.25 - Secure development life cycle'
-  - '27001: A.8.28 - Secure coding'
+  - iso42001:A.6.2.3
+  - iso42001:A.6.2.4
   gap_level: Partial Gap
   analysis: "ISO 42001 controls help ensure design, \ndevelopment, and testing are
     accountable and \ndocumented, but they do not specify or require: \nVersion control
@@ -321,17 +211,7 @@ entries:
 - sources:
   - AIS-13
   targets:
-  - '42001: 5.2 - AI policy'
-  - '42001: A 6.2.2'
-  - '42001: A.6.2.3'
-  - '42001: B.6.2.5 - AI system deployment'
-  - '42001: B.6.2.6 - AI system operation and monitoring'
-  - '27001: A.8.9 - Configuration management'
-  - '27001: A.5.15 - Access control'
-  - '27001: A.8.8 - Management of technical vulnerabilities'
-  - '27001: A.8.15 - Logging'
-  - '27001: A.8.16 - Monitoring activities'
-  - '27001: A.8.31 - Separation of development test and production environments'
+  - iso42001:A.6.2.2
   gap_level: Partial Gap
   analysis: "AIS-13 Implement sandboxing techniques to execute AI tools and plugins
     in isolated environments to prevent unintended interactions with critical systems
@@ -352,16 +232,7 @@ entries:
     can support.
 - sources:
   - AIS-14
-  targets:
-  - '42001: 5.2 - AI policy'
-  - '42001: B.2.2 - AI policy'
-  - '42001: B.2.3 - Alignment with other organizational policies'
-  - '42001: A.6.2 - AI System life cycle'
-  - '27001: A.8.10 Information deletion'
-  - '27001: A.8.12 Data leakage prevention'
-  - '27001: A.8.24 Use of cryptography'
-  - '27001: A.8.26 Application security requirements'
-  - '27001: A.8.27 - Secure system architecture and engineering principles'
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     ISO 42001 does not specifically speak to the AIS-13 topic of "protect cache in GenAI". It only indirectly supports cache protections through life cycle framing; lacks technical specificity.
@@ -370,9 +241,7 @@ entries:
     cache data.
 - sources:
   - AIS-15
-  targets:
-  - 'ISO 42001: A.6.2.3 - Documentation of AI system design and development'
-  - 'ISO 27001: A.8.27 - Secure system architecture and engineering principles'
+  targets: []
   gap_level: Partial Gap
   analysis: "AIS-15 Implement mechanisms enabling the model to clearly distinguish
     user-provided input instructions from data and system instructions (e.g., system
@@ -386,24 +255,14 @@ entries:
     Design-time separation of concerns enforced through interfaces, APIs, or instruction schema.
 - sources:
   - BCR-01
-  targets:
-  - '42001: A.2.2'
-  - '42001: A.2.3'
-  - '42001: A.2.4'
-  - '27001: A.5.30'
+  targets: []
   gap_level: No Gap
   analysis: Fully aligned
   addendum: N/A
 - sources:
   - BCR-02
   targets:
-  - '42001: All A.10 (to ensure feedback of stakeholders on risks)'
-  - '42001: A.2.2 AI policy'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.2.4 Review of the AI policy'
-  - '42001: 5.1 Leadership and commitment'
-  - '42001: 7.1 Resources'
-  - '42001: 8.2 AI risk assessment'
+  - iso42001:A.10
   gap_level: Partial Gap
   analysis: "Through A.8.2, the standard addresses AI-specific risk \nand impact assessment.
     It supports integration with \nbusiness continuity through policy alignment and
@@ -417,11 +276,7 @@ entries:
     upon significant \nchanges in the AI environment."
 - sources:
   - BCR-03
-  targets:
-  - '42001: A.4.2 Documented Information Resources'
-  - 42001 A.4.5 System and computing resources
-  - '27001: A.5.30 - ICT readiness for business continuity'
-  - '27001: A.7.5 - Protecting against physical and environmental threats'
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     42001 provides enabling context, but does not establish continuity strategies on its own. Controls are supportive, not directly fulfilling. A.4.2 and A.4.5 support operational readiness, but do not require continuity or recovery planning.
@@ -434,25 +289,19 @@ entries:
     Include mention of AI-specific disruptions (e.g., failure of models, pipelines, APIs) impacting business continuity.
 - sources:
   - BCR-04
-  targets:
-  - '42001: A.4 Resources for AI systems'
-  - '27001: A.5.30 ICT readiness for business continuity'
+  targets: []
   gap_level: No Gap
   analysis: Fully aligned
   addendum: N/A
 - sources:
   - BCR-05
-  targets:
-  - 'ISO 42001: A.4.2 (Resource documentation)'
-  - 'ISO 42001: A.4.3 (Data resources)'
-  - 'ISO 42001: A.4.4 (Tooling resources)'
+  targets: []
   gap_level: No Gap
   analysis: "Full alignment between the AICM BCR-05 \ncontrol and ISO 42001."
   addendum: N/A
 - sources:
   - BCR-06
-  targets:
-  - ISO 27001 A.5.30 (ICT readiness for business continuity)
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     BCR-06 Exercise and test business continuity and operational resilience plans at least annually or upon significant changes.
@@ -464,44 +313,33 @@ entries:
 - sources:
   - BCR-07
   targets:
-  - 'All 42001: A.8.5'
-  - 'All 42001: A.10'
+  - iso42001:A.8.5
+  - iso42001:A.10
   gap_level: No Gap
   analysis: "Full alignment between the AICM BCR-07 \ncontrol and ISO 42001."
   addendum: N/A
 - sources:
   - BCR-08
-  targets:
-  - '42001: A.4.3 (Data resources)'
-  - '27001: A.8.13 (Information backup)'
+  targets: []
   gap_level: No Gap
   analysis: "Full alignment between the AICM BCR-08 \ncontrol and ISO 42001 plus ISO
     27001."
   addendum: N/A
 - sources:
   - BCR-09
-  targets:
-  - 'ISO 42001: A.4.2 (Resource documentation)'
-  - 'ISO 42001: A.4.3 (Data resources)'
-  - 'ISO 42001: A.4.4 (Tooling resources)'
-  - ISO 27001 A.5.30 (ICT readiness for business continuity)
+  targets: []
   gap_level: No Gap
   analysis: Fully aligned
   addendum: N/A
 - sources:
   - BCR-10
-  targets:
-  - 'ISO 42001: A.10.2 (Allocating responsibilities)'
-  - 'ISO 27001: A.5.30 (ICT readiness for business continuity)'
-  - 'ISO 27001: A.5.5 (Contact with authorities)'
+  targets: []
   gap_level: No Gap
   analysis: Fully Aligned
   addendum: N/A
 - sources:
   - BCR-11
-  targets:
-  - No ISO 42001 mapping.
-  - '27001: A.8.14 (Redundancy of information processing facilities)'
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     BCR-11 Supplement business-critical equipment with redundant equipment independently located at a reasonable minimum distance in accordance with applicable industry standards.
@@ -514,35 +352,22 @@ entries:
 - sources:
   - CCC-01
   targets:
-  - '42001: A.6.2.3 Documentation of AI system design and development'
-  - '42001: Clause 6.3 Planning changes'
-  - '42001: Clause 8.1 Operational planning and control'
-  - '42001: B.6 AI system life cycle'
-  - '42001: B.6.1.3 Processes for responsible design and development of AI systems'
-  - '42001: B.6.2.7 AI system technical documentation'
-  - '42001: A.6.2.6 AI system operation and monitoring'
-  - '27001: A.5.1 Policies for information security'
-  - '27001: A.8.32 Change management'
+  - iso42001:6.3
+  - iso42001:8.1
   gap_level: No Gap
   analysis: Fully aligned
   addendum: N/A
 - sources:
   - CCC-02
-  targets:
-  - '42001: A.6.2.4 - AI system verification and validation'
-  - '42001: A.6.2.3 - Documentation of AI system design and development'
-  - '42001: A.6.2.7 - AI system technical documentation'
-  - '42001: A.6.2.5 - AI system deployment'
-  - '42001: B.6.1.3 - Processes for responsible design and development of AI systems'
+  targets: []
   gap_level: No Gap
   analysis: Fully Aligned
   addendum: N/A
 - sources:
   - CCC-03
   targets:
-  - '42001: Clause 6.3 Planning of changes'
-  - '42001: Clause 8.1 Operational planning and control'
-  - '42001: A.10.2 Allocating responsibilities'
+  - iso42001:6.3
+  - iso42001:8.1
   gap_level: Partial Gap
   analysis: "CCC-03 Implement a technology-driven change management procedure to manage
     the risks associated with applying changes to assets, owned, controlled or used
@@ -555,23 +380,14 @@ entries:
 - sources:
   - CCC-04
   targets:
-  - '42001: Clause 8.1 Operational planning and control'
-  - '42001: A.10.2 Allocating responsibilities'
-  - '27001: A.5.15 Access control'
-  - '27001: A.7.2 Physical entry'
-  - '27001: A.8.9 Configuration management'
-  - '27001: A.8.19 Installation of software on operational systems'
-  - '27001: A.8.20 Networks security'
-  - '27001: A.8.32 Change management'
+  - iso42001:8.1
   gap_level: No Gap
   analysis: Fully Aligned.
   addendum: N/A
 - sources:
   - CCC-05
   targets:
-  - '42001: Clause 8.1 Operational planning and control'
-  - '42001: A.10.2 Allocating responsibilities'
-  - '42001: A.10.4 Customers'
+  - iso42001:8.1
   gap_level: Partial Gap
   analysis: |-
     CCC-05 Include provisions limiting changes directly impacting AICs owned environments/tenants to explicitly authorized requests within service level agreements between CSPs and AICs.
@@ -582,13 +398,8 @@ entries:
 - sources:
   - CCC-06
   targets:
-  - '42001: Clause 6.3 Planning of changes'
-  - '42001: Clause 8.1 Operational planning and control'
-  - '42001: A.6.2.2 AI system requirements and specification'
-  - '42001: 6.2.3 – Risk treatment'
-  - '42001: 6.2.6 – Operation & monitoring'
-  - '27001: A.8.32 Change management'
-  - '27001: A.8.9 Configuration Management'
+  - iso42001:6.3
+  - iso42001:8.1
   gap_level: Partial Gap
   analysis: |-
     CCC-06 Establish change management baselines for all relevant authorized changes on organization assets.
@@ -610,12 +421,8 @@ entries:
 - sources:
   - CCC-07
   targets:
-  - '42001: Clause 9.1 - monitoring including deviating changes from baseline'
-  - '42001: Clause 7.4 - for notification of deviated changes'
-  - '42001: A.6.2.6 AI system operation and monitoring'
-  - '42001: B.7.1.1 - Monitoring and review of AI system behavior'
-  - '27001: A.8.32 Change management'
-  - '27001: A.8.9 Establish & maintain baseline configuration'
+  - iso42001:9.1
+  - iso42001:7.4
   gap_level: Partial Gap
   analysis: "None of the ISO 42001 (and ISO 27001) fully \nsatisfy CCC‑07 on their
     own because they \ndon’t explicitly mandate proactive notification \nor automated
@@ -625,27 +432,25 @@ entries:
 - sources:
   - CCC-08
   targets:
-  - '42001: Clause 6.3 Planning of changes'
-  - '42001: Clause 8.1 Operational planning and control'
-  - '42001: Clause 10.2 Nonconformity and corrective action'
+  - iso42001:6.3
+  - iso42001:8.1
+  - iso42001:10.2
   gap_level: No Gap
   analysis: Fully Aligned.
   addendum: N/A
 - sources:
   - CCC-09
   targets:
-  - '42001: Clause 6.3 Planning of changes'
-  - '42001: Clause 8.1 Operational planning and control'
-  - '42001: Clause 10.2 Nonconformity and corrective action'
+  - iso42001:6.3
+  - iso42001:8.1
+  - iso42001:10.2
   gap_level: No Gap
   analysis: Fully Aligned.
   addendum: N/A
 - sources:
   - CEK-01
   targets:
-  - No Mapping for ISO 42001
-  - '27001: Annex A Control A.8.24'
-  - '27001: A.8.24'
+  - iso27001:A.8.24
   gap_level: Partial Gap
   analysis: ISO 42001 has controls set neither for cryptography nor for encryption
     but Annex A Control A.8.24 in ISO 27001:2022 and A.8.24 in ISO 27002:2022 mentioned
@@ -658,10 +463,7 @@ entries:
     with ISO 27001 & ISO 27002
 - sources:
   - CEK-02
-  targets:
-  - No Mapping for ISO 42001
-  - 'ISO 27002: 5.2'
-  - '8.24'
+  targets: []
   gap_level: Partial Gap
   analysis: "No specific control defines cryptographic roles and responsibilities
     for AI systems. \nISO 27002: Control 5.2 (Information security roles and responsibilities)
@@ -676,10 +478,7 @@ entries:
     (5.2, 8.24). This addresses the gap in AI-specific cryptographic governance.
 - sources:
   - CEK-03
-  targets:
-  - No Mapping for ISO 42001
-  - ISO 27001:2022  A.8.24
-  - ISO 27002:2022  A.8.24
+  targets: []
   gap_level: Partial Gap
   analysis: "ISO 42001: No specific control mandates cryptographic protection for
     data at-rest and in-transit or requires certified libraries in AI systems. \n\nISO
@@ -696,10 +495,7 @@ entries:
     AI-specific data security needs.
 - sources:
   - CEK-04
-  targets:
-  - No Mapping for ISO 42001
-  - ISO 27001:2022  A.8.24
-  - ISO 27002:2022  A.8.24
+  targets: []
   gap_level: Partial Gap
   analysis: "ISO 42001: No specific control in ISO 42001:2023 mandates selecting encryption
     algorithms based on data classification, risks, and usability for AI systems.
@@ -717,11 +513,7 @@ entries:
     needs.
 - sources:
   - CEK-05
-  targets:
-  - No Mapping for ISO 42001
-  - 'ISO 27001: A.8.32'
-  - 'ISO 27002: 8.32'
-  - '8.24'
+  targets: []
   gap_level: Partial Gap
   analysis: "ISO 42001: No specific control in ISO 42001:2023 addresses a change management
     procedure for cryptographic, encryption, or key management technologies in AI
@@ -740,11 +532,7 @@ entries:
     applicability.
 - sources:
   - CEK-06
-  targets:
-  - No Mapping for ISO 42001
-  - 'ISO 27001: A.8.32'
-  - 'ISO 27002: 8.32'
-  - '8.24'
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     ISO 42001: No specific control in ISO 42001:2023 addresses managing changes to cryptographic systems, including downstream effects, residual risk, cost, or benefits analysis in AI systems.
@@ -760,12 +548,7 @@ entries:
 - sources:
   - CEK-07
   targets:
-  - No Mapping for ISO 42001
-  - 'ISO 27001: A.8.24'
-  - Clause 6.1
-  - 'ISO 27002: 8.24'
-  - '5.1'
-  - '5.7'
+  - iso42001:6.1
   gap_level: Partial Gap
   analysis: "ISO 42001: ISO 42001:2023 includes a risk management framework for AI
     systems (Clause 6, Risk management), covering risk assessment, treatment, context,
@@ -787,10 +570,7 @@ entries:
     focus and comprehensive risk management provisions.
 - sources:
   - CEK-08
-  targets:
-  - No Mapping for ISO 42001
-  - 'ISO 27001: A.8.24'
-  - 'ISO 27002: 8.24'
+  targets: []
   gap_level: Partial Gap
   analysis: "ISO 42001: ISO 42001:2023 focuses on AI management systems and includes
     general security considerations (e.g., Clause 6 for risk management, Annex A for
@@ -818,13 +598,7 @@ entries:
 - sources:
   - CEK-09
   targets:
-  - No Mapping for ISO 42001
-  - 'ISO 27001: A.8.24'
-  - A.12.7.1
-  - Clause 9.2
-  - 'ISO 27002: 8.24'
-  - 12.7.1
-  - '8.34'
+  - iso42001:9.2
   gap_level: Partial Gap
   analysis: "ISO 42001: ISO 42001:2023 includes general auditing provisions (Clause
     9.1, Monitoring, measurement, analysis and evaluation; Clause 9.2, Internal audit)
@@ -853,10 +627,7 @@ entries:
     post-event triggers.
 - sources:
   - CEK-10
-  targets:
-  - No Mapping for ISO 42001
-  - 'ISO 27001: A.8.24'
-  - 'ISO 27002: 8.24'
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     ISO 42001: ISO 42001:2023 does not specifically address the generation of cryptographic keys, nor does it mandate the use of industry-accepted cryptographic libraries, algorithm strength, or random number generators for AI systems. General security controls exist (e.g., Annex A), but nothing matches CEK-10’s specificity.
@@ -873,10 +644,7 @@ entries:
     ISO 27002 (8.24) for AI-specific cryptographic precision.
 - sources:
   - CEK-11
-  targets:
-  - No Mapping for ISO 42001
-  - 'ISO 27001: A.8.24'
-  - 'ISO 27002: 8.24'
+  targets: []
   gap_level: Partial Gap
   analysis: "ISO 42001: ISO 42001:2023 focuses on AI management systems and includes
     general security requirements (e.g., Clause 6 for risk management, Annex A for
@@ -905,9 +673,7 @@ entries:
 - sources:
   - CEK-12
   targets:
-  - No Mapping for ISO 42001
-  - 'ISO 27001: No Mapping'
-  - 'ISO 27002: Control 8.24'
+  - iso27002:8.24
   gap_level: Partial Gap
   analysis: "ISO 42001: ISO 42001:2023 does not specifically address key rotation,
     cryptoperiods, or provisions for considering risks of information disclosure and
@@ -931,10 +697,7 @@ entries:
     ISO 27001 (A.8.24) and ISO 27002 (8.24) for AI-specific key lifecycle management.
 - sources:
   - CEK-13
-  targets:
-  - No Mapping for ISO 42001
-  - 'ISO 27001: A.8.24'
-  - 'ISO 27002: 8.24'
+  targets: []
   gap_level: Partial Gap
   analysis: "ISO 42001: No specific control for key revocation/removal with these
     conditions. \n\nISO 27001: Annex A.8.24 (Use of cryptography) implies key management,
@@ -950,10 +713,7 @@ entries:
     ISO 27001 (A.8.24) and ISO 27002 (8.24).
 - sources:
   - CEK-14
-  targets:
-  - No Mapping for ISO 42001
-  - 'ISO 27001: A.8.24'
-  - 'ISO 27002: 8.24'
+  targets: []
   gap_level: Partial Gap
   analysis: "ISO 42001: No specific control for key destruction or HSM revocation.
     \n\nISO 27001: Annex A.8.24 (Use of cryptography) covers key management, implying
@@ -968,10 +728,7 @@ entries:
     requirements, enhancing ISO 27001 (A.8.24) and ISO 27002 (8.24).
 - sources:
   - CEK-15
-  targets:
-  - No Mapping for ISO 42001
-  - 'ISO 27001: A.8.24'
-  - 'ISO 27002: 8.24'
+  targets: []
   gap_level: Partial Gap
   analysis: "ISO 42001: No specific control for pre-activated key states.\n\nISO 27001:
     Annex A.8.24 (Use of cryptography) addresses key management but does not specify
@@ -985,10 +742,7 @@ entries:
     27001 (A.8.24) and ISO 27002 (8.24).
 - sources:
   - CEK-16
-  targets:
-  - No Mapping for ISO 42001
-  - 'ISO 27001: A.8.24'
-  - 'ISO 27002: 8.24'
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     ISO 42001: No specific control for key state transitions or suspension.
@@ -1003,10 +757,7 @@ entries:
     ISO 27001 (A.8.24) and ISO 27002 (8.24).
 - sources:
   - CEK-17
-  targets:
-  - No Mapping for ISO 42001
-  - 'ISO 27001: A.8.24'
-  - 'ISO 27002: 8.24'
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     ISO 42001: No specific control for key deactivation at expiration.
@@ -1021,12 +772,7 @@ entries:
     27002 (8.24).
 - sources:
   - CEK-18
-  targets:
-  - No Mapping for ISO 42001
-  - 'ISO 27001: A.8.24'
-  - A.8.2.1
-  - 'ISO 27002: 8.24'
-  - '8.4'
+  targets: []
   gap_level: Partial Gap
   analysis: "ISO 42001: No specific control for archiving keys with least privilege.
     \n\nISO 27001: Annex A.8.24 (Use of cryptography) and A.8.2.1 (Access control
@@ -1041,10 +787,7 @@ entries:
     (A.8.24, A.8.2.1) and ISO 27002 (8.24, 8.4).
 - sources:
   - CEK-19
-  targets:
-  - No Mapping for ISO 42001
-  - 'ISO 27001: A.8.24'
-  - 'ISO 27002: 8.24'
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     ISO 42001: No specific control for managing compromised keys in this manner.
@@ -1060,11 +803,7 @@ entries:
 - sources:
   - CEK-20
   targets:
-  - No Mapping for ISO 42001
-  - 'ISO 27001: A.8.24'
-  - Clause 6.1.2
-  - 'ISO 27002: 8.24'
-  - '5.7'
+  - iso42001:6.1.2
   gap_level: Partial Gap
   analysis: |-
     ISO 42001: No specific control for this risk assessment of key control loss.
@@ -1080,12 +819,7 @@ entries:
     5.7).
 - sources:
   - CEK-21
-  targets:
-  - No Mapping for ISO 42001
-  - 'ISO 27001: A.8.24'
-  - A.12.4.1
-  - 'ISO 27002: 8.24'
-  - 12.4.1
+  targets: []
   gap_level: Full Gap
   analysis: "ISO 42001: No specific control for tracking/reporting cryptographic materials
     and status changes.\n\nISO 27001: Annex A.8.24 (Use of cryptography) and A.12.4.1
@@ -1104,35 +838,14 @@ entries:
     12.4.1) with AI-specific inventory and status management
 - sources:
   - DCS-01
-  targets:
-  - '27001: A.5.1 Policies for information security'
+  targets: []
   gap_level: Partial Gap
   addendum: There is no physical security policy element in ISO 42001, but ISO 27001
     does cover this topic clearly, and includes "and reviewed at planned intervals
     and if significant changes occur."
 - sources:
   - DCS-02
-  targets:
-  - '42001: A.2.2 AI Policy'
-  - '42001: A.2.4 Review of AI Policy'
-  - '42001: A.4.2 Resource documentation'
-  - '42001: A.4.3 Data Resources'
-  - '42001: A.4.4 Tooling Resources'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: 7.5 (7.5.1 to 7.5.3) Documentation Information'
-  - '27001: A.5.1 Policies for information security'
-  - '27001: A.5.4 Management responsibilities'
-  - '27001: A.5.11 Return of assets'
-  - '27001: A.5.37 Documented operating procedures'
-  - '27001: A.6.7 Remote working'
-  - '27001: A.7.10 - Storage media'
-  - '27001: A.7.14 - Secure disposal or re-use of equipment'
-  - '27001: A.8.10 - Information deletion'
-  - '27002: 5.1 Policies for information security'
-  - '27002: 5.4 Management responsibilities'
-  - '27002: 5.11 Return of assets'
-  - '27002: 7.10 - Storage media'
-  - '27002: 7.14 - Secure disposal or re-use of equipment'
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     The gap covered across ISO 42001 + 27001/27002.
@@ -1144,36 +857,7 @@ entries:
     27001 A.7.14 and A.8.10.
 - sources:
   - DCS-03
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.4.2 Resource Documentation'
-  - '27001: 5.1 Leadership and Commitment'
-  - '27001: 5.2 Policy'
-  - '27001: 7.3 Awareness'
-  - '27001: 7.4 Communication'
-  - '27001: 7.5 (7.5.1 to 7.5.3) Documentation Information'
-  - '27001: 9.1 Monitoring measurement analysis and evaluation'
-  - '27001: 9.3 Management review'
-  - '27001: A.5.1 Policies for information security'
-  - '27001: A.5.4 Management responsibilities'
-  - '27001: A.5.14 Information transfer'
-  - '27001: A.5.36 Compliance with policies rules and standards for information security'
-  - '27001: A.5.37 Documented operating procedures'
-  - '27001: A.7.8 Equipment siting and protection'
-  - '27001: A.7.9 Security of assets off-premises'
-  - '27001: A.7.10 Storage media'
-  - '27001: A7.13 Equipment maintenance'
-  - '27001: A7.14 Secure disposal or re-use of equipment'
-  - '27002: 5.1 Policies for information security'
-  - '27002: 5.4 Management responsibilities'
-  - '27002: 5.14 Information transfer'
-  - '27002: 5.36 Compliance with policies rules and standards for information security'
-  - '27002: 5.37 Documented operating procedures'
-  - '27002: 7.8 Equipment siting and protection'
-  - '27002: 7.9 Security of assets off-premises'
-  - '27002: 7.10 Storage media'
-  - '27002: 7.13 Equipment maintenance'
-  - '27002: 7.14 Secure disposal or re-use of equipment'
+  targets: []
   gap_level: Partial Gap
   analysis: ISO 42001, ISO 27001/2 does not specifically require written or cryptographically
     verifiable authorization.
@@ -1181,27 +865,7 @@ entries:
     authorization for such requests.
 - sources:
   - DCS-04
-  targets:
-  - '42001: A.2.2 AI Policy'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.2.4 Review of the AI Policy'
-  - '27001: 5.1 Leadership and Commitment'
-  - '27001: 5.2 Policy'
-  - '27001: 7.3 Awareness'
-  - '27001: 7.4 Communication'
-  - '27001: 7.5 (7.5.1 to 7.5.3) Documentation Information'
-  - '27001: 9.1 Monitoring measurement analysis and evaluation'
-  - '27001: 9.3 Management review'
-  - '27001: A.5.1 Policies for information security'
-  - '27001: A.5.4 Management responsibilities'
-  - '27001: A.7.1 Physical security perimeters'
-  - '27001: A.7.2 Physical entry'
-  - '27001: A.7.1 Securing offices rooms and facilities'
-  - '27001: A.7.4 Physical security monitoring'
-  - '27002: 7.1 Physical Security perimeters'
-  - '27002: 7.2 Physical entry'
-  - '27002: 7.3 Securing offices rooms and facilities'
-  - '27002: 7.4 Physical security monitoring'
+  targets: []
   gap_level: Partial Gap
   analysis: "ISO 42001 is a partial match as it provides \ngovernance-only support,
     and not physical \nsecurity. So it does not satisfy DCS-03 on its own \nand is
@@ -1216,28 +880,7 @@ entries:
     of these controls"
 - sources:
   - DCS-05
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.4.2 Resource Documentation'
-  - '27001: 5.1 Leadership and Commitment'
-  - '27001: 5.2 Policy'
-  - '27001: 7.3 Awareness'
-  - '27001: 7.4 Communication'
-  - '27001: 7.5 (7.5.1 to 7.5.3) Documentation Information'
-  - '27001: 9.1 Monitoring measurement analysis and evaluation'
-  - '27001: 9.3 Management review'
-  - '27001: A.5.1 Policies for information security'
-  - '27001: A.5.4 Management responsibilities'
-  - '27001: A.5.14 Information Transfer'
-  - '27001: A.5.36 Compliance with policies rules and standards for information security'
-  - '27001: A.5.37 Documented operating procedures'
-  - '27001: A.7.10 - Storage media'
-  - '27002: 5.1 - Policies for Information Security'
-  - '27002: 5.14 - Information transfer'
-  - '27002: 5.36 Compliance with policies rules and standards for information security'
-  - '27002: 5.37 Documented Operating procedures'
-  - '27002: 7.10 Storage Media'
-  - '27002: 7.9 – Equipment security'
+  targets: []
   gap_level: Partial Gap
   analysis: "ISO 42001 is partially relevant because it does \nnot contain any control
     that explicitly addresses \nthe physical transportation of media, nor does it
@@ -1252,126 +895,49 @@ entries:
     \nthese procedures."
 - sources:
   - DCS-06
-  targets:
-  - '42001: 6.1.2 AI Risk Assessment'
-  - '42001: A.4.2 Resource documentation'
-  - '42001: A.4.3 Data resources'
-  - '42001: A.4.4 Tooling resources'
-  - '42001: A.4.5 System and computing resources'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: 6.1.2 Information security risk assessment'
-  - '27001: A.5.9 Inventory of information and other associated assets'
-  - '27001: A.5.12 - Classification of information'
-  - '27001: A.5.37 - Documented operating procedures'
-  - '27001: A.5.29 - Information security during disruption'
-  - '27002: 5.9 Inventory of information and other associated assets'
-  - '27002: 5.12 - Classification of information'
-  - '27002: 5.37 - Documented operating procedures'
-  - '27002: 5.29 - Information Security during disruption'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - DCS-07
-  targets:
-  - '42001: A.4.2 Resource documentation'
-  - '42001: A.4.3 Data resources'
-  - '42001: A.4.4 Tooling resources'
-  - '42001: A.4.5 System and computing resources'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: A.5.9 - inventory of information and other associated assets'
-  - '27002: 5.9 - Inventory of information and other associated assets'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - DCS-08
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.4.2 Resource Documentation'
-  - '27001: A.7.1 - Physical security perimeters'
-  - '27001: A.7.2 Physical entry'
-  - '27001: A.7.1 Securing offices rooms and facilities'
-  - '27001: A.7.4 Physical security monitoring'
-  - '27002: 7.1 - Physical security perimeters'
-  - '27002: 7.2 Physical entry'
-  - '27002: 7.3 Securing offices rooms and facilities'
-  - '27002: 7.4 Physical security monitoring'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - DCS-09
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.6.2.6 AI System Operation and Monitoring'
-  - '27001: A.8.1 - User endpoint devices'
-  - '27001: A.8.5 - Secure authentication'
-  - '27001: A.8.16 - Monitoring activities'
-  - '27001: A.8.20 - Network security'
-  - '27002: 8.1 - User endpoint devices'
-  - '27002: 8.5 - Secure Authentication'
-  - '27002: 8.16 - Monitoring activities'
-  - '27002: 8.20 - Network security'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - DCS-10
-  targets:
-  - '42001: 42001: 8.1 Operational Planning and Control'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: A.7.1 Physical security perimeters'
-  - '27001: A.7.2 - Physical entry'
-  - '27001: A.7.3 Securing offices rooms and facilities'
-  - '27001: A.7.4 Physical security monitoring'
-  - '27002: 7.1 Physical Security perimeters'
-  - '27002: 7.2 (a b) - Physical entry'
-  - '27002: 7.3 Securing offices rooms and facilities'
-  - '27002: 7.4 Physical security monitoring'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - DCS-11
-  targets:
-  - '42001: 8.1 Operational Planning and Control'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: A.7.4 - Physical security monitoring'
-  - '27002: 7.4 - Physical security monitoring'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - DCS-12
-  targets:
-  - '42001: A.4.6 Human Resource'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: 7.5 Protecting against physical and environmental threats'
-  - '27001: A.5.24 - Information security incident management planning and preparation'
-  - '27001: A.6.3 - Information security awareness education and training'
-  - '27001: A.6.8 - Information security event reporting'
-  - '27002: 5.24 (d e) - Information security incident management planning and preparation'
-  - '27002: A.6.3 Information security awareness education and training'
-  - '27002: 6.8 (e) - Information security event reporting'
-  - '27002: 7.5 Protecting against physical and environmental threats'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - DCS-13
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: 6.1.3 AI Risk Treatment'
-  - '42001: A.4.5 System and computing resources'
-  - '27001: A.5.1 Policies for information security'
-  - '27001: A.5.36 Compliance with policies rules and standards for information security'
-  - '27001: A.5.37 Documented operating procedures'
-  - '27001: A.7.12 Cabling Security'
-  - '27001: A.5.1 Policies for information security'
-  - '27002: 5.36 Compliance with policies rules and standards for information security'
-  - '27001: A.5.37 Documented operating procedures'
-  - '27002: 7.12 - Cabling Security'
+  targets: []
   gap_level: No Gap
   analysis: "ISO 42001 A.2.3 does provide coverage of policies and procedures, in
     that new policies and procedures can be established in order to provide alignment
@@ -1396,15 +962,7 @@ entries:
   addendum: N/A
 - sources:
   - DCS-14
-  targets:
-  - '42001: B.4.5 System and computing resources'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: A.7.5 Protecting against physical and environmental threats'
-  - '27001: A.7.8 - Equipment siting and protection'
-  - '27001: A.7.9 - Security of assets off-premises'
-  - '27002: 7.5 Protecting against physical and environmental threats'
-  - '27002: 7.8 (c e) - Equipment siting and protection'
-  - '27002: 7.9 (b) - Security of assets off-premises'
+  targets: []
   gap_level: No Gap
   analysis: ISO 42001 does not directly address physical security, such as environmental
     control systems. This standard will most likely not be updated to include because
@@ -1415,18 +973,7 @@ entries:
   addendum: N/A
 - sources:
   - DCS-15
-  targets:
-  - '42001: 8.1 Operational Planning and Control'
-  - '42001: 8.2 AI Risk Assessment'
-  - '42001: 8.3 AI Risk Treatment'
-  - '42001: 8.4 AI System Impact Assessment'
-  - '42001: 9.1 Monitoring'
-  - Measurement
-  - Analysis and Evaluation
-  - '42001: A.4.5 System and computing resources'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: A.7.11 Supporting utilities'
-  - '27002: 7.11 Supporting utilities'
+  targets: []
   gap_level: No Gap
   analysis: ISO 42001 A.2.3 can support alignment with implementing security activities
     (including activities related to utility services) based on the updates of policies
@@ -1435,16 +982,7 @@ entries:
   addendum: N/A
 - sources:
   - DCS-16
-  targets:
-  - '42001: A.4.2 Resource Documentation'
-  - '42001: A.4.5 System and computing resources'
-  - '42001: A.5.4 Assessing AI Systems Impact on Individuals or Groups of individuals'
-  - '42001: A.5.5 Assessing societal impacts of AI systems'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: A.7.5 - Protecting against physical and environmental threats'
-  - '27001: A.7.8 - Equipment siting and protection'
-  - '27002: 7.5 - Protecting against physical and environmental threats'
-  - '27002: 7.8 - Equipment siting and protection'
+  targets: []
   gap_level: No Gap
   analysis: ISO 42001 A.2.3 can support alignment with implementing security activities
     (including activities related to business-critical equipment away' from high risk
@@ -1470,45 +1008,13 @@ entries:
 - sources:
   - DSP-01
   targets:
-  - '42001: A.2.2 AI Policy'
-  - '42001: A.2.4 Review of AI Policy'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.4.3 Data Resources'
-  - '42001: A.7.2 Data for development and enhancement of AI system'
-  - '42001: A.7.2 Acquisition of data'
-  - '27001: 5.1 Policies for information security'
-  - '27001: 7.3 Awareness'
-  - '27001: 7.4 Communication'
-  - '27001: 7.5 Documented Information (7.5.1 to 7.5.3)'
-  - ISO 42001 A7.6 (Data preparation)
-  - '27001: 9.1 Monitoring measurement analysis and evaluation'
-  - '27001: 9.3 Management review (9.3.1 to 9.3.3)'
-  - '27001: A.5.1 Policies for information security'
-  - '27001: A.5.4 - Management responsibilities'
-  - '27001: A.5.10 - Acceptable use of information and other associated assets'
-  - '27001: A.5.12 - Classification of information'
-  - '27001: A.5.34 - Privacy and protection of personal identifiable information'
-  - '27001: A.5.37 - Documented operating procedures'
-  - '27002: 5.1 - Policies for information security'
-  - '27002: 5.4 - Management responsibilities'
-  - '27002: 5.10 - Acceptable use of information and other associated assets'
-  - '27002: 5.12 - Classification of information'
-  - '27002: 5.34 - Privacy and protection of personal identifiable information'
-  - '27002: 5.37 - Documented operating procedures'
+  - iso42001:A.7.6
   gap_level: No Gap
   analysis: Fully Aligned.
   addendum: N/A
 - sources:
   - DSP-02
-  targets:
-  - '42001: A.4.3 Data Resources'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: A.7.10 - Storage media'
-  - '27001: A.7.14 - Secure disposal or re-use of equipment'
-  - '27001: A.8.10 - Information deletion'
-  - '27002: 7.10 Secure reuse or disposal'
-  - '27002: 7.14 - Secure disposal or re-use of equipment'
-  - '27002: 8.10 - Information deletion'
+  targets: []
   gap_level: Partial Gap
   analysis: "Although deletion is stated, there is no \nmention in the ISO standards
     toward \nensuring data is not recoverable."
@@ -1516,39 +1022,19 @@ entries:
     of the DSP-02 control."
 - sources:
   - DSP-03
-  targets:
-  - '42001: A.4.3 Data Resources'
-  - '42001: A.7.3 Acquisition of Data'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: A.5.9 - Inventory use of information and other associated assets'
-  - '27001: A.8.12 - Data leakage prevention (DLP)'
-  - '27002: 5.9 - Inventory use of information and other associated assets'
-  - '27002: 8.12 - Data leakage prevention (DLP)'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - DSP-04
-  targets:
-  - '42001: A.4.3 Data Resources'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.5.2 AI system impact assessment process'
-  - '42001: A.7.3 Acquisition of data'
-  - '27001: A.5.12 - Classification of information'
-  - '27002: 5.12 - Classification of information'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - DSP-05
-  targets:
-  - '42001: 7.5.2 Creating and updating documented information'
-  - '42001: A.4.2 Resource Documentation'
-  - '42001: A.4.3 Data Resources'
-  - '42001: A.7.2 Data for development and enhancement of AI system'
-  - '42001: A.7.3 Acquisition of data'
-  - '42001: A.7.5 Data provenance'
-  - '27001: 7.5.2 Creating and Updating'
+  targets: []
   gap_level: Partial Gap
   analysis: ISO 42001 does not specifically require review of data flow diagrams at
     defined intervals or at least annually.
@@ -1556,13 +1042,7 @@ entries:
     after any change should be introduced in ISO 42001.
 - sources:
   - DSP-06
-  targets:
-  - '42001: 7.5.2 Creating and updating documented information'
-  - '42001: A.4.3 Data resources'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - 27001 A.5.1
-  - '27001: A.5.9 - Inventory of information and other associated assets'
-  - '27002: 5.9 - Inventory of information and other associated assets'
+  targets: []
   gap_level: Partial Gap
   analysis: ISO 42001 does not specifically require documenting and updating ownership
     and stewardship of all documented personal and sensitive data.
@@ -1570,328 +1050,108 @@ entries:
     of all documented personal and sensitive data at defined intervals.
 - sources:
   - DSP-07
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.6.1.3 Processes for trustworthy AI system design and development'
-  - '42001: A.6.2.2 AI system requirements and specification'
-  - '42001: A.6.2.5 AI system deployment'
-  - '42001: A.6.2.7 AI system technical documentation'
-  - '42001: A.7.2 Data for development and enhancement of AI system'
-  - '42001: A.7.5 Data provenance'
-  - '27001: A.5.8 Information security in project management'
-  - '27001: A.5.21 Managing information security in the information and communication
-    (ICT) supply chain'
-  - '27001: A.8.25  Secure development life cycle'
-  - '27001: A.8.26 Application security requirements'
-  - '27001: A.8.27 Secure system architecture and engineering principles'
-  - '27001: A.8.28 Secure coding'
-  - '27001: A.8.29 Security testing in development and acceptance'
-  - '27001: A.8.30 Outsourced development'
-  - '27001: A.8.31 Separation of development test and production environment'
-  - '27001: A.8.32 Change management'
-  - '27001: A.8.33 Test information'
-  - '27002: 5.8 Information security in project management'
-  - '27002: 5.21 Managing information security in the information and communication
-    (ICT) supply chain'
-  - '27002: 8.25  Secure development life cycle'
-  - '27002: 8.26 Application security requirements'
-  - '27002: 8.27 Secure system architecture and engineering principles'
-  - '27002: 8.28 Secure coding'
-  - '27002: 8.29 Security testing in development and acceptance'
-  - '27002: 8.30 Outsourced development'
-  - '27002: 8.31 Separation of development test and production environment'
-  - '27002: 8.32 Change management'
-  - '27002: 8.33 Test information'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - DSP-08
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.5.4 Assessing AI system impact on individuals or groups of individuals'
-  - '42001: A.6.1.3 Processes for trustworthy AI system design and development'
-  - '42001: A.6.2.2 AI system requirements and specification'
-  - '42001: A.6.2.5 AI system deployment'
-  - '42001: A.6.2.7 AI system technical documentation'
-  - '42001: A.7.2 Data for development and enhancement of AI system'
-  - '42001: A.9.3 Objectives for responsible use of AI system'
-  - '42001: A.7.3 Acquisition of data'
-  - '27001: A.5.34 - Privacy and protection of personal identifiable information (PII)'
-  - '27001: A.8.11 - Data masking'
-  - '27002: 5.34 - Privacy and protection of personal identifiable information (PII)'
-  - '27002: 8.11 - Data masking'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - DSP-09
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.5.2 AI system impact assessment process'
-  - '42001: A.5.3 Documentation of AI system impact assessments'
-  - '42001: A.5.4 Assessing AI system impact on individuals or groups of individuals'
-  - '42001: A.7.5 Data Provenance'
-  - '27001: 6.1.1 General - Planning'
-  - '27001: 8.2 - Information security risk assessment'
-  - '27001: 8.3 - Information security risk treatment'
-  - '27001: A.5.34 - Privacy and protection of personal identifiable information (PII)'
-  - '27002: 5.34 - Privacy and protection of personal identifiable information (PII)'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - DSP-10
-  targets:
-  - '42001: A.2.2 AI Policy'
-  - '42001: A.2.4. Review of AI Policy'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.7.3 Acquisition of data'
-  - '27001: A.5.1 Policies for information security'
-  - '27001: A.5.14 - Information transfer'
-  - '27001: A.5.36 - Monitor Compliance'
-  - '27001: A.5.37 Documented operating procedures'
-  - '27001: A.7.10 - Storage media'
-  - '27002: 5.1 Policies for information security'
-  - '27002: 5.14 - Information transfer'
-  - '27002: 5.37 Documented operating procedures'
-  - '27002: 7.10 - Storage media'
+  targets: []
   gap_level: No Gap
   analysis: "Full Alignment between DSP-10 and \nISO 42001, complemented by 27001
     and \n27002."
   addendum: N/A
 - sources:
   - DSP-11
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.8.2 System documentation and information for users'
-  - '27001: A.5.34 Privacy and protection of personal identifiable information (PII)'
-  - '27002: 5.34 Privacy and protection of personal identifiable information (PII)'
+  targets: []
   gap_level: No Gap
   analysis: "Full Alignment between DSP-11 and \nISO 42001, complemented by 27001
     \nand 27002."
   addendum: N/A
 - sources:
   - DSP-12
-  targets:
-  - '42001: A.7.2 Data for development and enhancement of AI system'
-  - '42001: A.7.4 Quality of data for AI systems'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: A.5.34 - Privacy and protection of personal identifiable information (PII)'
-  - '27002: 5.34 - Privacy and protection of personal identifiable information (PII)'
+  targets: []
   gap_level: No Gap
   analysis: "Full Alignment  between DSP-12 and \nISO 42001, complemented by 27001
     \nand 27002."
   addendum: N/A
 - sources:
   - DSP-13
-  targets:
-  - '42001: A.10.2 Allocating responsibilities'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: 9.1 – Monitoring and measurement'
-  - '42001: 10.2 – Corrective action for deviations in data supply chains'
-  - '27001:  A.5.14 - Information transfer'
-  - '27001: A.5.20 - Addressing information security within supplier agreement'
-  - '27001: A.8.23 – Information masking'
-  - '27001: A.5.10 – Acceptable use of information'
-  - '27001: A.5.15 – Access control'
-  - '27002: 5.14 - Information transfer'
-  - '27002: 5.20 - Addressing information security within supplier agreement'
-  - '27002: 9.4 – Access control enforcement'
-  - '27002: 8.10 – Data handling policies'
+  targets: []
   gap_level: No Gap
   analysis: "Full Alignment between DSP-13 and \nISO 42001, complemented by 27001
     \nand 27002."
   addendum: N/A
 - sources:
   - DSP-14
-  targets:
-  - '42001: A.10.3 Suppliers'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: A.5.20 - Addressing information security within supplier agreement'
-  - '27001: A.5.21 Managing information security in the information and communication
-    technology (ICT) supply chain'
-  - '27002: 5.20 - Addressing information security within supplier agreement'
-  - '27002: 5.21 Managing information security in the information and communication
-    technology (ICT) supply chain'
+  targets: []
   gap_level: No Gap
   analysis: "Full Alignment between DSP-14 and \nISO 42001, complemented by 27001
     \nand 27002."
   addendum: N/A
 - sources:
   - DSP-15
-  targets:
-  - '42001: A.6.1.2 Objectives for responsible development of AI system'
-  - '42001: A.6.1.3 Processes for responsible design and development of AI systems'
-  - '42001: 6.3.2 – AI control planning must consider environment sensitivity.'
-  - '42001: A.7.2 Data for development and enhancement of AI system.'
-  - '42001: A.7.4 Quality of data for AI systems'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: A.8.31 - Separation of development test and production environments'
-  - '27001: A.8.33 - Test information'
-  - '27001:  A.8.27 – Segregation of environments.'
-  - '27001:  A.5.11 – Protection against misuse of systems.'
-  - '27002: 8.31 Separation of development test and production environments'
-  - '27002: 8.33 Test Information'
-  - '27002: 8.28 – Environment segregation implementation.'
-  - '27002: 5.9 – Protection against misuse or unintentional data disclosure.'
+  targets: []
   gap_level: No Gap
   analysis: "Full alignment between DSP-15 and ISO \n42001, complemented by 27001
     and 27002."
   addendum: N/A
 - sources:
   - DSP-16
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.4.3 Data resources'
-  - '42001: A.5.3 Documentation of AI system impact assessments'
-  - '42001: A.6.2.8 AI system recording of event logs'
-  - '42001: A.7.4 Quality of data for AI systems'
-  - '42001: A.9.4 Intended use of the AI system'
-  - '42001: 7.5.3 Control of documented information'
-  - '27001: A.5.33 - Protection of records'
-  - '27001: A.8.10 - Information deletion'
-  - '27002: 5.33 (b) - Protection of records'
+  targets: []
   gap_level: No Gap
   analysis: "Full Alignment between DSP-16 and ISO \n42001, complemented by 27001
     and \n27002."
   addendum: N/A
 - sources:
   - DSP-17
-  targets:
-  - '42001: A.4.3 Data Resources'
-  - '42001: A.5.4 Assessing AI system impact on individuals or groups of individuals'
-  - '42001: A.5.5 Assessing Societal Impacts of AI Systems'
-  - '42001: A.7.2 Data for development and enhancement of AI system'
-  - '42001: B.7.3 Acquisition of data'
-  - '42001: A.7.4 Quality of Data for AI Systems'
-  - '42001: A.7.5 Data Provenance'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: A.5.12 Classification of information'
-  - '27001: A.5.13 Labelling of information'
-  - '27001: A.5.14 Information transfer'
-  - '27001: A.5.15 Access control'
-  - '27001: A.5.16 Identity management'
-  - '27001: A.5.17 Authentication information'
-  - '27001: A.5.18 Access rights'
-  - '27001: A.7.7 Clear desk and clear screen'
-  - '27001: A.7.10 Storage Media'
-  - '27001: A.8.11 Data masking'
-  - '27001: A.8.12 Data leakage prevention'
-  - '27002: 5.12 Classification of information'
-  - '27002: 5.13 Labelling of information'
-  - '27002: 5.14 Information transfer'
-  - '27002: 5.15 Access control'
-  - '27002: 5.16 Identity management'
-  - '27002: 5.17 Authentication information'
-  - '27002: 5.18 Access rights'
-  - '27002: 7.7 Clear desk and clear screen'
-  - '27002: 7.10 Storage Media'
-  - '27002: 8.3 Information Access Restrictions'
-  - '27002: 8.11 Data masking'
-  - '27002: 8.12 Data leakage prevention'
+  targets: []
   gap_level: No Gap
   analysis: "Full Alignment  between DSP-17 and \nISO 42001, complemented by 27001
     \nand 27002."
   addendum: N/A
 - sources:
   - DSP-18
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.8.4 Communication of incidents'
-  - '42001: A.8.5 Information for interested parties'
-  - '27001: A.5.34 - Privacy and protection of personal identifiable information (PII)'
-  - '27002: 5.34 - Privacy and protection of personal identifiable information (PII)'
+  targets: []
   gap_level: No Gap
   analysis: "Full Alignment between DSP-18 and \nISO 42001, complemented by 27001
     \nand 27002."
   addendum: N/A
 - sources:
   - DSP-19
-  targets:
-  - '42001: A.4.2 Resource Documentation'
-  - '42001: A.4.5 System and Computing Resources'
-  - '42001: A.7.5 Data provenance'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: A.5.9 - Inventory of information and other associated assets'
-  - '27001: A.8.12 - Data leakage prevention'
-  - '27001: A.8.13 - Information backup'
-  - '27002: 5.9 - Inventory of information and other associated assets'
-  - '27002: 8.12 - Data leakage prevention'
-  - '27002: 8.13 - Information backup'
+  targets: []
   gap_level: No Gap
   analysis: "Full Alignment between DSP-19 and \nISO 42001, complemented by 27001
     \nand 27002."
   addendum: N/A
 - sources:
   - DSP-20
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.4.3 Data Resources'
-  - '42001: A.5.4 Assessing AI system impact on individuals or groups of individuals'
-  - '42001: A.7.5 Data Provenance'
-  - '42001: A.8.2 System documentation and information for users'
-  - '42001: A.9.3 Objectives for responsible use of AI system'
-  - '27001: A.5.9 Inventory of Information and Other Associated Assets'
-  - '27001: A.5.12 Classification of Information'
-  - '27001: A.5.13 Labelling of Information'
-  - '27001: A.5.14 Information Transfer'
-  - '27001: A.5.19 Information Security in Supplier Relationships'
-  - '27001: A.5.28 Collection of Evidence'
-  - '27001: A.5.15 Access Control'
-  - '27001: A.8.11 Data masking'
-  - '27001: A.8.12 Data leakage prevention'
-  - '27001: A.8.15 Logging'
-  - '27001: A.8.16 Monitoring Activities'
-  - '27002: 5.9 Inventory of Information and Other Associated Assets'
-  - '27002: 5.12 Classification of Information'
-  - '27002: 5.13 Labelling of Information'
-  - '27002: 5.14 Information Transfer'
-  - '27002: 5.19 Information Security in Supplier Relationships'
-  - '27002: 5.28 Collection of Evidence'
-  - '27002: 5.15 Access Control'
-  - '27002: 8.11 Data masking'
-  - '27002: 8.12 Data leakage prevention'
-  - '27002: 8.15 Logging'
-  - '27002: 8.16 Monitoring Activities'
+  targets: []
   gap_level: No Gap
   analysis: "Full Alignment between DSP-20 and \nISO 42001, complemented by 27001
     \nand 27002."
   addendum: N/A
 - sources:
   - DSP-21
-  targets:
-  - '42001: A.6.1.2 Objectives for responsible development of AI system'
-  - '42001: A.6.2.3 Documentation of AI system design and development'
-  - '42001: A.6.2.6 AI system operation and monitoring'
-  - '42001: A.6.2.4 AI system verification and validation'
-  - '42001: A.7.3 Acquisition of data'
-  - '42001: A.7.4 Quality of data for AI system'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - DSP-22
-  targets:
-  - '42001: 4.1 Understanding the organization and its context'
-  - '42001: 6.1.4  AI System Impact Assessment'
-  - '42001: A.4.2 Resource documentation'
-  - '42001: A.4.4 Tooling resources'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: A.5.15 - Access Control'
-  - '27001: A.5.34 -Privacy and protection of personal identifiable information (PII)'
-  - '27001: A.8.5 - Secure Authentication'
-  - '27001: A.8.11 - Data masking'
-  - '27001: A.8.12 - Data leakage prevention'
-  - '27001: A.8.20 - Networks security'
-  - '27001: A.8.24 - Use of cryptography'
-  - '27002: 5.15 - Access Control'
-  - '27002: 5.34 -Privacy and protection of personal identifiable information (PII)'
-  - '27002: 8.5 - Secure Authentication'
-  - '27002: 8.11 - Data masking'
-  - '27002: 8.12 - Data leakage prevention'
-  - '27002: 8.20 - Networks security'
-  - '27002: 8.24 - Use of cryptography'
+  targets: []
   gap_level: No Gap
   analysis: "ISO 42001 A.2.3, this is applicable in \nthat this current mapping activity
     includes \nAI topics, thus, organizations may have \npolicies and procedures established
@@ -1900,36 +1160,19 @@ entries:
   addendum: N/A
 - sources:
   - DSP-23
-  targets:
-  - '42001: A.5.2 AI system impact assessment process'
-  - '42001: A.6.1.3 Processes for responsible design and development of AI systems'
-  - '42001: 6.3 Planning of changes'
-  - '42001: A.7.2 Data for development and enhancement of AI system'
-  - '42001: A.7.3 Acquisition of data'
-  - '42001: 7.5.3 Control of documented information'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - DSP-24
-  targets:
-  - '42001: A.4.3 Data Resource'
-  - '42001: A.5.5 Assessing societal impacts of AI systems'
-  - '42001: A.6.1.3 Processes for responsible design and development of AI systems'
-  - '42001: A.7.2 Data for development and enhancement of AI system'
-  - '42001: A.7.3 Acquisition of data'
-  - '42001: A.7.4 Quality of data for AI systems'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - GRC-01
-  targets:
-  - '42001: B.2.2 (AI policy)'
-  - 42001; B.2.4 (Review of the AI policy)
-  - '42001: A.2.2 (AI policy)'
-  - '42001: A.2.4 (Review of the AI policy)'
-  - '42001: 5.2 (Assessing impacts of AI systems)'
+  targets: []
   gap_level: No Gap
   analysis: "Very strong overlap in policy requirements. \nBoth controls mandate documented
     policies for \nAI systems governance, with nearly identical \nobjectives of establishing
@@ -1937,109 +1180,69 @@ entries:
   addendum: N/A
 - sources:
   - GRC-02
-  targets:
-  - 42001 6.1.1 (planning for the AI management system)
-  - 42001 6.1.2 (AI risk assessment)
-  - 42001 6.1.3 (AI risk treatment)
-  - 42001 6.1.4 (AI system impact assessment)
-  - 42001 8.2 (AI risk assessment)
-  - 42001 8.3 (AI risk treatment)
-  - 42001 8.4 (AI system impact assessment)
-  - '42001: B.5.2 (AI system impact assessment process)'
-  - 42001 A.5.3 (Documentation of AI system impact assessments)
-  - 42001 A.5.4 (Assessing AI system impact on individuals or groups of individuals)
-  - 42001 B.5.3 (Documentation of AI system impact assessments)
-  - 42001 B.5.4 (Assessing AI system impact on individuals or groups of individuals)
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - GRC-03
-  targets:
-  - '42001: A.2.4 (Review of the AI policy)'
-  - '42001: B.2.4  (Review of the AI policy)'
-  - '42001: 7.5.2 (Creating and updating documented information)'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - GRC-04
-  targets:
-  - '42001: A.2.3 (Alignment with other organizational policies)'
-  - '42001: B.2.3 (Alignment with other organizational policies)'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - GRC-05
   targets:
-  - '42001: B.6.1.2 (Objectives for responsible development of AI system)'
-  - '42001: B.9.3 (Objectives for responsible use of AI system)'
-  - '42001: D.2 (Integration of AI management system with other management system
-    standards)'
-  - '42001: C.2.10 (Security)'
-  - '42001: B.8.4 (Communication of incidents)'
+  - iso42001:D.2
+  - iso42001:C.2.10
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - GRC-06
-  targets:
-  - '42001: B.3.2 (AI roles and responsibilities)'
-  - '42001: A.3.2 (AI roles and responsibilities)'
+  targets: []
   gap_level: No Gap
   analysis: "Both require defined roles and responsibilities; \nvery strong alignment"
   addendum: N/A
 - sources:
   - GRC-07
-  targets:
-  - '42001: 4.1 Note 2 (Understanding the organization and its context)'
-  - '42001: B.6.2.6 (AI system operation and monitoring)'
-  - '42001: B.7.3 (Acquisition of data)'
-  - '42001: B.8.5 (Information for interested parties)'
-  - '42001: B.9.2 (Processes for responsible use of AI systems)'
-  - '27001: A.5.31 (Legal statutory regulatory and contractual requirements)'
+  targets: []
   gap_level: No Gap
   analysis: Fully aligned.
   addendum: N/A
 - sources:
   - GRC-08
-  targets:
-  - '42001: B.4.6 (Human resources)'
-  - '27001: A.5.6 (Contact with special interest groups)'
+  targets: []
   gap_level: No Gap
   analysis: Fully Aligned
   addendum: N/A
 - sources:
   - GRC-09
-  targets:
-  - '42001: A.9.2 (Processes for responsible use of AI systems)'
-  - '42001: A.9.3 (Objectives for responsible use of AI system)'
-  - '42001: A.9.4 (Intended use of the AI system)'
-  - '42001: B.9.4 (Intended use of the AI system)'
-  - '42001: B.6.2.6 (AI system operation and monitoring)'
+  targets: []
   gap_level: No Gap
   analysis: Fully aligned.
   addendum: N/A
 - sources:
   - GRC-10
-  targets:
-  - '42001: B.5.2 (AI system impact assessment process)'
-  - '42001: B.5.4 (Assessing AI system impact on individuals or groups of individuals)'
+  targets: []
   gap_level: No Gap
   analysis: fully aligned.
   addendum: N/A
 - sources:
   - GRC-11
-  targets:
-  - '42001: B.5.4 (Assessing AI system impact on individuals or groups of individuals)'
+  targets: []
   gap_level: No Gap
   analysis: fully aligned.
   addendum: N/A
 - sources:
   - GRC-12
-  targets:
-  - '42001: B.6.1.2 (Objectives for responsible development of AI system)'
+  targets: []
   gap_level: Partial Gap
   analysis: "AICM requires ethics committee while \nISO42001 addresses trustworthy
     development; \nshared focus on ethical considerations. ISO 27001 does not speak
@@ -2051,83 +1254,31 @@ entries:
     and one focuses \non the design of controls and how it enforces \nthose standards."
 - sources:
   - GRC-13
-  targets:
-  - '42001: B.8.2 (System documentation and information for users)'
-  - 42001 B.9.3 (Objectives for responsible use of AI system)
+  targets: []
   gap_level: No Gap
   analysis: Fully aligned.
   addendum: N/A
 - sources:
   - GRC-14
-  targets:
-  - '42001: B.8.3 (External reporting)'
-  - 42001 B.9.3 (Objectives for responsible use of AI system)
+  targets: []
   gap_level: No Gap
   analysis: Fully aligned.
   addendum: N/A
 - sources:
   - GRC-15
-  targets:
-  - '42001: B.5.1 AI system risk assessment and treatment'
-  - '42001: B.5.3 (Documentation of AI system impact assessments)'
-  - '42001: B.6.1.3 (Processes for responsible design and development of AI systems)'
-  - '42001: B.5.3 Documentation of AI system impact assessments'
-  - '42001: B.6.1.4 Accountability and human oversight mechanisms'
-  - '42001: B.6.2.1 Technical robustness and security'
-  - '42001: B.7.1.1 Monitoring and review of AI system behavior'
-  - '42001: B.7.1.2 Incident management for AI systems'
-  - '42001: B.8.2.1 Compliance with legal and regulatory requirements'
+  targets: []
   gap_level: No Gap
   analysis: Fully aligned.
   addendum: N/A
 - sources:
   - HRS-01
-  targets:
-  - '42001: A.2.2 AI Policy'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.2.4 Review of AI Policy'
-  - '27001: 5.1 Leadership and commitment'
-  - '27001: A5.1 Policies for information security'
-  - '27001: A5.2 Policy'
-  - '27001: 7.3 Awareness'
-  - '27001: 7.4 Communication'
-  - '27001: 7.5 Documented Information'
-  - '27001: 9.1 Monitoring measurement analysis and evaluation'
-  - '27001: 9.3 Management Review'
-  - '27001: A.5.1 Policies for information security'
-  - '27001: A.5.4 Management responsibilities'
-  - '27001: A.5.10 Acceptable use of information and other associated assets'
-  - '27001: A.5.37 Documented operating procedures'
-  - '27001: A.6.1 Screening'
-  - '27001: A.5.1 Policies for information security'
-  - '27002: 5.4 Management responsibilities'
-  - '27001: 5.10 Acceptable use of information and other associated assets'
-  - '27001: 5.37 Documented operating procedures'
-  - '27001: 6.1 Screening'
+  targets: []
   gap_level: No Gap
   analysis: Fully aligned
   addendum: N/A
 - sources:
   - HRS-02
-  targets:
-  - '42001: A.2.2 AI Policy'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.2.4 Review of AI Policy'
-  - '27001: 5.1 Leadership and commitment'
-  - '27001: 5.2 Policy'
-  - '27001: 7.3 Awareness'
-  - '27001: 7.4 Communication'
-  - '27001: 7.5 Documented Information'
-  - '27001: 9.1 Monitoring measurement analysis and evaluation'
-  - '27001: 9.3 Management Review'
-  - '27001: A.5.1 Policies for information security'
-  - '27001: A.5.4 Management responsibilities'
-  - '27001: A.5.10 Acceptable use of information and other associated assets'
-  - '27001: A.5.37 Documented operating procedures'
-  - '27002: 5.1 Policies for information security'
-  - '27002: 5.4 Management responsibilities'
-  - '27002: 5.10 Acceptable use of information and other associated assets'
-  - '27002: 5.37 Documented operating procedures'
+  targets: []
   gap_level: No Gap
   analysis: Where ISO 42001 lacks controls or is not complete, we can use ISO 42001
     A.2.3 to establish a linked relationship with other standards such as ISO 27001/2.
@@ -2136,382 +1287,191 @@ entries:
   addendum: N/A
 - sources:
   - HRS-03
-  targets:
-  - '42001: A.2.2 AI Policy'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.2.4 Review of AI Policy'
-  - '27001: 5.1 Leadership and commitment'
-  - '27001: 5.2 Policy'
-  - '27001: 7.3 Awareness'
-  - '27001: 7.4 Communication'
-  - '27001: 7.5 Documented Information'
-  - '27001: 9.1 Monitoring measurement analysis and evaluation'
-  - '27001: 9.3 Management Review'
-  - '27001: A.5.1 Policies for information security'
-  - '27001: A.5.4 Management responsibilities'
-  - '27001: A.5.37 Documented operating procedures'
-  - '27001: A.7.7 Clear desk and clear screen'
-  - '27002: 5.1 Policies for information security'
-  - '27002: 5.4 Management responsibilities'
-  - '27002: 5.37 Documented operating procedures'
-  - '27002: 7.7 Clear desk and clear screen'
+  targets: []
   gap_level: No Gap
   analysis: Fully Aligned
   addendum: N/A
 - sources:
   - HRS-04
-  targets:
-  - '42001: A.2.2 AI Policy'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.2.4 Review of AI Policy'
-  - '27001: 5.1 Leadership and commitment'
-  - '27001: 5.2 Policy'
-  - '27001: 7.3 Awareness'
-  - '27001: 7.4 Communication'
-  - '27001: 7.5 Documented Information'
-  - '27001: 9.1 Monitoring measurement analysis and evaluation'
-  - '27001: 9.3 Management Review'
-  - '27001: A.5.1 Policies for information security'
-  - '27001: A.5.4 Management responsibilities'
-  - '27001: A.5.37 Documented operating procedures'
-  - '27001: A.6.7 Remote working'
-  - '27001: A.7.9 Security of assets off-premises'
-  - '27002: 5.1 Policies for information security'
-  - '27002: 5.4 Management responsibilities'
-  - '27002: 5.37 Documented operating procedures'
-  - '27002: 6.7 Remote working'
-  - '27002: 7.9 Security of assets off-premises'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - HRS-05
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: A.5.11 Return of assets'
-  - '27002: 5.11 Return of assets'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - HRS-06
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: A.6.5 Responsibilities after termination or change of employment'
-  - '27002: 6.5 Responsibilities after termination or change of employment'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - HRS-07
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: A.6.2 Terms and conditions of employment'
-  - '27002: 6.2 Terms and conditions of employment'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - HRS-08
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: A.6.2 Terms and conditions of employment'
-  - '27001: A.6.6 Confidentiality or non-disclosure agreements'
-  - '27002: 6.2 Terms and conditions of employment'
-  - '27002: 6.6 Confidentiality or non-disclosure agreements'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - HRS-09
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - ISO 42001 B.3.2 AI roles and responsibilities
-  - '27001: 5.3 Organizational roles responsibilities and authorities'
-  - '27001: A.5.2 Information security roles and responsibilities'
-  - '27002: 5.2 Information security roles and responsibilities'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - HRS-10
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '27001: A.6.2 Terms and conditions of employment'
-  - '27001: A.6.6 Confidentiality or non-disclosure agreements Control'
-  - '27002: 6.2 Terms and conditions of employment'
-  - '27002: 6.6 Confidentiality or non-disclosure agreements Control'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - HRS-11
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: 5.3 Roles responsibilities and authorities'
-  - '42001: 7.3 Awareness'
-  - '42001: A.4.6 Human Resource'
-  - '27001: 7.3 Awareness'
-  - '27001: A.5.1 Policies for Information Security'
-  - '27001: A.5.36 Compliance with policies rules and standards for information security'
-  - '27001: A.6.3 Information security awareness education and training'
-  - '27002: 5.1 Policies for Information Security'
-  - '27002: 5.36 Compliance with policies rules and standards for information security'
-  - '27002: 6.3 Information security awareness education and training'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - HRS-12
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: 5.3 Roles responsibilities and authorities'
-  - '42001: 7.3 Awareness'
-  - '42001: A.3.2 AI Roles and responsibilities'
-  - '42001: A.4.6 Human Resource'
-  - '27001: 7.3 Awareness'
-  - '27001: A.5.1 Policies for information security'
-  - '27001: A.5.10 Acceptable use of information and other associated assets'
-  - '27001: A.6.3 Information security awareness education and training'
-  - '27002: 5.1 Policies for Information Security'
-  - '27002: 5.10 Acceptable use of information and other associated assets'
-  - '27002: 6.3 Information security awareness education and training'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - HRS-13
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: 5.3 Roles responsibilities and authorities'
-  - '42001: 7.3 Awareness'
-  - '42001: A.3.2 AI Roles and responsibilities'
-  - '42001: A.4.6 Human Resource'
-  - '27001: 5.1 Leadership Commitment'
-  - '27001: 5.3 Organization Roles'
-  - Responsibilities and Authorities
-  - '27001: 7.3 Awareness'
-  - '27001: A.5.4 Management responsibilities'
-  - '27001: A.6.2 Terms and conditions of employment'
-  - '27001: A.6.3 Information security awareness education and training'
-  - '27002: 5.4 Management responsibilities'
-  - '27002: 6.2 Terms and conditions of employment'
-  - '27002: 6.3 Information security awareness education and training'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - HRS-14
-  targets:
-  - '42001: 5.3 Roles responsibilities and authorities'
-  - '42001: 7.2 Competence'
-  - '42001: 7.3 Awareness'
-  - '42001: A.3.2 AI Roles and responsibilities'
-  - '42001: A.4.6 Human Resource'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - HRS-15
-  targets:
-  - '42001: 5.3 Roles responsibilities and authorities'
-  - '42001: 7.3 Awareness'
-  - '42001: A.3.2 AI Roles and responsibilities'
-  - '42001: A.9.2 Processes for responsible use of AI systems'
-  - '42001: A.9.3 Objectives for responsible use of AI systems'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment between ISO 42001 and HRS-15 control.
   addendum: N/A
 - sources:
   - IAM-01
-  targets:
-  - 42001 A.2.3 - Alignment with other organizational policies
-  - 42001 A.2.4 - Review of the AI policy
-  - 27001 A.5.1 - Policies for information security
-  - 27001 A.5.36 - Compliance with policies rules and standards for information security
-  - 27001 A.5.15 - Access control
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - IAM-02
-  targets:
-  - '42001: A.2.3 - Alignment with other organizational policies'
-  - '42001: A.2.4 - Review of the AI policy'
-  - '27001: A.5.1 - Policies for information security'
-  - '27001: A.5.17 - Authentication information'
+  targets: []
   gap_level: No Gap
   analysis: Fully Aligned.
   addendum: N/A
 - sources:
   - IAM-03
-  targets:
-  - '42001: A.2.3 - Alignment with other organizational policies'
-  - '42001: A.2.4 - Review of the AI policy'
-  - '27001: A.5.1 - Policies for information security'
-  - '27001: A.5.16 - Identity management'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - IAM-04
-  targets:
-  - 42001 B.3.2 - AI roles and responsibilities
-  - 27001 A.5.3 - Segregation of duties
-  - 27001 A.5.15 - Access control
-  - 27001 A.5.18 - Access rights
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - IAM-05
-  targets:
-  - 42001 B.3.2 - AI roles and responsibilities
-  - 27001 A.5.15 - Access control
-  - 27001 A.5.18 - Access rights
-  - 27001 A.8.2 - Privileged access rights
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - IAM-06
-  targets:
-  - '42001: A.2.3 - Alignment with other organizational policies'
-  - '42001: A.2.4 - Review of the AI policy'
-  - '27001: A.5.1 - Policies for information security'
-  - 27001 A.5.18 - Access rights
-  - 27001 A.5.15 - Access control
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - IAM-07
-  targets:
-  - '42001: A.2.3 - Alignment with other organizational policies'
-  - '42001: A.2.4 - Review of the AI policy'
-  - '27001: A.5.1 - Policies for information security'
-  - '27001: A.5.18  - Access rights'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - IAM-08
-  targets:
-  - 42001 B.3.2 - AI roles and responsibilities
-  - 27001 A.5.18 - Access rights
-  - 27001 A.5.15 - access control
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - IAM-09
-  targets:
-  - '42001: A.2.3 - Alignment with other organizational policies'
-  - '42001: A.2.4 - Review of the AI policy'
-  - '27001: A.5.1 - Policies for information security'
-  - '27001: A.5.18 - Access rights'
-  - 27001:A.8.2 - Privileged access rights
-  - 27001:A.8.3 - Information access restriction
-  - 27001:A.8.4 - Access to source code
-  - 27001.A.8.18 - Use of privileged utility programs
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - IAM-10
-  targets:
-  - '42001: A.2.3 - Alignment with other organizational policies'
-  - '42001: A.2.4 - Review of the AI policy'
-  - '27001: A.5.1 - Policies for information security'
-  - '27001: A.8.2 - Privileged access rights'
-  - 27001.A.8.18 - Use of privileged utility programs
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - IAM-11
-  targets:
-  - '42001: A.2.3 - Alignment with other organizational policies'
-  - '42001: A.2.4 - Review of the AI policy'
-  - '27001: A.5.1 - Policies for information security'
-  - '27001: 6.1 - Actions to address risks and opportunities'
-  - '27001: 8.1 - Operational planning and control'
-  - '27001: A.5.15 - Access control'
-  - '27001: A.5.19 - Information security in supplier relationships'
+  targets: []
   gap_level: No Gap
   analysis: Fully Aligned
   addendum: N/A
 - sources:
   - IAM-12
-  targets:
-  - '42001: A.2.3 - Alignment with other organizational policies'
-  - '42001: A.2.4 - Review of the AI policy'
-  - '27001: A.5.1 - Policies for information security'
-  - 27001:A.5.16 - Identity management
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - IAM-13
-  targets:
-  - '42001: A.2.3 - Alignment with other organizational policies'
-  - '42001: A.2.4 - Review of the AI policy'
-  - '27001: A.5.1 - Policies for information security'
-  - 27001:A.5.17 - Authentication information
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - IAM-14
-  targets:
-  - '42001: A.2.3 - Alignment with other organizational policies'
-  - '42001: A.2.4 - Review of the AI policy'
-  - '27001: A.5.1 - Policies for information security'
-  - '27001: A.8.5 - Secure authentication'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - IAM-15
-  targets:
-  - '42001: A.2.3 - Alignment with other organizational policies'
-  - '42001: A.2.4 - Review of the AI policy'
-  - '27001: A.5.1 - Policies for information security'
-  - '27001: A.5.15 - Access control'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - IAM-16
-  targets:
-  - 42001 B.3.2 - AI roles and responsibilities
-  - 27001 A.8.3 - Information access restriction
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - IAM-17
   targets:
-  - '42001:  A.3.2 / B.3.2'
-  - '42001:  A.2.4 / B.2.4'
-  - '27001: A.5.18'
-  - '27001: A.8.3'
-  - '27001: A.8.32'
+  - iso42001:A.3.2
+  - iso42001:B.3.2
+  - iso42001:A.2.4
+  - iso42001:B.2.4
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - IAM-18
-  targets:
-  - '27001: A.5.15 — Access Control Policy'
-  - '27001: A.5.18 — Access Rights'
-  - '27002: 8.1 – User Access Management'
-  - '27002: 8.2 – Privileged Access Rights'
-  - '27002: 8.3 – Information Access Restriction'
-  - '27002: 5.15 – Segregation of Duties'
-  - '42001: 8.5 – Operational Control of AI Systems'
-  - '42001: 8.6 – AI System Access Control'
-  - '42001: 6.2 – Risk Identification for AI'
+  targets: []
   gap_level: No Gap
   analysis: "Assuming all three standards are adopted \nand tailored to the specific
     system context \n(AI or human agents), there is no gap \nbetween IAM-19 and the
@@ -2519,15 +1479,13 @@ entries:
   addendum: N/A
 - sources:
   - IPY-01
-  targets:
-  - '42001: B.8.2'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - IPY-02
-  targets:
-  - '42001: B.8.2'
+  targets: []
   gap_level: Partial Gap
   analysis: AICM focuses on interface availability, whereas ISO 42001 emphasizes providing
     system information to users, leading to some overlap in system access provisions.
@@ -2536,9 +1494,7 @@ entries:
 - sources:
   - IPY-03
   targets:
-  - '42001: Annex A'
-  - '42001: A.7'
-  - '42001: B.7.3'
+  - iso42001:A
   gap_level: Partial Gap
   analysis: ISO/IEC 42001 offers a broad AI management framework but does not specify
     technical controls such as cryptographic protocols, which AI CM V0.9 explicitly
@@ -2549,11 +1505,7 @@ entries:
     to ensure consistency and interoperability in data handling.
 - sources:
   - IPY-04
-  targets:
-  - '42001: A.10.2 - Allocating responsibilities'
-  - '42001: B.10.2 - Allocating responsibilities'
-  - '42001: A.10.4  - customers'
-  - '42001: B.10.4  - customers'
+  targets: []
   gap_level: Partial Gap
   analysis: "ISO 42001 does not speak to the IPY-04 topics of data access process
     upon termination within customer agreement. \n\nIt primarily focuses on ensuring
@@ -2565,16 +1517,7 @@ entries:
     termination within customer agreement.
 - sources:
   - I&S-01
-  targets:
-  - ISO/IEC 42001:2023 - B.2.2
-  - B.2.4
-  - ISO/IEC 42001:2023 - 8.3.1
-  - ISO/IEC 42001:2023 - 9.1
-  - ISO/IEC 42001:2023 - 10.1
-  - ISO/IEC 27001:2022 - A.5.1
-  - A.8.27
-  - A.8.9
-  - ISO/IEC 27002 - 8.28
+  targets: []
   gap_level: No Gap
   analysis: |-
     27001/27002 provide detailed policy lifecycle and technical control guidance for infrastructure and virtualization.
@@ -2583,23 +1526,13 @@ entries:
   addendum: N/A
 - sources:
   - I&S-02
-  targets:
-  - ISO/IEC 42001:2023 - B.4.2
+  targets: []
   gap_level: No Gap
   analysis: Fully Aligned
   addendum: N/A
 - sources:
   - I&S-03
-  targets:
-  - 'ISO/IEC 27001: A.5.15'
-  - A.8.24
-  - A.8.27
-  - A.5.35
-  - 'ISO/IEC 27002: 8.28'
-  - '8.7'
-  - '9.4'
-  - '5.17'
-  - '10.1'
+  targets: []
   gap_level: Partial Gap
   analysis: "There is no match of I&S-03 to ISO 42001. There could be a limited match
     in Risk planning (6.1.2), architectural control planning (6.3.2), and continuous
@@ -2616,9 +1549,7 @@ entries:
     - Configuration baselines and reviews.
 - sources:
   - I&S-04
-  targets:
-  - No Mapping for ISO 42001
-  - ISO/IEC 27001:2022 - A.8.9 (Configuration management)
+  targets: []
   gap_level: Partial Gap
   analysis: Contrarily to the AICM control, the ISO/IEC 27001 framework does not set
     explicit requirements regarding the hardening of host and guest operating systems
@@ -2632,11 +1563,7 @@ entries:
     and requirements that encompass the aspects tackled in the control.
 - sources:
   - I&S-05
-  targets:
-  - ISO/IEC 42001:2023 - No mapping
-  - ISO/IEC 27001:2022 - A.8.31
-  - ISO/IEC 27001:2022 - 8.27
-  - ISO/IEC 27002 - 8.28
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     ISO 42001 Provides general governance but does not contribute technically to this requirement
@@ -2660,16 +1587,12 @@ entries:
 - sources:
   - I&S-06
   targets:
-  - '42001: 6.3.2 – Planning of AI-specific controls'
-  - '42001: 8.2.2 – Operational control'
-  - '42001: 9.1 / 10.2 – Monitoring and corrective action'
-  - ISO/IEC 27001:2022 - A.8.22
-  - ISO/IEC 27001:2022 - A.8.27 – Segregation of environments
-  - '27002: 8.28 – Secure development and test environments'
-  - '27002: 9.4 – Access control'
-  - '27002: 5.9 – Segregation in networks'
-  - '27002: 5.17 / 5.18 – Monitoring and logging'
-  - '27002: 5.13 / 5.14 – Infrastructure hardening'
+  - iso42001:9.1
+  - iso42001:10.2
+  - iso27002:5.17
+  - iso27002:5.18
+  - iso27002:5.13
+  - iso27002:5.14
   gap_level: Partial Gap
   analysis: "ISO 42001 partially supports secure planning and monitoring, but lacks
     infrastructure control depth.\nISO 27001 fully meets this control with A.8.22.
@@ -2678,12 +1601,7 @@ entries:
     enforcement, assumes these are handled via ISO 27001-style controls.
 - sources:
   - I&S-07
-  targets:
-  - No Mapping for ISO 42001
-  - ISO/IEC 27001:2022 - A.5.23
-  - '27002: 8.25'
-  - '27002: 8.9'
-  - '27002: 10.1'
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     Contrarily to the AICM control, the ISO/IEC 27001 framework does not set explicit requirements regarding the use of secure and encrypted communication channels with up-to-date and approved protocols during the migration of servers, services, applications or data to cloud environments. Nevertheless, it sets the more generic provision of establishing processes to ensure that the acquisition, use, management and exit from cloud services are compliant with the organization's information security requirements.
@@ -2693,13 +1611,7 @@ entries:
     There is no mapping to ISO 42001.
 - sources:
   - I&S-08
-  targets:
-  - ISO/IEC 42001:2023 - B.6.2.3
-  - ISO/IEC 42001:2023 Clause 6.1.2;
-  - 27001 A.8.9
-  - 27002 5.9
-  - 27002 8.28
-  - 27002 5.17
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     ISO 27001/27002: Need to require identification and documentation of high-risk network environments using the combined criteria of data sensitivity, threat exposure, and business impact.
@@ -2710,10 +1622,7 @@ entries:
     ISO 42001: Network environment risk classification is outside the standard's intended scope.
 - sources:
   - I&S-09
-  targets:
-  - No Mapping for ISO 42001
-  - ISO/IEC 27001:2022 - A.8.16
-  - A.8.20
+  targets: []
   gap_level: Partial Gap
   analysis: Contrarily to the AICM control, the ISO/IEC 27001 framework does not set
     explicit requirements regarding the definition, implementation and evaluation
@@ -2732,10 +1641,7 @@ entries:
     and control networks and network devices).
 - sources:
   - LOG-01
-  targets:
-  - ISO 42001 A.2.2
-  - ISO 42001 A.2.4
-  - ISO 27001 A.5.1
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     LOG-01 Establish, document, approve, communicate, apply, evaluate and maintain policies and procedures for logging and monitoring. Review and update the policies and procedures at least annually.
@@ -2744,9 +1650,7 @@ entries:
   addendum: ISO 42001 nor ISO 27001 speak to "approve" for policies.
 - sources:
   - LOG-02
-  targets:
-  - ISO 42001 A.6.2.8
-  - ISO 27001 A.8.15
+  targets: []
   gap_level: No Gap
   analysis: |-
     LOG-02 Define, implement and evaluate processes, procedures and technical measures to ensure the security and retention of audit logs.
@@ -2756,10 +1660,7 @@ entries:
   addendum: N/A
 - sources:
   - LOG-03
-  targets:
-  - ISO 42001 A.6.2.6
-  - ISO 27001 A.8.16
-  - ISO 27001 A.8.15
+  targets: []
   gap_level: No Gap
   analysis: |-
     LOG-03 Identify and monitor security-related events within applications and the underlying infrastructure. Define and implement a system to generate alerts to responsible stakeholders based on such events and corresponding metrics.
@@ -2769,9 +1670,7 @@ entries:
   addendum: N/A
 - sources:
   - LOG-04
-  targets:
-  - No Mapping for ISO 42001
-  - ISO 27001 A.5.33
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     LOG-04 Restrict audit logs access to authorized personnel and maintain records that provide unique access accountability.
@@ -2779,9 +1678,7 @@ entries:
   addendum: No ISO 42001 control maps to LOG-04 topic.
 - sources:
   - LOG-05
-  targets:
-  - No Mapping for ISO 42001
-  - ISO 27001 A.8.16
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     LOG-05 Monitor security audit logs to detect activity outside of typical or expected patterns. Establish and follow a defined process to review and take appropriate and timely actions on detected anomalies.
@@ -2789,9 +1686,7 @@ entries:
   addendum: No ISO 42001 control maps to LOG-05 topic.
 - sources:
   - LOG-06
-  targets:
-  - No Mapping for ISO 42001
-  - ISO 27001 A.8.17
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     LOG-06 Use a reliable time source across all relevant information processing systems.
@@ -2799,8 +1694,7 @@ entries:
   addendum: No ISO 42001 control maps to LOG-06 topic.
 - sources:
   - LOG-07
-  targets:
-  - ISO 42001 A.6.2.8
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     LOG-07 Establish, document and implement which information meta/data system events should be logged. Review and update the scope at least annually or when ever there is a change in the threat environment.
@@ -2817,9 +1711,7 @@ entries:
     to prevent unauthorized exposure, as per applicable laws and regulations.
 - sources:
   - LOG-09
-  targets:
-  - ISO 42001 A.6.2.6
-  - ISO 27001 A.8.16
+  targets: []
   gap_level: No Gap
   analysis: |-
     LOG-08 Generate audit records containing relevant security information.
@@ -2829,21 +1721,13 @@ entries:
   addendum: N/A
 - sources:
   - LOG-10
-  targets:
-  - ISO 42001 7.5.3
-  - ISO 42001 B.6.2.8
-  - ISO 27001 A.5.37
-  - ISO 27002 A.8.15
+  targets: []
   gap_level: No Gap
   analysis: Fully aligned
   addendum: N/A
 - sources:
   - LOG-11
-  targets:
-  - No Mapping for ISO 42001
-  - ISO 27001 8.24
-  - ISO 27001 9.1
-  - ISO 27001 9.2
+  targets: []
   gap_level: Partial Gap
   analysis: "No ISO 42001 control maps to LOG-06 topic. ISO 27001 8.24 addresses cryptographic
     policies but not an specific explanation of them. Also, ISO 27001 contains \"use
@@ -2851,11 +1735,7 @@ entries:
   addendum: No ISO 42001 control maps to LOG-10 topic.
 - sources:
   - LOG-12
-  targets:
-  - No Mapping for ISO 42001
-  - ISO 27001 8.24
-  - ISO 27001 9.1
-  - ISO 27001 9.2
+  targets: []
   gap_level: Partial Gap
   analysis: "42001 is a standard for AI System Management. There is no necessity for
     a control of cryptographic logging. This is part of other ISO standards. \nISO
@@ -2864,56 +1744,38 @@ entries:
   addendum: No ISO 42001 control maps to LOG-11 topic.
 - sources:
   - LOG-13
-  targets:
-  - No Mapping for ISO 42001
-  - ISO 27001 A.7
+  targets: []
   gap_level: Partial Gap
   analysis: No ISO 42001 control maps to LOG-12 topic. However, fully covered with
     ISO 27001 A.7. This is a partial gap.
   addendum: No ISO 42001 control maps to LOG-12 topic.
 - sources:
   - LOG-14
-  targets:
-  - ISO 42001 B.8.4
-  - ISO 42001 B.8.5
-  - ISO 27001 9.1
-  - ISO 27001 9.2
-  - ISO 27001 A.5.27
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - LOG-15
-  targets:
-  - ISO 42001 B.6.2.8
-  - ISO 27001 A.5.37
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - LOG-16
-  targets:
-  - ISO 42001 B.6.2.8
-  - ISO 27001 A.5.37
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - MDS-01
-  targets:
-  - ISO 42001 A.6.1.2 - Objectives for responsible development of AI system
-  - ISO 42001 A.6.1.3 - Processes for responsible AI system design and development
-  - IOS 42001 B.6.1.2 - Objectives for responsible development of AI system
-  - IOS 42001 B.6.1.3 Processes for responsible design and development of AI system
-  - IOS 42001 B.6.2.3 Documentation of AI system design and development
+  targets: []
   gap_level: No Gap
   analysis: Fully aligned
   addendum: N/A
 - sources:
   - MDS-02
-  targets:
-  - No Mapping for ISO 42001
-  - 27002 - 8.8 Management of technical vulnerabilities
+  targets: []
   gap_level: Partial Gap
   analysis: "MDS-02 Define, implement, and evaluate processes, procedures, and technical
     measures for the periodic scanning of vulnerabilities and attacks, done at each
@@ -2923,27 +1785,19 @@ entries:
     with  8.8 Management of technical vulnerabilities
 - sources:
   - MDS-03
-  targets:
-  - 42001 A.6.2.7 - AI system technical documentation
-  - 42001 B.6.2.7 - AI system technical documentation
+  targets: []
   gap_level: No Gap
   analysis: Fully aligned
   addendum: N/A
 - sources:
   - MDS-04
-  targets:
-  - 42001 A.6.2.7 - AI system technical documentation
-  - 42001 A.6.2.2 - AI system requirements and specification
-  - 42001 A.6.2.6 - AI system operation and monitoring
+  targets: []
   gap_level: No Gap
   analysis: Fully aligned
   addendum: N/A
 - sources:
   - MDS-05
-  targets:
-  - '42001: A.6.2.4 - AI System Verification and Validation'
-  - '42001: A.4.2 - Resource Documentation'
-  - '42001: A.2.2 - AI Policy and A.6.2.1 - AI System Requirements'
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     A.6.2.4 - AI System Verification and Validation: focuses on ensuring that the system performs as intended.
@@ -2958,21 +1812,13 @@ entries:
     practices.
 - sources:
   - MDS-06
-  targets:
-  - ISO 42001 A.6.2.3 - Documentation of AI system design and development
-  - ISO 42001 B.6.2.3 - Documentation of AI system design and development
-  - ISO 42001 A.6.2.6 - AI system operation and monitoring
-  - ISO 42001 B.6.2.6 - AI system operation and monitoring
-  - ISO 42001 B.6.2.7 - AI system technical documentation
-  - ISO 42001 B.6.2.7 - AI system technical documentation
+  targets: []
   gap_level: No Gap
   analysis: Fully aligned
   addendum: N/A
 - sources:
   - MDS-07
-  targets:
-  - ISO 42001 A.6.2.3 - Documentation of AI system design and development
-  - ISO 42001 B.6.2.3 - Documentation of AI system design and development
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     MDS-07 Define, implement, and evaluate processes, procedures, and technical measures for Model Hardening to mitigate relevant adversarial attacks as identified (see control MDS-06).
@@ -2981,9 +1827,7 @@ entries:
     model.
 - sources:
   - MDS-08
-  targets:
-  - No Mapping for ISO 42001
-  - '27002: 8.26 Application security requirements'
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     MDS-08 Regularly calculate and compare checksums using cryptographic hashes of model checkpoints, and at least annually.
@@ -2992,9 +1836,7 @@ entries:
     hashes of models, at least annually.
 - sources:
   - MDS-09
-  targets:
-  - No Mapping for ISO 42001
-  - 'ISO 27002: 8.26 Application security requirements'
+  targets: []
   gap_level: Partial Gap
   analysis: "MDS-09 Sign models cryptographically and verify signatures to ensure
     model provenance and ownership, any time the model changes hands or is loaded
@@ -3005,10 +1847,7 @@ entries:
     and verify signatures.
 - sources:
   - MDS-10
-  targets:
-  - ISO 42001 A.6.2.6 - AI system operation and monitoring
-  - ISO 42001 B.6.2.6 - AI system operation and monitoring
-  - ISO 42001 9.3.2 - Management review inputs
+  targets: []
   gap_level: No Gap
   analysis: |-
     MDS-10 Define, implement, and evaluate processes, procedures, and technical measures for continuous monitoring of model performance metrics over time.
@@ -3016,24 +1855,13 @@ entries:
   addendum: N/A
 - sources:
   - MDS-11
-  targets:
-  - ISO 42001 A.4.5 - System and computing resources
-  - ISO 42001 B.4.5 System and computing resources
-  - ISO 27001 6.1.2 - Information security risk assessment
-  - ISO 27001 A.8.13 - Information backup
-  - ISO 27001 A.8.14 - Redundancy of information processing facilities => disagree
-    => I would expect the use of the cloud and therefore ensuring that redundant availability
-    zones/regions are selected.
+  targets: []
   gap_level: No Gap
   analysis: Fully aligned
   addendum: N/A
 - sources:
   - MDS-12
-  targets:
-  - ISO 42001 6.1.2 AI risk assessment
-  - ISO 42001 6.1.3 AI risk treatment
-  - ISO 42001 A.6.2.6 - AI system operation and monitoring
-  - ISO 42001 B.6.2.6 - AI system operation and monitoring
+  targets: []
   gap_level: Partial Gap
   analysis: "MDS-12 Establish a process to evaluate risk associated with open weight
     models (\"weights\" publicly accessible). And, Periodically review these risk
@@ -3047,35 +1875,13 @@ entries:
     weight models ("weights" are publicly accessible).
 - sources:
   - MDS-13
-  targets:
-  - ISO 42001 A.6.1.3 - Processes for responsible AI system design and development
-  - ISO 42001 B.6.1.3 - Processes for responsible design and development of AI systems
-  - ISO 42001 B.6.2.3 - Documentation of AI system design and development
+  targets: []
   gap_level: No Gap
   analysis: Fully aligned
   addendum: N/A
 - sources:
   - SEF-01
-  targets:
-  - '42001: 5.2'
-  - '42001: A.2.2'
-  - '42001: A.2.3'
-  - '42001: A.2.4'
-  - '42001: B.2.1'
-  - '42001: B.2.2'
-  - '42001: B.2.3'
-  - '42001: B.2.4'
-  - '42001: B.6.2.6 AI system operation and monitoring'
-  - '42001: B.8.4 Communication of incidents'
-  - '42001: A.8.4 Communication of incidents'
-  - '27001: 5.1'
-  - '27001: 5.2'
-  - '27001: 7.3'
-  - '27001: 7.4'
-  - '27001: 7.5'
-  - '27001: 9.1'
-  - '27001: 9.3'
-  - '27002: 5'
+  targets: []
   gap_level: No Gap
   analysis: |-
     Fully aligned
@@ -3087,30 +1893,7 @@ entries:
   addendum: N/A
 - sources:
   - SEF-02
-  targets:
-  - '42001: 5.2'
-  - '42001: A.2.2'
-  - '42001: A.2.3'
-  - '42001: A.2.4'
-  - '42001: A.8.4'
-  - '42001: B.2.1'
-  - '42001: B.2.2'
-  - '42001: B.2.3'
-  - '42001: B.2.4'
-  - '42001: B.8.4'
-  - '27001: 5.1'
-  - '27001: 5.2'
-  - '27001: 7.3'
-  - '27001: 7.4'
-  - '27001: 7.5'
-  - '27001: 9.1'
-  - '27001: 9.3'
-  - '27001: A.5'
-  - '27002: 5'
-  - '27001: A.16.1.2'
-  - '27002: 16.1.2'
-  - '27001: A.16.1.5'
-  - '27002: 16.1.5'
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     All functional, governance, and procedural elements of SEF-02 are fully addressed by a combination of ISO/IEC 42001 and ISO/IEC 27001:2022 and 27002:2022.
@@ -3122,12 +1905,7 @@ entries:
     security incident response.
 - sources:
   - SEF-03
-  targets:
-  - '42001: B.8.4'
-  - '27001: A.5.24'
-  - '27001: A.16.1.2'
-  - '27001: A.16.1.5'
-  - '27002: 16.1.2 and 16.1.5'
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     42001 offers only retrospective governance (what happens after an incident), not proactive readiness or communication planning.
@@ -3145,9 +1923,7 @@ entries:
     A regular IRP testing and review cycle.
 - sources:
   - SEF-04
-  targets:
-  - ISO 27001 A.5.24,
-  - ISO 27001 A.5.30
+  targets: []
   gap_level: Partial Gap
   addendum: |-
     Expand ISO 27002 5.24 - Add detailed implementation guidance for testing programme
@@ -3156,12 +1932,7 @@ entries:
 - sources:
   - SEF-05
   targets:
-  - '42001: A.6.2.6'
-  - '42001: B.6.2.6'
-  - '27001: A.5.24'
-  - '27001: A.5.27'
-  - '27001: Clause 9.3'
-  - '27002: 5.24 (b)'
+  - iso27001:9.3
   gap_level: Partial Gap
   analysis: "42001: A.6.2.6 - Supports monitoring but not focused on incident metrics\n42001:
     B.6.2.6 - Similar to A.6.2.6, supports ongoing evaluation.\n\n27001: A.5.27 reinforces
@@ -3185,12 +1956,7 @@ entries:
     Integrate with performance evaluation and management review.
 - sources:
   - SEF-06
-  targets:
-  - No Mapping for ISO 42001
-  - '27001: A.5.25'
-  - '27001: A.5.26'
-  - '27002: 5.25'
-  - '27002: 5.26'
+  targets: []
   gap_level: Full Gap
   analysis: "ISO 42001 does not define business processes to triage security-related
     events. So there are no controls that directly or even partially match SEF‑06.
@@ -3212,13 +1978,7 @@ entries:
     classification, and escalation.
 - sources:
   - SEF-07
-  targets:
-  - '42001: A.8.4'
-  - '42001: A.8.5'
-  - '42001: B.8.4'
-  - '42001: B.8.5'
-  - '27001: A.5.25'
-  - '27002: A.5.26'
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     ISO 42001 defines types of incidents that must be communicated, not incident categories and severity levels as AICM
@@ -3227,192 +1987,78 @@ entries:
     categories and severity levels as AICM.
 - sources:
   - SEF-08
-  targets:
-  - '42001: A.8.3'
-  - '42001: A.8.4'
-  - '42001: A.8.5'
-  - '42001: A.10.2'
-  - '42001: A.10.3'
-  - '42001: A.10.4'
-  - '42001: B.8.3'
-  - '42001: B.8.4'
-  - '42001: B.8.5'
-  - '42001: B.10.1'
-  - '42001: B.10.2'
-  - '42001: B.10.3'
-  - '42001: B.10.4'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - SEF-09
   targets:
-  - ISO 27001 A.5.27
-  - ISO 27701 A.5.28
-  - ISO 27001 A.5.24
-  - ISO 27001 Clause 10.2
-  - ISO 42001 Full Gap (out of scope)
+  - iso27001:A.5.28
+  - iso27001:10.2
   gap_level: Partial Gap
   addendum: "Add recommendation: Organizations should define specific security requirements
     for their \nincident records repository as part of A.5.24 implementation, including
     \naccess controls, integrity protection, and retention policies."
 - sources:
   - SEF-10
-  targets:
-  - '42001: A.8.4'
-  - '42001: A.8.5'
-  - '42001: B.8.4'
-  - '42001: B.8.5'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - STA-01
   targets:
-  - '42001: D.2 - Integration of AI management system with other management system
-    standards'
-  - '42001: B.10.3 - Suppliers'
-  - '27001: A.5.19 - Information security in supplier relationships'
-  - '27001: A.5.21 - Managing information security in the information and communication
-    technology (ICT) supply chain'
-  - '27001: A.5.1 - Policies for information security'
+  - iso42001:D.2
   gap_level: No Gap
   analysis: Fully Aligned
   addendum: N/A
 - sources:
   - STA-02
-  targets:
-  - '42001: A.2.2 AI Policy'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.2.4 Review of AI Policy'
-  - '42001: A.10.2 Allocating Responsibilities'
-  - '27001: 5.1 Leadership Commitment'
-  - '27001: 5.2 Policy'
-  - '27001: 5.3 Organizational roles responsibilities and authorities'
-  - '27001: 7.3 Awareness'
-  - '27001: 7.4 Communication'
-  - '27001: 7.5 Documented Information'
-  - '27001: 9.1 Monitoring measurement analysis and evaluation'
-  - '27001: 9.3 Management Review'
-  - '27001: A.5.1 Policies for information security'
-  - '27001: A.5.2 Information security roles and responsibilities'
-  - '27001: A.5.19 Information security in supplier relationships'
-  - '27001: A.5.20 Addressing information security within supplier agreements'
-  - '27001: A.5.22 Monitoring review and change management of supplier services'
-  - '27001: A 5.23 Information security for use of cloud services'
-  - '27001: A.5.37 Documented operating procedures'
-  - '27001: 5.1 Policies for information security'
-  - '27002: 5.2 Information security roles and responsibilities'
-  - '27002: 5.19 Information security in supplier relationships'
-  - '27002: 5.20 Addressing information security within supplier agreements'
-  - '27002: 5.22 Monitoring review and change management of supplier services'
-  - '27002: 5.23 Information security for use of cloud services'
-  - '27002: 5.37 Documented operating procedures'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - STA-03
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.10.2 Allocating Responsibilities'
-  - '27001: A.5.2 Information security roles and responsibilities'
-  - '27001: A.5.19 Information security in supplier relationships'
-  - '27001: A.5.20 Addressing information security within supplier agreements'
-  - '27001: A.5.22 Monitoring review and change management of supplier services'
-  - '27001: A 5.23 Information security for use of cloud services'
-  - '27002: 5.2 Information security roles and responsibilities'
-  - '27002: 5.19 Information security in supplier relationships'
-  - '27002: 5.20 Addressing information security within supplier agreements'
-  - '27002: 5.22 Monitoring review and change management of supplier services'
-  - '27002: 5.23 Information security for use of cloud services'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - STA-04
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.10.2 Allocating Responsibilities'
-  - '27001: 7.4 Communication'
-  - '27001: 9.1 General - Internal Audit'
-  - '27001: A.5.20 Addressing information security within supplier agreements'
-  - '27001: A.5.21 Managing information security in the information and communication
-    technology (ICT) supply chain'
-  - '27001: A.5.23 Information security for use of cloud services'
-  - '27002: 5.20 (a-z) Addressing information security within supplier agreements'
-  - '27002: 5.21 (a-m) Managing information security in the information and communication
-    technology (ICT) supply chain'
-  - '27002: 5.23 (d) Information security for use of cloud services'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - STA-05
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.10.2 Allocating Responsibilities'
-  - '27001: A.5.23 Information security for use of cloud services'
-  - '27002: 5.23 Information security for use of cloud services'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - STA-06
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.10.2 Allocating Responsibilities'
-  - '27001: 9.1 Monitoring measurement analysis and evaluation'
-  - '27001: 9.3 Management review'
-  - '27001: A.5.20 Addressing information security within supplier agreements'
-  - '27001: A.5.23  Information security for use of cloud services'
-  - '27002: A.5.20 Addressing information security within supplier agreements'
-  - '27002: 5.23 Information security for use of cloud services'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - STA-07
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.10.2 Allocating Responsibilities'
-  - '27001: 8.1 Operational planning and control'
-  - '27001: A.5.20 Addressing information security within supplier agreements'
-  - '27001: A.5.21 Managing information security in the information and communication
-    technology (ICT) supply chain'
-  - '27001: A.5.22 Monitoring review and change management of supplier services'
-  - '27001: A.5.23 Information security for use of cloud services'
-  - '27001: 5.20 Addressing information security within supplier agreements'
-  - '27001: 5.21 Managing information security in the information and communication
-    technology (ICT) supply chain'
-  - '27001: 5.22 Monitoring review and change management of supplier services'
-  - '27001: 5.23 Information security for use of cloud services'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - STA-08
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.10.3 Suppliers'
-  - '27001: A.5.20 Addressing information security within supplier agreements'
-  - '27001: A.5.21 Managing information security in the information and communication
-    technology (ICT) supply chain'
-  - '27002: 5.20 (Guidance last paragraph) Addressing information security within
-    supplier agreements'
-  - '27002: 5.21 (g-h) Managing information security in the information and communication
-    technology (ICT) supply chain'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - STA-09
   targets:
-  - '42001: D.2 - Integration of AI management system with other management system
-    standards'
-  - '42001: B.10.3 - Suppliers'
-  - '27001: A.5.20 - Addressing information security within supplier agreements'
-  - '27001: A.5.22 - Monitoring review and change management of supplier services'
+  - iso42001:D.2
   gap_level: Partial Gap
   analysis: "STA-09 Define, implement, and enforce a process for establishing a Bill
     of Material for the service supply chain. Review and update the Bill of Material
@@ -3429,36 +2075,13 @@ entries:
     frequently it must be updated.'
 - sources:
   - STA-10
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.10.3 Suppliers'
-  - '27001: A.5.19 Information security in supplier relationships'
-  - '27001: A.5.21 Managing information security in the information and communication
-    technology (ICT) supply chain'
-  - '27001: A.5.23 Information security for use of cloud services'
-  - '27002: 5.19 Information security in supplier relationships'
-  - '27002: 5.21 Managing information security in the information and communication
-    technology (ICT) supply chain'
-  - '27002: 5.23 Information security for use of cloud services'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - STA-11
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.10.4 Customers'
-  - '42001: A.6.1 Risk assessment for AI systems'
-  - '42001: A.6.3.2 Planning of AI-specific controls'
-  - '42001: A.8.2.2 Operational planning and control'
-  - '42001: A.8.3.1 Data governance'
-  - '27001: A.5.19 Information security in supplier relationships'
-  - '27001: A.5.20 Addressing information security within supplier agreements'
-  - '27001: A.5.23 Information security for use of cloud services'
-  - '27001: A.8.30 Outsourced Development'
-  - '27002: 5.19 Information security in supplier relationships'
-  - '27002: 5.20 Addressing information security within supplier agreements'
-  - '27002: 5.23 Information security for use of cloud services'
+  targets: []
   gap_level: Partial Gap
   analysis: "ISO/IEC 27001 and 27002 have superior and \ncomplete coverage for STA-10.\nISO/IEC
     42001 can only be used as a \ngovernance enhancer and not a substitute for \ncontract-enforceable
@@ -3474,13 +2097,7 @@ entries:
 - sources:
   - STA-12
   targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A 10.3 Supply Chain'
-  - '27001: A.5.19 Information security in supplier relationships'
-  - '27001: A.5.20 Addressing information security within supplier agreements'
-  - '27001: A.5.22 Monitoring review and change management of supplier services'
-  - '27002: 5.20 Addressing information security within supplier agreements'
-  - '27002: 5.22 Monitoring review and change management of supplier services'
+  - iso42001:A.10.3
   gap_level: Partial Gap
   analysis: |-
     ISO/IEC 42001 helps justify why you should review supply chain agreements, but not how, when, or under what conditions — which STA-11 requires.
@@ -3494,119 +2111,65 @@ entries:
     All reviews should be documented and assigned to responsible personnel.
 - sources:
   - STA-13
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.10.3 Suppliers'
-  - '27001: A.5.22 Monitoring review and change management of supplier services'
-  - '27002: 5.22 Monitoring review and change management of supplier services'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - STA-14
-  targets:
-  - '42001: A.2.2 AI policy'
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - 42001 A.2.4 Review of the AI policy
-  - '42001: A.10.2 Allocating Responsibilities'
-  - '42001: A.10.4 Customers'
-  - '27001: A.5.19 Information security in supplier relationships'
-  - '27001: A.5.20 Addressing information security within supplier agreements'
-  - '27001: A.5.21 Managing information security in the information and communication
-    technology (ICT) supply chain'
-  - '27001: A.5.22 Monitoring review and change management of supplier services'
-  - '27001: A.5.23 Information security for use of cloud services'
-  - '27002: 5.19 Information security in supplier relationships'
-  - '27002: 5.20 Addressing information security within supplier agreements'
-  - '27002: 5.21 Managing information security in the information and communication
-    technology (ICT) supply chain'
-  - '27002: 5.22 Monitoring review and change management of supplier services'
-  - '27002: 5.23 Information security for use of cloud services'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - STA-15
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.10.3 Suppliers'
-  - '27001: A.5.22 Monitoring review and change management of supplier services'
-  - '27002: 5.22 Monitoring review and change management of supplier services'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - STA-16
-  targets:
-  - '42001: A.2.3 Alignment with other organizational policies'
-  - '42001: A.10.3 Suppliers'
-  - '27001: A.5.19 Information security in supplier relationships'
-  - '27001: A.5.21 Managing information security in the information and communication
-    technology (ICT) supply chain'
-  - '27001: A.5.23 Information security for use of cloud services'
-  - '27002: 5.19 Information security in supplier relationships'
-  - '27002: 5.21 Managing information security in the information and communication
-    technology (ICT) supply chain'
-  - '27002: 5.23 Information security for use of cloud services'
+  targets: []
   gap_level: No Gap
   analysis: Full Alignment
   addendum: N/A
 - sources:
   - TVM-01
   targets:
-  - A.2.4 Review of AI Policy (42001)
-  - 6.1.1 General (42001 - Actions to address risks and opportunities)
-  - 6.1.3 AI risk treatment (42001)
-  - 7.4 Communication (42001)
-  - 7.5 Documented Information (42001)
+  - iso42001:6.1.1
   gap_level: No Gap
   analysis: Full alignment between ISO 42001 and TVM-01
   addendum: N/A
 - sources:
   - TVM-02
   targets:
-  - 5.2 AI Policy (42001)
-  - A.5.2.1 Policies for information security (27001)
-  - 6.1.2 AI risk Assessment (42001)
-  - A.8.7 Protection against Malware (27001)
-  - 7.5 Documented information (42001)
-  - 8.1 Operational planning and control (42001)
-  - 9.1 Monitoring measurement .... (42001)
-  - 10.1 Continual improvement ... (42001)
+  - iso27001:A.5.2.1
   gap_level: No Gap
   analysis: "Full alignment between \nISO 42001, and 27001 as complimentary, \nand
     TVM-02"
   addendum: N/A
 - sources:
   - TVM-03
-  targets:
-  - '42001: 6.1.2 AI risk assessment'
-  - '42001: 8.1 Operational planning and control'
-  - '42001: 9.1 Monitoring measure.'
-  - '27001: 8.1 Operational Planning and Control'
-  - '27001: A.5.26 Response to information security incidents'
-  - '27001: A.8.8 Management of technical vulnerabilities'
+  targets: []
   gap_level: No Gap
   analysis: Fully aligned
   addendum: N/A
 - sources:
   - TVM-04
   targets:
-  - '42001: A.6.2.3/B.6.2.3 - Documentation of AI system design and development'
-  - '42001: A/6.2.6/B.6.2.6 - AI system operation and monitoring'
-  - '42001: A.7.2/B.7.2 - Data for development and enhancement of AI system'
-  - '27001: A.5.7 - Threat intelligence'
+  - iso42001:A.6.2.3
+  - iso42001:B.6.2.3
+  - iso42001:A.6.2.6
+  - iso42001:B.6.2.6
+  - iso42001:A.7.2
+  - iso42001:B.7.2
   gap_level: Partial Gap
   addendum: Establish process and procedures for threat analysis.
 - sources:
   - TVM-05
   targets:
-  - '42001: A.6.2.6 AI System operation and monitoring'
-  - '27001: A.8.7 Protection against malware'
-  - '27001: A.8.8 Management of technical vulnerabilities'
-  - '27001: A.8.16 Monitoring activities'
-  - '27002: 5.7 Threat intelligence'
-  - '27002: 5.17 / 5.18 Monitoring and event logging'
+  - iso27002:5.17
+  - iso27002:5.18
   gap_level: Partial Gap
   analysis: |-
     42001 does not mention something like patch management or a comparable control. But in the sense of A.8.8 in 27001 there should be "evaluated and appropriate measures shall be taken."
@@ -3620,14 +2183,7 @@ entries:
     Establish metrics and validation checks
 - sources:
   - TVM-06
-  targets:
-  - '42001: A.10.3 Supply Chain'
-  - '27001: 6.1.2 Identifying risks from third party libraries'
-  - '27001: A.8.8 Management of technical vulnerabilities'
-  - '27002: 8.8 Technical vulnerability management'
-  - '27002: 8.12 Secure software development'
-  - '27002: 8.9 Configuration management'
-  - '27002: 5.7 Threat intelligence'
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     42001 provides risk framing and supply chain awareness, but not technical vulnerability handling, library patching, or update validation.
@@ -3640,28 +2196,22 @@ entries:
 - sources:
   - TVM-07
   targets:
-  - 6. Planning  (27001)
-  - 9. Performance Evaluation (27001)
-  - A.8.8 Management of technical vulnerabilities (27001)
-  - A.6.2.6 AI System Operation and Monitoring (42001)
+  - iso27001:6
+  - iso27001:9
   gap_level: Partial Gap
   analysis: In the steps there have to be the necessary planning for penetration testing
     by a third party
   addendum: "Missing mention to penetration test \nperformed by a third party"
 - sources:
   - TVM-08
-  targets:
-  - 8.8 Management of technical vulnerabilities (27001)
-  - A.6.2.6 AI system operation and monitoring (42001)
+  targets: []
   gap_level: No Gap
   analysis: "In the steps there have to be the \nnecessary planning for regular detection
     \nof vulnerabilities."
   addendum: N/A
 - sources:
   - TVM-09
-  targets:
-  - 8.8 Management of technical vulnerabilities (27001)
-  - A.6.2.6 AI system Operation and monitoring (42001)
+  targets: []
   gap_level: No Gap
   analysis: In the steps there have to be the necessary planning for regular detection
     of vulnerabilities and a recognition for industry recognized frameworks like OWASP
@@ -3669,9 +2219,7 @@ entries:
   addendum: N/A
 - sources:
   - TVM-10
-  targets:
-  - '27001: 8.8 Management of technical vulnerabilities'
-  - '42001: A.6.2.6 AI system Operation and monitoring'
+  targets: []
   gap_level: No Gap
   analysis: In the steps there have to be the necessary planning for regular detection
     of vulnerabilities and a recognition for industry recognized frameworks like OWASP  etc...
@@ -3679,13 +2227,8 @@ entries:
 - sources:
   - TVM-11
   targets:
-  - '42001: A.6.2.6 AI system operation and monitoring'
-  - '42001: A.8.4 Reporting and stakeholder notification'
-  - '42001: A.6.1 / A.6.3.2 Risk and control planning'
-  - '27001: 5.26 Response to information sec. inc'
-  - '27001: 8.8 Management of technical vulnerabilities'
-  - '27002: 8.8 Technical vulnerability management'
-  - '27002: 5.7: Threat intelligence'
+  - iso42001:A.6.1
+  - iso42001:A.6.3.2
   gap_level: Partial Gap
   analysis: |-
     ISO 42001 provides partial coverage, primarily in stakeholder communication, but lacks controls for tracking, remediation logging, and structured vulnerability reporting.
@@ -3697,25 +2240,13 @@ entries:
     Alignment with the organization’s vulnerability and incident management procedures."
 - sources:
   - TVM-12
-  targets:
-  - '42001: A.6.2.6 AI system Operation and monitoring'
-  - '27001: 8.8 Management of technical vulnerabilities.'
-  - '27001: 9.1 Monitoring measurement analysis and evaluation'
+  targets: []
   gap_level: No Gap
   analysis: In combination there can be some definitions for vulnerability metrics
   addendum: N/A
 - sources:
   - TVM-13
-  targets:
-  - '42001: A.6.1 Risk assessment for AI systems'
-  - '42001: A.6.2.6 AI system Operation and monitoring'
-  - '42001: A.6.3.2 Planning of AI-specific controls'
-  - '42001: A.7.4 Quality of data for AI Systems'
-  - '42001: A.8.3 AI system impact assessment'
-  - '27001: 5.7 Threat Intelligence'
-  - '27001: 8.8 Management of technical vulnerabilities'
-  - '27001: 9.1 Monitoring measurement analysis and evaluation'
-  - '27002: 8.12 Secure software development'
+  targets: []
   gap_level: No Gap
   analysis: |-
     ISO 42001 offers direct AI-specific controls for guardrail design, implementation, and monitoring.
@@ -3726,10 +2257,7 @@ entries:
   addendum: N/A
 - sources:
   - UEM-01
-  targets:
-  - 42001-A.2.2
-  - 42001-A.2.4
-  - 27001-A.5.1
+  targets: []
   gap_level: No Gap
   analysis: "UEM-01 is to establish policy for endpoints (not necessarily AI specific)
     and review annually. \nISO 42001 A.2.2 is to create an AI policy for the development
@@ -3740,13 +2268,7 @@ entries:
   addendum: N/A
 - sources:
   - UEM-02
-  targets:
-  - ISO 42001 - A.4.3
-  - ISO 42001 - A.4.4
-  - ISO 42001 - A.9.4
-  - ISO 27001 - A.5.9
-  - ISO 27001 - A.5.10
-  - ISO 27001 - A.8.1
+  targets: []
   gap_level: No Gap
   analysis: "UEM-02 requires a document to a list approved services, applications,
     and stores acceptable to use by endpoints accessing an asset. \nISO 42001 A.4.3
@@ -3758,11 +2280,7 @@ entries:
   addendum: N/A
 - sources:
   - UEM-03
-  targets:
-  - ISO 42001 - A.4.5
-  - ISO 42001 - 6.2.4
-  - ISO 27001 - A.8.19
-  - ISO 27001 - A.8.26
+  targets: []
   gap_level: No Gap
   analysis: |-
     UEM-03 requires a process to validate endpoint compatibility with operating systems and applications.
@@ -3771,9 +2289,7 @@ entries:
   addendum: N/A
 - sources:
   - UEM-04
-  targets:
-  - ISO 42001 - A.4.5
-  - ISO 27001 - A.5.9
+  targets: []
   gap_level: No Gap
   analysis: |-
     UEM-04 requires inventory of all endpoints.
@@ -3782,10 +2298,7 @@ entries:
   addendum: N/A
 - sources:
   - UEM-05
-  targets:
-  - No Mapping for ISO 42001
-  - ISO 27001 - A.8.1
-  - ISO 27001 - A.8.26
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     UEM-05 requires processes and technical measures to enforce controls for endpoints that access systems and process data
@@ -3794,9 +2307,7 @@ entries:
   addendum: Include processes to enforce controls for endpoints
 - sources:
   - UEM-06
-  targets:
-  - No Mapping for ISO 42001
-  - ISO 27001 - A.8.1
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     UEM-06 requires a lock screen on endpoint devices
@@ -3805,9 +2316,7 @@ entries:
   addendum: Support lock screen on endpoint devices.
 - sources:
   - UEM-07
-  targets:
-  - ISO 42001 - A.6.2.6
-  - ISO 27001 - A.8.32
+  targets: []
   gap_level: No Gap
   analysis: "UEM-07 requires manage changes to endpoint OS (i.e. patches, etc)\nISO
     42001 A.6.2.6 requires define and document the elements for ongoing operation
@@ -3817,10 +2326,7 @@ entries:
   addendum: N/A
 - sources:
   - UEM-08
-  targets:
-  - No Mapping for ISO 42001
-  - ISO 27001 A.8.1
-  - ISO 27001 A.8.5
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     UEM-08 requires protection form unauthorized disclosure by using storage encryption
@@ -3829,9 +2335,7 @@ entries:
   addendum: Include encryption for stored data.
 - sources:
   - UEM-09
-  targets:
-  - No Mapping for ISO 42001
-  - ISO 27001 A.8.7
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     UEM-09 requires endpoints to be configured with anti-malware technology.
@@ -3840,10 +2344,7 @@ entries:
   addendum: Support anti-malware on endpoint devices.
 - sources:
   - UEM-10
-  targets:
-  - No Mapping for ISO 42001
-  - ISO 27001 A.8.1
-  - ISO 27001 A.8.16
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     UEM-10 requires endpoints to be configured with software firewall
@@ -3852,9 +2353,7 @@ entries:
   addendum: Support firewall on endpoint devices.
 - sources:
   - UEM-11
-  targets:
-  - No Mapping for ISO 42001
-  - ISO 27001 A.8.1
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     UEM-11 requires endpoints to be configured with DLP (Data Loss Prevention) tools
@@ -3863,9 +2362,7 @@ entries:
   addendum: Support DLP on endpoint devices.
 - sources:
   - UEM-12
-  targets:
-  - No Mapping for ISO 42001
-  - ISO 27001 A.8.12
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     UEM-12 requires endpoints to be configured with geolocation capabilities
@@ -3875,9 +2372,7 @@ entries:
   addendum: Mention geolocation capabilities for endpoint devices.
 - sources:
   - UEM-13
-  targets:
-  - No Mapping for ISO 42001
-  - ISO 27001 A.8.1
+  targets: []
   gap_level: Partial Gap
   analysis: |-
     UEM-13 requires processes and technical measures to enable remote wipe on endpoints
@@ -3886,9 +2381,7 @@ entries:
   addendum: Mention remote wipe capability on endpoint devices.
 - sources:
   - UEM-14
-  targets:
-  - ISO 42001 B.10.2
-  - ISO 27001 A.5.21
+  targets: []
   gap_level: No Gap
   analysis: |-
     UEM-14 requires processes and technical measures to enable remote wipe on endpoints

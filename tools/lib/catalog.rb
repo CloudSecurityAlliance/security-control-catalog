@@ -1,11 +1,10 @@
+require 'byebug'
 require 'set'
 require_relative './yaml_include'
 require_relative './workflow'
 require_relative './allowed_values_validator'
-require_relative './reference'
 require_relative './reference_validator'
 require 'json_schemer'
-require 'byebug'
 
 class Catalog
   attr_reader :filename,
@@ -33,6 +32,7 @@ class Catalog
 
   def load
     @content, @locations = YamlInclude.load_file_with_locations(filename)
+    true
   rescue YamlInclude::IncludeError => error
     error.chain.each do |source|
       if source == error.chain.first
@@ -83,6 +83,10 @@ class Catalog
 
   def component_ids
     @component_ids ||= collect_ids(content['components'] || [])
+  end
+
+  def includes_component_id?(ref)
+    component_ids.include? ref
   end
 
   private

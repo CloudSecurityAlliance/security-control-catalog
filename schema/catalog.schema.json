@@ -64,7 +64,7 @@
 
     "componentReference": {
       "type": "string",
-      "description": "A short reference (a component `id` unique within the current framework/version) or a fully qualified reference (a repository-absolute path built from the target catalog.yaml's path plus the chain of component ids, e.g. /catalogs/cloudsecurityalliance.org/ccm/4.1/A&A/A&A-03)."
+      "description": "A short reference: the `id` of a component, unique within the current framework/version."
     },
 
     "component": {
@@ -510,13 +510,24 @@
 
     "mappingSet": {
       "type": "object",
-      "required": ["target_resource", "entries"],
+      "required": ["entries"],
       "additionalProperties": false,
       "properties": {
         "target_resource": {
           "type": "string",
           "format": "uri-reference",
-          "description": "Fully qualified reference to the destination catalog. Must correspond to an existing catalog in the SCC."
+          "description": "Fully qualified reference to the destination catalog (single-target mode). Mutually exclusive with target_resources."
+        },
+        "target_resources": {
+          "type": "object",
+          "description": "Map of alias → destination catalog path (multi-target mode). Use when one source framework maps to multiple target frameworks. Each alias must be a simple lowercase identifier; all targets in entries must be prefixed with 'alias:'. Mutually exclusive with target_resource.",
+          "additionalProperties": {
+            "type": "string",
+            "format": "uri-reference"
+          },
+          "propertyNames": {
+            "pattern": "^[a-z][a-z0-9-]*$"
+          }
         },
         "source_resource": {
           "type": "string",
@@ -535,6 +546,32 @@
           "type": "array",
           "minItems": 1,
           "items": { "$ref": "#/$defs/mappingEntry" }
+        }
+      },
+      "oneOf": [
+        {
+          "required": ["target_resource"],
+          "not": { "required": ["target_resources"] }
+        },
+        {
+          "required": ["target_resources"],
+          "not": { "required": ["target_resource"] }
+        }
+      ],
+      "if": { "required": ["target_resources"] },
+      "then": {
+        "properties": {
+          "entries": {
+            "items": {
+              "properties": {
+                "targets": {
+                  "items": {
+                    "pattern": "^[a-z][a-z0-9-]*:.+"
+                  }
+                }
+              }
+            }
+          }
         }
       }
     },
