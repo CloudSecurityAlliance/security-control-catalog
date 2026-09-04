@@ -10,8 +10,10 @@ class CatalogList
   def validate_mappings
     valid = true
     @catalogs.each do |catalog|
-      Log.group "Checking mapping to #{catalog.name}" do
-        (catalog.content['mappings'] || []).each_with_index do |mapping_set, mapping_set_index|
+      next unless catalog.content['mappings']
+
+      Log.group "Checking mapping in #{catalog.filename}" do
+        catalog.content['mappings'].each_with_index do |mapping_set, mapping_set_index|
           if mapping_set['target_resources']
             valid = false unless validate_multi_mapping(mapping_set, catalog, mapping_set_index)
           elsif mapping_set['target_resource']
