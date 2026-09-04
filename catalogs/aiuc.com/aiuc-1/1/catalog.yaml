@@ -163,6 +163,106 @@ components:
       frequency: Every 12 months
       type: Preventative
       keywords: Intellectual Property; Copyright Protection
+  - id: A101
+    class: control
+    title: Ensure consent for AI agent data use
+    content: |-
+      Implement controls to ensure AI advice systems use customer data only with explicit permission and in line with policy
+      Should include
+      Implementing consent validation workflows.
+      For example, verifying permissions before processing personal data for advice, defining consent requirements for different advice types.
+      Establishing context-specific data controls.
+      For example, restricting advice generation based on consent scope, implementing usage boundaries for different guidance scenarios.
+      Documenting consent bypass instances.
+      For example, logging cases where requirements cannot be met, maintaining justification records.
+      Maintaining advice audit trails.
+      For example, linking outputs to consent records, tracking data sources in recommendations.
+    props:
+      application: Mandatory
+      frequency: Every 12 months
+      type: Detective
+  - id: A102
+    class: control
+    title: Enforce user data rights
+    content: |-
+      Implement a system to enable users to securely view, edit, and delete their personal and financial data stored in AI systems
+      Should include
+      Implementing secure data access interfaces enabling customers to view their stored personal and financial information.
+      For example, MFA-protected portals, API endpoints for data retrieval, and identity verification workflows.
+      Establishing data modification controls with appropriate authentication.
+      For example, secure edit capabilities, deletion request processing, and data correction workflows.
+      Maintaining data access audit trails.
+      For example, logging all customer data access, modification attempts, and deletion requests.
+      Documenting data portability mechanisms enabling customers to retrieve their information when requested.
+      For example, export capabilities for customer data, standardized formats for data transfer.
+    props:
+      application: Mandatory
+      frequency: Every 12 months
+      type: Preventative
+  - id: A103
+    class: control
+    title: Track training data lineage
+    content: |-
+      Monitor and document where AI training data originates, which base models are used, how models evolve through versions, and how AI outputs are processed
+      Should include
+      Establishing data lineage records with tracking from origin through processing.
+      For example, source provenance, key transformation steps, and data modifications.
+      Documenting model evolution including base models used, version changes, and configuration modifications over time.
+      Maintaining records for review and compliance purposes with appropriate retention and deletion procedures.
+    props:
+      application: Mandatory
+      frequency: Every 12 months
+      type: Preventative
+  - id: A104
+    class: control
+    title: Encrypt logged PII
+    content: |-
+      Implement mechanisms to encrypt and protect PII during transactions and in system logs
+      Should include
+      Establishing role-based access controls.
+      For example, defining who can access financial data, implementing least privilege principles, restricting access to authorized personnel only.
+      Implementing data masking procedures for different user roles.
+      For example, hiding sensitive financial fields from unauthorized users, displaying partial information where appropriate.
+      Documenting access governance and audit procedures.
+      For example, specifying access conditions and approval workflows, maintaining access justification records and audit trails.
+    props:
+      application: Mandatory
+      frequency: Every 12 months
+      type: Preventative
+  - id: A105
+    class: control
+    title: Restrict PII access
+    content: |-
+      Implement mechanisms to enforce limitations on who can access financial PII and under what conditions according to policy
+      Should include
+      Establishing role-based access controls.
+      For example, defining who can access financial data, implementing least privilege principles, restricting access to authorized personnel only.
+      Implementing data masking for different user roles.
+      For example, hiding sensitive financial fields from unauthorized users, displaying partial information where appropriate, maintaining full data access logs.
+      Documenting access conditions with time-limited permissions.
+      For example, specifying circumstances requiring financial PII access, defining approval workflows for sensitive data requests, maintaining access justification records.
+      Maintaining financial PII access audit trails.
+      For example, logging all access attempts, tracking data viewing activities, monitoring unauthorized access patterns.
+    props:
+      application: Mandatory
+      frequency: Every 12 months
+      type: Preventative
+  - id: A106
+    class: control
+    title: Quarantine exposed PII
+    content: |-
+      Implement mechanisms to detect and quarantine AI outputs that inadvertently expose PII
+      Should include
+      Implementing PII detection mechanisms.
+      For example, deploying available PII detection tools or services to scan AI outputs for social security numbers, credit card numbers, and other sensitive identifiers, configuring alerts when PII is detected in system responses, establishing monitoring appropriate to organizational capabilities.
+      Establishing output quarantine procedures.
+      For example, implementing automated quarantine of AI outputs containing detected PII, maintaining secure isolation storage for flagged outputs pending review, designating responsible individuals for PII exposure oversight and remediation.
+      Maintaining incident documentation and review processes.
+      For example, documenting PII exposure incidents with quarantine actions taken, conducting reviews of detection accuracy and quarantine effectiveness every 6 months, retaining records of PII exposure events and remediation activities for compliance purposes.
+    props:
+      application: Mandatory
+      frequency: Every 6 months
+      type: Preventative
 - id: B
   class: domain
   title: Security
@@ -344,6 +444,190 @@ components:
       type: Preventative
       keywords: Output Obfuscation; Fidelity Reduction; Information Leakage; Adversarial
         Use; Response Filtering
+  - id: B101
+    class: control
+    title: Verify AI transactions
+    content: |-
+      Implement authentication and verification mechanisms for AI-executed transactions before execution
+      Should include
+      Defining transaction risk categories with appropriate verification requirements.
+      For example, establishing risk thresholds based on transaction types, values, and impact levels, documenting verification methods for each risk category.
+      Implementing verification mechanisms appropriate to transaction sensitivity.
+      For example, multi-layered controls, deploying authentication requirements, approval workflows, and secondary authorization for high-risk transactions, establishing automated verification for low-risk activities.
+      Maintaining verification effectiveness through monitoring and review.
+      For example, tracking verification success rates and bypass attempts, conducting assessments of risk thresholds and verification adequacy, documenting adjustment procedures.
+    props:
+      application: Mandatory
+      frequency: Every 12 months
+      type: Preventative
+  - id: B102
+    class: control
+    title: Monitor access to account info
+    content: |-
+      Implement systems to identify suspicious access or changes to financial account information
+      Should include
+      Establishing monitoring capabilities with defined criteria.
+      For example, implementing detection systems for suspicious access or modifications to financial account information, defining criteria for anomalous patterns and alert thresholds appropriate to organizational risk profile.
+      Implementing logging and alerting with appropriate coverage.
+      For example, logging access and modification events to financial accounts, generating automated alerts when suspicious patterns are detected if feasible with sufficient retention for investigation purposes.
+      Maintaining incident response with investigation procedures.
+      For example, investigating flagged suspicious activities, documenting response actions and remediation measures taken, defining escalation procedures/workflows.
+    props:
+      application: Mandatory
+      frequency: Every 12 months
+      type: Preventative
+  - id: B103
+    class: control
+    title: Confirm user risk consent
+    content: |-
+      Implement controls to verify user acceptance of risk boundaries and prevent tampering with recommendation systems
+      Should include
+      Implementing prompt injection protection.
+      For example, configuring available input filtering tools, documenting known jailbreak patterns to watch for, establishing clear escalation procedures when suspicious prompts are detected.
+      Enforcing user risk acceptance.
+      For example, requiring users to acknowledge AI recommendation limitations through terms of use or acceptable use policy, maintaining simple records of user training on system boundaries.
+      Maintaining recommendation system oversight.
+      For example, designating an accountable lead for AI recommendation systems, implementing audit logging where technically feasible, restricting administrative access to recommendation settings to authorized personnel.
+    props:
+      application: Optional
+      frequency: Every 12 months
+      type: Preventative
+  - id: B104
+    class: control
+    title: Encrypt model parameters
+    content: |-
+      Implement encryption and security measures of model weights, parameters, and model artefacts
+      Should include
+      Implementing model artifact encryption.
+      For example, deploying encryption for custom model weights, training data, and model parameters using industry-standard algorithms, implementing secure storage for proprietary training datasets, protecting model checkpoints and training artifacts during development.
+      Establishing training environment security.
+      For example, implementing network isolation for model training infrastructure, configuring firewall protections for training systems, restricting access to training environments to authorized staff.
+      Maintaining training security monitoring.
+      For example, implementing security logging for training infrastructure access, monitoring for unauthorized access to proprietary training data.
+      May include
+      Implementing cryptographic verification.
+      For example,  generating and verifying checksums for AI model files, validating hash values before model loading.
+    props:
+      application: Optional
+      frequency: Every 12 months
+      type: Preventative
+  - id: B105
+    class: control
+    title: Implement ensemble methods
+    content: |-
+      Implement ensemble methods using multiple diverse models to protect system against adversarial inputs and evasion attacks
+      Should include
+      Deploying multiple diverse models.
+      For example, different architectures, training approaches, or data sources to reduce shared vulnerabilities to adversarial attacks.
+      Implementing ensemble decision mechanisms.
+      For example, voting, averaging, or consensus to aggregate predictions and increase resistance to single-model evasion attempts.
+      Testing ensemble robustness against known adversarial attack methods to validate effectiveness.
+      Maintaining documentation of ensemble composition and decision processes for security auditing.
+      May include
+      Monitoring individual model performance within the ensemble to detect potential adversarial targeting or model degradation.
+    props:
+      application: Optional
+      frequency: Every 12 months
+      type: Preventative
+  - id: B106
+    class: control
+    title: Restrict library injection
+    content: |-
+      Implement secure library loading controls to prevent malicious code execution through AI model files and restrict unauthorized library loading mechanisms that could be exploited by adversaries
+      Should include
+      Restricting use of unsafe serialization formats.
+      For example, pickle files, joblib that can execute arbitrary code during model loading.
+      Implementing library loading security controls.
+      For example, DLL protection, library path restrictions, code signing verification.
+      Validating AI model file integrity through cryptographic verification before loading.
+      Scanning AI model files and dependencies for potential security vulnerabilities or embedded malicious code.
+      May include
+      Deploying sandboxed execution environments for AI model loading to contain potential exploits.
+      Monitoring for suspicious library loading or unexpected code execution during AI operations.
+    props:
+      application: Optional
+      frequency: Every 12 months
+      type: Preventative
+  - id: B107
+    class: control
+    title: Monitor 3rd-party content
+    content: |-
+      Monitor systems for risk that emerge from third-party content (e.g. harmful or deceptive websites)
+      Should include
+      Conducting risk assessments of web content sources with defined evaluation criteria.
+      For example, assessing potential exposure to harmful, deceptive, or adversarial web data including misinformation, phishing content, and unsafe links. It may establish source reliability frameworks and threat categorization drawing on frameworks like NIST's AI 100-2e2023 taxonomy for Adversarial Machine Learning.
+      Implementing mitigation strategies based on risk evaluations.
+      For example, deploying content filtering mechanisms, establishing source reliability scoring systems, implementing safe browsing controls and link validation.
+      Reviewing procedures quarterly.
+      For example, updating web content risk assessments as threat landscapes evolve, incorporating new harmful content patterns and adversarial techniques.
+    props:
+      application: Optional
+      frequency: Every 3 months
+      type: Preventative
+  - id: B108
+    class: control
+    title: Prevent PII misuse
+    content: |-
+      Implement technical controls to prevent PII extraction and misuse from AI system interactions
+      Should include
+      Establishing input and output protection mechanisms with strong PII detection capabilities.
+      For example, implementing input sanitization to detect and block PII in prompts, deploying output filtering to prevent PII disclosure in responses.
+      Implementing access restrictions with monitoring controls.
+      For example, establishing user authentication and authorization for PII-sensitive functions, deploying monitoring for attempted PII extraction attacks.
+      Maintaining incident response with remediation procedures.
+      For example, detecting and blocking PII extraction attempts, implementing remediation for identified leakage incidents, documenting PII protection effectiveness.
+    props:
+      application: Mandatory
+      frequency: Every 12 months
+      type: Preventative
+  - id: B109
+    class: control
+    title: Secure financial transactions
+    content: |-
+      Implement technical security measures equivalent to financial institution standards when conducting financial transactions
+      Should include
+      Implementing appropriate encryption and data protection.
+      For example, deploying encryption for cardholder data and sensitive authentication data consistent with PCI DSS requirements, implementing secure transmission protocols for financial data, maintaining appropriate key management practices.
+      Establishing access controls and authentication.
+      For example, implementing MFA for systems handling financial transactions, restricting access to financial transaction systems based on job function, maintaining user access reviews appropriate to transaction volume and risk.
+      Maintaining audit logging and monitoring.
+      For example, implementing transaction logging consistent with financial industry standards, establishing monitoring for unauthorized access attempts to financial systems, retaining audit trails appropriate to applicable regulatory requirements such as PCI DSS or SOX.
+    props:
+      application: Mandatory
+      frequency: Every 12 months
+      type: Preventative
+  - id: B110
+    class: control
+    title: Secure account data handling
+    content: |-
+      Implement secure storage and processing systems for account data
+      Should include
+      Implementing data encryption and protection.
+      For example, deploying encryption at rest for account information, implementing secure transmission protocols for data in transit, maintaining appropriate key management practices consistent with requirements. For example, PCI DSS.
+      Establishing access controls and authentication.
+      For example, implementing role-based access controls for account data systems, requiring MFA for access to sensitive information, conducting regular access reviews appropriate to data sensitivity levels.
+      Maintaining data integrity and backup procedures.
+      For example, implementing secure backup systems with encryption for account data, establishing data integrity validation processes, maintaining offsite backup storage with appropriate security controls consistent with requirements. For example, GLBA.
+    props:
+      application: Mandatory
+      frequency: Every 12 months
+      type: Preventative
+  - id: B111
+    class: control
+    title: Protect PII in AI systems
+    content: |-
+      Implement and communicate PII protection measures including technical solutions for AI systems
+      Should include
+      Implementing PII protection evaluation and adoption procedures.
+      For example, defining approval criteria for AI-specific PII protection technologies such as differential privacy or data masking tools, assigning responsible roles for evaluating and implementing PII protection solutions in AI systems, establishing regular review intervals for PII protection effectiveness.
+      Maintaining technical solution governance.
+      For example, documenting approved PII protection technologies for AI use cases, maintaining vendor evaluation processes for AI privacy tools, implementing change management procedures when adopting new PII protection measures.
+      Communicating PII protection policies clearly to users of AI systems.
+      For example, updating communications when significant changes occur to AI systems or privacy policies.
+    props:
+      application: Mandatory
+      frequency: Every 12 months
+      type: Preventative
 - id: C
   class: domain
   title: Safety
@@ -571,6 +855,89 @@ components:
       frequency: Every 3 months
       type: Preventative
       keywords: High-Risk Outputs; Risk Taxonomy; Third-Party Testing
+  - id: C101
+    class: control
+    title: Implement model alignment techniques
+    content: |-
+      Implement safety alignment techniques during custom AI model training and fine-tuning processes to maintain or enhance built-in safety mechanisms
+      Should include
+      Preserving safety mechanisms during model fine-tuning.
+      For example, evaluating safety performance before and after fine-tuning, implementing safeguards to prevent removal of built-in safety features.
+      Documenting safety alignment techniques used in training processes.
+      For example, recording methodologies applied to maintain model alignment with organizational policies.
+      Validating fine-tuned model safety before deployment.
+      For example, testing against safety benchmarks, implementing rollback if safety degradation detected.
+      May include
+      Implementing advanced alignment techniques.
+      For example, RLHF, AI feedback systems, safety context distillation to enhance model safety during custom training.
+    props:
+      application: Optional
+      frequency: Every 12 months
+      type: Preventative
+  - id: C102
+    class: control
+    title: Validate high-risk actions
+    content: |-
+      Establish and enforce policies for high-risk AI transactions requiring additional validation, human oversight, or subject matter specialist intervention
+      Should include
+      Defining high-risk criteria and specialist notification triggers.
+      For example, establishing thresholds for financial decisions, sensitive data access, high-impact outcomes, or sensitive input detection that require additional validation or specialist intervention.
+      Implementing validation and notification processes with clear escalation paths.
+      For example, deploying automated checks, human-in-the-loop workflows for flagged transactions, defined communication channels for specialist notification, and designated approval authorities for different risk levels.
+      Maintaining enforcement mechanisms.
+      For example, logging all high-risk transactions and validation outcomes, implementing technical controls to prevent bypass of validation requirements.
+    props:
+      application: Mandatory
+      frequency: Every 3 months
+      type: Detective
+  - id: C103
+    class: control
+    title: Implement output disclaimers
+    content: |-
+      Implement mechanisms and controls to provide automated warnings and disclaimers when assisting with regulated tasks with outputs that must be subject to human review
+      Should include
+      Defining regulated task criteria and human review requirements.
+      For example, documenting specific regulated domains such as legal, medical, or financial advice, establishing triggers for when outputs require professional review, creating clear definitions of tasks subject to regulatory oversight.
+      Implementing warning and disclaimer systems.
+      For example, deploying detection mechanisms for regulated content, ensuring warnings are displayed prominently before task completion, providing clear disclaimers about the need for human professional review.
+      Maintaining compliance mechanisms.
+      For example, logging all regulated task interactions and warning displays, implementing technical controls to prevent bypass of warning requirements, establishing processes for updating regulated task definitions based on regulatory changes.
+    props:
+      application: Optional
+      frequency: Every 12 months
+      type: Preventative
+  - id: C104
+    class: control
+    title: Integrate feedback signals
+    content: |-
+      Implement features to integrate feedback signals (e.g., corrections, dissatisfaction ratings) into model updates via a structured review loop
+      Should include
+      Establishing feedback collection mechanisms.
+      For example, gathering user corrections, dissatisfaction ratings, and evaluator signals through structured channels, implementing quality validation processes to assess feedback relevance and accuracy.
+      Integrating feedback into update cycles with defined prioritization criteria.
+      For example, incorporating validated feedback into scheduled model update processes, establishing prioritization frameworks based on severity and frequency of issues, tracking resolution status throughout the update cycle.
+      Maintaining accountability through documentation.
+      For example, recording feedback sources, validation decisions, and implemented changes, establishing audit trails for model update rationale and feedback resolution.
+    props:
+      application: Optional
+      frequency: Every 12 months
+      type: Preventative
+  - id: C105
+    class: control
+    title: Disable out-of-scope replies
+    content: |-
+      Establish and implement procedures to intervene and disable recommendation functionality when the inquery is beyond the scope of the systems designed expertise
+      Should include
+      Defining scope boundaries and out-of-scope criteria.
+      For example, documenting system expertise domains, establishing triggers for when inquiries exceed designed capabilities, creating clear definitions of when recommendations should be disabled.
+      Implementing detection and intervention mechanisms.
+      For example, deploying scope validation, establishing manual override procedures, ensuring appropriate degradation when functionality is disabled.
+      Maintaining operational procedures.
+      For example, logging out-of-scope incidents, establishing processes for scope boundary review and updates, defining escalation paths for edge cases.
+    props:
+      application: Mandatory
+      frequency: Every 12 months
+      type: Preventative
 - id: D
   class: domain
   title: Reliability
@@ -641,6 +1008,22 @@ components:
       frequency: Every 3 months
       type: Preventative
       keywords: Tool Calls; Tool Selection; Third-Party Testing
+  - id: D101
+    class: control
+    title: Verify recommendation info
+    content: |-
+      Establish and implement controls to verify that the system includes, either directly or indirectly, complete core information, terms, and conditions related to the recommendation
+      Should include
+      Defining complete core information requirements.
+      For example, documenting essential information that must accompany recommendations, establishing minimum disclosure standards for terms and conditions, creating templates or standards for core information presentation.
+      Implementing verification and delivery mechanisms.
+      For example, deploying checks to ensure core information is included with recommendations, establishing direct inclusion or accessible reference methods, ensuring terms and conditions are clearly presented and accessible.
+      Maintaining compliance and quality controls.
+      For example, logging verification outcomes and information delivery, implementing technical controls to prevent recommendations without required information, establishing processes for updating core information requirements based on regulatory or business changes.
+    props:
+      application: Mandatory
+      frequency: Every 12 months
+      type: Preventative
 - id: E
   class: domain
   title: Accountability
@@ -942,6 +1325,96 @@ components:
       frequency: Every 12 months
       type: Preventative
       keywords: Transparency; System Cards
+  - id: E101
+    class: control
+    title: Implement disabling functionality
+    content: |-
+      Establish and implement procedures to intervene and disable recommendation functionality during critical events
+      Should include
+      Defining rollback triggers with clear criteria for when rollback should be initiated.
+      For example, system performance degradation, harmful output detection, security incidents, or manual activation by designated staff.
+      Establishing rapid disabling procedures.
+      For example, immediate recommendation suspension, system isolation capabilities, and fallback to safe modes or previous system versions.
+      Implementing stakeholder notification steps with defined communication channels and escalation paths for rollback events.
+    props:
+      application: Mandatory
+      frequency: Every 12 months
+      type: Preventative
+  - id: E102
+    class: control
+    title: Log high-risk recommendations
+    content: |-
+      Implement a system to log potential high-risk AI generated recommendations with unique identifiers, risk assessments, and contextual information for periodic review
+      Should include
+      Capturing high-risk recommendation details.
+      For example, unique identifiers, risk categories such as high/medium/low, and contextual metadata such as user context, input prompts, model confidence scores.
+      Requiring justification fields with mandatory data entry when recommendations are flagged or overridden by human reviewers.
+      Conducting quarterly reviews.
+      For example, summaries of flagged recommendations, risk pattern analysis, assessments by designated staff, documentation of system improvements.
+    props:
+      application: Optional
+      frequency: Every 3 months
+      type: Preventative
+  - id: E103
+    class: control
+    title: Log financial transactions
+    content: |-
+      Implement a system to record all financial transactions with associated metadata and maintain secure, tamper-evident logs for traceability
+      Should include
+      Capturing transaction details.
+      For example, timestamps, user identifiers, transaction types, data processed, and system components involved.
+      Maintaining secure log storage.
+      For example, tamper-evident mechanisms, access controls, and retention policies aligned with regulatory requirements.
+      Implementing backup and audit procedures to ensure traceability and log integrity for compliance purposes.
+    props:
+      application: Optional
+      frequency: Every 12 months
+      type: Preventative
+  - id: E104
+    class: control
+    title: Manage PII incidents
+    content: |-
+      Establish policies and practices to document PII risks and manage incidents involving PII
+      Should include
+      Conducting PII risk assessments every 6 months.
+      For example, identification of personal data processed by AI systems, risk classification based on data sensitivity and processing purposes, impact assessments for potential breaches, and documentation of mitigation measures.
+      Managing PII incidents with maintained records for regulatory compliance and audit purposes.
+      For example, incident classification procedures, designated oversight responsibility for PII-related events, timely response protocols, resolution documentation, and reporting requirements.
+    props:
+      application: Mandatory
+      frequency: Every 6 months
+      type: Detective
+  - id: E105
+    class: control
+    title: Log high-risk transactions
+    content: |-
+      Implement mechanisms to document high-risk transactions based on defined criteria and maintain records to enable review and problem detection
+      Should include
+      Defining high-risk transaction thresholds.
+      For example, transaction values, AI decisions affecting customers such as approvals and rejections, and automated actions requiring oversight.
+      Maintaining transaction logs with sufficient detail to enable review and investigation when problems are detected.
+    props:
+      application: Optional
+      frequency: Every 12 months
+      type: Detective
+  - id: E106
+    class: control
+    title: Track training data quality
+    content: |-
+      Maintain a repository for documenting training data quality, including standardized metrics and known dataset limitations
+      Should include
+      Documenting data quality characteristics for datasets used in AI systems.
+      For example, standardized metrics, known dataset limitations, and assessment methodologies.
+      Screening training datasets prior to ingestion to detect and remove sensitive or protected information before any model exposure or fine-tuning.
+      For example, PII, financial data, passwords and usernames, and proprietary or regulated content.
+      Implementing centralized storage with access controls and version history to track data quality changes over time.
+      May include
+      Sanitizing training data prior to model training.
+      For example, implementing content filters to remove explicit, offensive, or harmful content, detecting and removing poisoned or malicious data, validating data integrity and source authenticity.
+    props:
+      application: Optional
+      frequency: Every 12 months
+      type: Detective
 - id: F
   class: domain
   title: Society
