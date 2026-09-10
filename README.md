@@ -18,6 +18,7 @@ catalogs/
 docs/
   STRUCTURE.md              ← catalog format specification
   MAPPINGS.md               ← how to create and edit mappings
+  VALIDATIONS.md            ← description of all validation checks
 tools/
   catalog-validator.rb      ← validates all catalogs and mappings
 schema/
@@ -26,7 +27,7 @@ schema/
 
 ## Validation
 
-Every pull request is validated automatically via GitHub Actions. Errors are reported as inline annotations on the diff.
+Every pull request is validated automatically via GitHub Actions. Errors are reported as inline annotations on the diff. See [docs/VALIDATIONS.md](docs/VALIDATIONS.md) for a full description of all checks performed.
 
 ### Running the validator locally (optional)
 

@@ -748,6 +748,8 @@ The following checks should be executed:
 - All component references are valid.
 - There are no duplicate component ids.
 
+A detailed description of every check, including examples of the errors they produce, is in [VALIDATIONS.md](VALIDATIONS.md).
+
 
 Schema information will ideally be provided as JSON Schema since YAML and JSON are structurally equivalent, 
 [JSON Schema](https://json-schema.org/) can validate the YAML content directly.
