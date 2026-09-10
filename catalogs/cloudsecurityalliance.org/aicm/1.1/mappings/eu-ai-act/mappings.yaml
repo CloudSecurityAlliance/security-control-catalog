@@ -1944,7 +1944,7 @@ entries:
   - Article 28
   - Annex IV (2) (f)
   - Annex VII
-  gap_level: Full Gap
+  gap_level: Partial Gap
   analysis: 'The EU AI Act supports the idea of having and managing documentation related to security and resilience (SSRM), especially through the QMS and technical documentation, but it does not explicitly require a review and validation process, nor does it: define review frequency, require stakeholder validation, mandate application beyond high-risk AI providers, or use or define SSRM as a structured documentation concept.'
   addendum: Mandate a dedicated SSRM documentation structure, a formal review or validation cycle, and specific review responsibilities across different actors (e.g., provider vs. deployer).
 - sources:

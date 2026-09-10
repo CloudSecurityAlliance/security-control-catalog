@@ -4,6 +4,13 @@ module Workflow
       puts "::debug::#{message}"
     end
 
+    def group(title)
+      puts "::group::#{title}"
+      yield
+    ensure
+      puts "::endgroup::"
+    end
+
     def notice(message, title: nil, file: nil, line: nil, col: nil)
       log(:notice, message, title: title, file: file, line: line, col: col)
     end
@@ -32,11 +39,14 @@ module Workflow
     private
 
     def log(level, message, **params)
+      location_parts = [params[:file], params[:line]].compact
+      location_prefix = location_parts.empty? ? '' : "#{location_parts.join(':')}: "
+
       extras = params.compact.map { |key, value| "#{key}=#{value}" }
       if extras.any?
-        puts "::#{level.to_s} #{extras.join(',')}::#{message}"
+        puts "::#{level} #{extras.join(',')}::#{location_prefix}#{message}"
       else
-        puts "::#{level.to_s}::#{message}"
+        puts "::#{level}::#{message}"
       end
     end
   end

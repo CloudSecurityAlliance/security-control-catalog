@@ -27,7 +27,7 @@ RSpec.describe Workflow::Logger do
 
     it 'emits ::notice with file and line when provided' do
       out = capture { logger.notice('fyi', file: 'foo.yaml', line: 3) }.strip
-      expect(out).to eq('::notice file=foo.yaml,line=3::fyi')
+      expect(out).to eq('::notice file=foo.yaml,line=3::foo.yaml:3: fyi')
     end
   end
 
@@ -44,17 +44,47 @@ RSpec.describe Workflow::Logger do
 
     it 'emits ::error with file and line' do
       out = capture { logger.error('broke', file: 'foo.yaml', line: 5) }.strip
-      expect(out).to eq('::error file=foo.yaml,line=5::broke')
+      expect(out).to eq('::error file=foo.yaml,line=5::foo.yaml:5: broke')
     end
 
     it 'emits ::error with file, line, and col' do
       out = capture { logger.error('broke', file: 'foo.yaml', line: 5, col: 3) }.strip
-      expect(out).to eq('::error file=foo.yaml,line=5,col=3::broke')
+      expect(out).to eq('::error file=foo.yaml,line=5,col=3::foo.yaml:5: broke')
     end
 
     it 'omits nil params from the annotation' do
       out = capture { logger.error('broke', file: 'foo.yaml', line: nil) }.strip
-      expect(out).to eq('::error file=foo.yaml::broke')
+      expect(out).to eq('::error file=foo.yaml::foo.yaml: broke')
+    end
+  end
+
+  describe '#group' do
+    it 'emits ::group:: with the title then ::endgroup:: after the block' do
+      out = capture { logger.group('My Section') { } }
+      expect(out).to eq("::group::My Section\n::endgroup::\n")
+    end
+
+    it 'yields to the block so inner output appears between the markers' do
+      out = capture { logger.group('G') { logger.error('inside') } }
+      expect(out.lines.map(&:strip)).to eq([
+        '::group::G',
+        '::error::inside',
+        '::endgroup::'
+      ])
+    end
+
+    it 'emits ::endgroup:: even when the block raises' do
+      io = StringIO.new
+      old_stdout = $stdout
+      $stdout = io
+      begin
+        logger.group('G') { raise 'boom' }
+      rescue RuntimeError
+        # expected
+      ensure
+        $stdout = old_stdout
+      end
+      expect(io.string).to include("::endgroup::")
     end
   end
 
@@ -77,6 +107,7 @@ RSpec.describe Workflow::Logger do
       out = capture { logger.log_with_chain('msg', loc) }.strip
       expect(out).to include('file=foo.yaml')
       expect(out).to include('line=7')
+      expect(out).to include('foo.yaml:7: msg')
     end
 
     it 'emits one additional error line per chain frame' do

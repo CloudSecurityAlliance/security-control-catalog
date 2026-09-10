@@ -1302,7 +1302,7 @@ entries:
   targets:
   - ai-c4:DM-02
   - c5:IDM-01
-  - c5:ISM-02
+  - c5:IDM-02
   gap_level: No Gap
   analysis: This is Fully Covered by C4/C5 mapping. C4 SR-06, loosely. C5 OPS-10,
     OPS-12.
@@ -1507,7 +1507,7 @@ entries:
   - LOG-02
   targets:
   - ai-c4:PC-02
-  - ai-c4:CM-02
+  - ai-c4:DM-02
   - c5:OPS-12
   - c5:OPS-13
   - c5:OPS-14
