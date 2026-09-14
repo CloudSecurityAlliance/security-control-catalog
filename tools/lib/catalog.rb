@@ -99,7 +99,7 @@ class Catalog
   end
 
   def validate_allowed_values
-    AllowedValuesValidator.new(content, locations).validate
+    AllowedValuesValidator.new(content, locations, component_ids: component_ids).validate
   end
 
   def component_ids

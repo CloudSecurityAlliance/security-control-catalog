@@ -15,10 +15,10 @@ RSpec.describe AllowedValuesValidator do
     path
   end
 
-  def validator_for(content_hash)
+  def validator_for(content_hash, component_ids: nil)
     path = write_yaml('catalog.yaml', content_hash)
     data, locations = YamlInclude.load_file_with_locations(path)
-    AllowedValuesValidator.new(data, locations)
+    AllowedValuesValidator.new(data, locations, component_ids: component_ids)
   end
 
   def base_content(**extra)
@@ -240,6 +240,46 @@ RSpec.describe AllowedValuesValidator do
         )
         expect(Log).to receive(:error).with(/invalid value 'extreme'/, anything)
         validator_for(content).validate
+      end
+    end
+
+    # ── applicability control references ─────────────────────────────────────
+
+    context 'applicability control references' do
+      def applicability_with_control(control_ref, dimension: 'ownership')
+        [{
+          'dimension'  => dimension,
+          'value_type' => 'boolean',
+          'categories' => [{
+            'title'  => 'All',
+            'values' => [{ 'control' => control_ref, 'value' => true }]
+          }]
+        }]
+      end
+
+      it 'skips the check when no component_ids are provided' do
+        content = base_content('applicability' => applicability_with_control('GHOST'))
+        expect(validator_for(content).validate).to be true
+      end
+
+      it 'returns true when all control refs exist in the catalog' do
+        content = base_content('applicability' => applicability_with_control('A-01'))
+        expect(validator_for(content, component_ids: Set['A-01']).validate).to be true
+      end
+
+      it 'returns false when a control ref does not exist' do
+        content = base_content('applicability' => applicability_with_control('GHOST'))
+        expect(validator_for(content, component_ids: Set['A-01']).validate).to be false
+      end
+
+      it 'logs an error naming the unknown control ref and dimension' do
+        content = base_content('applicability' => applicability_with_control('GHOST', dimension: 'ownership'))
+        expect(Log).to receive(:error).with(/Unknown control reference 'GHOST'.*ownership/, anything)
+        validator_for(content, component_ids: Set['A-01']).validate
+      end
+
+      it 'returns true when there are no applicability entries' do
+        expect(validator_for(base_content, component_ids: Set['A-01']).validate).to be true
       end
     end
   end
