@@ -10,6 +10,8 @@ class ReferenceValidator
     valid = false unless validate_questionnaire_refs
     valid = false unless validate_guidelines_refs('auditing_guidelines')
     valid = false unless validate_guidelines_refs('implementation_guidelines')
+    valid = false unless validate_guidelines_actors('auditing_guidelines')
+    valid = false unless validate_guidelines_actors('implementation_guidelines')
     valid = false unless validate_mapping_sources
     valid
   end
@@ -44,6 +46,34 @@ class ReferenceValidator
       next unless g['control_id']
       ref_loc = child_loc(child_loc(guidelines_loc, i), 'control_id')
       valid = false unless check_ref(g['control_id'], ref_loc)
+    end
+    valid
+  end
+
+  def validate_guidelines_actors(field)
+    gl = content[field]
+    return true unless gl
+
+    actors = gl['actors'] || []
+    return true if actors.empty?
+
+    valid_labels = actors.map { |a| a['label'] }.compact.to_set
+    valid = true
+    guidelines_loc = child_loc(child_loc(locations, field), 'guidelines')
+
+    (gl['guidelines'] || []).each_with_index do |g, g_i|
+      entries_loc = child_loc(child_loc(guidelines_loc, g_i), 'entries')
+      (g['entries'] || []).each_with_index do |entry, e_i|
+        next unless entry['actor']
+        actor_loc = child_loc(child_loc(entries_loc, e_i), 'actor')
+        unless valid_labels.include?(entry['actor'])
+          Log.log_with_chain(
+            "Unknown actor '#{entry['actor']}' in #{field} (allowed: #{valid_labels.to_a.sort.join(', ')})",
+            actor_loc
+          )
+          valid = false
+        end
+      end
     end
     valid
   end

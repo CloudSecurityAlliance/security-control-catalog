@@ -144,6 +144,77 @@ RSpec.describe ReferenceValidator do
       end
     end
 
+    # ── actor label references ─────────────────────────────────────────────────
+
+    context 'actor label references' do
+      def guidelines_with_actors(actors:, entries:)
+        {
+          'actors'     => actors,
+          'guidelines' => [{ 'control_id' => 'A-01', 'entries' => entries }]
+        }
+      end
+
+      def actor_entry(label)
+        { 'actor' => label, 'content' => 'Some guidance.' }
+      end
+
+      it 'returns true when all actor labels match the declared actors' do
+        content = base_content(
+          components: [control('A-01')],
+          'auditing_guidelines' => guidelines_with_actors(
+            actors:  [{ 'label' => 'csp', 'name' => 'Cloud Service Provider' }],
+            entries: [actor_entry('csp')]
+          )
+        )
+        expect(validator_for(content).validate).to be true
+      end
+
+      it 'returns false when an actor label is not declared' do
+        content = base_content(
+          components: [control('A-01')],
+          'auditing_guidelines' => guidelines_with_actors(
+            actors:  [{ 'label' => 'csp', 'name' => 'Cloud Service Provider' }],
+            entries: [actor_entry('cps')]
+          )
+        )
+        expect(validator_for(content).validate).to be false
+      end
+
+      it 'calls log_with_chain naming the unknown actor label' do
+        content = base_content(
+          components: [control('A-01')],
+          'auditing_guidelines' => guidelines_with_actors(
+            actors:  [{ 'label' => 'csp', 'name' => 'Cloud Service Provider' }],
+            entries: [actor_entry('cps')]
+          )
+        )
+        expect(Log).to receive(:log_with_chain).with(/Unknown actor 'cps'/, anything)
+        validator_for(content).validate
+      end
+
+      it 'returns true when guidelines have no actors declared' do
+        content = base_content(
+          components: [control('A-01')],
+          'auditing_guidelines' => guidelines_with_actors(
+            actors:  [],
+            entries: [actor_entry('anyone')]
+          )
+        )
+        expect(validator_for(content).validate).to be true
+      end
+
+      it 'validates actor labels in implementation_guidelines as well' do
+        content = base_content(
+          components: [control('A-01')],
+          'implementation_guidelines' => guidelines_with_actors(
+            actors:  [{ 'label' => 'csc', 'name' => 'Cloud Service Customer' }],
+            entries: [actor_entry('typo')]
+          )
+        )
+        expect(validator_for(content).validate).to be false
+      end
+    end
+
     # ── mapping source references ──────────────────────────────────────────────
 
     context 'mapping source references' do
