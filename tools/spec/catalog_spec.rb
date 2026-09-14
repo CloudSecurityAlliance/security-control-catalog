@@ -35,7 +35,7 @@ RSpec.describe Catalog do
   def loaded_catalog(components: [], version: '1.0', org: 'test.org', name: 'test', extra: {})
     content = minimal_content(version: version, components: components).merge(extra)
     path    = write_yaml('catalog.yaml', content)
-    catalog = Catalog.new(path, organizaton: org, name: name, version: version)
+    catalog = Catalog.new(path, organization: org, name: name, version: version)
     catalog.load
     catalog
   end
@@ -70,20 +70,20 @@ RSpec.describe Catalog do
 
     it 'returns true on success' do
       path    = write_yaml('catalog.yaml', minimal_content)
-      catalog = Catalog.new(path, organizaton: 'org', name: 'name', version: '1.0')
+      catalog = Catalog.new(path, organization: 'org', name: 'name', version: '1.0')
       expect(catalog.load).to be true
     end
 
     context 'when the YAML has a syntax error' do
       it 'returns a falsy value' do
         path    = write_raw('catalog.yaml', "key: :\n  bad\n")
-        catalog = Catalog.new(path, organizaton: 'org', name: 'name', version: '1.0')
+        catalog = Catalog.new(path, organization: 'org', name: 'name', version: '1.0')
         expect(catalog.load).to be_falsy
       end
 
       it 'logs an error with the file and a line number of the syntax problem' do
         path    = write_raw('catalog.yaml', "key: :\n  bad\n")
-        catalog = Catalog.new(path, organizaton: 'org', name: 'name', version: '1.0')
+        catalog = Catalog.new(path, organization: 'org', name: 'name', version: '1.0')
         expect(Log).to receive(:error).with(anything, hash_including(file: anything, line: be_an(Integer)))
         catalog.load
       end
@@ -92,13 +92,13 @@ RSpec.describe Catalog do
     context 'when an $include target is missing' do
       it 'returns a falsy value' do
         path    = write_raw('catalog.yaml', "content:\n  $include: missing.yaml\n")
-        catalog = Catalog.new(path, organizaton: 'org', name: 'name', version: '1.0')
+        catalog = Catalog.new(path, organization: 'org', name: 'name', version: '1.0')
         expect(catalog.load).to be_falsy
       end
 
       it 'logs an error describing the missing file' do
         path    = write_raw('catalog.yaml', "content:\n  $include: missing.yaml\n")
-        catalog = Catalog.new(path, organizaton: 'org', name: 'name', version: '1.0')
+        catalog = Catalog.new(path, organization: 'org', name: 'name', version: '1.0')
         expect(Log).to receive(:error).with(/not found/i, anything)
         catalog.load
       end
@@ -106,7 +106,7 @@ RSpec.describe Catalog do
       it 'logs "included from" with the correct line when the chain has multiple levels' do
         write_raw('middle.yaml', "nested:\n  $include: missing.yaml\n")
         path    = write_raw('catalog.yaml', "content:\n  $include: middle.yaml\n")
-        catalog = Catalog.new(path, organizaton: 'org', name: 'name', version: '1.0')
+        catalog = Catalog.new(path, organization: 'org', name: 'name', version: '1.0')
         expect(Log).to receive(:error).with(/not found/i, hash_including(line: 2))
         expect(Log).to receive(:error).with(/included from/i, hash_including(line: 2))
         catalog.load
@@ -230,7 +230,7 @@ RSpec.describe Catalog do
     it 'returns true when the content version starts with the path version (revision suffix)' do
       content = minimal_content(version: '1.1.2')
       path    = write_yaml('catalog.yaml', content)
-      catalog = Catalog.new(path, organizaton: 'org', name: 'name', version: '1.1')
+      catalog = Catalog.new(path, organization: 'org', name: 'name', version: '1.1')
       catalog.load
       expect(catalog.validate_version).to be true
     end
@@ -238,7 +238,7 @@ RSpec.describe Catalog do
     it 'returns false and logs an error when the versions do not match' do
       content = minimal_content(version: '9.9')
       path    = write_yaml('catalog.yaml', content)
-      catalog = Catalog.new(path, organizaton: 'org', name: 'name', version: '1.0')
+      catalog = Catalog.new(path, organization: 'org', name: 'name', version: '1.0')
       catalog.load
       expect(Log).to receive(:error).with(/version/, anything)
       expect(catalog.validate_version).to be false
@@ -257,7 +257,7 @@ RSpec.describe Catalog do
 
     it 'returns false and reports errors when required fields are missing' do
       path    = write_yaml('catalog.yaml', { 'name' => 'Incomplete' })
-      catalog = Catalog.new(path, organizaton: 'org', name: 'name', version: '1')
+      catalog = Catalog.new(path, organization: 'org', name: 'name', version: '1')
       catalog.load
       expect(Log).to receive(:error).at_least(:once)
       expect(catalog.validate_schema).to be false

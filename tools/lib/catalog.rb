@@ -1,4 +1,3 @@
-require 'byebug'
 require 'set'
 require_relative './yaml_include'
 require_relative './workflow'
@@ -20,12 +19,12 @@ class Catalog
     unless organization && name && version
       raise ArgumentError.new("Bad catalog filename: #{filename}")
     end
-    new(filename, organizaton: organization, name: name, version: version)
+    new(filename, organization: organization, name: name, version: version)
   end
 
-  def initialize(filename, organizaton:, name:, version:)
+  def initialize(filename, organization:, name:, version:)
     @filename = filename
-    @organization = organizaton
+    @organization = organization
     @name = name
     @version = version
   end
@@ -71,7 +70,7 @@ class Catalog
 
   def validate_version
     return true if content['version'] == version
-    return true if content['version'].start_with?(version)
+    return true if content['version'].start_with?("#{version}.")
     loc = YamlInclude.locate(locations, ["version"])
     Log.error "version in file path (#{version}) does not match version in catalog (#{content['version']})",
       file: loc[:file], line: loc[:line], col: loc[:column]

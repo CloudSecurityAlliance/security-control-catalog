@@ -8,6 +8,7 @@ class ReferenceValidator
   def validate
     valid = true
     valid = false unless validate_questionnaire_refs
+    valid = false unless validate_questionnaire_unique_ids
     valid = false unless validate_guidelines_refs('auditing_guidelines')
     valid = false unless validate_guidelines_refs('implementation_guidelines')
     valid = false unless validate_guidelines_actors('auditing_guidelines')
@@ -31,6 +32,30 @@ class ReferenceValidator
       next unless question['control_id']
       ref_loc = child_loc(child_loc(questions_loc, index), 'control_id')
       valid = false unless check_ref(question['control_id'], ref_loc)
+    end
+    valid
+  end
+
+  def validate_questionnaire_unique_ids
+    aq = content['assessment_questionnaire']
+    return true unless aq
+
+    seen  = {}
+    valid = true
+    questions_loc = child_loc(child_loc(locations, 'assessment_questionnaire'), 'questions')
+
+    (aq['questions'] || []).each_with_index do |question, index|
+      id = question['id']
+      next unless id
+      id_loc = child_loc(child_loc(questions_loc, index), 'id')
+      if seen[id]
+        Log.log_with_chain("Duplicate question id '#{id}'", id_loc)
+        first_loc = seen[id]
+        Log.error("  first seen here", file: first_loc[:file], line: first_loc[:line], col: first_loc[:column])
+        valid = false
+      else
+        seen[id] = id_loc
+      end
     end
     valid
   end

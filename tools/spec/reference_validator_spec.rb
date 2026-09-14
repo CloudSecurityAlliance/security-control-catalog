@@ -21,7 +21,7 @@ RSpec.describe ReferenceValidator do
 
   def make_catalog(content_hash)
     path    = write_yaml('catalog.yaml', content_hash)
-    catalog = Catalog.new(path, organizaton: 'test.org', name: 'test', version: '1.0')
+    catalog = Catalog.new(path, organization: 'test.org', name: 'test', version: '1.0')
     catalog.load
     catalog
   end
@@ -84,6 +84,60 @@ RSpec.describe ReferenceValidator do
         content = base_content(
           'assessment_questionnaire' => {
             'questions' => [{ 'question' => 'General question without a control?' }]
+          }
+        )
+        expect(validator_for(content).validate).to be true
+      end
+    end
+
+    context 'assessment_questionnaire unique ids' do
+      it 'returns true when all question ids are unique' do
+        content = base_content(
+          components: [control('A-01')],
+          'assessment_questionnaire' => {
+            'questions' => [
+              { 'id' => 'A-01.1', 'control_id' => 'A-01', 'body' => 'First?' },
+              { 'id' => 'A-01.2', 'control_id' => 'A-01', 'body' => 'Second?' }
+            ]
+          }
+        )
+        expect(validator_for(content).validate).to be true
+      end
+
+      it 'returns false when a question id is duplicated' do
+        content = base_content(
+          components: [control('A-01')],
+          'assessment_questionnaire' => {
+            'questions' => [
+              { 'id' => 'A-01.1', 'control_id' => 'A-01', 'body' => 'First?' },
+              { 'id' => 'A-01.1', 'control_id' => 'A-01', 'body' => 'Duplicate?' }
+            ]
+          }
+        )
+        expect(validator_for(content).validate).to be false
+      end
+
+      it 'calls log_with_chain naming the duplicate question id' do
+        content = base_content(
+          components: [control('A-01')],
+          'assessment_questionnaire' => {
+            'questions' => [
+              { 'id' => 'A-01.1', 'control_id' => 'A-01', 'body' => 'First?' },
+              { 'id' => 'A-01.1', 'control_id' => 'A-01', 'body' => 'Duplicate?' }
+            ]
+          }
+        )
+        expect(Log).to receive(:log_with_chain).with(/Duplicate question id 'A-01\.1'/, anything)
+        validator_for(content).validate
+      end
+
+      it 'skips questions without an id' do
+        content = base_content(
+          'assessment_questionnaire' => {
+            'questions' => [
+              { 'body' => 'No id here?' },
+              { 'body' => 'Also no id?' }
+            ]
           }
         )
         expect(validator_for(content).validate).to be true

@@ -33,7 +33,7 @@ RSpec.describe CatalogList do
     content['mappings'] = mappings if mappings
 
     path    = write_yaml("#{org}-#{name}-#{version}.yaml", content)
-    catalog = Catalog.new(path, organizaton: org, name: name, version: version)
+    catalog = Catalog.new(path, organization: org, name: name, version: version)
     catalog.load
     catalog
   end
