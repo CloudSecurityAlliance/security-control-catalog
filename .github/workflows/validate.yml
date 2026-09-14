@@ -2,6 +2,8 @@ name: Validate Catalogs
 
 on:
   pull_request:
+  push:
+    branches: [main]
 
 jobs:
   validate:
@@ -16,3 +18,6 @@ jobs:
 
       - name: Run catalog validator
         run: bundle exec ruby tools/catalog-validator.rb
+
+      - name: Run tests
+        run: bundle exec rspec tools/spec/
