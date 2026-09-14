@@ -33,14 +33,18 @@ class Catalog
   def load
     @content, @locations = YamlInclude.load_file_with_locations(filename)
     true
+  rescue YamlInclude::SyntaxErrorWrapper => error
+    Log.error(error.problem, file: error.file, line: error.line, col: error.column)
+    nil
   rescue YamlInclude::IncludeError => error
-    error.chain.each do |source|
-      if source == error.chain.first
-        Log.error(error.primary_message, file: source[:file], line: source[:line], col: source[:column])
+    error.chain.each_with_index do |source, i|
+      if i == 0
+        Log.error(error.problem, file: source[:file], line: source[:line], col: source[:column])
       else
-        Log.error("  inclcuded from", file: source[:file], line: source, col: source[:column])
+        Log.error("  included from", file: source[:file], line: source[:line], col: source[:column])
       end
     end
+    nil
   end
 
   def validate

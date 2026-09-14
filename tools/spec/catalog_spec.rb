@@ -15,6 +15,13 @@ RSpec.describe Catalog do
     path
   end
 
+  def write_raw(filename, content_str)
+    path = File.join(@dir, filename)
+    FileUtils.mkdir_p(File.dirname(path))
+    File.write(path, content_str)
+    path
+  end
+
   def minimal_content(version: '1.0', components: [])
     {
       'name'       => 'Test Framework',
@@ -65,6 +72,45 @@ RSpec.describe Catalog do
       path    = write_yaml('catalog.yaml', minimal_content)
       catalog = Catalog.new(path, organizaton: 'org', name: 'name', version: '1.0')
       expect(catalog.load).to be true
+    end
+
+    context 'when the YAML has a syntax error' do
+      it 'returns a falsy value' do
+        path    = write_raw('catalog.yaml', "key: :\n  bad\n")
+        catalog = Catalog.new(path, organizaton: 'org', name: 'name', version: '1.0')
+        expect(catalog.load).to be_falsy
+      end
+
+      it 'logs an error with the file and a line number of the syntax problem' do
+        path    = write_raw('catalog.yaml', "key: :\n  bad\n")
+        catalog = Catalog.new(path, organizaton: 'org', name: 'name', version: '1.0')
+        expect(Log).to receive(:error).with(anything, hash_including(file: anything, line: be_an(Integer)))
+        catalog.load
+      end
+    end
+
+    context 'when an $include target is missing' do
+      it 'returns a falsy value' do
+        path    = write_raw('catalog.yaml', "content:\n  $include: missing.yaml\n")
+        catalog = Catalog.new(path, organizaton: 'org', name: 'name', version: '1.0')
+        expect(catalog.load).to be_falsy
+      end
+
+      it 'logs an error describing the missing file' do
+        path    = write_raw('catalog.yaml', "content:\n  $include: missing.yaml\n")
+        catalog = Catalog.new(path, organizaton: 'org', name: 'name', version: '1.0')
+        expect(Log).to receive(:error).with(/not found/i, anything)
+        catalog.load
+      end
+
+      it 'logs "included from" with the correct line when the chain has multiple levels' do
+        write_raw('middle.yaml', "nested:\n  $include: missing.yaml\n")
+        path    = write_raw('catalog.yaml', "content:\n  $include: middle.yaml\n")
+        catalog = Catalog.new(path, organizaton: 'org', name: 'name', version: '1.0')
+        expect(Log).to receive(:error).with(/not found/i, hash_including(line: 2))
+        expect(Log).to receive(:error).with(/included from/i, hash_including(line: 2))
+        catalog.load
+      end
     end
   end
 
