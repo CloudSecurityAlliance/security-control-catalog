@@ -22,5 +22,6 @@ RSpec.configure do |config|
     allow(Log).to receive(:error)
     allow(Log).to receive(:log_with_chain)
     allow(Log).to receive(:fatal) { |msg| raise msg }
+    allow(Log).to receive(:group).and_yield
   end
 end
