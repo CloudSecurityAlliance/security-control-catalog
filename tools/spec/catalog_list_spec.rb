@@ -285,4 +285,80 @@ RSpec.describe CatalogList do
       expect(list.validate_mappings).to be false
     end
   end
+
+  # ── origin validation ────────────────────────────────────────────────────────
+
+  describe '#validate_origins' do
+    let(:target_path) { '/catalogs/target.org/target/1/catalog.yaml' }
+    let(:source_path) { '/catalogs/source.org/source/1/catalog.yaml' }
+    let(:origin_ref)  { '/catalogs/target.org/target/1#T-01' }
+
+    def control_with_origin(id, origins)
+      { 'id' => id, 'class' => 'control', 'title' => id, 'origin' => origins }
+    end
+
+    it 'returns true when no components have origins' do
+      source = make_catalog(source_path, components: [control('S-01')])
+      list.add(source)
+      expect(list.validate_origins).to be true
+    end
+
+    it 'returns true when all origin refs point to existing catalogs and controls' do
+      target = make_catalog(target_path, components: [control('T-01')])
+      source = make_catalog(source_path, components: [control_with_origin('S-01', [origin_ref])])
+      list.add(target)
+      list.add(source)
+      expect(list.validate_origins).to be true
+    end
+
+    it 'returns false when the origin catalog is not found' do
+      source = make_catalog(source_path, components: [
+        control_with_origin('S-01', ['/catalogs/ghost.org/ghost/1#G-01'])
+      ])
+      list.add(source)
+      expect(list.validate_origins).to be false
+    end
+
+    it 'logs an error naming the missing catalog' do
+      source = make_catalog(source_path, components: [
+        control_with_origin('S-01', ['/catalogs/ghost.org/ghost/1#G-01'])
+      ])
+      list.add(source)
+      expect(Workflow.logger).to receive(:error).with(/Origin catalog not found/, anything)
+      list.validate_origins
+    end
+
+    it 'returns false when the origin control does not exist in the target catalog' do
+      target = make_catalog(target_path, components: [control('T-01')])
+      source = make_catalog(source_path, components: [
+        control_with_origin('S-01', ['/catalogs/target.org/target/1#GHOST'])
+      ])
+      list.add(target)
+      list.add(source)
+      expect(list.validate_origins).to be false
+    end
+
+    it 'logs an error naming the missing origin control' do
+      target = make_catalog(target_path, components: [control('T-01')])
+      source = make_catalog(source_path, components: [
+        control_with_origin('S-01', ['/catalogs/target.org/target/1#GHOST'])
+      ])
+      list.add(target)
+      list.add(source)
+      expect(Workflow.logger).to receive(:error).with(/Unknown origin control 'GHOST'/, anything)
+      list.validate_origins
+    end
+
+    it 'validates origins on nested components' do
+      target = make_catalog(target_path, components: [control('T-01')])
+      nested = {
+        'id' => 'DOMAIN', 'class' => 'domain', 'title' => 'Domain',
+        'components' => [control_with_origin('S-01', ['/catalogs/target.org/target/1#GHOST'])]
+      }
+      source = make_catalog(source_path, components: [nested])
+      list.add(target)
+      list.add(source)
+      expect(list.validate_origins).to be false
+    end
+  end
 end

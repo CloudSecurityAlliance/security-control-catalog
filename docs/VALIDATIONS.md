@@ -199,6 +199,46 @@ errors.
 
 ---
 
+## 8. Cross-catalog origins
+
+Controls may carry an optional `origin` field — a list of path strings that
+record which controls in other frameworks a given control was derived from or
+inspired by. Each origin is written as:
+
+```
+/catalogs/<org>/<name>/<version>#<control-id>
+```
+
+For example, a control in an internal framework that was based on AICM AI-01
+would carry:
+
+```yaml
+origin:
+  - /catalogs/csa.org/aicm/1.0#AI-01
+```
+
+The field is optional and may list multiple sources when a control draws from
+several frameworks.
+
+### Origin catalog must be loaded
+
+The catalog referenced by the path before `#` must correspond to a catalog that
+was found and loaded in the same run. If the org, name, or version does not
+match any known catalog, the tool reports an error.
+
+> **Example error:** `Origin catalog not found: /catalogs/csa.org/aicm/1.0
+> (referenced from 'MY-01')`
+
+### Origin control must exist
+
+The control ID after `#` must be a component that actually exists in the
+referenced catalog.
+
+> **Example error:** `Unknown origin control 'AI-99' in /catalogs/csa.org/aicm/1.0
+> (referenced from 'MY-01')`
+
+---
+
 ## Error location reporting
 
 All errors include a precise file name and line number. When the catalog is

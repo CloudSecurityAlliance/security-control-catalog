@@ -7,6 +7,7 @@ class CatalogList
     @catalogs = []
     @catalog_validations = {}
     @mappings_validated = false
+    @origins_validated = false
   end
 
   def load_from(*sources)
@@ -26,7 +27,7 @@ class CatalogList
   end
 
   def validate
-    validate_catalogs && validate_mappings
+    validate_catalogs && validate_mappings && validate_origins
   end
 
   def validate_catalogs
@@ -57,12 +58,16 @@ class CatalogList
     @mappings_validated
   end
 
+  def origins_validated?
+    @origins_validated
+  end
+
   def catalogs_validated?
     catalog_validations.values.none? { |value| value==false }
   end
 
   def validated?
-    catalogs_validated? && mappings_validated?
+    catalogs_validated? && mappings_validated? && origins_validated?
   end
 
   def validate_mappings
@@ -83,7 +88,54 @@ class CatalogList
     @mappings_validated
   end
 
+  def validate_origins
+    @origins_validated = true
+    @catalogs.each do |catalog|
+      collect_origin_refs(catalog).each do |component_id, origin_ref|
+        @origins_validated = false unless validate_origin_ref(origin_ref, component_id, catalog)
+      end
+    end
+    @origins_validated
+  end
+
   private
+
+  def collect_origin_refs(catalog)
+    refs = []
+    walk_components(catalog.content['components'] || []) do |component|
+      (component['origin'] || []).each { |ref| refs << [component['id'], ref] }
+    end
+    refs
+  end
+
+  def walk_components(components, &block)
+    components.each do |component|
+      block.call(component)
+      walk_components(component['components'] || [], &block)
+    end
+  end
+
+  def validate_origin_ref(origin_ref, component_id, source_catalog)
+    hash_pos = origin_ref.index('#')
+    catalog_path   = origin_ref[0, hash_pos]
+    ref_control_id = origin_ref[(hash_pos + 1)..]
+    segments       = catalog_path.delete_prefix('/catalogs/').split('/')
+    target_catalog = catalog_index[[segments[0], segments[1], segments[2]]]
+
+    unless target_catalog
+      Workflow.logger.error "Origin catalog not found: #{catalog_path} (referenced from '#{component_id}')",
+        file: source_catalog.filename
+      return false
+    end
+
+    unless target_catalog.includes_component_id?(ref_control_id)
+      Workflow.logger.error "Unknown origin control '#{ref_control_id}' in #{catalog_path} (referenced from '#{component_id}')",
+        file: source_catalog.filename
+      return false
+    end
+
+    true
+  end
 
   def validate_gap_consistency(gap_level, targets, entry_loc)
     return true unless gap_level

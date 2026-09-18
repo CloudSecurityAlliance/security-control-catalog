@@ -101,6 +101,14 @@
           "type": "array",
           "description": "Nested child components.",
           "items": { "$ref": "#/$defs/component" }
+        },
+        "origin": {
+          "type": "array",
+          "description": "Provenance: controls in other frameworks this component was derived from or inspired by, each written as /catalogs/<org>/<name>/<version>#<control-id>.",
+          "items": {
+            "type": "string",
+            "pattern": "^/catalogs/[^/]+/[^/]+/[^/]+#.+"
+          }
         }
       }
     },
