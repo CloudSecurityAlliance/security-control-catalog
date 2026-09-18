@@ -76,7 +76,7 @@ RSpec.describe ReferenceValidator do
             'questions' => [{ 'control_id' => 'MISSING', 'question' => 'Does it?' }]
           }
         )
-        expect(Log).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
+        expect(Workflow.logger).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
         validator_for(content).validate
       end
 
@@ -127,7 +127,7 @@ RSpec.describe ReferenceValidator do
             ]
           }
         )
-        expect(Log).to receive(:log_with_chain).with(/Duplicate question id 'A-01\.1'/, anything)
+        expect(Workflow.logger).to receive(:log_with_chain).with(/Duplicate question id 'A-01\.1'/, anything)
         validator_for(content).validate
       end
 
@@ -172,7 +172,7 @@ RSpec.describe ReferenceValidator do
             'guidelines' => [{ 'control_id' => 'MISSING', 'guideline' => 'Check this.' }]
           }
         )
-        expect(Log).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
+        expect(Workflow.logger).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
         validator_for(content).validate
       end
     end
@@ -193,7 +193,7 @@ RSpec.describe ReferenceValidator do
             'guidelines' => [{ 'control_id' => 'MISSING', 'guideline' => 'Implement this.' }]
           }
         )
-        expect(Log).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
+        expect(Workflow.logger).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
         validator_for(content).validate
       end
     end
@@ -242,7 +242,7 @@ RSpec.describe ReferenceValidator do
             entries: [actor_entry('cps')]
           )
         )
-        expect(Log).to receive(:log_with_chain).with(/Unknown actor 'cps'/, anything)
+        expect(Workflow.logger).to receive(:log_with_chain).with(/Unknown actor 'cps'/, anything)
         validator_for(content).validate
       end
 
@@ -300,7 +300,7 @@ RSpec.describe ReferenceValidator do
             'entries' => [{ 'sources' => ['MISSING'], 'targets' => [], 'gap_level' => 'Full Gap' }]
           }]
         )
-        expect(Log).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
+        expect(Workflow.logger).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
         validator_for(content).validate
       end
 

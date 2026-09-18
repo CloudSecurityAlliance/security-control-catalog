@@ -95,7 +95,7 @@ RSpec.describe CatalogList do
       }])
       list.add(target)
       list.add(source)
-      expect(Log).to receive(:log_with_chain).with(/T-MISSING/, anything)
+      expect(Workflow.logger).to receive(:log_with_chain).with(/T-MISSING/, anything)
       list.validate_mappings
     end
 
@@ -107,7 +107,7 @@ RSpec.describe CatalogList do
       }])
       list.add(target)
       list.add(source)
-      expect(Log).to receive(:log_with_chain) do |_msg, loc|
+      expect(Workflow.logger).to receive(:log_with_chain) do |_msg, loc|
         expect(loc).not_to be_nil
         expect(loc[:line]).to be_a(Integer)
       end
@@ -120,7 +120,7 @@ RSpec.describe CatalogList do
         'entries'         => [entry(sources: [], targets: [])]
       }])
       list.add(source)
-      expect(Log).to receive(:error).with(/not found/, anything)
+      expect(Workflow.logger).to receive(:error).with(/not found/, anything)
       expect(list.validate_mappings).to be false
     end
   end
@@ -148,7 +148,7 @@ RSpec.describe CatalogList do
 
     it 'reports an error when Full Gap has non-empty targets' do
       single_mapping(gap_level: 'Full Gap', targets: ['T-01'])
-      expect(Log).to receive(:log_with_chain).with(/'Full Gap' entry must have empty targets/, anything)
+      expect(Workflow.logger).to receive(:log_with_chain).with(/'Full Gap' entry must have empty targets/, anything)
       list.validate_mappings
     end
 
@@ -159,7 +159,7 @@ RSpec.describe CatalogList do
 
     it 'reports an error when No Gap has empty targets' do
       single_mapping(gap_level: 'No Gap', targets: [])
-      expect(Log).to receive(:log_with_chain).with(/'No Gap' entry must have at least one target/, anything)
+      expect(Workflow.logger).to receive(:log_with_chain).with(/'No Gap' entry must have at least one target/, anything)
       list.validate_mappings
     end
 
@@ -170,7 +170,7 @@ RSpec.describe CatalogList do
 
     it 'reports an error when Partial Gap has empty targets' do
       single_mapping(gap_level: 'Partial Gap', targets: [])
-      expect(Log).to receive(:log_with_chain).with(/'Partial Gap' entry must have at least one target/, anything)
+      expect(Workflow.logger).to receive(:log_with_chain).with(/'Partial Gap' entry must have at least one target/, anything)
       list.validate_mappings
     end
 
@@ -225,7 +225,7 @@ RSpec.describe CatalogList do
       }])
       list.add(target_a)
       list.add(source)
-      expect(Log).to receive(:log_with_chain).with(/missing alias prefix/, anything)
+      expect(Workflow.logger).to receive(:log_with_chain).with(/missing alias prefix/, anything)
       list.validate_mappings
     end
 
@@ -248,7 +248,7 @@ RSpec.describe CatalogList do
       }])
       list.add(target_a)
       list.add(source)
-      expect(Log).to receive(:log_with_chain).with(/Unknown alias 'unknown'/, anything)
+      expect(Workflow.logger).to receive(:log_with_chain).with(/Unknown alias 'unknown'/, anything)
       list.validate_mappings
     end
 
@@ -271,7 +271,7 @@ RSpec.describe CatalogList do
       }])
       list.add(target_a)
       list.add(source)
-      expect(Log).to receive(:log_with_chain).with(/Unknown component 'MISSING'/, anything)
+      expect(Workflow.logger).to receive(:log_with_chain).with(/Unknown component 'MISSING'/, anything)
       list.validate_mappings
     end
 
@@ -281,7 +281,7 @@ RSpec.describe CatalogList do
         'entries'          => [entry(sources: [], targets: [])]
       }])
       list.add(source)
-      expect(Log).to receive(:error).with(/not found for alias 'fa'/, anything)
+      expect(Workflow.logger).to receive(:error).with(/not found for alias 'fa'/, anything)
       expect(list.validate_mappings).to be false
     end
   end

@@ -1,28 +1,86 @@
+require_relative "./catalog"
+
 class CatalogList
+  attr_reader :catalogs, :catalog_validations
+
   def initialize
     @catalogs = []
+    @catalog_validations = {}
+    @mappings_validated = false
+  end
+
+  def load_from(*sources)
+    sources.each do |source|
+      Dir.glob("#{source}/*/*/*/catalog.*").sort.each do |yaml_catalog|
+        catalog = Catalog.from_path(yaml_catalog)
+        if catalog.load
+          add(catalog)
+          @catalog_validations[yaml_catalog] = true
+        else
+          Workflow.logger.error "Failed to load #{yaml_catalog}"
+          @catalog_validations[yaml_catalog] = false
+        end
+      end
+    end
+    catalogs_validated?
+  end
+
+  def validate
+    validate_catalogs && validate_mappings
+  end
+
+  def validate_catalogs
+    validated = true
+    catalogs.each do |catalog|
+      Workflow.logger.group(catalog.filename) do
+        if catalog.validate
+          Workflow.logger.notice "Catalog #{catalog.filename} is valid"
+        else
+          Workflow.logger.error "Catalog #{catalog.filename} failed validation"
+          @catalog_validations[catalog.filename] = false
+          validated = false
+        end
+      end
+    end
+    validated
   end
 
   def add(catalog)
     @catalogs << catalog
   end
 
+  def size
+    @catalogs.size
+  end
+
+  def mappings_validated?
+    @mappings_validated
+  end
+
+  def catalogs_validated?
+    catalog_validations.values.none? { |value| value==false }
+  end
+
+  def validated?
+    catalogs_validated? && mappings_validated?
+  end
+
   def validate_mappings
-    valid = true
+    @mappings_validated = true
     @catalogs.each do |catalog|
       next unless catalog.content['mappings']
 
-      Log.group "Checking mappings in #{catalog.filename}" do
+      Workflow.logger.group "Checking mappings in #{catalog.filename}" do
         catalog.content['mappings'].each_with_index do |mapping_set, mapping_set_index|
           if mapping_set['target_resources']
-            valid = false unless validate_multi_mapping(mapping_set, catalog, mapping_set_index)
+            @mappings_validated = false unless validate_multi_mapping(mapping_set, catalog, mapping_set_index)
           elsif mapping_set['target_resource']
-            valid = false unless validate_single_mapping(mapping_set, catalog, mapping_set_index)
+            @mappings_validated = false unless validate_single_mapping(mapping_set, catalog, mapping_set_index)
           end
         end
       end
     end
-    valid
+    @mappings_validated
   end
 
   private
@@ -32,13 +90,13 @@ class CatalogList
 
     if gap_level == 'Full Gap' && targets.any?
       loc = entry_loc&.dig(:children, 'targets')
-      Log.log_with_chain "'Full Gap' entry must have empty targets (#{targets.size} found)", loc || entry_loc
+      Workflow.logger.log_with_chain "'Full Gap' entry must have empty targets (#{targets.size} found)", loc || entry_loc
       return false
     end
 
     if gap_level != 'Full Gap' && targets.empty?
       loc = entry_loc&.dig(:children, 'gap_level')
-      Log.log_with_chain "'#{gap_level}' entry must have at least one target", loc || entry_loc
+      Workflow.logger.log_with_chain "'#{gap_level}' entry must have at least one target", loc || entry_loc
       return false
     end
 
@@ -62,7 +120,7 @@ class CatalogList
     target_path = mapping_set['target_resource']
     target_catalog = find_catalog(target_path)
     unless target_catalog
-      Log.error "Mapping target catalog not found: #{target_path}", file: source_catalog.filename
+      Workflow.logger.error "Mapping target catalog not found: #{target_path}", file: source_catalog.filename
       return false
     end
 
@@ -76,7 +134,7 @@ class CatalogList
         unless target_catalog.includes_component_id?(target_ref)
           loc = YamlInclude.locate(source_catalog.locations,
             ['mappings', mapping_set_index, 'entries', entry_index, 'targets', target_index])
-          Log.log_with_chain "Unknown target reference '#{target_ref}' in #{target_catalog.filename}", loc
+          Workflow.logger.log_with_chain "Unknown target reference '#{target_ref}' in #{target_catalog.filename}", loc
           valid = false
         end
       end
@@ -89,7 +147,7 @@ class CatalogList
     catalog_for_alias = alias_to_path.each_with_object({}) do |(alias_name, resource_path), result|
       catalog = find_catalog(resource_path)
       unless catalog
-        Log.error "Mapping target catalog not found for alias '#{alias_name}': #{resource_path}",
+        Workflow.logger.error "Mapping target catalog not found for alias '#{alias_name}': #{resource_path}",
           file: source_catalog.filename
       end
       result[alias_name] = catalog
@@ -106,7 +164,7 @@ class CatalogList
         unless alias_separator
           loc = YamlInclude.locate(source_catalog.locations,
             ['mappings', mapping_set_index, 'entries', entry_index, 'targets', target_index])
-          Log.log_with_chain "Target '#{target_ref}' missing alias prefix (expected 'alias:id')", loc
+          Workflow.logger.log_with_chain "Target '#{target_ref}' missing alias prefix (expected 'alias:id')", loc
           valid = false
           next
         end
@@ -118,7 +176,7 @@ class CatalogList
         unless target_catalog
           loc = YamlInclude.locate(source_catalog.locations,
             ['mappings', mapping_set_index, 'entries', entry_index, 'targets', target_index])
-          Log.log_with_chain "Unknown alias '#{alias_name}' in target '#{target_ref}'", loc
+          Workflow.logger.log_with_chain "Unknown alias '#{alias_name}' in target '#{target_ref}'", loc
           valid = false
           next
         end
@@ -126,7 +184,7 @@ class CatalogList
         unless target_catalog.includes_component_id?(component_id)
           loc = YamlInclude.locate(source_catalog.locations,
             ['mappings', mapping_set_index, 'entries', entry_index, 'targets', target_index])
-          Log.log_with_chain "Unknown component '#{component_id}' in #{target_catalog.filename} (alias '#{alias_name}')", loc
+          Workflow.logger.log_with_chain "Unknown component '#{component_id}' in #{target_catalog.filename} (alias '#{alias_name}')", loc
           valid = false
         end
       end

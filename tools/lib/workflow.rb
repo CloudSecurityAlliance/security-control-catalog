@@ -3,5 +3,9 @@ require_relative "./workflow/logger.rb"
 require_relative "./workflow/summary.rb"
 
 module Workflow
-  Log = Logger.new
+  @logger = Logger.new
+
+  class << self
+    attr_accessor :logger
+  end
 end

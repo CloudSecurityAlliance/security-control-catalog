@@ -49,9 +49,9 @@ class ReferenceValidator
       next unless id
       id_loc = child_loc(child_loc(questions_loc, index), 'id')
       if seen[id]
-        Log.log_with_chain("Duplicate question id '#{id}'", id_loc)
+        Workflow.logger.log_with_chain("Duplicate question id '#{id}'", id_loc)
         first_loc = seen[id]
-        Log.error("  first seen here", file: first_loc[:file], line: first_loc[:line], col: first_loc[:column])
+        Workflow.logger.error("  first seen here", file: first_loc[:file], line: first_loc[:line], col: first_loc[:column])
         valid = false
       else
         seen[id] = id_loc
@@ -92,7 +92,7 @@ class ReferenceValidator
         next unless entry['actor']
         actor_loc = child_loc(child_loc(entries_loc, e_i), 'actor')
         unless valid_labels.include?(entry['actor'])
-          Log.log_with_chain(
+          Workflow.logger.log_with_chain(
             "Unknown actor '#{entry['actor']}' in #{field} (allowed: #{valid_labels.to_a.sort.join(', ')})",
             actor_loc
           )
@@ -128,7 +128,7 @@ class ReferenceValidator
     if catalog.includes_component_id?(ref_str)
       true
     else
-      Log.log_with_chain("Unknown control reference '#{ref_str}'", loc)
+      Workflow.logger.log_with_chain("Unknown control reference '#{ref_str}'", loc)
       false
     end
   end

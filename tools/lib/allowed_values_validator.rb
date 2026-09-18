@@ -149,10 +149,10 @@ class AllowedValuesValidator
   end
 
   def log_with_chain(message, loc)
-    return Log.error(message) unless loc
-    Log.error(message, file: loc[:file], line: loc[:line], col: loc[:column])
+    return Workflow.logger.error(message) unless loc
+    Workflow.logger.error(message, file: loc[:file], line: loc[:line], col: loc[:column])
     (loc[:chain] || []).each do |frame|
-      Log.error("  included from", file: frame[:file], line: frame[:line], col: frame[:column])
+      Workflow.logger.error("  included from", file: frame[:file], line: frame[:line], col: frame[:column])
     end
   end
 end
