@@ -70,8 +70,9 @@ In multi-target mode, every entry's target references must follow the format
 The version declared inside the catalog file must be consistent with the folder
 path where the file lives.
 
-The folder path `catalogs/<organization>/<name>/<version>/catalog.yaml`
-determines the expected version. The `version:` field inside the file must
+The folder path where the file lives — either `catalog/<organization>/<name>/<version>/catalog.yaml`
+(for the SCC) or `frameworks/<organization>/<name>/<version>/catalog.yaml` (for external
+frameworks) — determines the expected version. The `version:` field inside the file must
 either exactly match that folder version, or start with it (to allow a full
 version string like `"1.1.0"` in a `1.1` folder).
 
@@ -153,12 +154,12 @@ another catalog. This catches broken links between frameworks.
 ### Target catalog must exist
 
 Each mapping set names one or more target catalogs by their repository path
-(e.g. `/catalogs/iso.org/iec-42001/2023`). That path must correspond to a
+(e.g. `/frameworks/iso.org/iec-42001/2023`). That path must correspond to a
 catalog that was actually found and loaded. If the target catalog is missing or
 the path is wrong, every entry in that mapping set cannot be verified.
 
 > **Example error:** `Mapping target catalog not found:
-> /catalogs/iso.org/iec-42001/2023`
+> /frameworks/iso.org/iec-42001/2023`
 
 ### Target IDs must exist
 
@@ -168,7 +169,7 @@ ID that actually exists in the target catalog.
 
 > **Example (single-target mapping):** A mapping from AICM to ISO 27001 has
 > target `A.5.99`. If ISO 27001 has no control with that ID, the tool reports
-> `Unknown target reference 'A.5.99' in catalogs/iso.org/iec-27001/2022/catalog.yaml`.
+> `Unknown target reference 'A.5.99' in frameworks/iso.org/iec-27001/2022/catalog.yaml`.
 
 > **Example (multi-target mapping):** A mapping from AICM to both ISO 42001
 > and ISO 27001 uses alias-prefixed targets like `iso42001:A.6.2.1`. The tool
@@ -206,15 +207,16 @@ record which controls in other frameworks a given control was derived from or
 inspired by. Each origin is written as:
 
 ```
-/catalogs/<org>/<name>/<version>#<control-id>
+/<namespace>/<org>/<name>/<version>#<control-id>
 ```
 
-For example, a control in an internal framework that was based on AICM AI-01
-would carry:
+where `<namespace>` is the top-level directory of the referenced catalog (`catalog` or `frameworks`).
+
+For example, a control in the SCC that was based on AICM AI-01 would carry:
 
 ```yaml
 origin:
-  - /catalogs/csa.org/aicm/1.0#AI-01
+  - /frameworks/cloudsecurityalliance.org/aicm/1.1#AI-01
 ```
 
 The field is optional and may list multiple sources when a control draws from
@@ -223,10 +225,10 @@ several frameworks.
 ### Origin catalog must be loaded
 
 The catalog referenced by the path before `#` must correspond to a catalog that
-was found and loaded in the same run. If the org, name, or version does not
+was found and loaded in the same run. If the namespace, org, name, or version does not
 match any known catalog, the tool reports an error.
 
-> **Example error:** `Origin catalog not found: /catalogs/csa.org/aicm/1.0
+> **Example error:** `Origin catalog not found: /frameworks/cloudsecurityalliance.org/aicm/1.1
 > (referenced from 'MY-01')`
 
 ### Origin control must exist
@@ -234,7 +236,7 @@ match any known catalog, the tool reports an error.
 The control ID after `#` must be a component that actually exists in the
 referenced catalog.
 
-> **Example error:** `Unknown origin control 'AI-99' in /catalogs/csa.org/aicm/1.0
+> **Example error:** `Unknown origin control 'AI-99' in /frameworks/cloudsecurityalliance.org/aicm/1.1
 > (referenced from 'MY-01')`
 
 ---
