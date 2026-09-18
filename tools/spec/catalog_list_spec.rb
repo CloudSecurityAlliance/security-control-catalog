@@ -15,13 +15,13 @@ RSpec.describe CatalogList do
     path
   end
 
-  # Build a loaded Catalog whose organization/name/version match the segments
-  # in resource_path so that CatalogList#find_catalog can resolve it.
+  # Build a loaded Catalog whose namespace/organization/name/version match the
+  # segments in resource_path so that CatalogList#find_catalog can resolve it.
   # e.g. resource_path '/catalogs/a.org/fw-a/1/catalog.yaml' →
-  #      org='a.org', name='fw-a', version='1'
+  #      namespace='catalogs', org='a.org', name='fw-a', version='1'
   def make_catalog(resource_path, components: [], mappings: nil)
-    segments = resource_path.delete_prefix('/catalogs/').split('/')
-    org, name, version = segments[0], segments[1], segments[2]
+    parts = resource_path.split('/')
+    namespace, org, name, version = parts[1], parts[2], parts[3], parts[4]
 
     content = {
       'name'       => name,
@@ -33,7 +33,7 @@ RSpec.describe CatalogList do
     content['mappings'] = mappings if mappings
 
     path    = write_yaml("#{org}-#{name}-#{version}.yaml", content)
-    catalog = Catalog.new(path, organization: org, name: name, version: version)
+    catalog = Catalog.new(path, namespace: namespace, organization: org, name: name, version: version)
     catalog.load
     catalog
   end
@@ -359,6 +359,16 @@ RSpec.describe CatalogList do
       list.add(target)
       list.add(source)
       expect(list.validate_origins).to be false
+    end
+
+    it 'resolves origins across a non-catalogs namespace' do
+      target = make_catalog('/frameworks/target.org/target/1/catalog.yaml', components: [control('T-01')])
+      source = make_catalog('/frameworks/source.org/source/1/catalog.yaml', components: [
+        control_with_origin('S-01', ['/frameworks/target.org/target/1#T-01'])
+      ])
+      list.add(target)
+      list.add(source)
+      expect(list.validate_origins).to be true
     end
   end
 end

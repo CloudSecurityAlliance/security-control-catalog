@@ -8,6 +8,7 @@ require 'json_schemer'
 
 class Catalog
   attr_reader :filename,
+    :namespace,
     :organization,
     :version,
     :name,
@@ -16,15 +17,16 @@ class Catalog
     :errors
 
   def self.from_path(filename)
-    _, organization, name, version, _ = filename.split('/')
+    namespace, organization, name, version, _ = filename.split('/')
     unless organization && name && version
       raise ArgumentError.new("Bad catalog filename: #{filename}")
     end
-    new(filename, organization: organization, name: name, version: version, built_from_path: true)
+    new(filename, namespace: namespace, organization: organization, name: name, version: version, built_from_path: true)
   end
 
-  def initialize(filename, organization:, name:, version:, built_from_path: false)
+  def initialize(filename, organization:, name:, version:, namespace: nil, built_from_path: false)
     @filename = filename
+    @namespace = namespace
     @organization = organization
     @name = name
     @version = version

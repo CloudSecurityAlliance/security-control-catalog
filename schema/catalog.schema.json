@@ -104,10 +104,10 @@
         },
         "origin": {
           "type": "array",
-          "description": "Provenance: controls in other frameworks this component was derived from or inspired by, each written as /catalogs/<org>/<name>/<version>#<control-id>.",
+          "description": "Provenance: controls in other frameworks this component was derived from or inspired by, each written as /<namespace>/<org>/<name>/<version>#<control-id> where namespace is a lowercase-dash string (e.g. 'catalogs').",
           "items": {
             "type": "string",
-            "pattern": "^/catalogs/[^/]+/[^/]+/[^/]+#.+"
+            "pattern": "^/[a-z-]+/[^/]+/[^/]+/[^/]+#.+"
           }
         }
       }
@@ -524,7 +524,7 @@
         "target_resource": {
           "type": "string",
           "format": "uri-reference",
-          "pattern": "^/catalogs/[^/]+/[^/]+/[^/]+",
+          "pattern": "^/[a-z-]+/[^/]+/[^/]+/[^/]+",
           "description": "Fully qualified reference to the destination catalog (single-target mode). Mutually exclusive with target_resources."
         },
         "target_resources": {
@@ -533,7 +533,7 @@
           "additionalProperties": {
             "type": "string",
             "format": "uri-reference",
-            "pattern": "^/catalogs/[^/]+/[^/]+/[^/]+"
+            "pattern": "^/[a-z-]+/[^/]+/[^/]+/[^/]+"
           },
           "propertyNames": {
             "pattern": "^[a-z][a-z0-9-]*$"

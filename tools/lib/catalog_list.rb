@@ -119,8 +119,8 @@ class CatalogList
     hash_pos = origin_ref.index('#')
     catalog_path   = origin_ref[0, hash_pos]
     ref_control_id = origin_ref[(hash_pos + 1)..]
-    segments       = catalog_path.delete_prefix('/catalogs/').split('/')
-    target_catalog = catalog_index[[segments[0], segments[1], segments[2]]]
+    parts          = catalog_path.split('/')
+    target_catalog = catalog_index[[parts[1], parts[2], parts[3], parts[4]]]
 
     unless target_catalog
       Workflow.logger.error "Origin catalog not found: #{catalog_path} (referenced from '#{component_id}')",
@@ -157,15 +157,15 @@ class CatalogList
 
   def catalog_index
     @catalog_index ||= @catalogs.each_with_object({}) do |catalog, index|
-      index[[catalog.organization, catalog.name, catalog.version]] = catalog
+      index[[catalog.namespace, catalog.organization, catalog.name, catalog.version]] = catalog
     end
   end
 
   def find_catalog(resource_path)
-    return nil unless resource_path&.start_with?('/catalogs/')
-    segments = resource_path.delete_prefix('/catalogs/').split('/')
-    return nil unless segments.size >= 3
-    catalog_index[[segments[0], segments[1], segments[2]]]
+    return nil unless resource_path&.match?(%r{\A/[a-z-]+/})
+    parts = resource_path.split('/')
+    return nil unless parts.size >= 5
+    catalog_index[[parts[1], parts[2], parts[3], parts[4]]]
   end
 
   def validate_single_mapping(mapping_set, source_catalog, mapping_set_index)
