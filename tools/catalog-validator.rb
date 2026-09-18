@@ -7,7 +7,7 @@ require_relative './lib/catalog_list'
 catalog_list = CatalogList.new
 
 begin
-  catalog_list.load_from("catalogs") && catalog_list.validate
+  catalog_list.load_from("frameworks", "catalog") && catalog_list.validate
 ensure
   Workflow::Summary.write(catalog_list.catalog_validations, catalog_list.mappings_validated?, catalog_list.origins_validated?)
 end

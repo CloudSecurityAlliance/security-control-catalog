@@ -1,5 +1,5 @@
 ---
-target_resource: "/catalogs/europa.eu/ai-act/2024/catalog.yaml"
+target_resource: "/frameworks/europa.eu/ai-act/2024/catalog.yaml"
 name: EU AI Act
 entries:
 - sources:

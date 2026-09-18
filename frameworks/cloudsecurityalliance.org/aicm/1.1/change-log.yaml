@@ -1,0 +1,106 @@
+---
+name: AICM v1.1 Change Log
+releases:
+- version: AICM v1.1.1
+  date: '2026-07-13'
+  changes:
+  - description: Added the AIUC-1 Mapping and the NIST AI RMF & AI 600-1.
+    component: mappings
+  - description: Updated the Implementation Guidelines of the Model Provider, for
+      the GRC-01, IAM-13, IAM-18 controls.
+    component: implementation_guidelines
+  - description: Updated the SEF-06 control's question which contained two versions
+      of the control's self-assessment question. The alternative version is kept as
+      more correct.
+    component: assessment_questionnaire
+- version: AICM v1.1.0
+  date: '2026-06-23'
+  changes:
+  - description: '4 new controls introduced: DCS-01 (Physical and Environmental Security
+      Policy and Procedures), DCS-17 (Datacenter Metrics), DCS-18 (Datacenter Operations
+      Resilience),  LOG-08 (Audit Logs Sanitization), and SEF-09 (Incident Records
+      Management). 1 control removed: IAM-12 (Safeguard Logs Integrity). Extensive
+      control renumbering across DCS, IAM, LOG,  SEF, STA, and TVM domains due to
+      insertions and deletions. Control type reclassifications: AIS-08 (API Security)
+      and AIS-09 (Input Validation) changed from "AI-specific" to "Cloud &  AI Related."
+      Title updates across A&A, AIS, CCC, CEK, IAM, LOG, and SEF domains to align
+      with CCM v4.1 language and AICM terminology conventions. Ownership/SSRM assignments
+      revised  across DSP, IAM, GRC, and CCC domains — moving from party-specific
+      to shared supply chain responsibility models. Architectural relevance (AI Stack
+      Components) expanded for DSP-13 to  DSP-16, DSP-18, I&S-03, I&S-06, I&S-08,
+      and UEM-04. Lifecycle relevance updated for IPY-02, IPY-03, and I&S-03. Threat
+      category coverage updated for DSP-14, DSP-15, HRS-09, I&S-03,  LOG-03, and LOG-07.
+      Control specifications updated across A&A, AIS, BCR, CCC, CEK, DCS, DSP, GRC,
+      HRS, IAM,("annually, or upon significant changes"), aligning with CCM v4.1 wording,
+      and expanding scope of several controls (e.g., IAM-12 now covers all identity
+      types; I&S-08 adds three mandatory high-risk environment criteria; TVM-03 mandates
+      monthly vulnerability detection cadence).'
+    component: components
+  - description: New implementation guidelines introduced for new controls LOG-08
+      (Audit Logs Sanitization) and SEF-09 (Incident Records Management). Broad updates
+      across all five actor roles (MP, AP, OSP, AIC, CSP) for controls in A&A, AIS,
+      BCR, CCC, DSP, GRC, HRS, IAM, IPY, I&S, LOG, SEF, STA, TVM, and UEM domains.
+      CCM v4.1 implementation guidelines integrated into CSP actor  guidance for A&A-02/06,
+      AIS-06/11, BCR-01, CCC-01/02/07–09, CEK-01–11, DCS-02, DSP-02/03/14–19, GRC-04–08,
+      HRS-03, IAM-09/15, IPY-01, I&S-04, LOG-03/05/11–14, SEF-02/05/06/10, STA-06–10/15,
+      TVM-01/02/04–07/10–12, and UEM-03/05–08/10/11/13/14. Zero Standing Privilege
+      (ZSP) added to AIS-05, IAM-15 (CSP), and TVM-08 guidelines.
+    component: implementation_guidelines
+  - description: 'New auditing guidelines introduced for new controls DCS-01, DCS-17,
+      DCS-18, LOG-08, and SEF-09. Deleted auditing guidelines for removed control
+      IAM-12. Comprehensive  updates across all five actor roles (AP, MP, OSP, AIC,
+      CSP) for controls in A&A, AIS, BCR, CCC, CEK, DSP, GRC, HRS, IAM, IPY, I&S,
+      LOG, SEF, STA, TVM, and UEM domains. Notable  multi-actor updates: A&A-05, AIS-04,
+      BCR-01/05/06/10, CCC-05/06, CEK-03/08, DSP-04/18, GRC-01, HRS-04, IAM-02/ IAM-14
+      (former IAM-15), IPY-01/02, I&S-03/05/06/08, LOG-03/05/10,  SEF-03/04/07/08,
+      STA-04/11, TVM-03/09, and UEM-04. CSP-only updates cover GRC-13, HRS-02/03/06–08/10–13,
+      IAM-08, STA-05–10/ 12–14/16, TVM-01/02/04, and UEM-05/14. SEF domain  renumbering
+      (SEF-07, SEF-08, SEF-09, SEF-10) reflected in updated auditing guidelines.'
+    component: auditing_guidelines
+  - description: 'Mapping rows added for 5 newly introduced controls (DCS-01, DCS-17,
+      DCS-18, LOG-08, SEF-09) across all four external frameworks. IAM-12 mapping
+      removed from all frameworks. BSI AIC4 / C5: Updated control mapping, gap level,
+      and/or addendum for AIS-08, BCR-01, CCC-06, CEK-08, GRC-02, HRS-09, SEF-07,
+      STA-09, TVM-03/04/10–13. EU AI Act: Updated mapping, gap level, and/or addendum
+      for BCR-01/05/06, LOG-03, SEF-07/08, STA-09, TVM-04. ISO 42001: Updated mapping,
+      gap level, and/or addendum for AIS-08, DSP-01, HRS-09, I&S-08, LOG-03, SEF-04,
+      STA-09, TVM-04/11, and UEM-05 through UEM-13. NIST AI 600-1 & AI RMF: Full re-mapping
+      of all v1.0 controls to v1.1. Mapping scope expanded to include NIST AI RMF
+      in addition to AI 600-1 (tab renamed accordingly).'
+    component: mappings
+  - description: '8 new questions added for newly introduced controls: DCS-01.1, DCS-01.2,
+      DCS-17.1, DCS-18.1, LOG-08.1, SEF-09.1, SEF-09.2, and STA-09.2. 1 question deleted:
+      IAM-12.1 (aligned with control removal). 66 questions updated across A&A, AIS,
+      BCR, CCC, CEK, DSP, GRC, HRS, I&S, IAM, IPY, LOG, SEF, STA, TVM, and UEM domains
+      to reflect corresponding control specification changes. 68 questions renumbered
+      due to domain restructuring in AIS, DCS, IAM, LOG,  SEF, STA, and TVM — no change
+      to question content.'
+    component: assessment_questionnaire
+  - description: 'Added two new definitions under a new ''Other Definitions'' section:
+      (1) "Upon significant changes" — formally defined as a change that could reasonably
+      alter the risk posture of the system or invalidate prior conclusions about control
+      design or effectiveness; (2) "AI Service Delivery Layers: Coordinator" — defined
+      as the connection and management layer between the end user and any or all of
+      the infrastructure, model, orchestrated service, and application layers. Updated
+      the AI Customer (AIC) responsibility description. Updated copyright year to
+      "2026-2027".'
+    component: LLM Taxonomy Tab
+- version: AICM v1.0.3
+  date: '2025-11-05'
+  changes:
+  - description: Added the EU AI Act mapping
+    component: mappings
+  - description: Fixed typos in UEM-01, CSP Column of the Implementation Guidelines
+    component: implementation_guidelines
+- version: AICM v1.0.2
+  date: '2025-09-29'
+  changes:
+  - description: Added to the publication the Auditing Guidelines.
+    component: auditing_guidelines
+  - description: Added to the publication the Implementation Guidelines.
+    component: implementation_guidelines
+- version: AICM v1.0.0
+  date: '2025-06-25'
+  changes:
+  - description: Initial release of the AICM v1.
+    component: components
