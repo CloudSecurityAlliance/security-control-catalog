@@ -1,0 +1,2392 @@
+---
+target_resources:
+  ai-c4: "/frameworks/bsi.bund.de/ai-c4/2021/catalog.yaml"
+  c5: "/frameworks/bsi.bund.de/c5/2020/catalog.yaml"
+name: BSI AI C4
+entries:
+- sources:
+  - A&A-01
+  targets:
+  - c5:COM-02
+  - c5:SP-01
+  - c5:SP-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mappings.
+  addendum: N/A
+- sources:
+  - A&A-02
+  targets:
+  - c5:COM-03
+  - c5:OIS-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - A&A-03
+  targets:
+  - c5:COM-02
+  - c5:COM-03
+  gap_level: Partial Gap
+  analysis: Risk-based planning not covered in policy
+  addendum: Risk-based planning not covered in policy
+- sources:
+  - A&A-04
+  targets:
+  - c5:COM-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - A&A-05
+  targets:
+  - c5:COM-02
+  - c5:COM-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - A&A-06
+  targets:
+  - c5:COM-03
+  - c5:COM-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - AIS-01
+  targets:
+  - c5:DEV-01
+  - c5:DEV-03
+  - c5:OPS-04
+  - c5:OPS-06
+  - c5:OPS-10
+  - c5:OPS-11
+  - c5:OPS-18
+  - c5:PS-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - AIS-02
+  targets:
+  - c5:DEV-01
+  - c5:DEV-03
+  - c5:OPS-04
+  - c5:OPS-06
+  - c5:OPS-10
+  - c5:OPS-11
+  - c5:OPS-18
+  - c5:OPS-23
+  - c5:PS-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - AIS-03
+  targets:
+  - c5:COM-04
+  gap_level: Partial Gap
+  analysis: C5 looks at information security only, no business objectives and compliance
+    obligations
+  addendum: "C5 looks at information security only, no business \nobjectives and compliance
+    obligations."
+- sources:
+  - AIS-04
+  targets:
+  - c5:DEV-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - AIS-05
+  targets:
+  - c5:DEV-01
+  - c5:DEV-03
+  - c5:DEV-06
+  - c5:PSS-02
+  - c5:PSS-05
+  - c5:PSS-09
+  - c5:PSS-10
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - AIS-06
+  targets:
+  - c5:DEV-01
+  - c5:DEV-03
+  - c5:DEV-08
+  - c5:DEV-09
+  - c5:PSS-02
+  - c5:PSS-05
+  - c5:PSS-09
+  - c5:PSS-10
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - AIS-07
+  targets:
+  - c5:PSS-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - AIS-08
+  targets: []
+  gap_level: Full Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: "No concrete implementation guidelines \nto specific API methods."
+- sources:
+  - AIS-09
+  targets:
+  - ai-c4:DQ-01
+  - ai-c4:DQ-03
+  - ai-c4:DQ-06
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - AIS-10
+  targets:
+  - ai-c4:SR-05
+  - ai-c4:SR-06
+  - ai-c4:RE-04
+  gap_level: No Gap
+  analysis: "No concrete implementation guidelines to \nspecific api methods for constructed
+    \nAI System infrastructure."
+  addendum: N/A
+- sources:
+  - AIS-11
+  targets:
+  - ai-c4:PF-04
+  - c5:PSS-08
+  gap_level: Partial Gap
+  analysis: No explicit mentioning of ai agents in AIC4, but , there is a partial
+    coverage of the same topics through the normal aspects of role management and
+    basic principles.
+  addendum: There could be some explicit definition of agents in the intro text of
+    document to categorize them as roles within the ruleset.
+- sources:
+  - AIS-12
+  targets:
+  - ai-c4:DM-01
+  - ai-c4:SR-01
+  - c5:DEV-01
+  - c5:DEV-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - AIS-13
+  targets:
+  - ai-c4:SR-06
+  gap_level: Partial Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - AIS-14
+  targets:
+  - ai-c4:DM-02
+  - c5:COS-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - AIS-15
+  targets:
+  - ai-c4:SR-06
+  gap_level: Partial Gap
+  analysis: This is partially Covered by AIC4 mapping with C4 SR-06 to implement security
+    mechanisms for prompt security. However, no C4 control speaks specifically to
+    the AIS-15 topic of distinguishing between user and system prompts.
+  addendum: No C4 control speaks specifically to the AIS-15 topic of distinguishing
+    between user and system prompts.
+- sources:
+  - BCR-01
+  targets:
+  - ai-c4:PC-02
+  - c5:BCM-02
+  - c5:SP-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - BCR-02
+  targets:
+  - ai-c4:PC-01
+  - ai-c4:SR-02
+  - ai-c4:SR-03
+  - c5:BCM-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - BCR-03
+  targets:
+  - ai-c4:PC-01
+  - c5:BCM-02
+  - c5:BCM-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - BCR-04
+  targets:
+  - c5:BCM-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - BCR-05
+  targets:
+  - c5:BCM-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - BCR-06
+  targets:
+  - c5:BCM-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - BCR-07
+  targets:
+  - ai-c4:PC-01
+  - c5:BCM-01
+  - c5:BCM-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - BCR-08
+  targets:
+  - ai-c4:RE-06
+  - c5:OPS-06
+  - c5:OPS-07
+  - c5:OPS-08
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - BCR-09
+  targets:
+  - c5:BCM-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - BCR-10
+  targets:
+  - ai-c4:RE-06
+  - c5:BCM-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - BCR-11
+  targets:
+  - c5:PS-02
+  - c5:PS-06
+  - c5:OPS-09
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CCC-01
+  targets:
+  - ai-c4:PC-02
+  - c5:DEV-01
+  - c5:DEV-02
+  - c5:DEV-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CCC-02
+  targets:
+  - ai-c4:PF-06
+  - c5:DEV-03
+  - c5:DEV-05
+  - c5:DEV-06
+  - c5:DEV-07
+  - c5:DEV-08
+  - c5:DEV-09
+  - c5:DEV-10
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CCC-03
+  targets:
+  - c5:DEV-05
+  gap_level: Partial Gap
+  analysis: This is Partially Covered by C5 mapping. C5 DEV-05 speaks to change management
+    procedures, but no C4 control maps to CCC-03 for change management, nor specifically
+    mentions using "technology-driven".
+  addendum: No C4 control maps to CCC-03 for change management, nor specifically mentions
+    using "technology-driven".
+- sources:
+  - CCC-04
+  targets:
+  - c5:DEV-07
+  - c5:DEV-09
+  - c5:DEV-10
+  - c5:AM-03
+  - c5:AM-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CCC-05
+  targets:
+  - c5:DEV-03
+  - c5:DEV-09
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CCC-06
+  targets:
+  - ai-c4:BC-03
+  - c5:DEV-03
+  - c5:DEV-08
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CCC-07
+  targets:
+  - c5:OPS-23
+  - c5:DEV-07
+  - c5:DEV-08
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CCC-08
+  targets:
+  - c5:DEV-03
+  - c5:SIM-01
+  - c5:DEV-08
+  - c5:SP-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CCC-09
+  targets:
+  - c5:DEV-08
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CEK-01
+  targets:
+  - c5:CRY-01
+  - c5:CRY-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CEK-02
+  targets:
+  - c5:CRY-04
+  - c5:CRY-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CEK-03
+  targets:
+  - c5:CRY-02
+  - c5:CRY-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CEK-04
+  targets:
+  - c5:CRY-01
+  - c5:CRY-02
+  - c5:CRY-03
+  - c5:COS-08
+  gap_level: Partial Gap
+  analysis: C5 does not require to consider data protection requirements, but requires
+    "strong encryption"
+  addendum: C5 does not require to consider data protection requirements, but requires
+    "strong encryption"
+- sources:
+  - CEK-05
+  targets:
+  - c5:CRY-01
+  - c5:CRY-04
+  - c5:DEV-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CEK-06
+  targets:
+  - c5:CRY-01
+  - c5:CRY-04
+  - c5:DEV-03
+  - c5:DEV-07
+  gap_level: Partial Gap
+  analysis: |-
+    No explicit mentioning of "... the downstream
+    effect of .... "
+  addendum: "No explicit mentioning of \"... the \ndownstream effect of .... \""
+- sources:
+  - CEK-07
+  targets:
+  - c5:CRY-01
+  - c5:CRY-04
+  - c5:OIS-06
+  - c5:OIS-07
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CEK-08
+  targets:
+  - c5:CRY-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CEK-09
+  targets:
+  - c5:CRY-01
+  - c5:CRY-04
+  - c5:OIS-06
+  - c5:OIS-07
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CEK-10
+  targets:
+  - c5:CRY-02
+  - c5:CRY-03
+  - c5:CRY-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CEK-11
+  targets:
+  - c5:CRY-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CEK-12
+  targets:
+  - c5:CRY-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CEK-13
+  targets:
+  - c5:CRY-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CEK-14
+  targets:
+  - c5:CRY-04
+  - c5:AM-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping. AM-04 explicitly for the hardware
+    aspect.
+  addendum: N/A
+- sources:
+  - CEK-15
+  targets:
+  - c5:CRY-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CEK-16
+  targets:
+  - c5:CRY-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CEK-17
+  targets:
+  - c5:CRY-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CEK-18
+  targets:
+  - c5:CRY-01
+  - c5:CRY-04
+  - c5:PSS-08
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CEK-19
+  targets:
+  - c5:CRY-01
+  - c5:CRY-03
+  - c5:CRY-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CEK-20
+  targets:
+  - c5:OIS-06
+  - c5:CRY-04
+  - c5:OPS-18
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - CEK-21
+  targets:
+  - c5:CRY-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DCS-01
+  targets:
+  - ai-c4:PC-02
+  - c5:PS-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: Not Applicable
+- sources:
+  - DCS-02
+  targets:
+  - c5:AM-02
+  - c5:AM-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DCS-03
+  targets:
+  - c5:AM-02
+  - c5:AM-04
+  - c5:AM-05
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DCS-04
+  targets:
+  - c5:AM-02
+  - c5:PS-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DCS-05
+  targets:
+  - c5:AM-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DCS-06
+  targets:
+  - c5:AM-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DCS-07
+  targets:
+  - c5:AM-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DCS-08
+  targets:
+  - c5:PS-03
+  gap_level: No Gap
+  analysis: AIC4 mentions different authentication methods (independently if its hard
+    or software authentication)
+  addendum: N/A
+- sources:
+  - DCS-09
+  targets:
+  - c5:AM-06
+  gap_level: Partial Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: AIC4 mentions different authentication methods (independently if its hard
+    or software authentication)
+- sources:
+  - DCS-10
+  targets:
+  - c5:PS-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DCS-11
+  targets:
+  - c5:PS-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DCS-12
+  targets:
+  - c5:HR-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DCS-13
+  targets:
+  - c5:PS-06
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DCS-14
+  targets:
+  - c5:PS-07
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DCS-15
+  targets:
+  - c5:PS-06
+  - c5:BCM-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DCS-16
+  targets:
+  - c5:PS-01
+  gap_level: No Gap
+  analysis: ''
+  addendum: N/A
+- sources:
+  - DCS-17
+  targets:
+  - c5:BCM-01
+  - c5:OPS-10
+  - c5:OPS-11
+  - c5:OPS-12
+  - c5:OPS-13
+  - c5:OPS-14
+  - c5:OPS-15
+  - c5:OPS-16
+  - c5:OPS-17
+  gap_level: No Gap
+  analysis: ''
+  addendum: Not Applicable
+- sources:
+  - DCS-18
+  targets:
+  - c5:BCM-03
+  - c5:BCM-04
+  gap_level: No Gap
+  analysis: ''
+  addendum: Not Applicable
+- sources:
+  - DSP-01
+  targets:
+  - c5:COS-08
+  - c5:AM-06
+  - c5:SP-02
+  - c5:AM-02
+  - c5:OPS-10
+  - c5:OPS-11
+  - c5:COM-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DSP-02
+  targets:
+  - c5:PI-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DSP-03
+  targets:
+  - ai-c4:DM-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DSP-04
+  targets:
+  - c5:COS-08
+  - c5:AM-06
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DSP-05
+  targets:
+  - ai-c4:DM-03
+  - ai-c4:DM-04
+  - ai-c4:PC-02
+  - ai-c4:BC-05
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DSP-06
+  targets:
+  - ai-c4:DM-03
+  - ai-c4:DM-04
+  - ai-c4:PC-02
+  - ai-c4:BC-05
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DSP-07
+  targets:
+  - c5:DEV-01
+  - ai-c4:SR-06
+  - ai-c4:PC-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DSP-08
+  targets: []
+  gap_level: Full Gap
+  analysis: no explicitly mentioned preconfigured hardware
+  addendum: no explicitly mentioned preconfigured hardware
+- sources:
+  - DSP-09
+  targets:
+  - ai-c4:BC-06
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DSP-10
+  targets:
+  - c5:COS-08
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DSP-11
+  targets:
+  - c5:COM-01
+  - c5:COM-04
+  - c5:IDM-01
+  - c5:AM-02
+  gap_level: Partial Gap
+  analysis: For such topics, there is the GDPR in the EU. The GDPR is translated to
+    local regulations for every country in the EU. This is a explicit target of GDPR.
+  addendum: For such topics, there is the GDPR in the EU. The GDPR is translated to
+    local regulations for every country in the EU. This is a explicit target of GDPR.
+- sources:
+  - DSP-12
+  targets:
+  - c5:OPS-10
+  - c5:OPS-11
+  gap_level: Partial Gap
+  analysis: For such topics, there is the GDPR in the EU. The GDPR is translated to
+    local regulations for every country in the EU. This is a explicit target of GDPR.
+  addendum: For such topics, there is the GDPR in the EU. The GDPR is translated to
+    local regulations for every country in the EU. This is a explicit target of GDPR.
+- sources:
+  - DSP-13
+  targets:
+  - c5:SSO-01
+  - c5:SSO-02
+  - ai-c4:BC-06
+  gap_level: Partial Gap
+  analysis: "For such topics, there is the GDPR in the EU. \nThe GDPR is translated
+    to local regulations for \nevery country in the EU. This is an explicit \ntarget
+    of GDPR."
+  addendum: For such topics, there is the GDPR in the EU. The GDPR is translated to
+    local regulations for every country in the EU. This is a explicit target of GDPR.
+- sources:
+  - DSP-14
+  targets:
+  - c5:SSO-01
+  - c5:SSO-02
+  - ai-c4:BC-06
+  gap_level: Partial Gap
+  analysis: "For such topics, there is the GDPR in the EU. \nThe GDPR is translated
+    to local regulations for \nevery country in the EU. This is an explicit \ntarget
+    of GDPR."
+  addendum: For such topics, there is the GDPR in the EU. The GDPR is translated to
+    local regulations for every country in the EU. This is an explicit target of GDPR.
+- sources:
+  - DSP-15
+  targets:
+  - ai-c4:BC-06
+  gap_level: Partial Gap
+  analysis: "For such topics, there is the GDPR in the EU. \nThe GDPR is translated
+    to local regulations for \nevery country in the EU. \nThis is an explicit target
+    of GDPR."
+  addendum: "For such topics, there is the GDPR in the EU. The GDPR is translated
+    to local regulations for every country in the EU. \nThis is an explicit target
+    of GDPR."
+- sources:
+  - DSP-16
+  targets:
+  - c5:COM-01
+  - c5:PI-03
+  - c5:OPS-09
+  - c5:OPS-10
+  - c5:OPS-12
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DSP-17
+  targets:
+  - c5:AM-02
+  - c5:AM-05
+  - c5:AM-06
+  - c5:CRY-02
+  - c5:CRY-03
+  - c5:OPS-12
+  - c5:OPS-14
+  - c5:PI-03
+  - c5:PSS-09
+  - c5:PSS-12
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DSP-18
+  targets:
+  - c5:INQ-01
+  - c5:INQ-02
+  - c5:INQ-03
+  - c5:INQ-04
+  - ai-c4:BC-06
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DSP-19
+  targets:
+  - c5:PSS-12
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DSP-20
+  targets:
+  - ai-c4:BC-05
+  - ai-c4:DM-03
+  - ai-c4:DQ-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DSP-21
+  targets:
+  - ai-c4:PF-01
+  - ai-c4:PF-02
+  - ai-c4:DQ-03
+  - ai-c4:SR-06
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DSP-22
+  targets:
+  - ai-c4:SR-06
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DSP-23
+  targets:
+  - ai-c4:DQ-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - DSP-24
+  targets:
+  - ai-c4:DQ-01
+  - ai-c4:DQ-02
+  - ai-c4:DQ-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - GRC-01
+  targets:
+  - c5:SP-01
+  - c5:SP-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - GRC-02
+  targets:
+  - ai-c4:PC-02
+  - c5:OIS-01
+  - c5:OIS-06
+  - c5:OIS-07
+  - c5:SSO-02
+  - c5:BCM-02
+  gap_level: Partial Gap
+  analysis: "No explicit mentioning of \"Enterprise Risk \nManagement\" programs."
+  addendum: |-
+    Add AI Risk Management Governance criteria area to AIC4 containing controls that explicitly require:
+    Formal, documented, leadership-sponsored AIRM program, AI-specific risk identification processes, AI risk evaluation and assessment methodology, Clear risk ownership and accountability, AI risk treatment implementation, Formal risk acceptance process with defined authority levels.
+- sources:
+  - GRC-03
+  targets:
+  - c5:SP-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - GRC-04
+  targets:
+  - c5:SP-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - GRC-05
+  targets:
+  - ai-c4:PC-02
+  - c5:OIS-01
+  gap_level: Partial Gap
+  analysis: "This is partial gap, because the foci of ISMS \nsystems mentioned in
+    OIS-01 are listed in \nOIS-01."
+  addendum: "Create a ISMS with having the AICM back \nin your mind."
+- sources:
+  - GRC-06
+  targets:
+  - c5:OIS-01
+  - c5:OIS-02
+  - c5:COM-01
+  - c5:COM-02
+  - c5:COM-03
+  - c5:COM-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - GRC-07
+  targets:
+  - c5:COM-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - GRC-08
+  targets:
+  - c5:OIS-05
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - GRC-09
+  targets:
+  - ai-c4:PF-10
+  - ai-c4:SR-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - GRC-10
+  targets:
+  - ai-c4:BC-03
+  - ai-c4:PF-01
+  - ai-c4:PF-02
+  - ai-c4:PF-05
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - GRC-11
+  targets:
+  - ai-c4:BI-01
+  - ai-c4:DQ-03
+  gap_level: Partial Gap
+  analysis: "No ethical topics in AIC4 or C5. But several \naspects can be found in
+    DQ and BI."
+  addendum: No ethical topics in AIC4 or C5. But several Aspects can be found in DQ
+    and BI.
+- sources:
+  - GRC-12
+  targets:
+  - ai-c4:BI-01
+  - ai-c4:BI-02
+  gap_level: Partial Gap
+  analysis: "No ethical topics in AIC4 or C5. But several \naspects can be found in
+    DQ and BI."
+  addendum: No ethical topics in AIC4 or C5. But several Aspects can be found in DQ
+    and BI.
+- sources:
+  - GRC-13
+  targets:
+  - ai-c4:EX-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - GRC-14
+  targets:
+  - ai-c4:EX-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - GRC-15
+  targets:
+  - ai-c4:PC-02
+  - ai-c4:RE-01
+  - ai-c4:RE-04
+  - c5:PSS-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping
+  addendum: N/A
+- sources:
+  - HRS-01
+  targets:
+  - c5:HR-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - HRS-02
+  targets:
+  - c5:HR-02
+  - c5:AM-05
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - HRS-03
+  targets: []
+  gap_level: Full Gap
+  analysis: "No explicit mentioning of workspaces in AIC4 or \nC5"
+  addendum: "No explicit mentioning of workspaces in \nAIC4 or C5"
+- sources:
+  - HRS-04
+  targets:
+  - c5:AM-02
+  - c5:PS-01
+  - c5:SSO-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - HRS-05
+  targets:
+  - c5:AM-05
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - HRS-06
+  targets:
+  - c5:HR-05
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - HRS-07
+  targets:
+  - c5:HR-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - HRS-08
+  targets:
+  - c5:HR-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - HRS-09
+  targets:
+  - c5:HR-02
+  - c5:HR-03
+  - c5:AM-05
+  - c5:AM-06
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - HRS-10
+  targets:
+  - c5:HR-06
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - HRS-11
+  targets:
+  - c5:HR-03
+  - c5:DEV-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - HRS-12
+  targets:
+  - c5:HR-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - HRS-13
+  targets:
+  - c5:HR-03
+  gap_level: No Gap
+  analysis: This is Fully Covered by AIC4/C5 mapping.
+  addendum: N/A
+- sources:
+  - HRS-14
+  targets:
+  - c5:HR-03
+  gap_level: Partial Gap
+  analysis: This is a Partial Gap, where C5 is Covered Fully by C5 HR-03, but there
+    is no coverage for C4. The HRS-14 Topic of AI Training for personnel cannot be
+    mapped to a C4.
+  addendum: No C4 control speaks to HRS-14 topic of AI Training for personnel.
+- sources:
+  - HRS-15
+  targets:
+  - c5:HR-03
+  - c5:AM-02
+  gap_level: Partial Gap
+  analysis: This is a Partial Gap, where C5 is Covered Fully by C5 HR-03, AM-02, but
+    there is no coverage for C4. The HRS-15 Topic of acceptable use of AI for personnel
+    cannot be mapped to a C4.
+  addendum: No C4 control speaks to HRS-15 Topic of acceptable use of AI for personnel.
+- sources:
+  - IAM-01
+  targets:
+  - ai-c4:PC-02
+  - c5:IDM-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 PC-02. C5 IDM-01. C5 IDM-08,
+    IDM-09 do not apply here.
+  addendum: N/A
+- sources:
+  - IAM-02
+  targets:
+  - ai-c4:PC-02
+  - c5:IDM-01
+  - c5:IDM-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 PC-02. C5 IDM-01. C5 IDM-08,
+    IDM-09 do not apply here.
+  addendum: N/A
+- sources:
+  - IAM-03
+  targets:
+  - ai-c4:DM-01
+  - ai-c4:DM-02
+  - c5:IDM-02
+  - c5:IDM-03
+  - c5:IDM-04
+  - c5:IDM-05
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 DM-01, DM-02. C5 IDM-02, IDM-03,
+    IDM-04, IDM-05.
+  addendum: N/A
+- sources:
+  - IAM-04
+  targets:
+  - ai-c4:DM-01
+  - ai-c4:DM-02
+  - c5:IDM-02
+  - c5:OIS-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 DM-01, DM-02 C5 OIS-04, IDM-02.
+    C5 IDM-01 doesn't apply here.
+  addendum: N/A
+- sources:
+  - IAM-05
+  targets:
+  - ai-c4:DM-01
+  - ai-c4:DM-02
+  - c5:IDM-02
+  - c5:OIS-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 DM-01, DM-02 C5 OIS-04, IDM-02.
+    C5 IDM-01 doesn't apply here.
+  addendum: N/A
+- sources:
+  - IAM-06
+  targets:
+  - ai-c4:DM-01
+  - ai-c4:DM-02
+  - ai-c4:RE-02
+  - c5:IDM-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 DM-01, DM-0.2, RE-02. C5 OIS-04,
+    IDM-02.
+  addendum: N/A
+- sources:
+  - IAM-07
+  targets:
+  - ai-c4:DM-01
+  - ai-c4:DM-02
+  - c5:IDM-03
+  - c5:IDM-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 DM-01, DM-02, RE-02. C5 IDM-03,
+    IDM-04.
+  addendum: N/A
+- sources:
+  - IAM-08
+  targets:
+  - ai-c4:DM-01
+  - ai-c4:DM-02
+  - c5:IDM-05
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 DM-01, DM-02, RE-02. C5 IDM-05.
+  addendum: N/A
+- sources:
+  - IAM-09
+  targets:
+  - ai-c4:DM-01
+  - ai-c4:DM-02
+  - ai-c4:RE-02
+  - c5:IDM-06
+  - c5:OPS-10
+  - c5:OPS-12
+  - c5:CRY-04
+  gap_level: Partial Gap
+  analysis: "This is Partially Covered by C4 and fully covered \nby C5 mapping. C5
+    IDM-06, OPS-10, OPS-12, \nCRY-04. C4 DM-01, DM-02, RE-02, but cannot \nmap IAM-09
+    topic of key management to C4."
+  addendum: "No C4 control speaks to IAM-09 topic of \nkey management."
+- sources:
+  - IAM-10
+  targets:
+  - ai-c4:DM-01
+  - ai-c4:DM-02
+  - c5:IDM-06
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 DM-01, DM-02. C5 IDM-06.
+  addendum: N/A
+- sources:
+  - IAM-11
+  targets:
+  - c5:IDM-06
+  gap_level: Partial Gap
+  analysis: This is Partially Covered where C5 mapping Fully Covers, but no mapping
+    to C4. C5 IDM-06. For C4, cannot map the IAM-11 topic of customer access to C4.
+  addendum: No C4 control speaks to IAM-11 topic of customer access.
+- sources:
+  - IAM-12
+  targets:
+  - ai-c4:DM-02
+  - c5:IDM-01
+  - c5:IDM-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 SR-06, loosely. C5 OPS-10,
+    OPS-12.
+  addendum: N/A
+- sources:
+  - IAM-13
+  targets:
+  - ai-c4:SR-06
+  - c5:IDM-09
+  - c5:PSS-05
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 DM-01, DM-02 (because control
+    references C5 that covers this). C5 IDM-01, IDM-02.
+  addendum: N/A
+- sources:
+  - IAM-14
+  targets:
+  - ai-c4:SR-06
+  - c5:IDM-08
+  - c5:IDM-09
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 SR-06, loosely. C5 IDM-09,
+    PSS-05.
+  addendum: N/A
+- sources:
+  - IAM-15
+  targets:
+  - ai-c4:DM-02
+  - ai-c4:SR-06
+  - c5:PSS-09
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 SR-06, loosely. C5 IDM-08,
+    IDM-09.
+  addendum: N/A
+- sources:
+  - IAM-16
+  targets:
+  - ai-c4:DM-01
+  - ai-c4:DM-02
+  - c5:PSS-08
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 DM-02, SR-06. C5 PSS-09.
+  addendum: N/A
+- sources:
+  - IAM-17
+  targets:
+  - ai-c4:DM-02
+  - ai-c4:RE-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 DM-02, SR-06. C5 PSS-08.
+  addendum: N/A
+- sources:
+  - IAM-18
+  targets:
+  - ai-c4:DM-01
+  - ai-c4:DM-02
+  gap_level: Partial Gap
+  analysis: This is Fully Covered by C4 mapping and possibly C5. C4 DM-02, RE-04.
+    For C5, cannot map the IAM-18 model output manipulation access with confidence
+    to C5, could possibly use C5 PSS-01.
+  addendum: "No specific handling rules for agent based \nsolutions or api for this
+    kind of software \nin AIC4."
+- sources:
+  - IPY-01
+  targets:
+  - ai-c4:PC-02
+  - c5:PI-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 PC-02. C5 PI-01.
+  addendum: N/A
+- sources:
+  - IPY-02
+  targets:
+  - ai-c4:PC-02
+  - c5:PI-01
+  gap_level: Partial Gap
+  analysis: "This is Fully Covered by C4/C5 mapping. For C5. C5 PI-01, PI-02. \nFor
+    C4, C4 DM-02 for access management, but no C4 control speaks to providing an interface
+    for this IPY-04 topic of access."
+  addendum: No C4 control speaks to IPY0-02 topic of providing an interface for this
+    access.
+- sources:
+  - IPY-03
+  targets:
+  - ai-c4:SR-06
+  - c5:PI-01
+  - c5:CRY-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 SR-06. C5 PI-01, CRY-02.
+  addendum: N/A
+- sources:
+  - IPY-04
+  targets:
+  - ai-c4:DM-02
+  - ai-c4:PF-03
+  - c5:PI-02
+  gap_level: Partial Gap
+  analysis: "This is Partially Covered by C4  mapping, but Fully Covered by C5 PI-02.
+    \nFor C4, C4 DM-02 addresses access, but IPY-04 doesn't map to C4 regarding contractual
+    agreements except PF-03 loosely for performance but not termination for AIC."
+  addendum: No C4 control speaks to  IPY0-04 topic of contractual agreements regarding
+    data access and exiting for AIC.
+- sources:
+  - I&S-01
+  targets:
+  - ai-c4:SR-06
+  - c5:SP-01
+  - c5:SP-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 PC-02. C5 SP-01, SP-02.
+  addendum: N/A
+- sources:
+  - I&S-02
+  targets:
+  - ai-c4:RE-01
+  - ai-c4:BC-03
+  - ai-c4:PF-01
+  - c5:OPS-01
+  - c5:OPS-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 RE-01, BC-03, PF-01. C5 OPS-01,
+    OPS-02.
+  addendum: N/A
+- sources:
+  - I&S-03
+  targets:
+  - ai-c4:SR-06
+  - c5:COS-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 SR-06, this is broad but can
+    be applied. C5 COS-02.
+  addendum: N/A
+- sources:
+  - I&S-04
+  targets:
+  - ai-c4:SR-06
+  - c5:OPS-23
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 SR-06, this is broad but can
+    be applied. C5 OPS-23.
+  addendum: N/A
+- sources:
+  - I&S-05
+  targets:
+  - ai-c4:PF-05
+  - ai-c4:DQ-06
+  - ai-c4:SR-06
+  - c5:DEV-10
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C5 DEV-10. C4 DQ-06 and PF-05
+    for "independent validation data", while C4 SR-06 for separate infrastructure
+    environments.
+  addendum: N/A
+- sources:
+  - I&S-06
+  targets:
+  - ai-c4:DM-02
+  - ai-c4:SR-06
+  - c5:OPS-24
+  - c5:COS-06
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 DM-02, SR-06. C5 OPS-24, COS-06.
+  addendum: N/A
+- sources:
+  - I&S-07
+  targets:
+  - ai-c4:SR-06
+  - c5:CRY-02
+  - c5:COS-05
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 SR-06, this is broad but can
+    be applied. C5 COS-05, CRY-02.
+  addendum: N/A
+- sources:
+  - I&S-08
+  targets:
+  - ai-c4:SR-02
+  - c5:AM-06
+  - c5:COS-07
+  - c5:BCM-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 SR-02. C5 AM-06, BC-02, COS-07.
+  addendum: N/A
+- sources:
+  - I&S-09
+  targets:
+  - ai-c4:SR-06
+  - ai-c4:SR-07
+  - c5:COS-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 SR-06, SR-07. C5 COS-01.
+  addendum: N/A
+- sources:
+  - LOG-01
+  targets:
+  - ai-c4:PC-02
+  - c5:OPS-10
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 PC-02, C5 OPS-10.
+  addendum: N/A
+- sources:
+  - LOG-02
+  targets:
+  - ai-c4:PC-02
+  - ai-c4:DM-02
+  - c5:OPS-12
+  - c5:OPS-13
+  - c5:OPS-14
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 PC-02, DM-02, C5 OPS-12, OPS-13,
+    OPS-14.
+  addendum: N/A
+- sources:
+  - LOG-03
+  targets:
+  - ai-c4:RE-01
+  - ai-c4:RE-02
+  - ai-c4:BC-04
+  - c5:OPS-13
+  - c5:OPS-15
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 RE-01, RE-02, BC-04. C5 OPS-13,
+    OPS-15.
+  addendum: N/A
+- sources:
+  - LOG-04
+  targets:
+  - ai-c4:DM-02
+  - c5:OPS-12
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 DM-02. C5 OPS-12.
+  addendum: N/A
+- sources:
+  - LOG-05
+  targets:
+  - ai-c4:SR-06
+  - c5:OPS-13
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C5 OPS-13. C4 SR-06, loosely,  does
+    speak to countermeasures so could imply includes protecting audit logs.
+  addendum: N/A
+- sources:
+  - LOG-06
+  targets:
+  - ai-c4:PC-02
+  - c5:OPS-10
+  gap_level: Partial Gap
+  analysis: This is Partially Covered by C4, Fully Covered by C5 mapping. C5 OPS-10.
+    For C4, C4 PC-02  does speak to logging but not a time source across infrastructure.
+  addendum: No C4 control speaks to LOG-06 topic of time source across infrastructure.
+- sources:
+  - LOG-07
+  targets:
+  - ai-c4:PC-02
+  - c5:OPS-10
+  - c5:OPS-11
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 PC-02. C5 OPS-10 , OPS-11.
+  addendum: N/A
+- sources:
+  - LOG-08
+  targets:
+  - c5:INQ-04
+  gap_level: Partial Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 RE-02. C5 OPS-15.
+  addendum: "- INQ-04 contains some aspect of tokenization (within pseudonymization
+    \ and anonymization)"
+- sources:
+  - LOG-09
+  targets:
+  - ai-c4:RE-02
+  - c5:OPS-15
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 DM-02, SR-06. C5 OPS-12, OPS-14,
+    OPS-16.
+  addendum: N/A
+- sources:
+  - LOG-10
+  targets:
+  - ai-c4:DM-02
+  - ai-c4:SR-06
+  - c5:OPS-12
+  - c5:OPS-14
+  - c5:OPS-16
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping.  C5 CRY-01. C4 PC-02, loosely,
+    does include logging policies that can speak to logging for key management.
+  addendum: N/A
+- sources:
+  - LOG-11
+  targets:
+  - ai-c4:PC-02
+  - c5:CRY-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping.  C5 CRY-04. C4 RE-02, loosely,
+    although it doesn't speak to logging of key management activities, it is for implementing
+    logging. It is suggested that DM-03 applies as well, for transaction logging of
+    data sources, but it isn't clear.
+  addendum: N/A
+- sources:
+  - LOG-12
+  targets:
+  - ai-c4:DM-03
+  - ai-c4:RE-02
+  - c5:CRY-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping.  C5 PS-04. C4 RE-02, loosely,
+    although it doesn't speak to logging of physical access, but it is for implementing
+    logging.  DM-02 could apply as well for physical access when data is within a
+    controlled facility.
+  addendum: N/A
+- sources:
+  - LOG-13
+  targets:
+  - ai-c4:DM-02
+  - c5:PS-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping.  C5 OPS-17. C4 SR-06, loosely,
+    a countermeasure could be to monitor those systems that perform logging and monitoring.
+  addendum: N/A
+- sources:
+  - LOG-14
+  targets:
+  - ai-c4:SR-06
+  - c5:OPS-17
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping.  C4 BC-03 (documenting input),
+    RE-02, RE-03. C5 OPS-11, PI-01.
+  addendum: N/A
+- sources:
+  - LOG-15
+  targets:
+  - ai-c4:BC-03
+  - ai-c4:RE-02
+  - ai-c4:RE-03
+  - c5:OPS-11
+  - c5:PI-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping.  C4 BC-03 (documenting output),
+    RE-02, RE-03. C5 OPS-11, PI-01.
+  addendum: N/A
+- sources:
+  - LOG-16
+  targets:
+  - ai-c4:BC-03
+  - ai-c4:RE-02
+  - ai-c4:RE-03
+  - c5:OPS-11
+  - c5:PI-01
+  gap_level: No Gap
+  analysis: ''
+  addendum: N/A
+- sources:
+  - MDS-01
+  targets:
+  - ai-c4:PC-01
+  - ai-c4:SR-04
+  - ai-c4:SR-05
+  - c5:SP-01
+  - c5:SP-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 PC-01, SR-04, SR-05. C5 SP-01,
+    SP-02.
+  addendum: N/A
+- sources:
+  - MDS-02
+  targets:
+  - ai-c4:PC-01
+  - ai-c4:SR-05
+  - c5:OPS-18
+  - c5:SP-01
+  - c5:SP-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 PC-01, SR-05. C5 OPS-18, SP-01,
+    SP-02.
+  addendum: N/A
+- sources:
+  - MDS-03
+  targets:
+  - ai-c4:PC-02
+  - c5:SP-01
+  - c5:SP-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping C4 PC-02. C5 SP-01, SP-02.
+  addendum: N/A
+- sources:
+  - MDS-04
+  targets:
+  - ai-c4:BC-01
+  - ai-c4:BC-02
+  - ai-c4:BC-03
+  - ai-c4:BC-04
+  - ai-c4:BC-05
+  - ai-c4:BC-06
+  - ai-c4:PF-05
+  - ai-c4:PC-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4 mapping. C4 BC-01, BC-02, BC-03, BC-04, BC-05,
+    BC-06, PF-05, PC-02. MDS-04 does not map to a C5 control.
+  addendum: N/A
+- sources:
+  - MDS-05
+  targets:
+  - ai-c4:PC-02
+  - c5:SP-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 PC-02 and  C5 SP-01.
+  addendum: N/A
+- sources:
+  - MDS-06
+  targets:
+  - ai-c4:SR-01
+  - ai-c4:SR-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4 mapping. C4 SR-01, SR-02. MDS-06 does not
+    map to a C5 control.
+  addendum: N/A
+- sources:
+  - MDS-07
+  targets:
+  - ai-c4:SR-04
+  - ai-c4:SR-05
+  - ai-c4:SR-06
+  - ai-c4:SR-07
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4 mapping. C4 SR-04, SR-05, SR-06, SR-07. MDS-07
+    does not map to a C5 control.
+  addendum: N/A
+- sources:
+  - MDS-08
+  targets:
+  - ai-c4:DQ-03
+  - ai-c4:DM-02
+  - c5:PSS-07
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4 mapping. C4 DQ-03, C4 DM-02, checks are carried
+    out to detect inconsistencies. MDS-08 does not map to a C5 control.
+  addendum: N/A
+- sources:
+  - MDS-09
+  targets:
+  - ai-c4:DM-03
+  - ai-c4:DM-04
+  gap_level: Partial Gap
+  analysis: This is Partially Covered by C4 mapping. C4 DM-03 and DM-04 speaks to
+    data source traceability, credibility and encryption for storage, which should
+    include ownership of such. However, this encryption in storage, doesn't specifically
+    speak to changing hands. MDS-09 does not map to a C5 control.
+  addendum: No C4 control speaks to MDS-09 topic of encryption for when models changes
+    hands, only speaks to 'in storage', and loosely of ownership.
+- sources:
+  - MDS-10
+  targets:
+  - ai-c4:BC-03
+  - ai-c4:PF-01
+  - ai-c4:PF-02
+  - ai-c4:PF-07
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4 mapping. C4 BC-03, PF-01, PF-02, PF-07. MDS-10
+    does not map to a C5 control.
+  addendum: N/A
+- sources:
+  - MDS-11
+  targets:
+  - ai-c4:BC-04
+  - ai-c4:SR-01
+  - ai-c4:SR-02
+  - ai-c4:SR-06
+  - c5:BC-03
+  - c5:BC-04
+  - c5:OPS-05
+  - c5:OPS-18
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 SR-01, SR-02, SR-06, and C5
+    OPS-05, OPS-18.
+  addendum: N/A
+- sources:
+  - MDS-12
+  targets:
+  - ai-c4:SR-01
+  - ai-c4:SR-02
+  - ai-c4:SR-03
+  - ai-c4:SR-06
+  - ai-c4:PF-07
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4 mapping. C4 SR-01, SR-02, SR-03, SR-06, PF-07.
+    MDS-12 does not map to a C5 control.
+  addendum: N/A
+- sources:
+  - MDS-13
+  targets:
+  - ai-c4:SR-06
+  - ai-c4:SR-07
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4 mapping. C4 SR-06, SR-07. MDS-13 does not
+    map to a C5 control.
+  addendum: N/A
+- sources:
+  - SEF-01
+  targets:
+  - ai-c4:PC-02
+  - c5:SIM-01
+  - c5:OPS-11
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 PC-02 and  SIM-01, require
+    documentation. C5 SIM-01 is specifically incident response management, while PC-02
+    cover documentation for system robustness that would includes the scope of incident
+    management. While C5 OPS-11 speaks providing instructions on logging to support
+    incident response.
+  addendum: N/A
+- sources:
+  - SEF-02
+  targets:
+  - ai-c4:PC-02
+  - c5:SIM-01
+  - c5:SP-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 PC-02 and C5 SIM-01, both require
+    documentation. C5 SIM-01 is specifically incident response management, while PC-02
+    cover documentation for system robustness that would includes the scope of incident
+    management. C4 PC-02 and C5 SP-02 requires annual review of policies.
+  addendum: N/A
+- sources:
+  - SEF-03
+  targets:
+  - ai-c4:RE-05
+  - ai-c4:BC-04
+  - c5:SIM-01
+  - c5:OPS-21
+  - c5:INQ-04
+  gap_level: No Gap
+  analysis: 'This is Fully Covered by C4/C5 mapping. C4 RE-05, BC-04. C5 SIM-01, OPS-21,
+    INQ-04. This is for incident response plans via C4 RE-05 and C5 SIM-01. The following
+    would support incident response regarding AIC and other business relationships:
+    C4 BC-04 include logging and handling incidents expectations (to users). To include
+    C5 OPS-21 for inclusion of customers. INQ-04 for government agency access to incident
+    information regarding customers.'
+  addendum: N/A
+- sources:
+  - SEF-04
+  targets:
+  - ai-c4:RE-05
+  - c5:SIM-05
+  gap_level: No Gap
+  analysis: This is Fully Covered with C4 mapping, while C5 could loosely support.
+    C4 RE-05 requires testing of incident plans, while SIM-05 is about evaluating
+    and lessons learned, this information can identify if further protection is needed.
+  addendum: N/A
+- sources:
+  - SEF-05
+  targets:
+  - ai-c4:RE-05
+  - c5:SIM-05
+  gap_level: No Gap
+  analysis: "This is Fully Covered with C4 mapping, while C5 could loosely support.
+    C4 RE-05 requires testing of incident plans, while SIM-05 is about evaluating
+    and lessons learned, this information can identify if further protection is needed.
+    \nC5 COM-04 doesn't apply here."
+  addendum: N/A
+- sources:
+  - SEF-06
+  targets:
+  - ai-c4:RE-05
+  - c5:SIM-02
+  - c5:OPS-15
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. RE-05 and SIM-02 for processing
+    of security incidents. To include C5 OPS-15 for forensics.
+  addendum: N/A
+- sources:
+  - SEF-07
+  targets:
+  - ai-c4:RE-05
+  - c5:SIM-01
+  - c5:SIM-02
+  - c5:SIM-05
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. For C4, RE-05 which references
+    C5 SIM-01 that gives documented steps to include notification.  For C5, C5 SIM-03
+    and SIM-04.
+  addendum: Not Applicable
+- sources:
+  - SEF-08
+  targets:
+  - ai-c4:RE-05
+  - c5:SIM-01
+  - c5:SIM-03
+  - c5:SIM-04
+  gap_level: No Gap
+  analysis: This is Fully Covered, by C4/C5 mapping. C4 PC-01 speaks to requiring
+    Roles and Responsibilities for listed topics (e.g. incident responses RE-05) to
+    be document (could include government and regulation authority POC information).
+    C5 OIS-05 does include requiring these contacts.
+  addendum: N/A
+- sources:
+  - SEF-09
+  targets:
+  - ai-c4:RE-05
+  - c5:SIM-02
+  - c5:SIM-03
+  - c5:SIM-05
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. For C4, RE-05 which references
+    C5 SIM-01 that gives documented steps to include prioritization. For C5, SIM-01.
+  addendum: N/A
+- sources:
+  - SEF-10
+  targets:
+  - ai-c4:PC-01
+  - c5:OIS-05
+  gap_level: No Gap
+  analysis: ''
+  addendum: N/A
+- sources:
+  - STA-01
+  targets:
+  - ai-c4:PC-02
+  - c5:SSO-01
+  - c5:OIS-03
+  - c5:OIS-04
+  - c5:PSS-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 PC-02, and C5 SSO-01, OIS-03,
+    OIS-04, PSS-01.
+  addendum: N/A
+- sources:
+  - STA-02
+  targets:
+  - ai-c4:PC-02
+  - c5:SSO-01
+  - c5:OIS-03
+  - c5:OIS-04
+  - c5:PSS-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 PC-02. C5 SSO-01, OIS-03, OIS-04,
+    PSS-01
+  addendum: N/A
+- sources:
+  - STA-03
+  targets:
+  - ai-c4:BC-01
+  - c5:BC-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping.  C4 BC-01, C5 SSO-03, C5 BC-01
+    (partially since this BC-01 doesn't speak to responsibility but locations of all
+    data which may require ownership inclusion).
+  addendum: N/A
+- sources:
+  - STA-04
+  targets:
+  - ai-c4:PC-02
+  - c5:PSS-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 PC-02, PSS-01.
+  addendum: N/A
+- sources:
+  - STA-05
+  targets:
+  - ai-c4:BC-01
+  - c5:BC-01
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping.  C4 BC-01, C5 BC-01 (partially
+    since this BC-01 doesn't speak to responsibility but locations of all data which
+    may require ownership inclusion).
+  addendum: N/A
+- sources:
+  - STA-06
+  targets:
+  - ai-c4:PC-01
+  - c5:SSO-04
+  - c5:OIS-03
+  - c5:OIS-04
+  gap_level: No Gap
+  analysis: "This is Fully Covered by C4/C5 mapping.  C4 PC-01. C5 SSO-04. OIS-03,
+    OIS-04. \nNote: BSI C4 is inclusive in its control listing of \nsuppliers, see
+    section 4 (specifically 4.4.5). \nWhereas, C5 does give specific supplier controls
+    \nunder SSO."
+  addendum: N/A
+- sources:
+  - STA-07
+  targets:
+  - ai-c4:PC-01
+  - ai-c4:SR-06
+  - c5:OPS-20
+  - c5:OPS-21
+  - c5:COM-02
+  - c5:SSO-04
+  gap_level: No Gap
+  analysis: "This is Fully Covered by C4/C5 mapping.  \nC4 PC-01, PC-02, SR-06. C5
+    SSO-04, COM-02, OPS-20, OPS-21. Note: BSI C4 is inclusive in its control listing
+    of suppliers, see section 4 (specifically 4.4.5). Whereas, C5 does give specific
+    supplier controls under SSO."
+  addendum: N/A
+- sources:
+  - STA-08
+  targets:
+  - ai-c4:BC-01
+  - c5:SSO-03
+  gap_level: No Gap
+  analysis: "This is Fully Covered by C5 mapping. \nC5 SSO-03. \nC4 could possibly
+    be BC-01 (System Description - \n4th bullet)."
+  addendum: N/A
+- sources:
+  - STA-09
+  targets:
+  - ai-c4:BC-01
+  - ai-c4:DM-03
+  - ai-c4:PF-05
+  - ai-c4:PF-10
+  - ai-c4:EX-01
+  gap_level: Partial Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 SR-02, SR-03. C5 SSO-02, SSO-04.
+  addendum: Include reference for a specific BOM Standard.
+- sources:
+  - STA-10
+  targets:
+  - ai-c4:SR-03
+  - ai-c4:SR-04
+  - c5:SSO-02
+  - c5:SSO-04
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 PC-01, PC-02. C5 SSO-01, SSO-03,
+    SSO-05.
+  addendum: N/A
+- sources:
+  - STA-11
+  targets:
+  - ai-c4:PC-01
+  - ai-c4:PC-02
+  - c5:SSO-01
+  - c5:SSO-03
+  - c5:SSO-05
+  gap_level: No Gap
+  analysis: "This is Fully Covered by C5 mapping. \nC5 SSO-04. Can use C4 PF-03. \nNote:
+    BSI C4 is inclusive in its control listing of \nsuppliers, see section 4 (specifically
+    4.4.5). \nWhereas, C5 does give specific supplier controls \nunder SSO."
+  addendum: N/A
+- sources:
+  - STA-12
+  targets:
+  - ai-c4:PF-03
+  - c5:SSO-04
+  gap_level: No Gap
+  analysis: "This is Fully Covered by C4/C5 mapping. C5 SSO-04, \nCOM-02, COM-03.
+    Can use C4 PC-01 (See Section 4, \nspecifically 4.4.2.1).\nNote: BSI C4 is inclusive
+    in its control listing of suppliers, \nsee section 4 (specifically 4.4.5). Whereas,
+    C5 does give \nspecific supplier controls under SSO."
+  addendum: N/A
+- sources:
+  - STA-13
+  targets:
+  - ai-c4:PC-01
+  - c5:SSO-04
+  - c5:COM-02
+  - c5:COM-03
+  gap_level: No Gap
+  analysis: "This is Fully Covered by C4/C5 mapping.  C4 PC-02, \nC5 SSO-01.  \nNote:
+    BSI C4 is inclusive in its control listing of suppliers, \nsee section 4 (specifically
+    4.4.5). Whereas, C5 does give\n specific supplier controls under SSO."
+  addendum: N/A
+- sources:
+  - STA-14
+  targets:
+  - ai-c4:PC-01
+  - c5:SSO-01
+  gap_level: No Gap
+  analysis: "This is Fully Covered by C4/C5 mapping. C4 PC-01, C5 SSO-04. Reviewing
+    IT governance policies & procedures could be part of a risk assessment, in that
+    case C4 SR-03, SR-04 could apply. \nNote: BSI C4 is inclusive in its control listing
+    of suppliers, see section 4 (specifically 4.4.5). Whereas, C5 does give specific
+    supplier controls under SSO."
+  addendum: N/A
+- sources:
+  - STA-15
+  targets:
+  - ai-c4:PC-01
+  - c5:SSO-04
+  gap_level: No Gap
+  analysis: "This is Fully Covered with C4/C5 mapping. C4 SR-03, \nadded C4 SR-04.
+    C5 SSO-04. \nNote: BSI C4 is inclusive in its control listing of suppliers, \nsee
+    section 4 (specifically 4.4.5). Whereas, C5 does give \nspecific supplier controls
+    under SSO."
+  addendum: N/A
+- sources:
+  - STA-16
+  targets:
+  - ai-c4:SR-03
+  - ai-c4:SR-04
+  - c5:SSO-04
+  gap_level: No Gap
+  analysis: There is no explicit mentioning of "BOM" or "AI BOM".
+  addendum: N/A
+- sources:
+  - TVM-01
+  targets:
+  - ai-c4:PC-02
+  - ai-c4:SR-01
+  - c5:OPS-18
+  gap_level: No Gap
+  analysis: This is Fully Covered, by C4/C5 mapping.  C4 PC-02, SR-02. C5 OPS-18.
+  addendum: N/A
+- sources:
+  - TVM-02
+  targets:
+  - ai-c4:PC-02
+  - c5:OPS-04
+  gap_level: No Gap
+  analysis: "This could be Fully Covered, by C4/C5 mapping. C4 PC-02 covers by its
+    requirement of \"Policies and instructions are required for the following criteria
+    in which the content is specified in more detail: \n• Results of the risk exposure
+    assessment (SR-02) \n• Implemented countermeasures (SR-06, SR-07)\".  \nC5 OPS-04
+    covers this. However, OPS-05 out of scope its for configuring malware."
+  addendum: N/A
+- sources:
+  - TVM-03
+  targets:
+  - ai-c4:SR-01
+  - ai-c4:RE-05
+  - c5:OPS-18
+  - c5:OPS-20
+  gap_level: Partial Gap
+  analysis: This could be Fully Covered, by C4/C5 mapping. C4 SR-06 and included C4
+    RE-05.C5 OPS-18.
+  addendum: "\"Define, implement, and periodically evaluate processes and technical
+    measures for detecting vulnerabilities on all organizationally managed assets
+    at least monthly.”"
+- sources:
+  - TVM-04
+  targets:
+  - ai-c4:SR-01
+  - ai-c4:SR-02
+  - ai-c4:SR-03
+  - ai-c4:SR-04
+  - ai-c4:SR-05
+  - ai-c4:SR-06
+  - ai-c4:RE-05
+  - c5:OPS-18
+  gap_level: No Gap
+  analysis: This could be Partially Covered, by C4/C5 mapping. C4 SR-01, C5 OPS-05
+    (Supplementary Information).
+  addendum: N/A
+- sources:
+  - TVM-05
+  targets:
+  - ai-c4:SR-01
+  - c5:OPS-05
+  gap_level: Partial Gap
+  analysis: 'This could be Fully Covered, by C4/C5 mapping.  For C4, DQ-01 (Development)
+    speaks to: External data sources include data acquired from third parties as well
+    as openly available data. For C5, DEV-01, DEV-02, DEV-05, and DEV-03 speaks to
+    outsourcing who may use open source libraries to develop software that the organization
+    uses.'
+  addendum: AI-CM TVM-04 requires at least weekly, while C4 SR-01 suggests quarterly.
+- sources:
+  - TVM-06
+  targets:
+  - ai-c4:DQ-01
+  - ai-c4:SR-02
+  - c5:DEV-01
+  - c5:DEV-02
+  - c5:DEV-05
+  gap_level: No Gap
+  analysis: This is Partially Covered using C4/C5 mapping. C4 SR-05, C5 OPS-19.
+  addendum: N/A
+- sources:
+  - TVM-07
+  targets:
+  - ai-c4:SR-05
+  - c5:OPS-19
+  gap_level: Partial Gap
+  analysis: This is Partially Covered using C4/C5 mapping. C4 SR-01, C5 OPS-22.
+  addendum: BSI C4 SR-05 does support penetration testing but not within the TVM-06
+    topic of 'by independent third parties'.
+- sources:
+  - TVM-08
+  targets:
+  - ai-c4:SR-01
+  - c5:OPS-22
+  gap_level: Partial Gap
+  analysis: This is Fully Covered using C4/C5 mapping. C4 SR-02, C5 OPS-18 under Supplemental
+    Information.
+  addendum: BSI C4 SR-01 supports vulnerability scanning but with quarterly cadence,
+    while TVM-07 recommends a monthly time period.
+- sources:
+  - TVM-09
+  targets:
+  - ai-c4:SR-02
+  - c5:OPS-18
+  gap_level: No Gap
+  analysis: This is Fully Covered using C4 mapping. C4 SR-02 & C5 COM-04 apply.
+  addendum: N/A
+- sources:
+  - TVM-10
+  targets:
+  - ai-c4:SR-02
+  - ai-c4:SR-03
+  - c5:COM-04
+  gap_level: No Gap
+  analysis: This is Fully Covered using C4/C5 mapping. C4 SR-02 & C5 COM-04 apply.
+  addendum: N/A
+- sources:
+  - TVM-11
+  targets:
+  - ai-c4:SR-02
+  - ai-c4:SR-03
+  - c5:COM-04
+  gap_level: No Gap
+  analysis: This is Fully Covered using C4 mapping. C4 SR-02, SR-05, SR-06. No C5
+    control speaks to applying guardrails.
+  addendum: N/A
+- sources:
+  - TVM-12
+  targets:
+  - ai-c4:SR-02
+  - ai-c4:SR-05
+  - ai-c4:SR-06
+  gap_level: No Gap
+  analysis: This could be Fully Covered, by C4/C5 mapping. C4 SR-06 and included C4
+    RE-05.C5 OPS-18.
+  addendum: N/A
+- sources:
+  - TVM-13
+  targets:
+  - ai-c4:SR-02
+  - c5:OPS-18
+  gap_level: No Gap
+  analysis: This is Fully Covered using C4/C5 mapping. C4 SR-02, C5 OPS-18 under Supplemental
+    Information.
+  addendum: N/A
+- sources:
+  - UEM-01
+  targets:
+  - ai-c4:PC-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4 mapping. C4 PC-02. No C5 control to map for
+    this topic, Suggested C5 AM-05 doesn't apply.
+  addendum: N/A
+- sources:
+  - UEM-02
+  targets:
+  - ai-c4:SR-06
+  - c5:AM-02
+  gap_level: No Gap
+  analysis: This is Fully Covered by M4/M5 mapping. C4 SR-06. C5 AM-02.
+  addendum: N/A
+- sources:
+  - UEM-03
+  targets:
+  - ai-c4:SR-02
+  - c5:AM-05
+  gap_level: No Gap
+  analysis: "This is fully Covered by C4/C5 mapping. \nC4 SR-02 where a risk assessment
+    (to test/flag \nincompatibility) to identify incompatible endpoints \nto OS AI
+    system, which could be manually for \neach endpoint inventoried (one time) or
+    as a \nhotscan each connection. \nC5 AM-05 may apply in that users would \nacknowledge
+    their endpoint must be compatible \nto the OS before using on a system \n(could
+    require a hotscan so the AUP would have \nthem acknowledge they understand a \nhotscan
+    will run)."
+  addendum: N/A
+- sources:
+  - UEM-04
+  targets:
+  - ai-c4:DM-03
+  - c5:AM-01
+  - c5:AM-05
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. For C4, DM-03. For C5, AM-01,
+    AM-05 which apply in that users would acknowledge their endpoint must be inventoried
+    (documented) before using on a system.
+  addendum: N/A
+- sources:
+  - UEM-05
+  targets:
+  - ai-c4:SR-06
+  - c5:AM-05
+  gap_level: No Gap
+  analysis: "This is Fully Covered by C4/C5 mapping. \nC4 SR-06 could cover where
+    a countermeasure is having policy \nset for allowing endpoints to access systems.
+    However, that is a \nbroad use of SR-06. C5 AM-05 can help cover as a policy in
+    \nuser's acknowledgement of accepting the requirements that must be instituted
+    for an endpoint to access systems."
+  addendum: N/A
+- sources:
+  - UEM-06
+  targets:
+  - ai-c4:SR-06
+  - c5:AM-05
+  gap_level: No Gap
+  analysis: This is Fully Covered by C4/C5 mapping. C4 SR-06 is about applying  countermeasures,
+    lockscreen is a countermeasure. C5 AM-05 can help cover as a policy in user's
+    acknowledgement of rules on use of lockscreen.
+  addendum: N/A
+- sources:
+  - UEM-07
+  targets:
+  - ai-c4:PF-07
+  - c5:AM-02
+  - c5:AM-05
+  - c5:DEV-03
+  gap_level: Partial Gap
+  analysis: This is Partially Covered. C4 doesn't fully map, while C5 supports AUP.
+    C4 PF-07 speaks to model performance improvement by retraining models, retraining
+    models could be considered 'a change' in change management, but it doesn't cover
+    AI system changes. C5 AM-02 & AM-05 cover acceptable use policy for user's acknowledgement
+    of rules on change management (i.e. patching, etc). C5 DEV-03 for changes to information
+    systems - but only under the development lifecycle category.
+  addendum: No C4 control speaks to UEM-07 topic of change, patch, update requirements
+    for devices (i.e. endpoints).
+- sources:
+  - UEM-08
+  targets:
+  - ai-c4:SR-06
+  - c5:AM-06
+  - c5:CRY-03
+  gap_level: No Gap
+  analysis: This is Fully Covered with C4/C5 mapping. C4 SR-06 is about applying countermeasures,
+    storage encryption is a countermeasure. C5 AM-06 may apply in that assets need
+    proper labeling for appropriate storage (regarding location based on information
+    classification). Also recommend for C5, C5 CRY-03 (Encryption of sensitive data
+    for storage). C5 COS-08 does not apply, that is for transit data.
+  addendum: N/A
+- sources:
+  - UEM-09
+  targets:
+  - ai-c4:SR-06
+  - c5:OPS-04
+  - c5:OPS-05
+  gap_level: No Gap
+  analysis: This is Fully Covered with C4/C5 mapping. C4 SR-06 is about applying countermeasures,
+    anti-malware is a countermeasure. C5 OPS-04 (anti-malware policy) & OPS-05 (configure
+    anti-malware).
+  addendum: N/A
+- sources:
+  - UEM-10
+  targets:
+  - ai-c4:SR-06
+  - c5:AM-05
+  gap_level: No Gap
+  analysis: This is Fully Covered using these C4/C5 mappings.  C4 SR-06 is about applying
+    countermeasures, firewall is a countermeasure. C5 AM-05 can help cover as a policy
+    in user's acknowledgement of rules on use of firewall requirements
+  addendum: N/A
+- sources:
+  - UEM-11
+  targets:
+  - ai-c4:DM-02
+  - c5:AM-05
+  gap_level: No Gap
+  analysis: "This is Fully Covered using these C4/C5 mappings. This control is saying
+    organizations need to enable DLP rules which can be considered configuring logical
+    rules such as access or using DLP tools. In the case of C4 DM-02, it is restricting
+    unauthorized access. Additional IAM configuration could be, for example, restricting
+    size of files users can move - as an example. \nC5 AM-05 can be help cover as
+    a policy in user's \nacknowledgement of rules on access."
+  addendum: N/A
+- sources:
+  - UEM-12
+  targets:
+  - ai-c4:SR-06
+  - c5:AM-05
+  gap_level: No Gap
+  analysis: "This is Fully Covered using these C4/C5 \nmappings. \nC4 SR-06 is about
+    applying countermeasures, \ngeo-location could be a countermeasure. \nHowever,
+    an organization could have a policy \nagainst setting geolocation based on local
+    \nprivacy laws and regulations (i.e. GDPR). \nC5 AM-05 can be help cover as a
+    policy in \nuser's acknowledgement of rules on  use of \ngeo location."
+  addendum: N/A
+- sources:
+  - UEM-13
+  targets:
+  - ai-c4:SR-06
+  - c5:AM-05
+  gap_level: No Gap
+  analysis: "This is Fully Covered using these C4/C5 mappings. \nC4 SR-06 is about
+    applying countermeasures, \nremote wipe is a countermeasure. C5 AM-05 can be \nhelp
+    cover as a policy in user's acknowledgement of \nrules on remote wipe."
+  addendum: N/A
+- sources:
+  - UEM-14
+  targets:
+  - ai-c4:SR-06
+  - c5:AM-05
+  gap_level: No Gap
+  analysis: "This is Fully Covered using these C4/C5 mappings. \nC5 AM-05 is acceptable
+    use and this can include third-parties (they may have a separate AUP).\nC4 SR-06
+    is about applying countermeasures, third-party endpoint access process is a countermeasure."
+  addendum: N/A

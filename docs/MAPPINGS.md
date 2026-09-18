@@ -7,7 +7,8 @@ A **mapping** describes the relationship between controls in one framework (the 
 Mappings are included into a `catalog.yaml` via the `$include` mechanism described in `STRUCTURE.md`. The conventional layout is one subdirectory per target framework:
 
 ```
-catalogs/<org>/<name>/<version>/
+catalog/<org>/<name>/<version>/       ← for the SCC itself
+frameworks/<org>/<name>/<version>/    ← for external frameworks
   catalog.yaml              ← includes the mapping via $include
   mappings/
     <target-framework>/
@@ -28,7 +29,7 @@ mappings:
 Each included file defines one **mapping set** — all entries sharing the same target framework. The header declares the target and optional metadata:
 
 ```yaml
-target_resource: "/catalogs/europa.eu/ai-act/2024/catalog.yaml"
+target_resource: "/frameworks/europa.eu/ai-act/2024/catalog.yaml"
 name: EU AI Act
 note: Covers high-risk AI systems only.   # optional
 entries:
@@ -105,9 +106,9 @@ When a single mapping naturally spans more than one target catalog (for example,
 
 ```yaml
 target_resources:
-  iso42001: "/catalogs/iso.org/iec-42001/2023/catalog.yaml"
-  iso27001: "/catalogs/iso.org/iec-27001/2022/catalog.yaml"
-  iso27002: "/catalogs/iso.org/iec-27002/2022/catalog.yaml"
+  iso42001: "/frameworks/iso.org/iec-42001/2023/catalog.yaml"
+  iso27001: "/frameworks/iso.org/iec-27001/2022/catalog.yaml"
+  iso27002: "/frameworks/iso.org/iec-27002/2022/catalog.yaml"
 name: ISO/IEC 42001, 27001 & 27002
 entries:
   - ...
@@ -165,7 +166,7 @@ Errors are reported with the exact file and line number of the offending referen
 A *reverse mapping* has the external framework as the source and a CSA catalog (e.g. AICM) as the target. Rather than placing it in the AICM's mapping directory, it lives in the external framework's catalog directory:
 
 ```
-catalogs/nist.gov/sp800-53/rev5/
+frameworks/nist.gov/sp800-53/rev5/
   catalog.yaml
   mappings/
     aicm-1.1/
@@ -175,8 +176,8 @@ catalogs/nist.gov/sp800-53/rev5/
 The `source_resource` field can be left implicit (defaults to the enclosing catalog) or stated explicitly if needed:
 
 ```yaml
-target_resource: "/catalogs/cloudsecurityalliance.org/aicm/1.1/catalog.yaml"
-source_resource: "/catalogs/nist.gov/sp800-53/rev5/catalog.yaml"  # explicit, optional
+target_resource: "/frameworks/cloudsecurityalliance.org/aicm/1.1/catalog.yaml"
+source_resource: "/frameworks/nist.gov/sp800-53/rev5/catalog.yaml"  # explicit, optional
 entries:
   - ...
 ```

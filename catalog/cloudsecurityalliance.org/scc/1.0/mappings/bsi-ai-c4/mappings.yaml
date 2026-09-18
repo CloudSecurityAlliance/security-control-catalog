@@ -1,7 +1,7 @@
 ---
 target_resources:
-  ai-c4: "/catalogs/bsi.bund.de/ai-c4/2021/catalog.yaml"
-  c5: "/catalogs/bsi.bund.de/c5/2020/catalog.yaml"
+  ai-c4: "/frameworks/bsi.bund.de/ai-c4/2021/catalog.yaml"
+  c5: "/frameworks/bsi.bund.de/c5/2020/catalog.yaml"
 name: BSI AI C4
 entries:
 - sources:

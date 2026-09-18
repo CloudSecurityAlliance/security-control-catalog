@@ -3,7 +3,7 @@
 This document records the 50 iso42001 references from the source mapping
 (`cloud-controls-matrix/data/aicm/mappings/ISO_IEC_42001_2023/mappings.yaml`)
 that could not be resolved during the rebuild of
-`catalogs/cloudsecurityalliance.org/aicm/1.1/mappings/iso-iec-42001-2023/mappings.yaml`.
+`frameworks/cloudsecurityalliance.org/aicm/1.1/mappings/iso-iec-42001-2023/mappings.yaml`.
 
 References are split into two groups: **legitimate source data quality issues**
 (unresolvable regardless of parser improvements) and **fixable format variants**

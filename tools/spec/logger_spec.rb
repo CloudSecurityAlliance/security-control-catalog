@@ -90,7 +90,7 @@ RSpec.describe Workflow::Logger do
 
   describe '#fatal' do
     it 'calls exit' do
-      expect { logger.fatal('die') }.to raise_error(SystemExit)
+      expect { capture { logger.fatal('die') } }.to raise_error(SystemExit)
     end
   end
 

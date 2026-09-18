@@ -1,4 +1,4 @@
-require 'byebug'
+require 'json'
 require 'set'
 require_relative './yaml_include'
 require_relative './workflow'
@@ -8,6 +8,7 @@ require 'json_schemer'
 
 class Catalog
   attr_reader :filename,
+    :namespace,
     :organization,
     :version,
     :name,
@@ -16,31 +17,37 @@ class Catalog
     :errors
 
   def self.from_path(filename)
-    _, organization, name, version, _ = filename.split('/')
+    namespace, organization, name, version, _ = filename.split('/')
     unless organization && name && version
       raise ArgumentError.new("Bad catalog filename: #{filename}")
     end
-    new(filename, organizaton: organization, name: name, version: version)
+    new(filename, namespace: namespace, organization: organization, name: name, version: version, built_from_path: true)
   end
 
-  def initialize(filename, organizaton:, name:, version:)
+  def initialize(filename, organization:, name:, version:, namespace: nil, built_from_path: false)
     @filename = filename
-    @organization = organizaton
+    @namespace = namespace
+    @organization = organization
     @name = name
     @version = version
+    @built_from_path = built_from_path
   end
 
   def load
     @content, @locations = YamlInclude.load_file_with_locations(filename)
     true
+  rescue YamlInclude::SyntaxErrorWrapper => error
+    Workflow.logger.error(error.problem, file: error.file, line: error.line, col: error.column)
+    nil
   rescue YamlInclude::IncludeError => error
-    error.chain.each do |source|
-      if source == error.chain.first
-        Log.error(error.primary_message, file: source[:file], line: source[:line], col: source[:column])
+    error.chain.each_with_index do |source, i|
+      if i == 0
+        Workflow.logger.error(error.problem, file: source[:file], line: source[:line], col: source[:column])
       else
-        Log.error("  inclcuded from", file: source[:file], line: source, col: source[:column])
+        Workflow.logger.error("  included from", file: source[:file], line: source[:line], col: source[:column])
       end
     end
+    nil
   end
 
   def validate
@@ -58,19 +65,24 @@ class Catalog
       path = YamlInclude.path_from_json_pointer(error['data_pointer'])
       loc  = YamlInclude.locate(locations, path)
 
-      Log.error error['error'], file: loc[:file], line: loc[:line], col: loc[:column]
+      Workflow.logger.error error['error'], file: loc[:file], line: loc[:line], col: loc[:column]
     end
     errors.none?
   rescue Errno::ENOENT => error
-    Log.error error.message
+    Workflow.logger.error error.message
   end
 
   def validate_version
     return true if content['version'] == version
-    return true if content['version'].start_with?(version)
+    return true if content['version'].start_with?("#{version}.")
     loc = YamlInclude.locate(locations, ["version"])
-    Log.error "version in file path (#{version}) does not match version in catalog (#{content['version']})",
-      file: loc[:file], line: loc[:line], col: loc[:column]
+    if @built_from_path
+      Workflow.logger.error "version in file path (#{version}) does not match version in catalog (#{content['version']})",
+        file: loc[:file], line: loc[:line], col: loc[:column]
+    else
+      Workflow.logger.error "version in catalog (#{content['version']}) does not match expected version (#{version})",
+        file: loc[:file], line: loc[:line], col: loc[:column]
+    end
     false
   end
 
@@ -79,9 +91,9 @@ class Catalog
     valid = true
     each_component_id(content['components'] || [], locations&.dig(:children, 'components')) do |id, loc|
       if seen[id]
-        Log.log_with_chain "Duplicate component id '#{id}'", loc
+        Workflow.logger.log_with_chain "Duplicate component id '#{id}'", loc
         first_loc = seen[id]
-        Log.error "  first seen here", file: first_loc[:file], line: first_loc[:line], col: first_loc[:column]
+        Workflow.logger.error "  first seen here", file: first_loc[:file], line: first_loc[:line], col: first_loc[:column]
         valid = false
       else
         seen[id] = loc
@@ -95,7 +107,7 @@ class Catalog
   end
 
   def validate_allowed_values
-    AllowedValuesValidator.new(content, locations).validate
+    AllowedValuesValidator.new(content, locations, component_ids: component_ids).validate
   end
 
   def component_ids

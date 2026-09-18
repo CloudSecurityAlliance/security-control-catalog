@@ -1,8 +1,8 @@
 ---
 target_resources:
-  iso42001: "/catalogs/iso.org/iec-42001/2023/catalog.yaml"
-  iso27001: "/catalogs/iso.org/iec-27001/2022/catalog.yaml"
-  iso27002: "/catalogs/iso.org/iec-27002/2022/catalog.yaml"
+  iso42001: "/frameworks/iso.org/iec-42001/2023/catalog.yaml"
+  iso27001: "/frameworks/iso.org/iec-27001/2022/catalog.yaml"
+  iso27002: "/frameworks/iso.org/iec-27002/2022/catalog.yaml"
 name: ISO/IEC 42001:2023
 entries:
 - sources:

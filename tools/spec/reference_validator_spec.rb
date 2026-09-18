@@ -21,7 +21,7 @@ RSpec.describe ReferenceValidator do
 
   def make_catalog(content_hash)
     path    = write_yaml('catalog.yaml', content_hash)
-    catalog = Catalog.new(path, organizaton: 'test.org', name: 'test', version: '1.0')
+    catalog = Catalog.new(path, organization: 'test.org', name: 'test', version: '1.0')
     catalog.load
     catalog
   end
@@ -76,7 +76,7 @@ RSpec.describe ReferenceValidator do
             'questions' => [{ 'control_id' => 'MISSING', 'question' => 'Does it?' }]
           }
         )
-        expect(Log).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
+        expect(Workflow.logger).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
         validator_for(content).validate
       end
 
@@ -84,6 +84,60 @@ RSpec.describe ReferenceValidator do
         content = base_content(
           'assessment_questionnaire' => {
             'questions' => [{ 'question' => 'General question without a control?' }]
+          }
+        )
+        expect(validator_for(content).validate).to be true
+      end
+    end
+
+    context 'assessment_questionnaire unique ids' do
+      it 'returns true when all question ids are unique' do
+        content = base_content(
+          components: [control('A-01')],
+          'assessment_questionnaire' => {
+            'questions' => [
+              { 'id' => 'A-01.1', 'control_id' => 'A-01', 'body' => 'First?' },
+              { 'id' => 'A-01.2', 'control_id' => 'A-01', 'body' => 'Second?' }
+            ]
+          }
+        )
+        expect(validator_for(content).validate).to be true
+      end
+
+      it 'returns false when a question id is duplicated' do
+        content = base_content(
+          components: [control('A-01')],
+          'assessment_questionnaire' => {
+            'questions' => [
+              { 'id' => 'A-01.1', 'control_id' => 'A-01', 'body' => 'First?' },
+              { 'id' => 'A-01.1', 'control_id' => 'A-01', 'body' => 'Duplicate?' }
+            ]
+          }
+        )
+        expect(validator_for(content).validate).to be false
+      end
+
+      it 'calls log_with_chain naming the duplicate question id' do
+        content = base_content(
+          components: [control('A-01')],
+          'assessment_questionnaire' => {
+            'questions' => [
+              { 'id' => 'A-01.1', 'control_id' => 'A-01', 'body' => 'First?' },
+              { 'id' => 'A-01.1', 'control_id' => 'A-01', 'body' => 'Duplicate?' }
+            ]
+          }
+        )
+        expect(Workflow.logger).to receive(:log_with_chain).with(/Duplicate question id 'A-01\.1'/, anything)
+        validator_for(content).validate
+      end
+
+      it 'skips questions without an id' do
+        content = base_content(
+          'assessment_questionnaire' => {
+            'questions' => [
+              { 'body' => 'No id here?' },
+              { 'body' => 'Also no id?' }
+            ]
           }
         )
         expect(validator_for(content).validate).to be true
@@ -118,7 +172,7 @@ RSpec.describe ReferenceValidator do
             'guidelines' => [{ 'control_id' => 'MISSING', 'guideline' => 'Check this.' }]
           }
         )
-        expect(Log).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
+        expect(Workflow.logger).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
         validator_for(content).validate
       end
     end
@@ -139,8 +193,79 @@ RSpec.describe ReferenceValidator do
             'guidelines' => [{ 'control_id' => 'MISSING', 'guideline' => 'Implement this.' }]
           }
         )
-        expect(Log).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
+        expect(Workflow.logger).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
         validator_for(content).validate
+      end
+    end
+
+    # ── actor label references ─────────────────────────────────────────────────
+
+    context 'actor label references' do
+      def guidelines_with_actors(actors:, entries:)
+        {
+          'actors'     => actors,
+          'guidelines' => [{ 'control_id' => 'A-01', 'entries' => entries }]
+        }
+      end
+
+      def actor_entry(label)
+        { 'actor' => label, 'content' => 'Some guidance.' }
+      end
+
+      it 'returns true when all actor labels match the declared actors' do
+        content = base_content(
+          components: [control('A-01')],
+          'auditing_guidelines' => guidelines_with_actors(
+            actors:  [{ 'label' => 'csp', 'name' => 'Cloud Service Provider' }],
+            entries: [actor_entry('csp')]
+          )
+        )
+        expect(validator_for(content).validate).to be true
+      end
+
+      it 'returns false when an actor label is not declared' do
+        content = base_content(
+          components: [control('A-01')],
+          'auditing_guidelines' => guidelines_with_actors(
+            actors:  [{ 'label' => 'csp', 'name' => 'Cloud Service Provider' }],
+            entries: [actor_entry('cps')]
+          )
+        )
+        expect(validator_for(content).validate).to be false
+      end
+
+      it 'calls log_with_chain naming the unknown actor label' do
+        content = base_content(
+          components: [control('A-01')],
+          'auditing_guidelines' => guidelines_with_actors(
+            actors:  [{ 'label' => 'csp', 'name' => 'Cloud Service Provider' }],
+            entries: [actor_entry('cps')]
+          )
+        )
+        expect(Workflow.logger).to receive(:log_with_chain).with(/Unknown actor 'cps'/, anything)
+        validator_for(content).validate
+      end
+
+      it 'returns true when guidelines have no actors declared' do
+        content = base_content(
+          components: [control('A-01')],
+          'auditing_guidelines' => guidelines_with_actors(
+            actors:  [],
+            entries: [actor_entry('anyone')]
+          )
+        )
+        expect(validator_for(content).validate).to be true
+      end
+
+      it 'validates actor labels in implementation_guidelines as well' do
+        content = base_content(
+          components: [control('A-01')],
+          'implementation_guidelines' => guidelines_with_actors(
+            actors:  [{ 'label' => 'csc', 'name' => 'Cloud Service Customer' }],
+            entries: [actor_entry('typo')]
+          )
+        )
+        expect(validator_for(content).validate).to be false
       end
     end
 
@@ -175,7 +300,7 @@ RSpec.describe ReferenceValidator do
             'entries' => [{ 'sources' => ['MISSING'], 'targets' => [], 'gap_level' => 'Full Gap' }]
           }]
         )
-        expect(Log).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
+        expect(Workflow.logger).to receive(:log_with_chain).with(/Unknown control reference 'MISSING'/, anything)
         validator_for(content).validate
       end
 

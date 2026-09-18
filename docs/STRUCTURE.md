@@ -17,11 +17,17 @@ repository where relevant.
 
 ## File naming
 
-Each control catalog, standard, regulation or requirement set is listed in a `catalog.yaml` file in the SCC repository 
-with a path structured as follows:
+Each control catalog, standard, regulation or requirement set is listed in a `catalog.yaml` file in the SCC repository.
+The repository uses two top-level directories:
+
+- `catalog/` — the SCC itself (the main CSA catalog).
+- `frameworks/` — all external frameworks, standards, and regulations referenced or mapped by the SCC.
+
+Within each directory, paths follow the same structure:
 
 ```
-catalogs/<organization>/<acronym>/<significant_version>/catalog.yaml
+catalog/<organization>/<acronym>/<significant_version>/catalog.yaml
+frameworks/<organization>/<acronym>/<significant_version>/catalog.yaml
 ```
 
 Where:
@@ -34,14 +40,15 @@ All elements are lower case.
 
 Examples:
 
-- catalogs/cloudsecurityalliance.org/aicm/1.1/catalog.yaml
-- catalogs/nist.gov/sp800-53/rev5/catalog.yaml
-- catalogs/europa.eu/gdpr/2016.669/catalog.yaml
+- catalog/cloudsecurityalliance.org/scc/1.0/catalog.yaml
+- frameworks/cloudsecurityalliance.org/aicm/1.1/catalog.yaml
+- frameworks/nist.gov/sp800-53/rev5/catalog.yaml
+- frameworks/europa.eu/gdpr/2016.669/catalog.yaml
 
 Note that for the CCM or AICM, we would not distinguish the revision number in the version:
 
-- Correct: `catalogs/cloudsecurityalliance.org/aicm/1.1/catalog.yaml` 
-- Incorrect: `catalogs/cloudsecurityalliance.org/aicm/1.1.0/catalog.yaml`
+- Correct: `frameworks/cloudsecurityalliance.org/aicm/1.1/catalog.yaml` 
+- Incorrect: `frameworks/cloudsecurityalliance.org/aicm/1.1.0/catalog.yaml`
 
 CSA uses a 3 part version number for the CCM and AICM: major, minor, and revision. The proposed organization means 
 that a new 'tree' will be created in the repository each time we change major or minor version, but not when there's
@@ -620,7 +627,7 @@ metadata are stated once rather than repeated on every entry:
 
 ```yaml
 mappings:
-  - target_resource: /catalogs/europa.eu/ai-act/2024/catalog.yaml
+  - target_resource: /frameworks/europa.eu/ai-act/2024/catalog.yaml
     name: EU AI Act
     entries:
       - sources: [A&A-02]
@@ -631,7 +638,7 @@ mappings:
         analysis: |-
           ...
         addendum: Require annual audits ...
-  - target_resource: /catalogs/nist.gov/ai-600-1-rmf/2024/catalog.yaml
+  - target_resource: /frameworks/nist.gov/ai-600-1-rmf/2024/catalog.yaml
     name: NIST AI RMF + NIST AI 600-1
     note: NIST AI 600-1 and AI RMF are focused only on AI and genAI ...
     entries:
@@ -648,7 +655,7 @@ with some important differences:
 
 Fields at the mapping-set level:
 
-- `target_resource` (required): path to the destination catalog (e.g. `/catalogs/europa.eu/ai-act/2024/catalog.yaml`).
+- `target_resource` (required): path to the destination catalog (e.g. `/frameworks/europa.eu/ai-act/2024/catalog.yaml`).
 - `source_resource` (optional): path to the source catalog. Defaults to the enclosing catalog.
 - `name` (optional): human-readable name of the target framework.
 - `note` (optional): free-text note providing context for the mapping set (e.g. scope limitations).
@@ -711,13 +718,13 @@ The Cloud Security Alliance describes a **reverse-mapping** as a mapping where t
 To illustrate this let's look at an example:
 
 If we have a direct mapping from the CCM to NIST SP800-53, it could be placed in 
-`catalogs/cloudsecurityalliance.org/ccm/4.1/mappings/nist-sp800-53/mapping.yaml`
-and that file would be included in `catalogs/cloudsecurityalliance.org/ccm/4.1/catalog.yaml` using an `$include` 
+`frameworks/cloudsecurityalliance.org/ccm/4.1/mappings/nist-sp800-53/mapping.yaml`
+and that file would be included in `frameworks/cloudsecurityalliance.org/ccm/4.1/catalog.yaml` using an `$include` 
 statement.
 
 However, the corresponing reverse mapping from NIST SP800-53 to CCM would be placed in
-`catalogs/nist.gov/sp800-53/rev5/mappings/ccm-4.1/mapping.yaml`
-and that file would be included in `catalogs/nist.gov/sp800-53/rev5/catalog.yaml` using an `$include` statement.
+`frameworks/nist.gov/sp800-53/rev5/mappings/ccm-4.1/mapping.yaml`
+and that file would be included in `frameworks/nist.gov/sp800-53/rev5/catalog.yaml` using an `$include` statement.
 
 ### Other sections
 
@@ -741,7 +748,7 @@ system at first.
 
 The following checks should be executed:
 
-- The files in the `catalogs/` path all have correctly formed names.
+- The files in the `catalog/` and `frameworks/` paths all have correctly formed names.
 - The YAML files are correctly formed.
 - All `$include` directives are valid.
 - The structure of the YAML catalog follows a correct schema.

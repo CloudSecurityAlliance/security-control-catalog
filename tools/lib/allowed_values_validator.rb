@@ -1,13 +1,15 @@
 class AllowedValuesValidator
-  def initialize(content, locations)
-    @content   = content
-    @locations = locations
+  def initialize(content, locations, component_ids: nil)
+    @content       = content
+    @locations     = locations
+    @component_ids = component_ids
   end
 
   def validate
     valid = true
     valid = false unless validate_prop_values
     valid = false unless validate_applicability_values
+    valid = false unless validate_applicability_control_refs
     valid
   end
 
@@ -66,6 +68,36 @@ class AllowedValuesValidator
     valid
   end
 
+  def validate_applicability_control_refs
+    return true unless @component_ids
+    return true unless content['applicability']&.any?
+
+    valid = true
+    app_loc = child_loc(locations, 'applicability')
+
+    content['applicability'].each_with_index do |dim, dim_i|
+      cats_loc = child_loc(child_loc(app_loc, dim_i), 'categories')
+
+      (dim['categories'] || []).each_with_index do |cat, cat_i|
+        vals_loc = child_loc(child_loc(cats_loc, cat_i), 'values')
+
+        (cat['values'] || []).each_with_index do |entry, entry_i|
+          ref = entry['control']
+          next unless ref
+          next if @component_ids.include?(ref)
+
+          control_loc = child_loc(child_loc(vals_loc, entry_i), 'control') || child_loc(vals_loc, entry_i)
+          log_with_chain(
+            "Unknown control reference '#{ref}' in applicability dimension '#{dim['dimension']}'",
+            control_loc
+          )
+          valid = false
+        end
+      end
+    end
+    valid
+  end
+
   def validate_applicability_values
     return true unless content['applicability']&.any?
 
@@ -117,10 +149,10 @@ class AllowedValuesValidator
   end
 
   def log_with_chain(message, loc)
-    return Log.error(message) unless loc
-    Log.error(message, file: loc[:file], line: loc[:line], col: loc[:column])
+    return Workflow.logger.error(message) unless loc
+    Workflow.logger.error(message, file: loc[:file], line: loc[:line], col: loc[:column])
     (loc[:chain] || []).each do |frame|
-      Log.error("  included from", file: frame[:file], line: frame[:line], col: frame[:column])
+      Workflow.logger.error("  included from", file: frame[:file], line: frame[:line], col: frame[:column])
     end
   end
 end

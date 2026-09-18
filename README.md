@@ -1,17 +1,36 @@
 # Security Control Catalog (SCC)
 
-A machine-readable repository of cybersecurity and AI security control frameworks, maintained by the [Cloud Security Alliance](https://cloudsecurityalliance.org/).
-
-Each framework (CCM, AICM, ISO 27001, EU AI Act, BSI AI-C4, etc.) is stored as a structured YAML catalog under `catalogs/`. Mappings between frameworks are co-located with the catalog that acts as the source.
+The [Cloud Security Alliance](https://cloudsecurityalliance.org/) Security Controls 
+Catalog (SCC) is intended to become a living, open-source, machine-readable security controls 
+catalog that provides a unified and authoritative source of security requirements across 
+technologies, standards, regulations, and implementation environments. Its initial technical 
+foundation is the CSA AI Controls Matrix (AICM), with the SCC expected to evolve over time 
+into a broader catalog supporting interoperability, automation, governance, and mapping across 
+multiple security and regulatory frameworks.
 
 ## Repository layout
 
+The SCC lives in the `catalog/` directory. It references other control frameworks, security requirements and 
+regulations which are stored in the `frameworks/` directory.
+
+Mappings between frameworks are co-located with the catalog that acts as the source of the mapping.
+
+This repository has the following structure:
+
 ```
-catalogs/
+catalog/
+  cloudsecurityalliance.org/
+    scc/
+      <version>/
+        catalog.yaml        ← scc controls
+        mappings/
+          <target>/
+            mappings.yaml   ← mapping to another framework
+frameworks/
   <organization>/
     <framework>/
       <version>/
-        catalog.yaml        ← framework controls
+        catalog.yaml        ← external framework controls
         mappings/
           <target>/
             mappings.yaml   ← mapping to another framework

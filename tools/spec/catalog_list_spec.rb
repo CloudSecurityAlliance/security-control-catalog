@@ -15,13 +15,13 @@ RSpec.describe CatalogList do
     path
   end
 
-  # Build a loaded Catalog whose organization/name/version match the segments
-  # in resource_path so that CatalogList#find_catalog can resolve it.
+  # Build a loaded Catalog whose namespace/organization/name/version match the
+  # segments in resource_path so that CatalogList#find_catalog can resolve it.
   # e.g. resource_path '/catalogs/a.org/fw-a/1/catalog.yaml' →
-  #      org='a.org', name='fw-a', version='1'
+  #      namespace='catalogs', org='a.org', name='fw-a', version='1'
   def make_catalog(resource_path, components: [], mappings: nil)
-    segments = resource_path.delete_prefix('/catalogs/').split('/')
-    org, name, version = segments[0], segments[1], segments[2]
+    parts = resource_path.split('/')
+    namespace, org, name, version = parts[1], parts[2], parts[3], parts[4]
 
     content = {
       'name'       => name,
@@ -33,7 +33,7 @@ RSpec.describe CatalogList do
     content['mappings'] = mappings if mappings
 
     path    = write_yaml("#{org}-#{name}-#{version}.yaml", content)
-    catalog = Catalog.new(path, organizaton: org, name: name, version: version)
+    catalog = Catalog.new(path, namespace: namespace, organization: org, name: name, version: version)
     catalog.load
     catalog
   end
@@ -95,7 +95,7 @@ RSpec.describe CatalogList do
       }])
       list.add(target)
       list.add(source)
-      expect(Log).to receive(:log_with_chain).with(/T-MISSING/, anything)
+      expect(Workflow.logger).to receive(:log_with_chain).with(/T-MISSING/, anything)
       list.validate_mappings
     end
 
@@ -107,7 +107,7 @@ RSpec.describe CatalogList do
       }])
       list.add(target)
       list.add(source)
-      expect(Log).to receive(:log_with_chain) do |_msg, loc|
+      expect(Workflow.logger).to receive(:log_with_chain) do |_msg, loc|
         expect(loc).not_to be_nil
         expect(loc[:line]).to be_a(Integer)
       end
@@ -120,7 +120,7 @@ RSpec.describe CatalogList do
         'entries'         => [entry(sources: [], targets: [])]
       }])
       list.add(source)
-      expect(Log).to receive(:error).with(/not found/, anything)
+      expect(Workflow.logger).to receive(:error).with(/not found/, anything)
       expect(list.validate_mappings).to be false
     end
   end
@@ -148,7 +148,7 @@ RSpec.describe CatalogList do
 
     it 'reports an error when Full Gap has non-empty targets' do
       single_mapping(gap_level: 'Full Gap', targets: ['T-01'])
-      expect(Log).to receive(:log_with_chain).with(/'Full Gap' entry must have empty targets/, anything)
+      expect(Workflow.logger).to receive(:log_with_chain).with(/'Full Gap' entry must have empty targets/, anything)
       list.validate_mappings
     end
 
@@ -159,7 +159,7 @@ RSpec.describe CatalogList do
 
     it 'reports an error when No Gap has empty targets' do
       single_mapping(gap_level: 'No Gap', targets: [])
-      expect(Log).to receive(:log_with_chain).with(/'No Gap' entry must have at least one target/, anything)
+      expect(Workflow.logger).to receive(:log_with_chain).with(/'No Gap' entry must have at least one target/, anything)
       list.validate_mappings
     end
 
@@ -170,7 +170,7 @@ RSpec.describe CatalogList do
 
     it 'reports an error when Partial Gap has empty targets' do
       single_mapping(gap_level: 'Partial Gap', targets: [])
-      expect(Log).to receive(:log_with_chain).with(/'Partial Gap' entry must have at least one target/, anything)
+      expect(Workflow.logger).to receive(:log_with_chain).with(/'Partial Gap' entry must have at least one target/, anything)
       list.validate_mappings
     end
 
@@ -225,7 +225,7 @@ RSpec.describe CatalogList do
       }])
       list.add(target_a)
       list.add(source)
-      expect(Log).to receive(:log_with_chain).with(/missing alias prefix/, anything)
+      expect(Workflow.logger).to receive(:log_with_chain).with(/missing alias prefix/, anything)
       list.validate_mappings
     end
 
@@ -248,7 +248,7 @@ RSpec.describe CatalogList do
       }])
       list.add(target_a)
       list.add(source)
-      expect(Log).to receive(:log_with_chain).with(/Unknown alias 'unknown'/, anything)
+      expect(Workflow.logger).to receive(:log_with_chain).with(/Unknown alias 'unknown'/, anything)
       list.validate_mappings
     end
 
@@ -271,7 +271,7 @@ RSpec.describe CatalogList do
       }])
       list.add(target_a)
       list.add(source)
-      expect(Log).to receive(:log_with_chain).with(/Unknown component 'MISSING'/, anything)
+      expect(Workflow.logger).to receive(:log_with_chain).with(/Unknown component 'MISSING'/, anything)
       list.validate_mappings
     end
 
@@ -281,8 +281,94 @@ RSpec.describe CatalogList do
         'entries'          => [entry(sources: [], targets: [])]
       }])
       list.add(source)
-      expect(Log).to receive(:error).with(/not found for alias 'fa'/, anything)
+      expect(Workflow.logger).to receive(:error).with(/not found for alias 'fa'/, anything)
       expect(list.validate_mappings).to be false
+    end
+  end
+
+  # ── origin validation ────────────────────────────────────────────────────────
+
+  describe '#validate_origins' do
+    let(:target_path) { '/catalogs/target.org/target/1/catalog.yaml' }
+    let(:source_path) { '/catalogs/source.org/source/1/catalog.yaml' }
+    let(:origin_ref)  { '/catalogs/target.org/target/1#T-01' }
+
+    def control_with_origin(id, origins)
+      { 'id' => id, 'class' => 'control', 'title' => id, 'origin' => origins }
+    end
+
+    it 'returns true when no components have origins' do
+      source = make_catalog(source_path, components: [control('S-01')])
+      list.add(source)
+      expect(list.validate_origins).to be true
+    end
+
+    it 'returns true when all origin refs point to existing catalogs and controls' do
+      target = make_catalog(target_path, components: [control('T-01')])
+      source = make_catalog(source_path, components: [control_with_origin('S-01', [origin_ref])])
+      list.add(target)
+      list.add(source)
+      expect(list.validate_origins).to be true
+    end
+
+    it 'returns false when the origin catalog is not found' do
+      source = make_catalog(source_path, components: [
+        control_with_origin('S-01', ['/catalogs/ghost.org/ghost/1#G-01'])
+      ])
+      list.add(source)
+      expect(list.validate_origins).to be false
+    end
+
+    it 'logs an error naming the missing catalog' do
+      source = make_catalog(source_path, components: [
+        control_with_origin('S-01', ['/catalogs/ghost.org/ghost/1#G-01'])
+      ])
+      list.add(source)
+      expect(Workflow.logger).to receive(:error).with(/Origin catalog not found/, anything)
+      list.validate_origins
+    end
+
+    it 'returns false when the origin control does not exist in the target catalog' do
+      target = make_catalog(target_path, components: [control('T-01')])
+      source = make_catalog(source_path, components: [
+        control_with_origin('S-01', ['/catalogs/target.org/target/1#GHOST'])
+      ])
+      list.add(target)
+      list.add(source)
+      expect(list.validate_origins).to be false
+    end
+
+    it 'logs an error naming the missing origin control' do
+      target = make_catalog(target_path, components: [control('T-01')])
+      source = make_catalog(source_path, components: [
+        control_with_origin('S-01', ['/catalogs/target.org/target/1#GHOST'])
+      ])
+      list.add(target)
+      list.add(source)
+      expect(Workflow.logger).to receive(:error).with(/Unknown origin control 'GHOST'/, anything)
+      list.validate_origins
+    end
+
+    it 'validates origins on nested components' do
+      target = make_catalog(target_path, components: [control('T-01')])
+      nested = {
+        'id' => 'DOMAIN', 'class' => 'domain', 'title' => 'Domain',
+        'components' => [control_with_origin('S-01', ['/catalogs/target.org/target/1#GHOST'])]
+      }
+      source = make_catalog(source_path, components: [nested])
+      list.add(target)
+      list.add(source)
+      expect(list.validate_origins).to be false
+    end
+
+    it 'resolves origins across a non-catalogs namespace' do
+      target = make_catalog('/frameworks/target.org/target/1/catalog.yaml', components: [control('T-01')])
+      source = make_catalog('/frameworks/source.org/source/1/catalog.yaml', components: [
+        control_with_origin('S-01', ['/frameworks/target.org/target/1#T-01'])
+      ])
+      list.add(target)
+      list.add(source)
+      expect(list.validate_origins).to be true
     end
   end
 end

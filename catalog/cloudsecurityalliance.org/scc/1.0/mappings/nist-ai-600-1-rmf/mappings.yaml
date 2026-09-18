@@ -1,5 +1,5 @@
 ---
-target_resource: "/catalogs/nist.gov/ai-600-1-rmf/1.0/catalog.yaml"
+target_resource: "/frameworks/nist.gov/ai-600-1-rmf/1.0/catalog.yaml"
 name: NIST AI RMF + NIST AI 600-1
 note: Please note that the AICM is a set of security controls for AI systems that
   operate on the cloud, thus including infrastructure security controls as well (CCM

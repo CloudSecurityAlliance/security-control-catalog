@@ -1,0 +1,4469 @@
+---
+dimension: threat-category
+name: Threat Category
+value_type: boolean
+categories:
+- title: Model manipulation
+  values:
+  - control: A&A-01
+    value: true
+  - control: A&A-02
+    value: true
+  - control: A&A-03
+    value: true
+  - control: A&A-04
+    value: true
+  - control: A&A-05
+    value: true
+  - control: A&A-06
+    value: true
+  - control: AIS-01
+    value: false
+  - control: AIS-02
+    value: true
+  - control: AIS-03
+    value: false
+  - control: AIS-04
+    value: true
+  - control: AIS-05
+    value: true
+  - control: AIS-06
+    value: true
+  - control: AIS-07
+    value: true
+  - control: AIS-08
+    value: true
+  - control: AIS-09
+    value: true
+  - control: AIS-10
+    value: true
+  - control: AIS-11
+    value: true
+  - control: AIS-12
+    value: true
+  - control: AIS-13
+    value: true
+  - control: AIS-14
+    value: false
+  - control: AIS-15
+    value: true
+  - control: BCR-01
+    value: false
+  - control: BCR-02
+    value: false
+  - control: BCR-03
+    value: false
+  - control: BCR-04
+    value: false
+  - control: BCR-05
+    value: false
+  - control: BCR-06
+    value: false
+  - control: BCR-07
+    value: false
+  - control: BCR-08
+    value: false
+  - control: BCR-09
+    value: false
+  - control: BCR-10
+    value: false
+  - control: BCR-11
+    value: false
+  - control: CCC-01
+    value: true
+  - control: CCC-02
+    value: true
+  - control: CCC-03
+    value: true
+  - control: CCC-04
+    value: true
+  - control: CCC-05
+    value: true
+  - control: CCC-06
+    value: true
+  - control: CCC-07
+    value: true
+  - control: CCC-08
+    value: true
+  - control: CCC-09
+    value: true
+  - control: CEK-01
+    value: false
+  - control: CEK-02
+    value: false
+  - control: CEK-03
+    value: true
+  - control: CEK-04
+    value: true
+  - control: CEK-05
+    value: true
+  - control: CEK-06
+    value: true
+  - control: CEK-07
+    value: true
+  - control: CEK-08
+    value: false
+  - control: CEK-09
+    value: true
+  - control: CEK-10
+    value: true
+  - control: CEK-11
+    value: true
+  - control: CEK-12
+    value: true
+  - control: CEK-13
+    value: true
+  - control: CEK-14
+    value: true
+  - control: CEK-15
+    value: true
+  - control: CEK-16
+    value: true
+  - control: CEK-17
+    value: true
+  - control: CEK-18
+    value: true
+  - control: CEK-19
+    value: true
+  - control: CEK-20
+    value: true
+  - control: CEK-21
+    value: true
+  - control: DCS-01
+    value: false
+  - control: DCS-02
+    value: false
+  - control: DCS-03
+    value: false
+  - control: DCS-04
+    value: false
+  - control: DCS-05
+    value: false
+  - control: DCS-06
+    value: true
+  - control: DCS-07
+    value: true
+  - control: DCS-08
+    value: true
+  - control: DCS-09
+    value: false
+  - control: DCS-10
+    value: false
+  - control: DCS-11
+    value: false
+  - control: DCS-12
+    value: false
+  - control: DCS-13
+    value: false
+  - control: DCS-14
+    value: false
+  - control: DCS-15
+    value: false
+  - control: DCS-16
+    value: false
+  - control: DCS-17
+    value: false
+  - control: DCS-18
+    value: false
+  - control: DSP-01
+    value: false
+  - control: DSP-02
+    value: false
+  - control: DSP-03
+    value: false
+  - control: DSP-04
+    value: false
+  - control: DSP-05
+    value: false
+  - control: DSP-06
+    value: false
+  - control: DSP-07
+    value: true
+  - control: DSP-08
+    value: false
+  - control: DSP-09
+    value: false
+  - control: DSP-10
+    value: false
+  - control: DSP-11
+    value: false
+  - control: DSP-12
+    value: false
+  - control: DSP-13
+    value: false
+  - control: DSP-14
+    value: false
+  - control: DSP-15
+    value: false
+  - control: DSP-16
+    value: false
+  - control: DSP-17
+    value: false
+  - control: DSP-18
+    value: false
+  - control: DSP-19
+    value: false
+  - control: DSP-20
+    value: false
+  - control: DSP-21
+    value: false
+  - control: DSP-22
+    value: false
+  - control: DSP-23
+    value: true
+  - control: DSP-24
+    value: false
+  - control: GRC-01
+    value: false
+  - control: GRC-02
+    value: false
+  - control: GRC-03
+    value: false
+  - control: GRC-04
+    value: false
+  - control: GRC-05
+    value: false
+  - control: GRC-06
+    value: false
+  - control: GRC-07
+    value: false
+  - control: GRC-08
+    value: false
+  - control: GRC-09
+    value: false
+  - control: GRC-10
+    value: false
+  - control: GRC-11
+    value: false
+  - control: GRC-12
+    value: false
+  - control: GRC-13
+    value: true
+  - control: GRC-14
+    value: true
+  - control: GRC-15
+    value: true
+  - control: HRS-01
+    value: false
+  - control: HRS-02
+    value: false
+  - control: HRS-03
+    value: false
+  - control: HRS-04
+    value: false
+  - control: HRS-05
+    value: false
+  - control: HRS-06
+    value: false
+  - control: HRS-07
+    value: false
+  - control: HRS-08
+    value: false
+  - control: HRS-09
+    value: false
+  - control: HRS-10
+    value: false
+  - control: HRS-11
+    value: true
+  - control: HRS-12
+    value: false
+  - control: HRS-13
+    value: false
+  - control: HRS-14
+    value: false
+  - control: HRS-15
+    value: false
+  - control: IAM-01
+    value: false
+  - control: IAM-02
+    value: false
+  - control: IAM-03
+    value: false
+  - control: IAM-04
+    value: true
+  - control: IAM-05
+    value: true
+  - control: IAM-06
+    value: true
+  - control: IAM-07
+    value: true
+  - control: IAM-08
+    value: true
+  - control: IAM-09
+    value: true
+  - control: IAM-10
+    value: true
+  - control: IAM-11
+    value: true
+  - control: IAM-12
+    value: false
+  - control: IAM-13
+    value: false
+  - control: IAM-14
+    value: false
+  - control: IAM-15
+    value: false
+  - control: IAM-16
+    value: false
+  - control: IAM-17
+    value: true
+  - control: IAM-18
+    value: true
+  - control: IPY-01
+    value: false
+  - control: IPY-02
+    value: false
+  - control: IPY-03
+    value: false
+  - control: IPY-04
+    value: false
+  - control: I&S-01
+    value: false
+  - control: I&S-02
+    value: false
+  - control: I&S-03
+    value: false
+  - control: I&S-04
+    value: false
+  - control: I&S-05
+    value: false
+  - control: I&S-06
+    value: false
+  - control: I&S-07
+    value: false
+  - control: I&S-08
+    value: false
+  - control: I&S-09
+    value: false
+  - control: LOG-01
+    value: false
+  - control: LOG-02
+    value: false
+  - control: LOG-03
+    value: true
+  - control: LOG-04
+    value: false
+  - control: LOG-05
+    value: false
+  - control: LOG-06
+    value: false
+  - control: LOG-07
+    value: true
+  - control: LOG-08
+    value: false
+  - control: LOG-09
+    value: false
+  - control: LOG-10
+    value: false
+  - control: LOG-11
+    value: false
+  - control: LOG-12
+    value: false
+  - control: LOG-13
+    value: false
+  - control: LOG-14
+    value: false
+  - control: LOG-15
+    value: false
+  - control: LOG-16
+    value: false
+  - control: MDS-01
+    value: true
+  - control: MDS-02
+    value: true
+  - control: MDS-03
+    value: false
+  - control: MDS-04
+    value: false
+  - control: MDS-05
+    value: false
+  - control: MDS-06
+    value: true
+  - control: MDS-07
+    value: true
+  - control: MDS-08
+    value: true
+  - control: MDS-09
+    value: true
+  - control: MDS-10
+    value: true
+  - control: MDS-11
+    value: true
+  - control: MDS-12
+    value: true
+  - control: MDS-13
+    value: false
+  - control: SEF-01
+    value: true
+  - control: SEF-02
+    value: true
+  - control: SEF-03
+    value: true
+  - control: SEF-04
+    value: true
+  - control: SEF-05
+    value: true
+  - control: SEF-06
+    value: true
+  - control: SEF-07
+    value: true
+  - control: SEF-08
+    value: true
+  - control: SEF-09
+    value: true
+  - control: SEF-10
+    value: true
+  - control: STA-01
+    value: true
+  - control: STA-02
+    value: true
+  - control: STA-03
+    value: true
+  - control: STA-04
+    value: true
+  - control: STA-05
+    value: true
+  - control: STA-06
+    value: true
+  - control: STA-07
+    value: true
+  - control: STA-08
+    value: true
+  - control: STA-09
+    value: false
+  - control: STA-10
+    value: true
+  - control: STA-11
+    value: true
+  - control: STA-12
+    value: true
+  - control: STA-13
+    value: true
+  - control: STA-14
+    value: true
+  - control: STA-15
+    value: true
+  - control: STA-16
+    value: true
+  - control: TVM-01
+    value: true
+  - control: TVM-02
+    value: true
+  - control: TVM-03
+    value: true
+  - control: TVM-04
+    value: true
+  - control: TVM-05
+    value: true
+  - control: TVM-06
+    value: false
+  - control: TVM-07
+    value: true
+  - control: TVM-08
+    value: true
+  - control: TVM-09
+    value: true
+  - control: TVM-10
+    value: true
+  - control: TVM-11
+    value: false
+  - control: TVM-12
+    value: false
+  - control: TVM-13
+    value: false
+  - control: UEM-01
+    value: true
+  - control: UEM-02
+    value: true
+  - control: UEM-03
+    value: false
+  - control: UEM-04
+    value: false
+  - control: UEM-05
+    value: true
+  - control: UEM-06
+    value: false
+  - control: UEM-07
+    value: true
+  - control: UEM-08
+    value: true
+  - control: UEM-09
+    value: false
+  - control: UEM-10
+    value: false
+  - control: UEM-11
+    value: false
+  - control: UEM-12
+    value: false
+  - control: UEM-13
+    value: false
+  - control: UEM-14
+    value: true
+- title: Data poisoning
+  values:
+  - control: A&A-01
+    value: true
+  - control: A&A-02
+    value: true
+  - control: A&A-03
+    value: true
+  - control: A&A-04
+    value: true
+  - control: A&A-05
+    value: true
+  - control: A&A-06
+    value: true
+  - control: AIS-01
+    value: false
+  - control: AIS-02
+    value: true
+  - control: AIS-03
+    value: false
+  - control: AIS-04
+    value: true
+  - control: AIS-05
+    value: true
+  - control: AIS-06
+    value: true
+  - control: AIS-07
+    value: true
+  - control: AIS-08
+    value: true
+  - control: AIS-09
+    value: true
+  - control: AIS-10
+    value: true
+  - control: AIS-11
+    value: true
+  - control: AIS-12
+    value: true
+  - control: AIS-13
+    value: false
+  - control: AIS-14
+    value: true
+  - control: AIS-15
+    value: true
+  - control: BCR-01
+    value: false
+  - control: BCR-02
+    value: false
+  - control: BCR-03
+    value: false
+  - control: BCR-04
+    value: false
+  - control: BCR-05
+    value: false
+  - control: BCR-06
+    value: false
+  - control: BCR-07
+    value: false
+  - control: BCR-08
+    value: false
+  - control: BCR-09
+    value: false
+  - control: BCR-10
+    value: false
+  - control: BCR-11
+    value: false
+  - control: CCC-01
+    value: true
+  - control: CCC-02
+    value: true
+  - control: CCC-03
+    value: true
+  - control: CCC-04
+    value: true
+  - control: CCC-05
+    value: true
+  - control: CCC-06
+    value: true
+  - control: CCC-07
+    value: true
+  - control: CCC-08
+    value: true
+  - control: CCC-09
+    value: true
+  - control: CEK-01
+    value: false
+  - control: CEK-02
+    value: false
+  - control: CEK-03
+    value: true
+  - control: CEK-04
+    value: true
+  - control: CEK-05
+    value: true
+  - control: CEK-06
+    value: true
+  - control: CEK-07
+    value: true
+  - control: CEK-08
+    value: true
+  - control: CEK-09
+    value: true
+  - control: CEK-10
+    value: true
+  - control: CEK-11
+    value: true
+  - control: CEK-12
+    value: true
+  - control: CEK-13
+    value: true
+  - control: CEK-14
+    value: true
+  - control: CEK-15
+    value: true
+  - control: CEK-16
+    value: true
+  - control: CEK-17
+    value: true
+  - control: CEK-18
+    value: true
+  - control: CEK-19
+    value: true
+  - control: CEK-20
+    value: true
+  - control: CEK-21
+    value: true
+  - control: DCS-01
+    value: false
+  - control: DCS-02
+    value: false
+  - control: DCS-03
+    value: false
+  - control: DCS-04
+    value: false
+  - control: DCS-05
+    value: false
+  - control: DCS-06
+    value: true
+  - control: DCS-07
+    value: true
+  - control: DCS-08
+    value: true
+  - control: DCS-09
+    value: false
+  - control: DCS-10
+    value: false
+  - control: DCS-11
+    value: false
+  - control: DCS-12
+    value: false
+  - control: DCS-13
+    value: false
+  - control: DCS-14
+    value: false
+  - control: DCS-15
+    value: false
+  - control: DCS-16
+    value: false
+  - control: DCS-17
+    value: false
+  - control: DCS-18
+    value: false
+  - control: DSP-01
+    value: false
+  - control: DSP-02
+    value: false
+  - control: DSP-03
+    value: false
+  - control: DSP-04
+    value: false
+  - control: DSP-05
+    value: false
+  - control: DSP-06
+    value: false
+  - control: DSP-07
+    value: true
+  - control: DSP-08
+    value: false
+  - control: DSP-09
+    value: false
+  - control: DSP-10
+    value: false
+  - control: DSP-11
+    value: false
+  - control: DSP-12
+    value: false
+  - control: DSP-13
+    value: false
+  - control: DSP-14
+    value: false
+  - control: DSP-15
+    value: false
+  - control: DSP-16
+    value: false
+  - control: DSP-17
+    value: false
+  - control: DSP-18
+    value: false
+  - control: DSP-19
+    value: false
+  - control: DSP-20
+    value: true
+  - control: DSP-21
+    value: true
+  - control: DSP-22
+    value: false
+  - control: DSP-23
+    value: true
+  - control: DSP-24
+    value: true
+  - control: GRC-01
+    value: false
+  - control: GRC-02
+    value: false
+  - control: GRC-03
+    value: false
+  - control: GRC-04
+    value: false
+  - control: GRC-05
+    value: false
+  - control: GRC-06
+    value: false
+  - control: GRC-07
+    value: false
+  - control: GRC-08
+    value: false
+  - control: GRC-09
+    value: false
+  - control: GRC-10
+    value: false
+  - control: GRC-11
+    value: false
+  - control: GRC-12
+    value: false
+  - control: GRC-13
+    value: true
+  - control: GRC-14
+    value: true
+  - control: GRC-15
+    value: false
+  - control: HRS-01
+    value: false
+  - control: HRS-02
+    value: false
+  - control: HRS-03
+    value: false
+  - control: HRS-04
+    value: false
+  - control: HRS-05
+    value: false
+  - control: HRS-06
+    value: false
+  - control: HRS-07
+    value: false
+  - control: HRS-08
+    value: false
+  - control: HRS-09
+    value: false
+  - control: HRS-10
+    value: false
+  - control: HRS-11
+    value: true
+  - control: HRS-12
+    value: false
+  - control: HRS-13
+    value: false
+  - control: HRS-14
+    value: true
+  - control: HRS-15
+    value: false
+  - control: IAM-01
+    value: false
+  - control: IAM-02
+    value: false
+  - control: IAM-03
+    value: false
+  - control: IAM-04
+    value: true
+  - control: IAM-05
+    value: true
+  - control: IAM-06
+    value: true
+  - control: IAM-07
+    value: true
+  - control: IAM-08
+    value: true
+  - control: IAM-09
+    value: true
+  - control: IAM-10
+    value: true
+  - control: IAM-11
+    value: true
+  - control: IAM-12
+    value: true
+  - control: IAM-13
+    value: false
+  - control: IAM-14
+    value: false
+  - control: IAM-15
+    value: false
+  - control: IAM-16
+    value: false
+  - control: IAM-17
+    value: true
+  - control: IAM-18
+    value: false
+  - control: IPY-01
+    value: false
+  - control: IPY-02
+    value: false
+  - control: IPY-03
+    value: true
+  - control: IPY-04
+    value: false
+  - control: I&S-01
+    value: false
+  - control: I&S-02
+    value: false
+  - control: I&S-03
+    value: false
+  - control: I&S-04
+    value: false
+  - control: I&S-05
+    value: false
+  - control: I&S-06
+    value: false
+  - control: I&S-07
+    value: false
+  - control: I&S-08
+    value: false
+  - control: I&S-09
+    value: false
+  - control: LOG-01
+    value: false
+  - control: LOG-02
+    value: false
+  - control: LOG-03
+    value: true
+  - control: LOG-04
+    value: false
+  - control: LOG-05
+    value: false
+  - control: LOG-06
+    value: false
+  - control: LOG-07
+    value: true
+  - control: LOG-08
+    value: false
+  - control: LOG-09
+    value: false
+  - control: LOG-10
+    value: false
+  - control: LOG-11
+    value: false
+  - control: LOG-12
+    value: false
+  - control: LOG-13
+    value: false
+  - control: LOG-14
+    value: false
+  - control: LOG-15
+    value: false
+  - control: LOG-16
+    value: false
+  - control: MDS-01
+    value: true
+  - control: MDS-02
+    value: true
+  - control: MDS-03
+    value: true
+  - control: MDS-04
+    value: true
+  - control: MDS-05
+    value: true
+  - control: MDS-06
+    value: true
+  - control: MDS-07
+    value: true
+  - control: MDS-08
+    value: true
+  - control: MDS-09
+    value: false
+  - control: MDS-10
+    value: true
+  - control: MDS-11
+    value: true
+  - control: MDS-12
+    value: false
+  - control: MDS-13
+    value: false
+  - control: SEF-01
+    value: true
+  - control: SEF-02
+    value: true
+  - control: SEF-03
+    value: true
+  - control: SEF-04
+    value: true
+  - control: SEF-05
+    value: true
+  - control: SEF-06
+    value: true
+  - control: SEF-07
+    value: true
+  - control: SEF-08
+    value: true
+  - control: SEF-09
+    value: true
+  - control: SEF-10
+    value: true
+  - control: STA-01
+    value: true
+  - control: STA-02
+    value: true
+  - control: STA-03
+    value: true
+  - control: STA-04
+    value: true
+  - control: STA-05
+    value: true
+  - control: STA-06
+    value: true
+  - control: STA-07
+    value: true
+  - control: STA-08
+    value: true
+  - control: STA-09
+    value: false
+  - control: STA-10
+    value: true
+  - control: STA-11
+    value: true
+  - control: STA-12
+    value: true
+  - control: STA-13
+    value: true
+  - control: STA-14
+    value: true
+  - control: STA-15
+    value: true
+  - control: STA-16
+    value: true
+  - control: TVM-01
+    value: true
+  - control: TVM-02
+    value: true
+  - control: TVM-03
+    value: true
+  - control: TVM-04
+    value: true
+  - control: TVM-05
+    value: true
+  - control: TVM-06
+    value: false
+  - control: TVM-07
+    value: false
+  - control: TVM-08
+    value: true
+  - control: TVM-09
+    value: true
+  - control: TVM-10
+    value: true
+  - control: TVM-11
+    value: false
+  - control: TVM-12
+    value: false
+  - control: TVM-13
+    value: false
+  - control: UEM-01
+    value: true
+  - control: UEM-02
+    value: true
+  - control: UEM-03
+    value: false
+  - control: UEM-04
+    value: false
+  - control: UEM-05
+    value: true
+  - control: UEM-06
+    value: false
+  - control: UEM-07
+    value: false
+  - control: UEM-08
+    value: true
+  - control: UEM-09
+    value: false
+  - control: UEM-10
+    value: false
+  - control: UEM-11
+    value: false
+  - control: UEM-12
+    value: false
+  - control: UEM-13
+    value: false
+  - control: UEM-14
+    value: true
+- title: Sensitive data disclosure
+  values:
+  - control: A&A-01
+    value: true
+  - control: A&A-02
+    value: true
+  - control: A&A-03
+    value: true
+  - control: A&A-04
+    value: true
+  - control: A&A-05
+    value: true
+  - control: A&A-06
+    value: true
+  - control: AIS-01
+    value: true
+  - control: AIS-02
+    value: true
+  - control: AIS-03
+    value: true
+  - control: AIS-04
+    value: true
+  - control: AIS-05
+    value: true
+  - control: AIS-06
+    value: true
+  - control: AIS-07
+    value: true
+  - control: AIS-08
+    value: true
+  - control: AIS-09
+    value: true
+  - control: AIS-10
+    value: true
+  - control: AIS-11
+    value: true
+  - control: AIS-12
+    value: true
+  - control: AIS-13
+    value: true
+  - control: AIS-14
+    value: true
+  - control: AIS-15
+    value: true
+  - control: BCR-01
+    value: true
+  - control: BCR-02
+    value: true
+  - control: BCR-03
+    value: true
+  - control: BCR-04
+    value: true
+  - control: BCR-05
+    value: false
+  - control: BCR-06
+    value: true
+  - control: BCR-07
+    value: true
+  - control: BCR-08
+    value: true
+  - control: BCR-09
+    value: false
+  - control: BCR-10
+    value: true
+  - control: BCR-11
+    value: false
+  - control: CCC-01
+    value: true
+  - control: CCC-02
+    value: true
+  - control: CCC-03
+    value: true
+  - control: CCC-04
+    value: true
+  - control: CCC-05
+    value: true
+  - control: CCC-06
+    value: true
+  - control: CCC-07
+    value: true
+  - control: CCC-08
+    value: true
+  - control: CCC-09
+    value: true
+  - control: CEK-01
+    value: true
+  - control: CEK-02
+    value: true
+  - control: CEK-03
+    value: true
+  - control: CEK-04
+    value: true
+  - control: CEK-05
+    value: true
+  - control: CEK-06
+    value: true
+  - control: CEK-07
+    value: true
+  - control: CEK-08
+    value: true
+  - control: CEK-09
+    value: true
+  - control: CEK-10
+    value: true
+  - control: CEK-11
+    value: true
+  - control: CEK-12
+    value: true
+  - control: CEK-13
+    value: true
+  - control: CEK-14
+    value: true
+  - control: CEK-15
+    value: true
+  - control: CEK-16
+    value: true
+  - control: CEK-17
+    value: true
+  - control: CEK-18
+    value: true
+  - control: CEK-19
+    value: true
+  - control: CEK-20
+    value: true
+  - control: CEK-21
+    value: true
+  - control: DCS-01
+    value: true
+  - control: DCS-02
+    value: true
+  - control: DCS-03
+    value: true
+  - control: DCS-04
+    value: true
+  - control: DCS-05
+    value: true
+  - control: DCS-06
+    value: true
+  - control: DCS-07
+    value: true
+  - control: DCS-08
+    value: true
+  - control: DCS-09
+    value: true
+  - control: DCS-10
+    value: true
+  - control: DCS-11
+    value: false
+  - control: DCS-12
+    value: true
+  - control: DCS-13
+    value: true
+  - control: DCS-14
+    value: false
+  - control: DCS-15
+    value: false
+  - control: DCS-16
+    value: false
+  - control: DCS-17
+    value: true
+  - control: DCS-18
+    value: false
+  - control: DSP-01
+    value: true
+  - control: DSP-02
+    value: true
+  - control: DSP-03
+    value: true
+  - control: DSP-04
+    value: true
+  - control: DSP-05
+    value: true
+  - control: DSP-06
+    value: true
+  - control: DSP-07
+    value: true
+  - control: DSP-08
+    value: true
+  - control: DSP-09
+    value: true
+  - control: DSP-10
+    value: true
+  - control: DSP-11
+    value: true
+  - control: DSP-12
+    value: true
+  - control: DSP-13
+    value: true
+  - control: DSP-14
+    value: true
+  - control: DSP-15
+    value: true
+  - control: DSP-16
+    value: true
+  - control: DSP-17
+    value: true
+  - control: DSP-18
+    value: true
+  - control: DSP-19
+    value: true
+  - control: DSP-20
+    value: true
+  - control: DSP-21
+    value: false
+  - control: DSP-22
+    value: true
+  - control: DSP-23
+    value: false
+  - control: DSP-24
+    value: false
+  - control: GRC-01
+    value: true
+  - control: GRC-02
+    value: true
+  - control: GRC-03
+    value: true
+  - control: GRC-04
+    value: true
+  - control: GRC-05
+    value: true
+  - control: GRC-06
+    value: true
+  - control: GRC-07
+    value: true
+  - control: GRC-08
+    value: false
+  - control: GRC-09
+    value: true
+  - control: GRC-10
+    value: true
+  - control: GRC-11
+    value: true
+  - control: GRC-12
+    value: true
+  - control: GRC-13
+    value: true
+  - control: GRC-14
+    value: true
+  - control: GRC-15
+    value: true
+  - control: HRS-01
+    value: false
+  - control: HRS-02
+    value: false
+  - control: HRS-03
+    value: false
+  - control: HRS-04
+    value: false
+  - control: HRS-05
+    value: false
+  - control: HRS-06
+    value: false
+  - control: HRS-07
+    value: false
+  - control: HRS-08
+    value: false
+  - control: HRS-09
+    value: true
+  - control: HRS-10
+    value: false
+  - control: HRS-11
+    value: true
+  - control: HRS-12
+    value: true
+  - control: HRS-13
+    value: true
+  - control: HRS-14
+    value: true
+  - control: HRS-15
+    value: true
+  - control: IAM-01
+    value: true
+  - control: IAM-02
+    value: true
+  - control: IAM-03
+    value: true
+  - control: IAM-04
+    value: true
+  - control: IAM-05
+    value: true
+  - control: IAM-06
+    value: true
+  - control: IAM-07
+    value: true
+  - control: IAM-08
+    value: true
+  - control: IAM-09
+    value: true
+  - control: IAM-10
+    value: true
+  - control: IAM-11
+    value: true
+  - control: IAM-12
+    value: true
+  - control: IAM-13
+    value: true
+  - control: IAM-14
+    value: true
+  - control: IAM-15
+    value: true
+  - control: IAM-16
+    value: true
+  - control: IAM-17
+    value: true
+  - control: IAM-18
+    value: true
+  - control: IPY-01
+    value: true
+  - control: IPY-02
+    value: true
+  - control: IPY-03
+    value: true
+  - control: IPY-04
+    value: false
+  - control: I&S-01
+    value: true
+  - control: I&S-02
+    value: false
+  - control: I&S-03
+    value: true
+  - control: I&S-04
+    value: true
+  - control: I&S-05
+    value: true
+  - control: I&S-06
+    value: true
+  - control: I&S-07
+    value: true
+  - control: I&S-08
+    value: true
+  - control: I&S-09
+    value: true
+  - control: LOG-01
+    value: true
+  - control: LOG-02
+    value: true
+  - control: LOG-03
+    value: true
+  - control: LOG-04
+    value: true
+  - control: LOG-05
+    value: true
+  - control: LOG-06
+    value: false
+  - control: LOG-07
+    value: true
+  - control: LOG-08
+    value: true
+  - control: LOG-09
+    value: true
+  - control: LOG-10
+    value: true
+  - control: LOG-11
+    value: true
+  - control: LOG-12
+    value: true
+  - control: LOG-13
+    value: true
+  - control: LOG-14
+    value: false
+  - control: LOG-15
+    value: true
+  - control: LOG-16
+    value: true
+  - control: MDS-01
+    value: true
+  - control: MDS-02
+    value: true
+  - control: MDS-03
+    value: true
+  - control: MDS-04
+    value: true
+  - control: MDS-05
+    value: true
+  - control: MDS-06
+    value: false
+  - control: MDS-07
+    value: true
+  - control: MDS-08
+    value: true
+  - control: MDS-09
+    value: true
+  - control: MDS-10
+    value: true
+  - control: MDS-11
+    value: true
+  - control: MDS-12
+    value: true
+  - control: MDS-13
+    value: true
+  - control: SEF-01
+    value: true
+  - control: SEF-02
+    value: true
+  - control: SEF-03
+    value: true
+  - control: SEF-04
+    value: true
+  - control: SEF-05
+    value: true
+  - control: SEF-06
+    value: true
+  - control: SEF-07
+    value: true
+  - control: SEF-08
+    value: true
+  - control: SEF-09
+    value: true
+  - control: SEF-10
+    value: true
+  - control: STA-01
+    value: true
+  - control: STA-02
+    value: true
+  - control: STA-03
+    value: true
+  - control: STA-04
+    value: true
+  - control: STA-05
+    value: true
+  - control: STA-06
+    value: true
+  - control: STA-07
+    value: true
+  - control: STA-08
+    value: true
+  - control: STA-09
+    value: true
+  - control: STA-10
+    value: true
+  - control: STA-11
+    value: true
+  - control: STA-12
+    value: true
+  - control: STA-13
+    value: true
+  - control: STA-14
+    value: true
+  - control: STA-15
+    value: true
+  - control: STA-16
+    value: true
+  - control: TVM-01
+    value: true
+  - control: TVM-02
+    value: true
+  - control: TVM-03
+    value: true
+  - control: TVM-04
+    value: true
+  - control: TVM-05
+    value: true
+  - control: TVM-06
+    value: true
+  - control: TVM-07
+    value: true
+  - control: TVM-08
+    value: true
+  - control: TVM-09
+    value: true
+  - control: TVM-10
+    value: true
+  - control: TVM-11
+    value: false
+  - control: TVM-12
+    value: false
+  - control: TVM-13
+    value: false
+  - control: UEM-01
+    value: true
+  - control: UEM-02
+    value: true
+  - control: UEM-03
+    value: false
+  - control: UEM-04
+    value: false
+  - control: UEM-05
+    value: true
+  - control: UEM-06
+    value: true
+  - control: UEM-07
+    value: false
+  - control: UEM-08
+    value: true
+  - control: UEM-09
+    value: false
+  - control: UEM-10
+    value: true
+  - control: UEM-11
+    value: true
+  - control: UEM-12
+    value: false
+  - control: UEM-13
+    value: true
+  - control: UEM-14
+    value: true
+- title: Model theft
+  values:
+  - control: A&A-01
+    value: true
+  - control: A&A-02
+    value: true
+  - control: A&A-03
+    value: true
+  - control: A&A-04
+    value: true
+  - control: A&A-05
+    value: true
+  - control: A&A-06
+    value: true
+  - control: AIS-01
+    value: true
+  - control: AIS-02
+    value: true
+  - control: AIS-03
+    value: false
+  - control: AIS-04
+    value: true
+  - control: AIS-05
+    value: true
+  - control: AIS-06
+    value: true
+  - control: AIS-07
+    value: true
+  - control: AIS-08
+    value: false
+  - control: AIS-09
+    value: true
+  - control: AIS-10
+    value: true
+  - control: AIS-11
+    value: true
+  - control: AIS-12
+    value: true
+  - control: AIS-13
+    value: true
+  - control: AIS-14
+    value: true
+  - control: AIS-15
+    value: false
+  - control: BCR-01
+    value: true
+  - control: BCR-02
+    value: false
+  - control: BCR-03
+    value: false
+  - control: BCR-04
+    value: false
+  - control: BCR-05
+    value: false
+  - control: BCR-06
+    value: false
+  - control: BCR-07
+    value: false
+  - control: BCR-08
+    value: true
+  - control: BCR-09
+    value: false
+  - control: BCR-10
+    value: false
+  - control: BCR-11
+    value: false
+  - control: CCC-01
+    value: true
+  - control: CCC-02
+    value: true
+  - control: CCC-03
+    value: true
+  - control: CCC-04
+    value: true
+  - control: CCC-05
+    value: true
+  - control: CCC-06
+    value: true
+  - control: CCC-07
+    value: true
+  - control: CCC-08
+    value: true
+  - control: CCC-09
+    value: true
+  - control: CEK-01
+    value: false
+  - control: CEK-02
+    value: false
+  - control: CEK-03
+    value: true
+  - control: CEK-04
+    value: true
+  - control: CEK-05
+    value: true
+  - control: CEK-06
+    value: true
+  - control: CEK-07
+    value: true
+  - control: CEK-08
+    value: true
+  - control: CEK-09
+    value: true
+  - control: CEK-10
+    value: true
+  - control: CEK-11
+    value: true
+  - control: CEK-12
+    value: true
+  - control: CEK-13
+    value: true
+  - control: CEK-14
+    value: true
+  - control: CEK-15
+    value: true
+  - control: CEK-16
+    value: true
+  - control: CEK-17
+    value: true
+  - control: CEK-18
+    value: true
+  - control: CEK-19
+    value: true
+  - control: CEK-20
+    value: true
+  - control: CEK-21
+    value: true
+  - control: DCS-01
+    value: true
+  - control: DCS-02
+    value: true
+  - control: DCS-03
+    value: true
+  - control: DCS-04
+    value: true
+  - control: DCS-05
+    value: true
+  - control: DCS-06
+    value: true
+  - control: DCS-07
+    value: true
+  - control: DCS-08
+    value: true
+  - control: DCS-09
+    value: true
+  - control: DCS-10
+    value: true
+  - control: DCS-11
+    value: true
+  - control: DCS-12
+    value: true
+  - control: DCS-13
+    value: false
+  - control: DCS-14
+    value: false
+  - control: DCS-15
+    value: false
+  - control: DCS-16
+    value: false
+  - control: DCS-17
+    value: true
+  - control: DCS-18
+    value: false
+  - control: DSP-01
+    value: false
+  - control: DSP-02
+    value: false
+  - control: DSP-03
+    value: false
+  - control: DSP-04
+    value: false
+  - control: DSP-05
+    value: false
+  - control: DSP-06
+    value: false
+  - control: DSP-07
+    value: true
+  - control: DSP-08
+    value: false
+  - control: DSP-09
+    value: false
+  - control: DSP-10
+    value: false
+  - control: DSP-11
+    value: false
+  - control: DSP-12
+    value: false
+  - control: DSP-13
+    value: false
+  - control: DSP-14
+    value: false
+  - control: DSP-15
+    value: false
+  - control: DSP-16
+    value: false
+  - control: DSP-17
+    value: false
+  - control: DSP-18
+    value: false
+  - control: DSP-19
+    value: false
+  - control: DSP-20
+    value: false
+  - control: DSP-21
+    value: false
+  - control: DSP-22
+    value: false
+  - control: DSP-23
+    value: false
+  - control: DSP-24
+    value: false
+  - control: GRC-01
+    value: false
+  - control: GRC-02
+    value: false
+  - control: GRC-03
+    value: false
+  - control: GRC-04
+    value: false
+  - control: GRC-05
+    value: false
+  - control: GRC-06
+    value: false
+  - control: GRC-07
+    value: false
+  - control: GRC-08
+    value: false
+  - control: GRC-09
+    value: false
+  - control: GRC-10
+    value: false
+  - control: GRC-11
+    value: false
+  - control: GRC-12
+    value: false
+  - control: GRC-13
+    value: false
+  - control: GRC-14
+    value: false
+  - control: GRC-15
+    value: true
+  - control: HRS-01
+    value: false
+  - control: HRS-02
+    value: false
+  - control: HRS-03
+    value: false
+  - control: HRS-04
+    value: false
+  - control: HRS-05
+    value: false
+  - control: HRS-06
+    value: false
+  - control: HRS-07
+    value: false
+  - control: HRS-08
+    value: false
+  - control: HRS-09
+    value: false
+  - control: HRS-10
+    value: false
+  - control: HRS-11
+    value: true
+  - control: HRS-12
+    value: false
+  - control: HRS-13
+    value: false
+  - control: HRS-14
+    value: true
+  - control: HRS-15
+    value: false
+  - control: IAM-01
+    value: true
+  - control: IAM-02
+    value: true
+  - control: IAM-03
+    value: true
+  - control: IAM-04
+    value: true
+  - control: IAM-05
+    value: true
+  - control: IAM-06
+    value: true
+  - control: IAM-07
+    value: true
+  - control: IAM-08
+    value: true
+  - control: IAM-09
+    value: true
+  - control: IAM-10
+    value: true
+  - control: IAM-11
+    value: true
+  - control: IAM-12
+    value: false
+  - control: IAM-13
+    value: false
+  - control: IAM-14
+    value: false
+  - control: IAM-15
+    value: true
+  - control: IAM-16
+    value: true
+  - control: IAM-17
+    value: true
+  - control: IAM-18
+    value: false
+  - control: IPY-01
+    value: false
+  - control: IPY-02
+    value: false
+  - control: IPY-03
+    value: false
+  - control: IPY-04
+    value: false
+  - control: I&S-01
+    value: false
+  - control: I&S-02
+    value: false
+  - control: I&S-03
+    value: false
+  - control: I&S-04
+    value: false
+  - control: I&S-05
+    value: false
+  - control: I&S-06
+    value: false
+  - control: I&S-07
+    value: false
+  - control: I&S-08
+    value: false
+  - control: I&S-09
+    value: false
+  - control: LOG-01
+    value: false
+  - control: LOG-02
+    value: false
+  - control: LOG-03
+    value: true
+  - control: LOG-04
+    value: false
+  - control: LOG-05
+    value: false
+  - control: LOG-06
+    value: false
+  - control: LOG-07
+    value: true
+  - control: LOG-08
+    value: false
+  - control: LOG-09
+    value: false
+  - control: LOG-10
+    value: false
+  - control: LOG-11
+    value: false
+  - control: LOG-12
+    value: false
+  - control: LOG-13
+    value: false
+  - control: LOG-14
+    value: false
+  - control: LOG-15
+    value: false
+  - control: LOG-16
+    value: false
+  - control: MDS-01
+    value: true
+  - control: MDS-02
+    value: true
+  - control: MDS-03
+    value: false
+  - control: MDS-04
+    value: false
+  - control: MDS-05
+    value: true
+  - control: MDS-06
+    value: false
+  - control: MDS-07
+    value: true
+  - control: MDS-08
+    value: false
+  - control: MDS-09
+    value: true
+  - control: MDS-10
+    value: true
+  - control: MDS-11
+    value: false
+  - control: MDS-12
+    value: true
+  - control: MDS-13
+    value: true
+  - control: SEF-01
+    value: true
+  - control: SEF-02
+    value: true
+  - control: SEF-03
+    value: true
+  - control: SEF-04
+    value: true
+  - control: SEF-05
+    value: true
+  - control: SEF-06
+    value: true
+  - control: SEF-07
+    value: true
+  - control: SEF-08
+    value: true
+  - control: SEF-09
+    value: true
+  - control: SEF-10
+    value: true
+  - control: STA-01
+    value: true
+  - control: STA-02
+    value: true
+  - control: STA-03
+    value: true
+  - control: STA-04
+    value: true
+  - control: STA-05
+    value: true
+  - control: STA-06
+    value: true
+  - control: STA-07
+    value: true
+  - control: STA-08
+    value: true
+  - control: STA-09
+    value: false
+  - control: STA-10
+    value: true
+  - control: STA-11
+    value: true
+  - control: STA-12
+    value: true
+  - control: STA-13
+    value: true
+  - control: STA-14
+    value: true
+  - control: STA-15
+    value: true
+  - control: STA-16
+    value: true
+  - control: TVM-01
+    value: true
+  - control: TVM-02
+    value: true
+  - control: TVM-03
+    value: true
+  - control: TVM-04
+    value: true
+  - control: TVM-05
+    value: false
+  - control: TVM-06
+    value: false
+  - control: TVM-07
+    value: true
+  - control: TVM-08
+    value: false
+  - control: TVM-09
+    value: true
+  - control: TVM-10
+    value: true
+  - control: TVM-11
+    value: false
+  - control: TVM-12
+    value: false
+  - control: TVM-13
+    value: false
+  - control: UEM-01
+    value: true
+  - control: UEM-02
+    value: true
+  - control: UEM-03
+    value: false
+  - control: UEM-04
+    value: false
+  - control: UEM-05
+    value: true
+  - control: UEM-06
+    value: false
+  - control: UEM-07
+    value: false
+  - control: UEM-08
+    value: true
+  - control: UEM-09
+    value: false
+  - control: UEM-10
+    value: true
+  - control: UEM-11
+    value: true
+  - control: UEM-12
+    value: false
+  - control: UEM-13
+    value: false
+  - control: UEM-14
+    value: true
+- title: Model/Service Failure/Malfunctioning
+  values:
+  - control: A&A-01
+    value: true
+  - control: A&A-02
+    value: true
+  - control: A&A-03
+    value: true
+  - control: A&A-04
+    value: true
+  - control: A&A-05
+    value: true
+  - control: A&A-06
+    value: true
+  - control: AIS-01
+    value: true
+  - control: AIS-02
+    value: true
+  - control: AIS-03
+    value: true
+  - control: AIS-04
+    value: true
+  - control: AIS-05
+    value: true
+  - control: AIS-06
+    value: true
+  - control: AIS-07
+    value: true
+  - control: AIS-08
+    value: true
+  - control: AIS-09
+    value: true
+  - control: AIS-10
+    value: true
+  - control: AIS-11
+    value: false
+  - control: AIS-12
+    value: true
+  - control: AIS-13
+    value: true
+  - control: AIS-14
+    value: true
+  - control: AIS-15
+    value: true
+  - control: BCR-01
+    value: true
+  - control: BCR-02
+    value: true
+  - control: BCR-03
+    value: true
+  - control: BCR-04
+    value: true
+  - control: BCR-05
+    value: false
+  - control: BCR-06
+    value: true
+  - control: BCR-07
+    value: true
+  - control: BCR-08
+    value: true
+  - control: BCR-09
+    value: false
+  - control: BCR-10
+    value: true
+  - control: BCR-11
+    value: false
+  - control: CCC-01
+    value: true
+  - control: CCC-02
+    value: true
+  - control: CCC-03
+    value: true
+  - control: CCC-04
+    value: true
+  - control: CCC-05
+    value: true
+  - control: CCC-06
+    value: true
+  - control: CCC-07
+    value: true
+  - control: CCC-08
+    value: true
+  - control: CCC-09
+    value: true
+  - control: CEK-01
+    value: false
+  - control: CEK-02
+    value: false
+  - control: CEK-03
+    value: true
+  - control: CEK-04
+    value: true
+  - control: CEK-05
+    value: true
+  - control: CEK-06
+    value: true
+  - control: CEK-07
+    value: true
+  - control: CEK-08
+    value: true
+  - control: CEK-09
+    value: true
+  - control: CEK-10
+    value: true
+  - control: CEK-11
+    value: true
+  - control: CEK-12
+    value: true
+  - control: CEK-13
+    value: true
+  - control: CEK-14
+    value: true
+  - control: CEK-15
+    value: true
+  - control: CEK-16
+    value: true
+  - control: CEK-17
+    value: true
+  - control: CEK-18
+    value: true
+  - control: CEK-19
+    value: true
+  - control: CEK-20
+    value: true
+  - control: CEK-21
+    value: true
+  - control: DCS-01
+    value: true
+  - control: DCS-02
+    value: false
+  - control: DCS-03
+    value: true
+  - control: DCS-04
+    value: true
+  - control: DCS-05
+    value: false
+  - control: DCS-06
+    value: true
+  - control: DCS-07
+    value: true
+  - control: DCS-08
+    value: true
+  - control: DCS-09
+    value: false
+  - control: DCS-10
+    value: false
+  - control: DCS-11
+    value: false
+  - control: DCS-12
+    value: false
+  - control: DCS-13
+    value: true
+  - control: DCS-14
+    value: true
+  - control: DCS-15
+    value: true
+  - control: DCS-16
+    value: true
+  - control: DCS-17
+    value: true
+  - control: DCS-18
+    value: true
+  - control: DSP-01
+    value: false
+  - control: DSP-02
+    value: false
+  - control: DSP-03
+    value: false
+  - control: DSP-04
+    value: false
+  - control: DSP-05
+    value: false
+  - control: DSP-06
+    value: false
+  - control: DSP-07
+    value: true
+  - control: DSP-08
+    value: true
+  - control: DSP-09
+    value: false
+  - control: DSP-10
+    value: false
+  - control: DSP-11
+    value: true
+  - control: DSP-12
+    value: false
+  - control: DSP-13
+    value: false
+  - control: DSP-14
+    value: true
+  - control: DSP-15
+    value: true
+  - control: DSP-16
+    value: true
+  - control: DSP-17
+    value: true
+  - control: DSP-18
+    value: false
+  - control: DSP-19
+    value: true
+  - control: DSP-20
+    value: true
+  - control: DSP-21
+    value: true
+  - control: DSP-22
+    value: false
+  - control: DSP-23
+    value: true
+  - control: DSP-24
+    value: true
+  - control: GRC-01
+    value: false
+  - control: GRC-02
+    value: false
+  - control: GRC-03
+    value: false
+  - control: GRC-04
+    value: false
+  - control: GRC-05
+    value: false
+  - control: GRC-06
+    value: false
+  - control: GRC-07
+    value: false
+  - control: GRC-08
+    value: false
+  - control: GRC-09
+    value: true
+  - control: GRC-10
+    value: true
+  - control: GRC-11
+    value: false
+  - control: GRC-12
+    value: false
+  - control: GRC-13
+    value: true
+  - control: GRC-14
+    value: true
+  - control: GRC-15
+    value: true
+  - control: HRS-01
+    value: false
+  - control: HRS-02
+    value: false
+  - control: HRS-03
+    value: false
+  - control: HRS-04
+    value: false
+  - control: HRS-05
+    value: false
+  - control: HRS-06
+    value: false
+  - control: HRS-07
+    value: false
+  - control: HRS-08
+    value: false
+  - control: HRS-09
+    value: false
+  - control: HRS-10
+    value: false
+  - control: HRS-11
+    value: true
+  - control: HRS-12
+    value: false
+  - control: HRS-13
+    value: false
+  - control: HRS-14
+    value: true
+  - control: HRS-15
+    value: false
+  - control: IAM-01
+    value: true
+  - control: IAM-02
+    value: false
+  - control: IAM-03
+    value: false
+  - control: IAM-04
+    value: false
+  - control: IAM-05
+    value: false
+  - control: IAM-06
+    value: false
+  - control: IAM-07
+    value: false
+  - control: IAM-08
+    value: false
+  - control: IAM-09
+    value: false
+  - control: IAM-10
+    value: false
+  - control: IAM-11
+    value: false
+  - control: IAM-12
+    value: true
+  - control: IAM-13
+    value: true
+  - control: IAM-14
+    value: true
+  - control: IAM-15
+    value: true
+  - control: IAM-16
+    value: true
+  - control: IAM-17
+    value: false
+  - control: IAM-18
+    value: true
+  - control: IPY-01
+    value: false
+  - control: IPY-02
+    value: false
+  - control: IPY-03
+    value: false
+  - control: IPY-04
+    value: false
+  - control: I&S-01
+    value: true
+  - control: I&S-02
+    value: true
+  - control: I&S-03
+    value: true
+  - control: I&S-04
+    value: true
+  - control: I&S-05
+    value: true
+  - control: I&S-06
+    value: true
+  - control: I&S-07
+    value: false
+  - control: I&S-08
+    value: true
+  - control: I&S-09
+    value: true
+  - control: LOG-01
+    value: true
+  - control: LOG-02
+    value: true
+  - control: LOG-03
+    value: true
+  - control: LOG-04
+    value: false
+  - control: LOG-05
+    value: true
+  - control: LOG-06
+    value: true
+  - control: LOG-07
+    value: true
+  - control: LOG-08
+    value: true
+  - control: LOG-09
+    value: true
+  - control: LOG-10
+    value: true
+  - control: LOG-11
+    value: false
+  - control: LOG-12
+    value: true
+  - control: LOG-13
+    value: true
+  - control: LOG-14
+    value: true
+  - control: LOG-15
+    value: true
+  - control: LOG-16
+    value: true
+  - control: MDS-01
+    value: true
+  - control: MDS-02
+    value: true
+  - control: MDS-03
+    value: true
+  - control: MDS-04
+    value: true
+  - control: MDS-05
+    value: true
+  - control: MDS-06
+    value: true
+  - control: MDS-07
+    value: true
+  - control: MDS-08
+    value: true
+  - control: MDS-09
+    value: false
+  - control: MDS-10
+    value: true
+  - control: MDS-11
+    value: true
+  - control: MDS-12
+    value: true
+  - control: MDS-13
+    value: true
+  - control: SEF-01
+    value: true
+  - control: SEF-02
+    value: true
+  - control: SEF-03
+    value: true
+  - control: SEF-04
+    value: true
+  - control: SEF-05
+    value: true
+  - control: SEF-06
+    value: true
+  - control: SEF-07
+    value: true
+  - control: SEF-08
+    value: true
+  - control: SEF-09
+    value: true
+  - control: SEF-10
+    value: true
+  - control: STA-01
+    value: true
+  - control: STA-02
+    value: true
+  - control: STA-03
+    value: true
+  - control: STA-04
+    value: true
+  - control: STA-05
+    value: true
+  - control: STA-06
+    value: true
+  - control: STA-07
+    value: true
+  - control: STA-08
+    value: true
+  - control: STA-09
+    value: true
+  - control: STA-10
+    value: true
+  - control: STA-11
+    value: true
+  - control: STA-12
+    value: true
+  - control: STA-13
+    value: true
+  - control: STA-14
+    value: true
+  - control: STA-15
+    value: true
+  - control: STA-16
+    value: true
+  - control: TVM-01
+    value: true
+  - control: TVM-02
+    value: true
+  - control: TVM-03
+    value: true
+  - control: TVM-04
+    value: true
+  - control: TVM-05
+    value: true
+  - control: TVM-06
+    value: true
+  - control: TVM-07
+    value: true
+  - control: TVM-08
+    value: true
+  - control: TVM-09
+    value: true
+  - control: TVM-10
+    value: true
+  - control: TVM-11
+    value: false
+  - control: TVM-12
+    value: false
+  - control: TVM-13
+    value: false
+  - control: UEM-01
+    value: true
+  - control: UEM-02
+    value: false
+  - control: UEM-03
+    value: false
+  - control: UEM-04
+    value: false
+  - control: UEM-05
+    value: true
+  - control: UEM-06
+    value: false
+  - control: UEM-07
+    value: true
+  - control: UEM-08
+    value: false
+  - control: UEM-09
+    value: true
+  - control: UEM-10
+    value: true
+  - control: UEM-11
+    value: false
+  - control: UEM-12
+    value: false
+  - control: UEM-13
+    value: false
+  - control: UEM-14
+    value: true
+- title: Insecure supply chain
+  values:
+  - control: A&A-01
+    value: true
+  - control: A&A-02
+    value: true
+  - control: A&A-03
+    value: true
+  - control: A&A-04
+    value: true
+  - control: A&A-05
+    value: true
+  - control: A&A-06
+    value: true
+  - control: AIS-01
+    value: true
+  - control: AIS-02
+    value: true
+  - control: AIS-03
+    value: false
+  - control: AIS-04
+    value: true
+  - control: AIS-05
+    value: true
+  - control: AIS-06
+    value: true
+  - control: AIS-07
+    value: true
+  - control: AIS-08
+    value: false
+  - control: AIS-09
+    value: false
+  - control: AIS-10
+    value: true
+  - control: AIS-11
+    value: false
+  - control: AIS-12
+    value: true
+  - control: AIS-13
+    value: true
+  - control: AIS-14
+    value: true
+  - control: AIS-15
+    value: true
+  - control: BCR-01
+    value: true
+  - control: BCR-02
+    value: true
+  - control: BCR-03
+    value: true
+  - control: BCR-04
+    value: true
+  - control: BCR-05
+    value: false
+  - control: BCR-06
+    value: true
+  - control: BCR-07
+    value: true
+  - control: BCR-08
+    value: false
+  - control: BCR-09
+    value: false
+  - control: BCR-10
+    value: true
+  - control: BCR-11
+    value: false
+  - control: CCC-01
+    value: true
+  - control: CCC-02
+    value: true
+  - control: CCC-03
+    value: true
+  - control: CCC-04
+    value: true
+  - control: CCC-05
+    value: true
+  - control: CCC-06
+    value: true
+  - control: CCC-07
+    value: true
+  - control: CCC-08
+    value: true
+  - control: CCC-09
+    value: true
+  - control: CEK-01
+    value: false
+  - control: CEK-02
+    value: true
+  - control: CEK-03
+    value: true
+  - control: CEK-04
+    value: true
+  - control: CEK-05
+    value: true
+  - control: CEK-06
+    value: true
+  - control: CEK-07
+    value: true
+  - control: CEK-08
+    value: true
+  - control: CEK-09
+    value: true
+  - control: CEK-10
+    value: true
+  - control: CEK-11
+    value: true
+  - control: CEK-12
+    value: true
+  - control: CEK-13
+    value: true
+  - control: CEK-14
+    value: true
+  - control: CEK-15
+    value: true
+  - control: CEK-16
+    value: true
+  - control: CEK-17
+    value: true
+  - control: CEK-18
+    value: true
+  - control: CEK-19
+    value: true
+  - control: CEK-20
+    value: true
+  - control: CEK-21
+    value: true
+  - control: DCS-01
+    value: true
+  - control: DCS-02
+    value: false
+  - control: DCS-03
+    value: true
+  - control: DCS-04
+    value: true
+  - control: DCS-05
+    value: true
+  - control: DCS-06
+    value: true
+  - control: DCS-07
+    value: true
+  - control: DCS-08
+    value: true
+  - control: DCS-09
+    value: false
+  - control: DCS-10
+    value: false
+  - control: DCS-11
+    value: false
+  - control: DCS-12
+    value: false
+  - control: DCS-13
+    value: false
+  - control: DCS-14
+    value: false
+  - control: DCS-15
+    value: false
+  - control: DCS-16
+    value: false
+  - control: DCS-17
+    value: true
+  - control: DCS-18
+    value: true
+  - control: DSP-01
+    value: false
+  - control: DSP-02
+    value: false
+  - control: DSP-03
+    value: false
+  - control: DSP-04
+    value: false
+  - control: DSP-05
+    value: true
+  - control: DSP-06
+    value: true
+  - control: DSP-07
+    value: true
+  - control: DSP-08
+    value: true
+  - control: DSP-09
+    value: true
+  - control: DSP-10
+    value: true
+  - control: DSP-11
+    value: true
+  - control: DSP-12
+    value: true
+  - control: DSP-13
+    value: true
+  - control: DSP-14
+    value: true
+  - control: DSP-15
+    value: true
+  - control: DSP-16
+    value: true
+  - control: DSP-17
+    value: true
+  - control: DSP-18
+    value: true
+  - control: DSP-19
+    value: true
+  - control: DSP-20
+    value: true
+  - control: DSP-21
+    value: true
+  - control: DSP-22
+    value: true
+  - control: DSP-23
+    value: true
+  - control: DSP-24
+    value: false
+  - control: GRC-01
+    value: true
+  - control: GRC-02
+    value: true
+  - control: GRC-03
+    value: true
+  - control: GRC-04
+    value: true
+  - control: GRC-05
+    value: true
+  - control: GRC-06
+    value: true
+  - control: GRC-07
+    value: false
+  - control: GRC-08
+    value: false
+  - control: GRC-09
+    value: true
+  - control: GRC-10
+    value: true
+  - control: GRC-11
+    value: true
+  - control: GRC-12
+    value: false
+  - control: GRC-13
+    value: true
+  - control: GRC-14
+    value: true
+  - control: GRC-15
+    value: false
+  - control: HRS-01
+    value: false
+  - control: HRS-02
+    value: false
+  - control: HRS-03
+    value: false
+  - control: HRS-04
+    value: false
+  - control: HRS-05
+    value: false
+  - control: HRS-06
+    value: false
+  - control: HRS-07
+    value: false
+  - control: HRS-08
+    value: false
+  - control: HRS-09
+    value: false
+  - control: HRS-10
+    value: false
+  - control: HRS-11
+    value: true
+  - control: HRS-12
+    value: true
+  - control: HRS-13
+    value: true
+  - control: HRS-14
+    value: true
+  - control: HRS-15
+    value: false
+  - control: IAM-01
+    value: true
+  - control: IAM-02
+    value: true
+  - control: IAM-03
+    value: true
+  - control: IAM-04
+    value: true
+  - control: IAM-05
+    value: true
+  - control: IAM-06
+    value: true
+  - control: IAM-07
+    value: true
+  - control: IAM-08
+    value: true
+  - control: IAM-09
+    value: true
+  - control: IAM-10
+    value: true
+  - control: IAM-11
+    value: true
+  - control: IAM-12
+    value: true
+  - control: IAM-13
+    value: true
+  - control: IAM-14
+    value: true
+  - control: IAM-15
+    value: true
+  - control: IAM-16
+    value: true
+  - control: IAM-17
+    value: true
+  - control: IAM-18
+    value: true
+  - control: IPY-01
+    value: false
+  - control: IPY-02
+    value: false
+  - control: IPY-03
+    value: false
+  - control: IPY-04
+    value: false
+  - control: I&S-01
+    value: true
+  - control: I&S-02
+    value: false
+  - control: I&S-03
+    value: true
+  - control: I&S-04
+    value: true
+  - control: I&S-05
+    value: false
+  - control: I&S-06
+    value: false
+  - control: I&S-07
+    value: false
+  - control: I&S-08
+    value: false
+  - control: I&S-09
+    value: false
+  - control: LOG-01
+    value: false
+  - control: LOG-02
+    value: false
+  - control: LOG-03
+    value: false
+  - control: LOG-04
+    value: false
+  - control: LOG-05
+    value: false
+  - control: LOG-06
+    value: false
+  - control: LOG-07
+    value: true
+  - control: LOG-08
+    value: true
+  - control: LOG-09
+    value: false
+  - control: LOG-10
+    value: false
+  - control: LOG-11
+    value: false
+  - control: LOG-12
+    value: false
+  - control: LOG-13
+    value: false
+  - control: LOG-14
+    value: false
+  - control: LOG-15
+    value: false
+  - control: LOG-16
+    value: false
+  - control: MDS-01
+    value: true
+  - control: MDS-02
+    value: true
+  - control: MDS-03
+    value: true
+  - control: MDS-04
+    value: true
+  - control: MDS-05
+    value: true
+  - control: MDS-06
+    value: true
+  - control: MDS-07
+    value: true
+  - control: MDS-08
+    value: true
+  - control: MDS-09
+    value: true
+  - control: MDS-10
+    value: true
+  - control: MDS-11
+    value: true
+  - control: MDS-12
+    value: true
+  - control: MDS-13
+    value: true
+  - control: SEF-01
+    value: true
+  - control: SEF-02
+    value: true
+  - control: SEF-03
+    value: true
+  - control: SEF-04
+    value: true
+  - control: SEF-05
+    value: true
+  - control: SEF-06
+    value: true
+  - control: SEF-07
+    value: true
+  - control: SEF-08
+    value: true
+  - control: SEF-09
+    value: true
+  - control: SEF-10
+    value: true
+  - control: STA-01
+    value: true
+  - control: STA-02
+    value: true
+  - control: STA-03
+    value: true
+  - control: STA-04
+    value: true
+  - control: STA-05
+    value: true
+  - control: STA-06
+    value: true
+  - control: STA-07
+    value: true
+  - control: STA-08
+    value: true
+  - control: STA-09
+    value: true
+  - control: STA-10
+    value: true
+  - control: STA-11
+    value: true
+  - control: STA-12
+    value: true
+  - control: STA-13
+    value: true
+  - control: STA-14
+    value: true
+  - control: STA-15
+    value: true
+  - control: STA-16
+    value: true
+  - control: TVM-01
+    value: true
+  - control: TVM-02
+    value: true
+  - control: TVM-03
+    value: true
+  - control: TVM-04
+    value: true
+  - control: TVM-05
+    value: true
+  - control: TVM-06
+    value: true
+  - control: TVM-07
+    value: true
+  - control: TVM-08
+    value: true
+  - control: TVM-09
+    value: true
+  - control: TVM-10
+    value: true
+  - control: TVM-11
+    value: false
+  - control: TVM-12
+    value: false
+  - control: TVM-13
+    value: false
+  - control: UEM-01
+    value: true
+  - control: UEM-02
+    value: true
+  - control: UEM-03
+    value: true
+  - control: UEM-04
+    value: true
+  - control: UEM-05
+    value: true
+  - control: UEM-06
+    value: false
+  - control: UEM-07
+    value: true
+  - control: UEM-08
+    value: true
+  - control: UEM-09
+    value: false
+  - control: UEM-10
+    value: true
+  - control: UEM-11
+    value: false
+  - control: UEM-12
+    value: false
+  - control: UEM-13
+    value: false
+  - control: UEM-14
+    value: true
+- title: Insecure apps/plugins
+  values:
+  - control: A&A-01
+    value: true
+  - control: A&A-02
+    value: true
+  - control: A&A-03
+    value: true
+  - control: A&A-04
+    value: true
+  - control: A&A-05
+    value: true
+  - control: A&A-06
+    value: true
+  - control: AIS-01
+    value: true
+  - control: AIS-02
+    value: true
+  - control: AIS-03
+    value: true
+  - control: AIS-04
+    value: true
+  - control: AIS-05
+    value: true
+  - control: AIS-06
+    value: true
+  - control: AIS-07
+    value: true
+  - control: AIS-08
+    value: true
+  - control: AIS-09
+    value: true
+  - control: AIS-10
+    value: true
+  - control: AIS-11
+    value: true
+  - control: AIS-12
+    value: true
+  - control: AIS-13
+    value: true
+  - control: AIS-14
+    value: true
+  - control: AIS-15
+    value: true
+  - control: BCR-01
+    value: false
+  - control: BCR-02
+    value: false
+  - control: BCR-03
+    value: false
+  - control: BCR-04
+    value: false
+  - control: BCR-05
+    value: false
+  - control: BCR-06
+    value: false
+  - control: BCR-07
+    value: false
+  - control: BCR-08
+    value: false
+  - control: BCR-09
+    value: false
+  - control: BCR-10
+    value: false
+  - control: BCR-11
+    value: false
+  - control: CCC-01
+    value: true
+  - control: CCC-02
+    value: true
+  - control: CCC-03
+    value: true
+  - control: CCC-04
+    value: true
+  - control: CCC-05
+    value: true
+  - control: CCC-06
+    value: true
+  - control: CCC-07
+    value: true
+  - control: CCC-08
+    value: true
+  - control: CCC-09
+    value: true
+  - control: CEK-01
+    value: false
+  - control: CEK-02
+    value: true
+  - control: CEK-03
+    value: true
+  - control: CEK-04
+    value: true
+  - control: CEK-05
+    value: true
+  - control: CEK-06
+    value: true
+  - control: CEK-07
+    value: true
+  - control: CEK-08
+    value: true
+  - control: CEK-09
+    value: true
+  - control: CEK-10
+    value: true
+  - control: CEK-11
+    value: true
+  - control: CEK-12
+    value: true
+  - control: CEK-13
+    value: true
+  - control: CEK-14
+    value: true
+  - control: CEK-15
+    value: true
+  - control: CEK-16
+    value: true
+  - control: CEK-17
+    value: true
+  - control: CEK-18
+    value: true
+  - control: CEK-19
+    value: true
+  - control: CEK-20
+    value: true
+  - control: CEK-21
+    value: true
+  - control: DCS-01
+    value: false
+  - control: DCS-02
+    value: false
+  - control: DCS-03
+    value: false
+  - control: DCS-04
+    value: false
+  - control: DCS-05
+    value: false
+  - control: DCS-06
+    value: true
+  - control: DCS-07
+    value: true
+  - control: DCS-08
+    value: true
+  - control: DCS-09
+    value: false
+  - control: DCS-10
+    value: false
+  - control: DCS-11
+    value: false
+  - control: DCS-12
+    value: false
+  - control: DCS-13
+    value: false
+  - control: DCS-14
+    value: false
+  - control: DCS-15
+    value: false
+  - control: DCS-16
+    value: false
+  - control: DCS-17
+    value: false
+  - control: DCS-18
+    value: false
+  - control: DSP-01
+    value: false
+  - control: DSP-02
+    value: false
+  - control: DSP-03
+    value: false
+  - control: DSP-04
+    value: false
+  - control: DSP-05
+    value: false
+  - control: DSP-06
+    value: false
+  - control: DSP-07
+    value: true
+  - control: DSP-08
+    value: true
+  - control: DSP-09
+    value: false
+  - control: DSP-10
+    value: true
+  - control: DSP-11
+    value: true
+  - control: DSP-12
+    value: true
+  - control: DSP-13
+    value: true
+  - control: DSP-14
+    value: true
+  - control: DSP-15
+    value: true
+  - control: DSP-16
+    value: true
+  - control: DSP-17
+    value: true
+  - control: DSP-18
+    value: true
+  - control: DSP-19
+    value: false
+  - control: DSP-20
+    value: true
+  - control: DSP-21
+    value: false
+  - control: DSP-22
+    value: true
+  - control: DSP-23
+    value: false
+  - control: DSP-24
+    value: false
+  - control: GRC-01
+    value: false
+  - control: GRC-02
+    value: false
+  - control: GRC-03
+    value: false
+  - control: GRC-04
+    value: false
+  - control: GRC-05
+    value: false
+  - control: GRC-06
+    value: false
+  - control: GRC-07
+    value: false
+  - control: GRC-08
+    value: false
+  - control: GRC-09
+    value: true
+  - control: GRC-10
+    value: true
+  - control: GRC-11
+    value: false
+  - control: GRC-12
+    value: false
+  - control: GRC-13
+    value: true
+  - control: GRC-14
+    value: true
+  - control: GRC-15
+    value: false
+  - control: HRS-01
+    value: false
+  - control: HRS-02
+    value: false
+  - control: HRS-03
+    value: false
+  - control: HRS-04
+    value: false
+  - control: HRS-05
+    value: false
+  - control: HRS-06
+    value: false
+  - control: HRS-07
+    value: false
+  - control: HRS-08
+    value: false
+  - control: HRS-09
+    value: true
+  - control: HRS-10
+    value: false
+  - control: HRS-11
+    value: true
+  - control: HRS-12
+    value: false
+  - control: HRS-13
+    value: false
+  - control: HRS-14
+    value: true
+  - control: HRS-15
+    value: false
+  - control: IAM-01
+    value: true
+  - control: IAM-02
+    value: true
+  - control: IAM-03
+    value: true
+  - control: IAM-04
+    value: true
+  - control: IAM-05
+    value: true
+  - control: IAM-06
+    value: true
+  - control: IAM-07
+    value: true
+  - control: IAM-08
+    value: true
+  - control: IAM-09
+    value: true
+  - control: IAM-10
+    value: true
+  - control: IAM-11
+    value: true
+  - control: IAM-12
+    value: true
+  - control: IAM-13
+    value: true
+  - control: IAM-14
+    value: true
+  - control: IAM-15
+    value: true
+  - control: IAM-16
+    value: true
+  - control: IAM-17
+    value: true
+  - control: IAM-18
+    value: true
+  - control: IPY-01
+    value: true
+  - control: IPY-02
+    value: true
+  - control: IPY-03
+    value: true
+  - control: IPY-04
+    value: true
+  - control: I&S-01
+    value: false
+  - control: I&S-02
+    value: false
+  - control: I&S-03
+    value: true
+  - control: I&S-04
+    value: false
+  - control: I&S-05
+    value: false
+  - control: I&S-06
+    value: false
+  - control: I&S-07
+    value: false
+  - control: I&S-08
+    value: false
+  - control: I&S-09
+    value: false
+  - control: LOG-01
+    value: true
+  - control: LOG-02
+    value: true
+  - control: LOG-03
+    value: true
+  - control: LOG-04
+    value: false
+  - control: LOG-05
+    value: false
+  - control: LOG-06
+    value: false
+  - control: LOG-07
+    value: true
+  - control: LOG-08
+    value: true
+  - control: LOG-09
+    value: false
+  - control: LOG-10
+    value: false
+  - control: LOG-11
+    value: true
+  - control: LOG-12
+    value: false
+  - control: LOG-13
+    value: false
+  - control: LOG-14
+    value: false
+  - control: LOG-15
+    value: false
+  - control: LOG-16
+    value: false
+  - control: MDS-01
+    value: false
+  - control: MDS-02
+    value: true
+  - control: MDS-03
+    value: true
+  - control: MDS-04
+    value: true
+  - control: MDS-05
+    value: true
+  - control: MDS-06
+    value: true
+  - control: MDS-07
+    value: true
+  - control: MDS-08
+    value: true
+  - control: MDS-09
+    value: true
+  - control: MDS-10
+    value: true
+  - control: MDS-11
+    value: true
+  - control: MDS-12
+    value: true
+  - control: MDS-13
+    value: false
+  - control: SEF-01
+    value: true
+  - control: SEF-02
+    value: true
+  - control: SEF-03
+    value: true
+  - control: SEF-04
+    value: true
+  - control: SEF-05
+    value: true
+  - control: SEF-06
+    value: true
+  - control: SEF-07
+    value: true
+  - control: SEF-08
+    value: true
+  - control: SEF-09
+    value: true
+  - control: SEF-10
+    value: true
+  - control: STA-01
+    value: true
+  - control: STA-02
+    value: true
+  - control: STA-03
+    value: true
+  - control: STA-04
+    value: true
+  - control: STA-05
+    value: true
+  - control: STA-06
+    value: true
+  - control: STA-07
+    value: true
+  - control: STA-08
+    value: true
+  - control: STA-09
+    value: true
+  - control: STA-10
+    value: true
+  - control: STA-11
+    value: true
+  - control: STA-12
+    value: true
+  - control: STA-13
+    value: true
+  - control: STA-14
+    value: true
+  - control: STA-15
+    value: true
+  - control: STA-16
+    value: true
+  - control: TVM-01
+    value: true
+  - control: TVM-02
+    value: true
+  - control: TVM-03
+    value: true
+  - control: TVM-04
+    value: true
+  - control: TVM-05
+    value: true
+  - control: TVM-06
+    value: true
+  - control: TVM-07
+    value: true
+  - control: TVM-08
+    value: true
+  - control: TVM-09
+    value: true
+  - control: TVM-10
+    value: true
+  - control: TVM-11
+    value: false
+  - control: TVM-12
+    value: false
+  - control: TVM-13
+    value: false
+  - control: UEM-01
+    value: true
+  - control: UEM-02
+    value: true
+  - control: UEM-03
+    value: false
+  - control: UEM-04
+    value: false
+  - control: UEM-05
+    value: true
+  - control: UEM-06
+    value: false
+  - control: UEM-07
+    value: true
+  - control: UEM-08
+    value: true
+  - control: UEM-09
+    value: false
+  - control: UEM-10
+    value: true
+  - control: UEM-11
+    value: false
+  - control: UEM-12
+    value: false
+  - control: UEM-13
+    value: false
+  - control: UEM-14
+    value: true
+- title: Denial of Service (DoS)
+  values:
+  - control: A&A-01
+    value: true
+  - control: A&A-02
+    value: true
+  - control: A&A-03
+    value: false
+  - control: A&A-04
+    value: true
+  - control: A&A-05
+    value: true
+  - control: A&A-06
+    value: true
+  - control: AIS-01
+    value: false
+  - control: AIS-02
+    value: true
+  - control: AIS-03
+    value: true
+  - control: AIS-04
+    value: true
+  - control: AIS-05
+    value: true
+  - control: AIS-06
+    value: true
+  - control: AIS-07
+    value: true
+  - control: AIS-08
+    value: true
+  - control: AIS-09
+    value: false
+  - control: AIS-10
+    value: true
+  - control: AIS-11
+    value: false
+  - control: AIS-12
+    value: true
+  - control: AIS-13
+    value: true
+  - control: AIS-14
+    value: true
+  - control: AIS-15
+    value: true
+  - control: BCR-01
+    value: true
+  - control: BCR-02
+    value: true
+  - control: BCR-03
+    value: true
+  - control: BCR-04
+    value: true
+  - control: BCR-05
+    value: false
+  - control: BCR-06
+    value: true
+  - control: BCR-07
+    value: true
+  - control: BCR-08
+    value: false
+  - control: BCR-09
+    value: false
+  - control: BCR-10
+    value: true
+  - control: BCR-11
+    value: false
+  - control: CCC-01
+    value: true
+  - control: CCC-02
+    value: true
+  - control: CCC-03
+    value: true
+  - control: CCC-04
+    value: true
+  - control: CCC-05
+    value: true
+  - control: CCC-06
+    value: true
+  - control: CCC-07
+    value: true
+  - control: CCC-08
+    value: true
+  - control: CCC-09
+    value: true
+  - control: CEK-01
+    value: false
+  - control: CEK-02
+    value: false
+  - control: CEK-03
+    value: true
+  - control: CEK-04
+    value: true
+  - control: CEK-05
+    value: true
+  - control: CEK-06
+    value: true
+  - control: CEK-07
+    value: true
+  - control: CEK-08
+    value: true
+  - control: CEK-09
+    value: true
+  - control: CEK-10
+    value: true
+  - control: CEK-11
+    value: true
+  - control: CEK-12
+    value: true
+  - control: CEK-13
+    value: true
+  - control: CEK-14
+    value: true
+  - control: CEK-15
+    value: true
+  - control: CEK-16
+    value: true
+  - control: CEK-17
+    value: true
+  - control: CEK-18
+    value: true
+  - control: CEK-19
+    value: true
+  - control: CEK-20
+    value: true
+  - control: CEK-21
+    value: true
+  - control: DCS-01
+    value: true
+  - control: DCS-02
+    value: false
+  - control: DCS-03
+    value: false
+  - control: DCS-04
+    value: true
+  - control: DCS-05
+    value: false
+  - control: DCS-06
+    value: false
+  - control: DCS-07
+    value: false
+  - control: DCS-08
+    value: true
+  - control: DCS-09
+    value: false
+  - control: DCS-10
+    value: false
+  - control: DCS-11
+    value: true
+  - control: DCS-12
+    value: true
+  - control: DCS-13
+    value: true
+  - control: DCS-14
+    value: true
+  - control: DCS-15
+    value: true
+  - control: DCS-16
+    value: true
+  - control: DCS-17
+    value: true
+  - control: DCS-18
+    value: true
+  - control: DSP-01
+    value: false
+  - control: DSP-02
+    value: false
+  - control: DSP-03
+    value: false
+  - control: DSP-04
+    value: false
+  - control: DSP-05
+    value: false
+  - control: DSP-06
+    value: false
+  - control: DSP-07
+    value: true
+  - control: DSP-08
+    value: false
+  - control: DSP-09
+    value: false
+  - control: DSP-10
+    value: false
+  - control: DSP-11
+    value: false
+  - control: DSP-12
+    value: false
+  - control: DSP-13
+    value: false
+  - control: DSP-14
+    value: false
+  - control: DSP-15
+    value: false
+  - control: DSP-16
+    value: false
+  - control: DSP-17
+    value: false
+  - control: DSP-18
+    value: false
+  - control: DSP-19
+    value: false
+  - control: DSP-20
+    value: false
+  - control: DSP-21
+    value: false
+  - control: DSP-22
+    value: false
+  - control: DSP-23
+    value: false
+  - control: DSP-24
+    value: false
+  - control: GRC-01
+    value: false
+  - control: GRC-02
+    value: false
+  - control: GRC-03
+    value: false
+  - control: GRC-04
+    value: false
+  - control: GRC-05
+    value: false
+  - control: GRC-06
+    value: false
+  - control: GRC-07
+    value: false
+  - control: GRC-08
+    value: false
+  - control: GRC-09
+    value: true
+  - control: GRC-10
+    value: false
+  - control: GRC-11
+    value: false
+  - control: GRC-12
+    value: false
+  - control: GRC-13
+    value: false
+  - control: GRC-14
+    value: false
+  - control: GRC-15
+    value: true
+  - control: HRS-01
+    value: false
+  - control: HRS-02
+    value: false
+  - control: HRS-03
+    value: false
+  - control: HRS-04
+    value: false
+  - control: HRS-05
+    value: false
+  - control: HRS-06
+    value: false
+  - control: HRS-07
+    value: false
+  - control: HRS-08
+    value: false
+  - control: HRS-09
+    value: false
+  - control: HRS-10
+    value: false
+  - control: HRS-11
+    value: true
+  - control: HRS-12
+    value: false
+  - control: HRS-13
+    value: false
+  - control: HRS-14
+    value: true
+  - control: HRS-15
+    value: false
+  - control: IAM-01
+    value: true
+  - control: IAM-02
+    value: true
+  - control: IAM-03
+    value: true
+  - control: IAM-04
+    value: false
+  - control: IAM-05
+    value: false
+  - control: IAM-06
+    value: false
+  - control: IAM-07
+    value: false
+  - control: IAM-08
+    value: false
+  - control: IAM-09
+    value: false
+  - control: IAM-10
+    value: false
+  - control: IAM-11
+    value: false
+  - control: IAM-12
+    value: true
+  - control: IAM-13
+    value: true
+  - control: IAM-14
+    value: true
+  - control: IAM-15
+    value: true
+  - control: IAM-16
+    value: false
+  - control: IAM-17
+    value: false
+  - control: IAM-18
+    value: true
+  - control: IPY-01
+    value: false
+  - control: IPY-02
+    value: false
+  - control: IPY-03
+    value: false
+  - control: IPY-04
+    value: false
+  - control: I&S-01
+    value: true
+  - control: I&S-02
+    value: true
+  - control: I&S-03
+    value: true
+  - control: I&S-04
+    value: true
+  - control: I&S-05
+    value: false
+  - control: I&S-06
+    value: false
+  - control: I&S-07
+    value: false
+  - control: I&S-08
+    value: false
+  - control: I&S-09
+    value: true
+  - control: LOG-01
+    value: true
+  - control: LOG-02
+    value: true
+  - control: LOG-03
+    value: true
+  - control: LOG-04
+    value: false
+  - control: LOG-05
+    value: true
+  - control: LOG-06
+    value: false
+  - control: LOG-07
+    value: true
+  - control: LOG-08
+    value: true
+  - control: LOG-09
+    value: true
+  - control: LOG-10
+    value: true
+  - control: LOG-11
+    value: false
+  - control: LOG-12
+    value: true
+  - control: LOG-13
+    value: false
+  - control: LOG-14
+    value: false
+  - control: LOG-15
+    value: false
+  - control: LOG-16
+    value: false
+  - control: MDS-01
+    value: true
+  - control: MDS-02
+    value: true
+  - control: MDS-03
+    value: false
+  - control: MDS-04
+    value: false
+  - control: MDS-05
+    value: false
+  - control: MDS-06
+    value: true
+  - control: MDS-07
+    value: true
+  - control: MDS-08
+    value: false
+  - control: MDS-09
+    value: false
+  - control: MDS-10
+    value: true
+  - control: MDS-11
+    value: true
+  - control: MDS-12
+    value: true
+  - control: MDS-13
+    value: false
+  - control: SEF-01
+    value: true
+  - control: SEF-02
+    value: true
+  - control: SEF-03
+    value: true
+  - control: SEF-04
+    value: true
+  - control: SEF-05
+    value: true
+  - control: SEF-06
+    value: true
+  - control: SEF-07
+    value: true
+  - control: SEF-08
+    value: true
+  - control: SEF-09
+    value: true
+  - control: SEF-10
+    value: true
+  - control: STA-01
+    value: true
+  - control: STA-02
+    value: true
+  - control: STA-03
+    value: false
+  - control: STA-04
+    value: false
+  - control: STA-05
+    value: true
+  - control: STA-06
+    value: true
+  - control: STA-07
+    value: true
+  - control: STA-08
+    value: true
+  - control: STA-09
+    value: false
+  - control: STA-10
+    value: true
+  - control: STA-11
+    value: true
+  - control: STA-12
+    value: true
+  - control: STA-13
+    value: true
+  - control: STA-14
+    value: true
+  - control: STA-15
+    value: true
+  - control: STA-16
+    value: true
+  - control: TVM-01
+    value: true
+  - control: TVM-02
+    value: true
+  - control: TVM-03
+    value: true
+  - control: TVM-04
+    value: true
+  - control: TVM-05
+    value: true
+  - control: TVM-06
+    value: false
+  - control: TVM-07
+    value: true
+  - control: TVM-08
+    value: true
+  - control: TVM-09
+    value: true
+  - control: TVM-10
+    value: true
+  - control: TVM-11
+    value: false
+  - control: TVM-12
+    value: false
+  - control: TVM-13
+    value: false
+  - control: UEM-01
+    value: true
+  - control: UEM-02
+    value: false
+  - control: UEM-03
+    value: false
+  - control: UEM-04
+    value: false
+  - control: UEM-05
+    value: true
+  - control: UEM-06
+    value: false
+  - control: UEM-07
+    value: false
+  - control: UEM-08
+    value: false
+  - control: UEM-09
+    value: false
+  - control: UEM-10
+    value: true
+  - control: UEM-11
+    value: false
+  - control: UEM-12
+    value: false
+  - control: UEM-13
+    value: false
+  - control: UEM-14
+    value: true
+- title: Loss of governance/ compliance
+  values:
+  - control: A&A-01
+    value: true
+  - control: A&A-02
+    value: true
+  - control: A&A-03
+    value: true
+  - control: A&A-04
+    value: true
+  - control: A&A-05
+    value: true
+  - control: A&A-06
+    value: true
+  - control: AIS-01
+    value: true
+  - control: AIS-02
+    value: true
+  - control: AIS-03
+    value: true
+  - control: AIS-04
+    value: true
+  - control: AIS-05
+    value: true
+  - control: AIS-06
+    value: true
+  - control: AIS-07
+    value: true
+  - control: AIS-08
+    value: true
+  - control: AIS-09
+    value: true
+  - control: AIS-10
+    value: true
+  - control: AIS-11
+    value: true
+  - control: AIS-12
+    value: true
+  - control: AIS-13
+    value: true
+  - control: AIS-14
+    value: true
+  - control: AIS-15
+    value: true
+  - control: BCR-01
+    value: true
+  - control: BCR-02
+    value: true
+  - control: BCR-03
+    value: true
+  - control: BCR-04
+    value: true
+  - control: BCR-05
+    value: true
+  - control: BCR-06
+    value: true
+  - control: BCR-07
+    value: true
+  - control: BCR-08
+    value: true
+  - control: BCR-09
+    value: true
+  - control: BCR-10
+    value: true
+  - control: BCR-11
+    value: false
+  - control: CCC-01
+    value: true
+  - control: CCC-02
+    value: true
+  - control: CCC-03
+    value: true
+  - control: CCC-04
+    value: true
+  - control: CCC-05
+    value: true
+  - control: CCC-06
+    value: true
+  - control: CCC-07
+    value: true
+  - control: CCC-08
+    value: true
+  - control: CCC-09
+    value: true
+  - control: CEK-01
+    value: true
+  - control: CEK-02
+    value: true
+  - control: CEK-03
+    value: true
+  - control: CEK-04
+    value: true
+  - control: CEK-05
+    value: true
+  - control: CEK-06
+    value: true
+  - control: CEK-07
+    value: true
+  - control: CEK-08
+    value: true
+  - control: CEK-09
+    value: true
+  - control: CEK-10
+    value: true
+  - control: CEK-11
+    value: true
+  - control: CEK-12
+    value: true
+  - control: CEK-13
+    value: true
+  - control: CEK-14
+    value: true
+  - control: CEK-15
+    value: true
+  - control: CEK-16
+    value: true
+  - control: CEK-17
+    value: true
+  - control: CEK-18
+    value: true
+  - control: CEK-19
+    value: true
+  - control: CEK-20
+    value: true
+  - control: CEK-21
+    value: true
+  - control: DCS-01
+    value: true
+  - control: DCS-02
+    value: true
+  - control: DCS-03
+    value: true
+  - control: DCS-04
+    value: true
+  - control: DCS-05
+    value: false
+  - control: DCS-06
+    value: true
+  - control: DCS-07
+    value: true
+  - control: DCS-08
+    value: true
+  - control: DCS-09
+    value: false
+  - control: DCS-10
+    value: false
+  - control: DCS-11
+    value: true
+  - control: DCS-12
+    value: false
+  - control: DCS-13
+    value: true
+  - control: DCS-14
+    value: false
+  - control: DCS-15
+    value: false
+  - control: DCS-16
+    value: true
+  - control: DCS-17
+    value: true
+  - control: DCS-18
+    value: true
+  - control: DSP-01
+    value: true
+  - control: DSP-02
+    value: true
+  - control: DSP-03
+    value: true
+  - control: DSP-04
+    value: true
+  - control: DSP-05
+    value: true
+  - control: DSP-06
+    value: true
+  - control: DSP-07
+    value: true
+  - control: DSP-08
+    value: true
+  - control: DSP-09
+    value: true
+  - control: DSP-10
+    value: true
+  - control: DSP-11
+    value: true
+  - control: DSP-12
+    value: true
+  - control: DSP-13
+    value: true
+  - control: DSP-14
+    value: true
+  - control: DSP-15
+    value: true
+  - control: DSP-16
+    value: true
+  - control: DSP-17
+    value: true
+  - control: DSP-18
+    value: true
+  - control: DSP-19
+    value: true
+  - control: DSP-20
+    value: true
+  - control: DSP-21
+    value: true
+  - control: DSP-22
+    value: true
+  - control: DSP-23
+    value: true
+  - control: DSP-24
+    value: true
+  - control: GRC-01
+    value: true
+  - control: GRC-02
+    value: true
+  - control: GRC-03
+    value: true
+  - control: GRC-04
+    value: true
+  - control: GRC-05
+    value: true
+  - control: GRC-06
+    value: true
+  - control: GRC-07
+    value: true
+  - control: GRC-08
+    value: false
+  - control: GRC-09
+    value: false
+  - control: GRC-10
+    value: true
+  - control: GRC-11
+    value: true
+  - control: GRC-12
+    value: true
+  - control: GRC-13
+    value: true
+  - control: GRC-14
+    value: true
+  - control: GRC-15
+    value: false
+  - control: HRS-01
+    value: true
+  - control: HRS-02
+    value: true
+  - control: HRS-03
+    value: true
+  - control: HRS-04
+    value: true
+  - control: HRS-05
+    value: true
+  - control: HRS-06
+    value: true
+  - control: HRS-07
+    value: true
+  - control: HRS-08
+    value: true
+  - control: HRS-09
+    value: true
+  - control: HRS-10
+    value: true
+  - control: HRS-11
+    value: true
+  - control: HRS-12
+    value: true
+  - control: HRS-13
+    value: true
+  - control: HRS-14
+    value: true
+  - control: HRS-15
+    value: true
+  - control: IAM-01
+    value: true
+  - control: IAM-02
+    value: true
+  - control: IAM-03
+    value: true
+  - control: IAM-04
+    value: true
+  - control: IAM-05
+    value: true
+  - control: IAM-06
+    value: true
+  - control: IAM-07
+    value: true
+  - control: IAM-08
+    value: true
+  - control: IAM-09
+    value: true
+  - control: IAM-10
+    value: true
+  - control: IAM-11
+    value: true
+  - control: IAM-12
+    value: true
+  - control: IAM-13
+    value: true
+  - control: IAM-14
+    value: true
+  - control: IAM-15
+    value: true
+  - control: IAM-16
+    value: true
+  - control: IAM-17
+    value: true
+  - control: IAM-18
+    value: true
+  - control: IPY-01
+    value: true
+  - control: IPY-02
+    value: true
+  - control: IPY-03
+    value: true
+  - control: IPY-04
+    value: true
+  - control: I&S-01
+    value: true
+  - control: I&S-02
+    value: true
+  - control: I&S-03
+    value: true
+  - control: I&S-04
+    value: true
+  - control: I&S-05
+    value: true
+  - control: I&S-06
+    value: true
+  - control: I&S-07
+    value: true
+  - control: I&S-08
+    value: true
+  - control: I&S-09
+    value: true
+  - control: LOG-01
+    value: true
+  - control: LOG-02
+    value: true
+  - control: LOG-03
+    value: true
+  - control: LOG-04
+    value: true
+  - control: LOG-05
+    value: true
+  - control: LOG-06
+    value: true
+  - control: LOG-07
+    value: true
+  - control: LOG-08
+    value: true
+  - control: LOG-09
+    value: true
+  - control: LOG-10
+    value: true
+  - control: LOG-11
+    value: true
+  - control: LOG-12
+    value: true
+  - control: LOG-13
+    value: true
+  - control: LOG-14
+    value: true
+  - control: LOG-15
+    value: true
+  - control: LOG-16
+    value: true
+  - control: MDS-01
+    value: true
+  - control: MDS-02
+    value: true
+  - control: MDS-03
+    value: true
+  - control: MDS-04
+    value: true
+  - control: MDS-05
+    value: true
+  - control: MDS-06
+    value: true
+  - control: MDS-07
+    value: true
+  - control: MDS-08
+    value: true
+  - control: MDS-09
+    value: true
+  - control: MDS-10
+    value: true
+  - control: MDS-11
+    value: true
+  - control: MDS-12
+    value: true
+  - control: MDS-13
+    value: true
+  - control: SEF-01
+    value: true
+  - control: SEF-02
+    value: true
+  - control: SEF-03
+    value: true
+  - control: SEF-04
+    value: true
+  - control: SEF-05
+    value: true
+  - control: SEF-06
+    value: true
+  - control: SEF-07
+    value: true
+  - control: SEF-08
+    value: true
+  - control: SEF-09
+    value: true
+  - control: SEF-10
+    value: true
+  - control: STA-01
+    value: true
+  - control: STA-02
+    value: true
+  - control: STA-03
+    value: true
+  - control: STA-04
+    value: true
+  - control: STA-05
+    value: true
+  - control: STA-06
+    value: true
+  - control: STA-07
+    value: true
+  - control: STA-08
+    value: true
+  - control: STA-09
+    value: true
+  - control: STA-10
+    value: true
+  - control: STA-11
+    value: true
+  - control: STA-12
+    value: true
+  - control: STA-13
+    value: true
+  - control: STA-14
+    value: true
+  - control: STA-15
+    value: true
+  - control: STA-16
+    value: true
+  - control: TVM-01
+    value: true
+  - control: TVM-02
+    value: true
+  - control: TVM-03
+    value: true
+  - control: TVM-04
+    value: true
+  - control: TVM-05
+    value: true
+  - control: TVM-06
+    value: true
+  - control: TVM-07
+    value: true
+  - control: TVM-08
+    value: true
+  - control: TVM-09
+    value: true
+  - control: TVM-10
+    value: true
+  - control: TVM-11
+    value: true
+  - control: TVM-12
+    value: true
+  - control: TVM-13
+    value: true
+  - control: UEM-01
+    value: true
+  - control: UEM-02
+    value: true
+  - control: UEM-03
+    value: true
+  - control: UEM-04
+    value: true
+  - control: UEM-05
+    value: true
+  - control: UEM-06
+    value: true
+  - control: UEM-07
+    value: true
+  - control: UEM-08
+    value: true
+  - control: UEM-09
+    value: true
+  - control: UEM-10
+    value: true
+  - control: UEM-11
+    value: true
+  - control: UEM-12
+    value: true
+  - control: UEM-13
+    value: true
+  - control: UEM-14
+    value: true

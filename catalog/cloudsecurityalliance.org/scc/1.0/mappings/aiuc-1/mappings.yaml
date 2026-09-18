@@ -1,5 +1,5 @@
 ---
-target_resource: "/catalogs/aiuc.com/aiuc-1/1/catalog.yaml"
+target_resource: "/frameworks/aiuc.com/aiuc-1/1/catalog.yaml"
 name: AIUC-1 Q2 2026 Version
 note: Please note that the AICM is a set of security controls for AI systems that
   operate on the cloud, thus including infrastructure security controls as well (CCM
