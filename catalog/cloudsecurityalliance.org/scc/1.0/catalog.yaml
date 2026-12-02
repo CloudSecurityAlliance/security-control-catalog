@@ -43,9 +43,11 @@ implementation_guidelines:
 components:
 - id: A&A
   class: domain
+  title: Audit & Assurance
   components:
   - id: A&A-01
     class: control
+    title: Audit and Assurance Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       audit and assurance policies and procedures and standards. Review and update
       the policies and procedures at least annually, or upon significant changes.
@@ -55,6 +57,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#A&A-01
   - id: A&A-02
     class: control
+    title: Independent Assessments
     content: Conduct independent audit and assurance assessments according to relevant
       standards at least annually.
     props:
@@ -63,6 +66,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#A&A-02
   - id: A&A-03
     class: control
+    title: Risk Based Planning Assessment
     content: Perform independent audit and assurance assessments according to risk-based
       plans and policies, and in response to significant changes or emerging risks.
     props:
@@ -71,6 +75,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#A&A-03
   - id: A&A-04
     class: control
+    title: Requirements Compliance
     content: Verify compliance with all relevant standards, regulations, legal/contractual,
       and statutory requirements applicable to the audit.
     props:
@@ -79,6 +84,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#A&A-04
   - id: A&A-05
     class: control
+    title: Audit Management Process
     content: Define and implement an Audit Management process aligned with relevant
       auditing standards, to support audit planning, risk analysis, security control
       assessment, conclusion, remediation schedules, report generation, and review
@@ -89,6 +95,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#A&A-05
   - id: A&A-06
     class: control
+    title: Remediation
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       a risk-based corrective action plan to remediate audit findings, regularly review
       and report remediation status to relevant stakeholders.
@@ -98,9 +105,11 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#A&A-06
 - id: AIS
   class: domain
+  title: Application & Interface Security
   components:
   - id: AIS-01
     class: control
+    title: Application and Interface Security Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for application security. Review and update the policies
       and procedures at least annually, or upon significant changes.
@@ -110,6 +119,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#AIS-01
   - id: AIS-02
     class: control
+    title: Application Security Baseline Requirements
     content: Establish, document and maintain baseline requirements for securing applications.
     props:
       control_type: Cloud & AI Related
@@ -117,6 +127,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#AIS-02
   - id: AIS-03
     class: control
+    title: Application Security Metrics
     content: Define and implement technical and operational metrics in alignment with
       business objectives, security requirements, and compliance obligations.
     props:
@@ -125,6 +136,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#AIS-03
   - id: AIS-04
     class: control
+    title: Secure Application Development Lifecycle
     content: Define and implement a secure SDLC process for application requirements
       analysis, planning, design, development, testing, deployment, and operation
       in accordance with security requirements.
@@ -134,6 +146,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#AIS-04
   - id: AIS-05
     class: control
+    title: Application Security Testing
     content: Implement a testing strategy, including criteria for acceptance of new  information
       systems, upgrades and new versions, which provides  application security assurance
       and maintains compliance while meeting  organizational delivery goals.  Automate
@@ -144,6 +157,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#AIS-05
   - id: AIS-06
     class: control
+    title: Secure Application Deployment
     content: Establish and implement strategies and capabilities for secure, standardized,
       and compliant application deployment. Automate where possible.
     props:
@@ -152,6 +166,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#AIS-06
   - id: AIS-07
     class: control
+    title: Application Vulnerability Remediation
     content: Define and implement a process to remediate application security vulnerabilities,
       automating remediation when possible.
     props:
@@ -160,6 +175,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#AIS-07
   - id: AIS-08
     class: control
+    title: API Security
     content: Define and implement processes, procedures, and technical measures to
       secure APIs. Review and update for any improvements at least annually, or upon
       significant changes.
@@ -169,6 +185,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#AIS-08
   - id: AIS-09
     class: control
+    title: Input Validation
     content: Validate, filter, modify or block, as necessary, input against adversarial
       patterns, failure patterns and unwanted behaviour according to organizational
       policies and applicable laws and regulations.
@@ -178,6 +195,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#AIS-09
   - id: AIS-10
     class: control
+    title: Output Validation
     content: Validate, filter, modify or block, as necessary, output against adversarial
       patterns, failure patterns and unwanted behaviour according to organisational
       policies and applicable laws and regulations.
@@ -187,6 +205,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#AIS-10
   - id: AIS-11
     class: control
+    title: Agents Security Boundaries
     content: Establish security boundaries for agents.
     props:
       control_type: AI-Specific
@@ -194,6 +213,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#AIS-11
   - id: AIS-12
     class: control
+    title: Source Code Management
     content: Implement source code management practices, such as version control,
       code review & static code analysis, aligning with the SDLC process.
     props:
@@ -202,6 +222,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#AIS-12
   - id: AIS-13
     class: control
+    title: AI Sandboxing
     content: "Implement sandboxing techniques to execute AI tools and \nplugins in
       isolated environments to prevent unintended \ninteractions with critical systems
       or data and limit the \npossibility of lateral movement."
@@ -211,6 +232,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#AIS-13
   - id: AIS-14
     class: control
+    title: AI Cache Protection
     content: "Implement security measures to protect caches in GenAI systems and \nservices."
     props:
       control_type: AI-Specific
@@ -218,6 +240,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#AIS-14
   - id: AIS-15
     class: control
+    title: Prompt Differentiation
     content: Implement mechanisms enabling the model to clearly distinguish user-provided
       input instructions from data and system instructions (e.g., system prompts).
     props:
@@ -226,9 +249,11 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#AIS-15
 - id: BCR
   class: domain
+  title: Business Continuity Management and Operational Resilience
   components:
   - id: BCR-01
     class: control
+    title: Business Continuity Management Policy and Procedures
     content: "Establish, document, approve, communicate, apply, evaluate \nand maintain
       business continuity management and operational \nresilience policies and procedures.\nReview
       and update the policies and procedures at least \nannually, or upon significant
@@ -239,6 +264,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#BCR-01
   - id: BCR-02
     class: control
+    title: Risk Assessment and Impact Analysis
     content: Determine the impact of business disruptions and risks to establish criteria
       for developing business continuity and operational resilience  strategies and
       capabilities. Review and update the risk assessment and impact analysis at least
@@ -249,6 +275,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#BCR-02
   - id: BCR-03
     class: control
+    title: Business Continuity Strategy
     content: Establish strategies to reduce the impact of business disruptions, and
       improve resiliency and recovery from business disruptions.
     props:
@@ -257,6 +284,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#BCR-03
   - id: BCR-04
     class: control
+    title: Business Continuity Planning
     content: Establish, document, approve, communicate, apply, evaluate and  maintain
       a business continuity plan based on the results of the operational resilience
       strategies and capabilities.
@@ -266,6 +294,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#BCR-04
   - id: BCR-05
     class: control
+    title: Documentation
     content: Develop, identify, and acquire documentation,  both internally and from
       external parties, that is relevant to support the business continuity and operational
       resilience plans. Make the documentation available to authorized stakeholders
@@ -276,6 +305,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#BCR-05
   - id: BCR-06
     class: control
+    title: Business Continuity Exercises
     content: Exercise and test business continuity and operational resilience plans
       at least annually, or upon significant changes.
     props:
@@ -284,6 +314,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#BCR-06
   - id: BCR-07
     class: control
+    title: Communication
     content: Establish and maintain communication channels with all relevant  stakeholders
       in the course of business continuity and resilience  procedures.
     props:
@@ -292,6 +323,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#BCR-07
   - id: BCR-08
     class: control
+    title: Backup
     content: Periodically perform backups. Ensure the confidentiality, integrity  and
       availability of the backup, and verify restoration from backup for resiliency.
     props:
@@ -300,6 +332,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#BCR-08
   - id: BCR-09
     class: control
+    title: Disaster Response Plan
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       a disaster response plan to recover from natural and man-made disasters. Update
       the plan at least annually, or upon significant changes.
@@ -309,6 +342,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#BCR-09
   - id: BCR-10
     class: control
+    title: Response Plan Exercise
     content: "Exercise the disaster response plan annually or upon \nsignificant changes,
       including, if possible, the participation \nof local emergency authorities."
     props:
@@ -317,6 +351,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#BCR-10
   - id: BCR-11
     class: control
+    title: Equipment Redundancy
     content: Supplement business-critical equipment with both locally redundant and
       geographically dispersed equipment located at a reasonable minimum distance
       in accordance with applicable industry standards.
@@ -326,9 +361,11 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#BCR-11
 - id: CCC
   class: domain
+  title: Change Control and Configuration Management
   components:
   - id: CCC-01
     class: control
+    title: Change Management Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and  maintain
       policies and procedures for managing the risks  associated with applying changes
       to assets owned, controlled or  used by the organization. Review and update
@@ -339,6 +376,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CCC-01
   - id: CCC-02
     class: control
+    title: Quality Testing
     content: Establish, maintain and implement a defined quality change  control,
       approval and testing process incorporating baselines, testing, and release standards.
     props:
@@ -347,6 +385,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CCC-02
   - id: CCC-03
     class: control
+    title: Change Management Technology
     content: Implement a change management procedure to manage the risks associated
       with applying changes to assets owned, controlled or used by the organization.
     props:
@@ -355,6 +394,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CCC-03
   - id: CCC-04
     class: control
+    title: Unauthorized Change Protection
     content: Implement and enforce a procedure to authorize the addition, removal,
       update, and management of assets that are owned, controlled or used by the organization.
     props:
@@ -363,6 +403,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CCC-04
   - id: CCC-05
     class: control
+    title: Change Agreements
     content: Include provisions limiting changes directly impacting service customers
       owned environments (tenants) to explicitly authorized requests within service
       level agreements.
@@ -372,6 +413,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CCC-05
   - id: CCC-06
     class: control
+    title: Change Management Baseline
     content: Establish, document and implement change management and configuration
       baselines for all relevant authorized changes on organization assets. Review
       and update the baselines at least annually, or upon significant changes.
@@ -381,6 +423,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CCC-06
   - id: CCC-07
     class: control
+    title: Detection of Baseline Deviation
     content: Implement detection measures with proactive notification in case of changes
       deviating from the established baseline.
     props:
@@ -389,6 +432,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CCC-07
   - id: CCC-08
     class: control
+    title: Exception Management
     content: 'Implement a procedure for the management of exceptions, including emergencies,
       in the change and configuration process. Align the procedure with the requirements
       of GRC-04: Policy Exception Process.'
@@ -398,6 +442,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CCC-08
   - id: CCC-09
     class: control
+    title: Change Restoration
     content: Define and implement a process to proactively roll back changes to a
       previous known good state in case of errors or security concerns.
     props:
@@ -406,9 +451,11 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CCC-09
 - id: CEK
   class: domain
+  title: Cryptography, Encryption & Key Management
   components:
   - id: CEK-01
     class: control
+    title: Encryption and Key Management Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for Cryptography, Encryption and Key Management.  Review
       and update the policies and procedures at least annually, or upon significant
@@ -419,6 +466,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-01
   - id: CEK-02
     class: control
+    title: CEK Roles and Responsibilities
     content: Define and implement cryptographic, encryption and key management roles
       and responsibilities.
     props:
@@ -427,6 +475,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-02
   - id: CEK-03
     class: control
+    title: Data Protection
     content: Provide data protection at-rest, in-transit and, where applicable, in-use
       by using cryptographic libraries certified to approved standards.
     props:
@@ -435,6 +484,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-03
   - id: CEK-04
     class: control
+    title: Encryption Algorithm
     content: Utilize encryption algorithms following industry standards for protecting
       data, based on the data classification and associated risks.
     props:
@@ -443,6 +493,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-04
   - id: CEK-05
     class: control
+    title: Encryption Change Management
     content: Establish a standard change management procedure, to accommodate changes
       from internal and external sources, for review, approval, implementation and
       communication of cryptographic, encryption and key management technology changes.
@@ -452,6 +503,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-05
   - id: CEK-06
     class: control
+    title: Encryption Change Cost Benefit Analysis
     content: Manage and adopt changes to cryptography-, encryption-, and key management-related
       systems (including policies and procedures) that fully account for downstream
       effects of proposed changes, including residual risk, cost, and benefits analysis.
@@ -461,6 +513,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-06
   - id: CEK-07
     class: control
+    title: Encryption Risk Management
     content: Establish and maintain an encryption and key management risk program
       that includes provisions for risk assessment, risk treatment, risk context,
       monitoring, and feedback.
@@ -470,6 +523,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-07
   - id: CEK-08
     class: control
+    title: Service Customer Key Management Capability
     content: Service providers must provide the capability for service customers to
       manage their own data encryption keys.
     props:
@@ -478,6 +532,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-08
   - id: CEK-09
     class: control
+    title: Encryption and Key Management Audit
     content: Audit encryption and key management systems, policies, and processes
       with a frequency that is proportional to the risk exposure of the system  with
       audit occurring preferably continuously but at least annually and after  any
@@ -488,6 +543,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-09
   - id: CEK-10
     class: control
+    title: Key Generation
     content: Generate Cryptographic keys using industry accepted cryptographic libraries
       specifying the algorithm strength and the random number  generator used.
     props:
@@ -496,6 +552,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-10
   - id: CEK-11
     class: control
+    title: Key Purpose
     content: Manage cryptographic secret and private keys that are provisioned for
       a unique purpose.
     props:
@@ -504,6 +561,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-11
   - id: CEK-12
     class: control
+    title: Key Rotation
     content: Rotate cryptographic keys in accordance with the calculated cryptoperiod,
       which includes provisions for considering the risk of information disclosure
       and legal and regulatory requirements.
@@ -513,6 +571,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-12
   - id: CEK-13
     class: control
+    title: Key Revocation
     content: Define, implement and evaluate processes, procedures and technical measures
       to revoke and remove cryptographic keys prior to the end of its established
       cryptoperiod, when a key is compromised, or an entity is no longer part of the
@@ -523,6 +582,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-13
   - id: CEK-14
     class: control
+    title: Key Destruction
     content: Define, implement, and evaluate processes, procedures, and technical
       measures to securely destroy cryptographic keys when they are no longer needed,
       which include provisions for legal and regulatory requirements.
@@ -532,6 +592,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-14
   - id: CEK-15
     class: control
+    title: Key Activation
     content: Define, implement and evaluate processes, procedures and technical measures
       to create keys in a pre-activated state when they have been generated but not
       authorized for use, which include provisions for legal and regulatory requirements.
@@ -541,6 +602,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-15
   - id: CEK-16
     class: control
+    title: Key Suspension
     content: Define, implement and evaluate processes, procedures and technical measures
       to monitor, review and approve key transitions from any  state to/from suspension,
       which include provisions for legal and regulatory  requirements.
@@ -550,6 +612,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-16
   - id: CEK-17
     class: control
+    title: Key Deactivation
     content: Define, implement and evaluate processes, procedures and technical measures
       to deactivate keys at the time of their expiration date, which  include provisions
       for legal and regulatory requirements.
@@ -559,6 +622,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-17
   - id: CEK-18
     class: control
+    title: Key Archival
     content: Define, implement and evaluate processes, procedures and technical measures
       to manage archived keys in a secure repository requiring least  privilege access,
       which include provisions for legal and regulatory  requirements.
@@ -568,6 +632,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-18
   - id: CEK-19
     class: control
+    title: Key Compromise
     content: Define, implement and evaluate processes, procedures and technical measures
       to use compromised keys to encrypt information only in  controlled circumstance,
       and thereafter exclusively for decrypting data  and never for encrypting data,
@@ -578,6 +643,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-19
   - id: CEK-20
     class: control
+    title: Key Recovery
     content: Define, implement and evaluate processes, procedures and technical measures
       to assess the risk to operational continuity versus the risk of  the keying
       material and the information it protects being exposed if  control of the keying
@@ -588,6 +654,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-20
   - id: CEK-21
     class: control
+    title: Key Inventory Management
     content: Define, implement and evaluate processes, procedures and technical measures
       in order for the key management system to track and report  all cryptographic
       materials and changes in status, which include provisions  for legal and regulatory
@@ -598,9 +665,11 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#CEK-21
 - id: DCS
   class: domain
+  title: Datacenter Security
   components:
   - id: DCS-01
     class: control
+    title: Physical and Environmental Security Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for physical and environmental security. Review and
       update the policies and procedures at least annually, or upon significant changes.
@@ -610,6 +679,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DCS-01
   - id: DCS-02
     class: control
+    title: Off-Site Equipment Disposal Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for the secure disposal of equipment used outside  the
       organization's premises. If the equipment is not physically destroyed a data
@@ -622,6 +692,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DCS-02
   - id: DCS-03
     class: control
+    title: Off-Site Transfer Authorization Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for the relocation or transfer of hardware, software,
       or data/information to an offsite or alternate location. The relocation or transfer
@@ -634,6 +705,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DCS-03
   - id: DCS-04
     class: control
+    title: Secure Area Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for maintaining a safe and secure working environment
       in offices, rooms, and facilities. Review and update the policies and procedures
@@ -644,6 +716,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DCS-04
   - id: DCS-05
     class: control
+    title: Secure Media Transportation Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for the secure transportation of physical media. Review
       and update the policies and procedures at least annually, or upon significant
@@ -654,6 +727,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DCS-05
   - id: DCS-06
     class: control
+    title: Assets Classification
     content: Classify and document the physical, and logical assets (e.g., applications)
       based on the organizational business risk. Review and update the assets’ classification
       at least annually, or upon significant changes.
@@ -663,6 +737,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DCS-06
   - id: DCS-07
     class: control
+    title: Assets Cataloguing and Tracking
     content: Catalogue and track all relevant physical and logical assets located
       at all of the service provider's sites within a secured system. Review and update
       the catalogue at least annually, or upon significant changes.
@@ -672,6 +747,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DCS-07
   - id: DCS-08
     class: control
+    title: Controlled Physical Access Points
     content: Design and implement physical security perimeters to safeguard personnel,
       data, and information systems.
     props:
@@ -680,6 +756,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DCS-08
   - id: DCS-09
     class: control
+    title: Equipment Identification
     content: Use equipment identification as a method for connection authentication.
     props:
       control_type: Cloud-Specific
@@ -687,6 +764,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DCS-09
   - id: DCS-10
     class: control
+    title: Secure Area Authorization
     content: Allow only authorized personnel access to secure areas, with all ingress
       and egress points restricted, documented, and monitored by  physical access
       control mechanisms. Retain access control records on a  periodic basis as deemed
@@ -697,6 +775,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DCS-10
   - id: DCS-11
     class: control
+    title: Surveillance System
     content: Implement, maintain, and operate datacenter surveillance systems at the
       external perimeter and at all the ingress and egress points to  detect unauthorized
       ingress and egress attempts.
@@ -706,6 +785,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DCS-11
   - id: DCS-12
     class: control
+    title: Adverse Event Response Training
     content: Train datacenter personnel to safely manage adverse events, including
       but not limited to unauthorized ingress and egress attempts.
     props:
@@ -714,6 +794,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DCS-12
   - id: DCS-13
     class: control
+    title: Cabling Security
     content: Define, implement and evaluate processes, procedures and technical measures
       that ensure a risk-based protection of power and telecommunication cables from
       a threat of interception, interference or damage at all facilities, offices
@@ -724,6 +805,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DCS-13
   - id: DCS-14
     class: control
+    title: Environmental Systems
     content: Implement and maintain data center environmental control systems that
       monitor, maintain and test for continual effectiveness the temperature and humidity
       conditions within accepted industry standards.
@@ -733,6 +815,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DCS-14
   - id: DCS-15
     class: control
+    title: Secure Utilities
     content: Secure, monitor, maintain, and test utilities services for continual
       effectiveness at planned intervals.
     props:
@@ -741,6 +824,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DCS-15
   - id: DCS-16
     class: control
+    title: Equipment Location
     content: Keep business-critical equipment away from locations subject to high
       probability for environmental risk events.
     props:
@@ -749,6 +833,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DCS-16
   - id: DCS-17
     class: control
+    title: Datacenter Metrics
     content: Establish, monitor and report data center security metrics to secure
       data center assets and services.
     props:
@@ -757,6 +842,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DCS-17
   - id: DCS-18
     class: control
+    title: Datacenter Operations Resilience
     content: Define, implement and evaluate processes, procedures and technical measures
       to ensure continuous operations.
     props:
@@ -765,9 +851,11 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DCS-18
 - id: DSP
   class: domain
+  title: Data Security and Privacy Lifecycle Management
   components:
   - id: DSP-01
     class: control
+    title: Security and Privacy Policy and Procedures
     content: "Establish, document, approve, communicate, \napply, evaluate and maintain
       policies and \nprocedures for the preparation, classification, \nprotection
       and handling of data throughout \nits lifecycle, and according to all applicable
@@ -779,6 +867,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-01
   - id: DSP-02
     class: control
+    title: Secure Disposal
     content: Apply industry accepted methods for the secure disposal of data from
       storage media such that data is not recoverable by any forensic means.
     props:
@@ -787,6 +876,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-02
   - id: DSP-03
     class: control
+    title: Data Inventory
     content: Create and maintain a data inventory, at least for any sensitive, regulated  and
       personal data. Review and update the inventory at least annually, or upon significant
       changes.
@@ -796,6 +886,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-03
   - id: DSP-04
     class: control
+    title: Data Classification
     content: Classify data according to its type, criticality and sensitivity level.
     props:
       control_type: Cloud & AI Related
@@ -803,6 +894,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-04
   - id: DSP-05
     class: control
+    title: Data Flow Documentation
     content: Create data flow documentation to identify what data is processed, stored
       or transmitted where. Review data flow documentation at defined intervals, at
       least annually, and upon significant changes.
@@ -812,6 +904,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-05
   - id: DSP-06
     class: control
+    title: Data Ownership and Stewardship
     content: Document ownership and stewardship of all relevant documented personal
       and sensitive data. Perform review at least annually.
     props:
@@ -820,6 +913,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-06
   - id: DSP-07
     class: control
+    title: Data Protection by Design and Default
     content: Develop systems, products, and business practices based upon a principle
       of security by design and industry best practices.
     props:
@@ -828,6 +922,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-07
   - id: DSP-08
     class: control
+    title: Data Privacy by Design and Default
     content: Develop systems, products, and business practices based upon a principle
       of privacy by design and industry best practices. Ensure that systems' privacy
       settings are configured by default, according to all applicable laws and regulations.
@@ -837,6 +932,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-08
   - id: DSP-09
     class: control
+    title: Data Protection Impact Assessment
     content: Conduct a Data Protection Impact Assessment (DPIA) to evaluate the origin,
       nature, particularity and severity of the risks upon the processing of personal
       data, according to any applicable laws, regulations and industry best practices.
@@ -846,6 +942,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-09
   - id: DSP-10
     class: control
+    title: Sensitive Data Transfer
     content: Define, implement and evaluate processes, procedures and technical measures
       that ensure any transfer of personal or sensitive data is protected from unauthorized
       access and only processed within scope as permitted by the respective laws and
@@ -856,6 +953,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-10
   - id: DSP-11
     class: control
+    title: Personal Data Access, Reversal, Rectification and Deletion
     content: Define and implement, processes, procedures and technical measures to
       enable data subjects to request access to, modification, or deletion of their
       personal data, according to any applicable laws and regulations.
@@ -865,6 +963,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-11
   - id: DSP-12
     class: control
+    title: Limitation of Purpose in Personal Data Processing
     content: Define, implement and evaluate processes, procedures and technical measures
       to ensure that personal data is processed according to any applicable laws and
       regulations and for the purposes declared to the data subject.
@@ -874,6 +973,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-12
   - id: DSP-13
     class: control
+    title: Personal Data Sub-processing
     content: Define, implement and evaluate processes, procedures and technical measures
       for the transfer and sub-processing of personal data within the service supply
       chain, according to any applicable laws and regulations.
@@ -883,6 +983,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-13
   - id: DSP-14
     class: control
+    title: Disclosure of Data Sub-processors
     content: Define, implement and evaluate processes, procedures and technical measures
       to disclose the details of any personal or sensitive data access by sub-processors
       to the data owner prior to initiation of that processing.
@@ -892,6 +993,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-14
   - id: DSP-15
     class: control
+    title: Limitation of Production Data Use
     content: Obtain authorization from data owners, and manage associated risk before
       replicating or using production data in non-production environments.
     props:
@@ -900,6 +1002,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-15
   - id: DSP-16
     class: control
+    title: Data Retention and Deletion
     content: Data retention, archiving and deletion is managed in accordance with
       business requirements, applicable laws and regulations.
     props:
@@ -908,6 +1011,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-16
   - id: DSP-17
     class: control
+    title: Sensitive Data Protection
     content: Define and implement, processes, procedures and technical measures to
       protect sensitive data throughout its lifecycle.
     props:
@@ -916,6 +1020,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-17
   - id: DSP-18
     class: control
+    title: Disclosure Notification
     content: The service providers must implement and describe to service customers
       the procedure to manage and respond to requests for disclosure of Personal Data
       by Law Enforcement Authorities according to applicable laws and regulations.
@@ -925,6 +1030,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-18
   - id: DSP-19
     class: control
+    title: Data Location
     content: Define and implement, processes, procedures and technical measures to
       specify and document the physical locations of data, including any locations
       in which data is processed or backed up.
@@ -934,6 +1040,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-19
   - id: DSP-20
     class: control
+    title: Data Provenance and Transparency
     content: 'Define, implement and evaluate processes, procedures and technical measures
       to:  1) Document and trace data sources, and 2) Make the data source available
       according to legal and regulatory requirements'
@@ -943,6 +1050,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-20
   - id: DSP-21
     class: control
+    title: Data Poisoning Prevention & Detection
     content: Define, implement and evaluate processes, procedures and technical measures
       to prevent data poisoning in AI models and continuously detect such.
     props:
@@ -951,6 +1059,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-21
   - id: DSP-22
     class: control
+    title: Privacy Enhancing Technologies
     content: Use Privacy Enhancing Technologies for training data, informed by risk
       and privacy impact analysis and business use cases.
     props:
@@ -959,6 +1068,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-22
   - id: DSP-23
     class: control
+    title: Data Integrity Check
     content: Regularly validate the consistency and conformity of training, fine-tuning
       or augmentation data. Implement dataset versioning to ensure traceability and
       enforce restrictions to prevent unauthorized changes.
@@ -968,6 +1078,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-23
   - id: DSP-24
     class: control
+    title: Data Differentiation and Relevance
     content: Ensure training-data differentiation and relevance to the intended use
       of the AI Model.
     props:
@@ -976,9 +1087,11 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#DSP-24
 - id: GRC
   class: domain
+  title: Governance, Risk and Compliance
   components:
   - id: GRC-01
     class: control
+    title: Governance Program Policy and Procedures
     content: "Establish, document, approve, communicate, apply, evaluate \nand maintain
       policies and procedures for an information \ngovernance program, which is sponsored
       by the leadership \nof the organization and related to AI systems as well. \nReview
@@ -990,6 +1103,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#GRC-01
   - id: GRC-02
     class: control
+    title: Risk Management Program
     content: Establish and maintain a formal, documented, and leadership-sponsored
       AI Risk Management (AIRM) program that includes policies and  procedures for
       identification, evaluation, ownership, treatment, and acceptance of risks.
@@ -999,6 +1113,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#GRC-02
   - id: GRC-03
     class: control
+    title: Organizational Policy Reviews
     content: Review all relevant organizational policies and associated procedures
       at least annually or when a substantial change occurs within the organization.
     props:
@@ -1007,6 +1122,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#GRC-03
   - id: GRC-04
     class: control
+    title: Policy Exception Process
     content: Establish and follow an approved exception process as mandated by the
       governance program whenever a deviation from an established policy occurs.
     props:
@@ -1015,6 +1131,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#GRC-04
   - id: GRC-05
     class: control
+    title: Information Security Program
     content: Develop and implement an Information Security Program, which includes
       programs for all the relevant domains of the AICM.
     props:
@@ -1023,6 +1140,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#GRC-05
   - id: GRC-06
     class: control
+    title: Governance Responsibility Model
     content: Define and document roles and responsibilities for planning, implementing,
       operating, assessing, and improving governance programs.
     props:
@@ -1031,6 +1149,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#GRC-06
   - id: GRC-07
     class: control
+    title: Information System Regulatory Mapping
     content: "Identify and document all relevant standards, regulations, \nlegal/contractual,
       and statutory requirements, which are \napplicable to your organization. \nReview
       at least annually, or upon significant changes."
@@ -1040,6 +1159,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#GRC-07
   - id: GRC-08
     class: control
+    title: Special Interest Groups
     content: Establish and maintain contact with related special interest groups and
       other relevant entities in line with business context.
     props:
@@ -1048,6 +1168,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#GRC-08
   - id: GRC-09
     class: control
+    title: Acceptable Use of the AI Service
     content: Define, document and enforce policies and procedures on the acceptable
       use of AI services offered by the organization. Ensure effectiveness by continuous
       risk assessments, reviews and human oversight.
@@ -1057,6 +1178,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#GRC-09
   - id: GRC-10
     class: control
+    title: AI Impact Assessment
     content: Establish, document, and communicate to all relevant stakeholders an
       AI Impact Assessment process and its criteria to regularly evaluate the ethical,
       societal, operational, legal, and security impacts of the AI system throughout
@@ -1067,6 +1189,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#GRC-10
   - id: GRC-11
     class: control
+    title: Bias and Fairness Assessment
     content: Regularly evaluate AI systems, models, datasets & algorithms for bias
       and fairness to ensure compliance with ethical standards.
     props:
@@ -1075,6 +1198,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#GRC-11
   - id: GRC-12
     class: control
+    title: Ethics Committee
     content: Establish an ethics committee to review AI applications, ensuring alignment
       with ethical standards and organizational values.
     props:
@@ -1083,6 +1207,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#GRC-12
   - id: GRC-13
     class: control
+    title: Explainability Requirement
     content: Establish, document, and communicate the degree of explainability needed
       for the AI Services.
     props:
@@ -1091,6 +1216,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#GRC-13
   - id: GRC-14
     class: control
+    title: Explainability Evaluation
     content: Evaluate, document, and communicate the degree of explainability of the
       AI Services, including possible limitations and exceptions.
     props:
@@ -1099,6 +1225,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#GRC-14
   - id: GRC-15
     class: control
+    title: Human supervision
     content: Establish, execute, and assess processes, procedures, and technical measures
       to ensure human oversight and control of the AI system in compliance with regulatory
       requirements and organizational risk management.
@@ -1108,9 +1235,11 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#GRC-15
 - id: HRS
   class: domain
+  title: Human Resources
   components:
   - id: HRS-01
     class: control
+    title: Background Screening Policy and Procedures
     content: "Establish, document, approve, communicate, apply, evaluate \nand maintain
       policies and procedures for background \nverification of all new employees (including
       but not limited \nto remote employees, contractors, and third parties) \naccording
@@ -1124,6 +1253,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#HRS-01
   - id: HRS-02
     class: control
+    title: Acceptable Use of Technology Policy and Procedures
     content: "Establish, document, approve, communicate, apply, evaluate \nand maintain
       policies and procedures for defining \nallowances and conditions for the acceptable
       use of \norganizationally-owned or managed assets. Review and \nupdate the policies
@@ -1134,6 +1264,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#HRS-02
   - id: HRS-03
     class: control
+    title: Clean Desk Policy and Procedures
     content: "Establish, document, approve, communicate, apply, evaluate \nand maintain
       policies and procedures that require \nunattended workspaces to not have openly
       visible \nconfidential data. \nReview and update the policies and procedures
@@ -1144,6 +1275,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#HRS-03
   - id: HRS-04
     class: control
+    title: Remote and Home Working Policy and Procedures
     content: "Establish, document, approve, communicate, apply, evaluate \nand maintain
       policies and procedures to protect information \naccessed, processed or stored
       at remote sites and locations. \nReview and update the policies and procedures
@@ -1154,6 +1286,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#HRS-04
   - id: HRS-05
     class: control
+    title: Asset returns
     content: "Establish and document procedures for the return of \norganization-owned
       assets by terminated employees, \ncontractors and third parties."
     props:
@@ -1162,6 +1295,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#HRS-05
   - id: HRS-06
     class: control
+    title: Employment Termination
     content: "Establish, document, and communicate to all relevant \npersonnel the
       procedures outlining the roles and \nresponsibilities concerning changes in
       employment."
@@ -1171,6 +1305,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#HRS-06
   - id: HRS-07
     class: control
+    title: Employment Agreement Process
     content: Employees sign the employee agreement prior to being granted access to
       organizational information systems, resources and assets.
     props:
@@ -1179,6 +1314,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#HRS-07
   - id: HRS-08
     class: control
+    title: Employment Agreement Content
     content: The organization includes within the employment agreements provisions
       and/or terms for adherence to established information governance and security
       policies.
@@ -1188,6 +1324,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#HRS-08
   - id: HRS-09
     class: control
+    title: Personnel Roles and Responsibilities
     content: "Establish, document and communicate \nroles and responsibilities of
       employees, as \nthey relate to information assets' security \nand privacy."
     props:
@@ -1196,6 +1333,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#HRS-09
   - id: HRS-10
     class: control
+    title: Non-Disclosure Agreements
     content: Identify, document, and review, at planned intervals, requirements for
       non-disclosure/confidentiality agreements reflecting the organization's needs
       for the protection of data and operational details.
@@ -1205,6 +1343,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#HRS-10
   - id: HRS-11
     class: control
+    title: Security Awareness Training
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       a security awareness training program for all employees of the organization
       and provide regular training updates.
@@ -1214,6 +1353,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#HRS-11
   - id: HRS-12
     class: control
+    title: Personal and Sensitive Data Awareness and Training
     content: Provide employees with access to sensitive organizational and personal
       data with appropriate security awareness training and regular  updates in organizational
       procedures, processes, and policies relating  to their professional function
@@ -1224,6 +1364,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#HRS-12
   - id: HRS-13
     class: control
+    title: Compliance User Responsibility
     content: Make employees aware of their roles and responsibilities for maintaining
       awareness and compliance with established policies and procedures and applicable
       legal, statutory, or regulatory compliance obligations.
@@ -1233,6 +1374,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#HRS-13
   - id: HRS-14
     class: control
+    title: AI Competency Training
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures defining the AI training program for all relevant personnel
       of the organization based on their roles and provide regular training updates.
@@ -1242,6 +1384,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#HRS-14
   - id: HRS-15
     class: control
+    title: AI Acceptable Use
     content: Establish, document, and communicate to all personnel the policies and
       procedures on the acceptable use of AI technologies within the organization.
     props:
@@ -1250,9 +1393,11 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#HRS-15
 - id: IAM
   class: domain
+  title: Identity & Access Management
   components:
   - id: IAM-01
     class: control
+    title: Identity and Access Management Policy and Procedures
     content: Establish, document, approve, communicate, implement, apply, evaluate
       and maintain policies and procedures for identity and access management. Review
       and update the policies and procedures at least annually, or upon significant
@@ -1263,6 +1408,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IAM-01
   - id: IAM-02
     class: control
+    title: Credentials Management Policy and Procedures
     content: "Establish, document, approve, communicate, implement, \napply, evaluate
       and maintain policies and procedures for the \nmanagement of authentication
       credentials, including \npasswords. \nReview and update the policies and procedures
@@ -1273,6 +1419,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IAM-02
   - id: IAM-03
     class: control
+    title: Identity Inventory
     content: Manage, store, and regularly review the inventory of identities, and
       monitor their level of access.
     props:
@@ -1281,6 +1428,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IAM-03
   - id: IAM-04
     class: control
+    title: Separation of Duties
     content: Employ the separation of duties principle when implementing information
       system access.
     props:
@@ -1289,6 +1437,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IAM-04
   - id: IAM-05
     class: control
+    title: Least Privilege
     content: Employ the least privilege principle when implementing information system
       access.
     props:
@@ -1297,6 +1446,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IAM-05
   - id: IAM-06
     class: control
+    title: Access Provisioning
     content: Define and implement an identity access provisioning process which  authorizes,
       records, and communicates access changes to data and assets.
     props:
@@ -1305,6 +1455,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IAM-06
   - id: IAM-07
     class: control
+    title: Access Changes and Revocation
     content: De-provision or modify identity access in a timely manner.
     props:
       control_type: Cloud & AI Related
@@ -1312,6 +1463,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IAM-07
   - id: IAM-08
     class: control
+    title: Access Review
     content: "Review and revalidate identity access for least privilege and \nseparation
       of duties with a frequency that is commensurated \nwith organizational risk
       tolerance and at least annually, or \nupon significant changes."
@@ -1321,6 +1473,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IAM-08
   - id: IAM-09
     class: control
+    title: Segregation of Privileged Access Roles
     content: Define, implement and evaluate processes, procedures and technical measures
       for the segregation of privileged access roles.
     props:
@@ -1329,6 +1482,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IAM-09
   - id: IAM-10
     class: control
+    title: Management of Privileged Access Roles
     content: Define and implement an access process to ensure privileged access roles
       and rights are granted for a time limited period, and implement procedures to
       prevent the accumulation of segregated privileged access.
@@ -1338,6 +1492,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IAM-10
   - id: IAM-11
     class: control
+    title: Service Customers' Approval for Agreed Privileged Access Roles
     content: "Define, implement and evaluate processes and procedures \nfor service
       customers to participate, where applicable, in \nthe granting of access for
       agreed, high risk (as defined by \nthe organizational risk assessment) privileged
@@ -1348,6 +1503,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IAM-11
   - id: IAM-12
     class: control
+    title: Unique Identities
     content: Define, implement and evaluate processes, procedures and technical measures,
       that ensure identities’ activities are identifiable through uniquely associated
       IDs.
@@ -1357,6 +1513,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IAM-12
   - id: IAM-13
     class: control
+    title: Strong Authentication
     content: Define, implement and evaluate processes, procedures and technical measures
       for authenticating access to systems, application and data assets, including
       multifactor authentication for at least privileged user and sensitive data access.
@@ -1368,6 +1525,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IAM-13
   - id: IAM-14
     class: control
+    title: Credentials Management
     content: Define, implement and evaluate processes, procedures and technical measures
       for the secure management of authentication credentials, including passwords.
     props:
@@ -1376,6 +1534,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IAM-14
   - id: IAM-15
     class: control
+    title: Authorization Mechanisms
     content: Define, implement and evaluate processes, procedures and technical measures
       to verify access to data and system functions is authorized.
     props:
@@ -1384,6 +1543,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IAM-15
   - id: IAM-16
     class: control
+    title: Knowledge Access Control - Need to Know
     content: Define policy and procedure for "need to know" access to knowledge, information
       and data within the organization and in the context of the AI system to be applied
       when regulating access to resources.
@@ -1393,6 +1553,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IAM-16
   - id: IAM-17
     class: control
+    title: Output Modification and Special Authorization
     content: When allowing model output modification of AI generated output, establish
       a role for this access and allow changes only by authorized identities.
     props:
@@ -1401,6 +1562,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IAM-17
   - id: IAM-18
     class: control
+    title: Agent Access Restriction
     content: Restrict agents' access to the tools and plugins necessary for the activity
       or use case at hand, ensuring adherence to the principles of need-to-know and
       least privilege.
@@ -1410,9 +1572,11 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IAM-18
 - id: IPY
   class: domain
+  title: Interoperability & Portability
   components:
   - id: IPY-01
     class: control
+    title: Interoperability and Portability Policy and Procedures
     content: 'Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for interoperability and portability including requirements
       for: a. Communications between application interfaces b. Information processing
@@ -1425,6 +1589,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IPY-01
   - id: IPY-02
     class: control
+    title: Application Interface Availability
     content: "Provide application interface(s) to service \ncustomers so that they
       programmatically \nretrieve their data to enable interoperability \nand portability."
     props:
@@ -1433,6 +1598,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IPY-02
   - id: IPY-03
     class: control
+    title: Secure Interoperability and Portability Management
     content: "Implement cryptographically secure network \nprotocols for the management,
       import and \nexport of data, according to industry \nstandards."
     props:
@@ -1441,6 +1607,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IPY-03
   - id: IPY-04
     class: control
+    title: Data Portability Contractual Obligations
     content: "Agreements must include provisions \nspecifying service customers' access
       to \ndata upon contract termination and will \ninclude:\na. Data format\nb.
       Length of time the data will be stored\nc. Scope of the data retained and made
@@ -1451,9 +1618,11 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#IPY-04
 - id: I&S
   class: domain
+  title: Infrastructure Security
   components:
   - id: I&S-01
     class: control
+    title: Infrastructure and Virtualization Security Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for infrastructure and virtualization security. Review
       and update the policies and procedures at least annually,  or upon significant
@@ -1464,6 +1633,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#I&S-01
   - id: I&S-02
     class: control
+    title: Capacity and Resource Planning
     content: Plan and monitor the availability, quality, and adequate capacity of
       resources in order to deliver the required system performance as determined
       by the business.
@@ -1473,6 +1643,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#I&S-02
   - id: I&S-03
     class: control
+    title: Network Security
     content: "Monitor, encrypt and restrict communications between environments, services,
       and applications to only authenticated and authorized connections, as justified
       by the \nbusiness.\nReview these configurations at least annually, and support
@@ -1484,6 +1655,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#I&S-03
   - id: I&S-04
     class: control
+    title: OS Hardening and Base Controls
     content: Harden host and guest OS, hypervisor or infrastructure control plane,
       according to their respective best practices, and supported by  technical controls,
       as part of a security baseline.
@@ -1493,6 +1665,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#I&S-04
   - id: I&S-05
     class: control
+    title: Production and Non-Production Environments
     content: Separate production and non-production environments to reduce the risk
       of sensitive production data being used in non-production environments. Production
       data is sanitized or protected before any authorized non-production use.
@@ -1502,6 +1675,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#I&S-05
   - id: I&S-06
     class: control
+    title: Segmentation and Segregation
     content: "Design, develop, deploy and configure applications and \ninfrastructures
       such that service customer (tenant) access \nis appropriately segmented and
       segregated, monitored and \nrestricted."
@@ -1511,6 +1685,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#I&S-06
   - id: I&S-07
     class: control
+    title: Migration to Hosted Environments
     content: Use secure and encrypted communication channels when migrating  servers,
       services, applications, or data to hosted environments.  Such channels must
       include only up-to-date and approved protocols.
@@ -1520,6 +1695,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#I&S-07
   - id: I&S-08
     class: control
+    title: Network Architecture Documentation
     content: Identify and document high-risk environments based on data sensitivity,
       threat exposure, and business impact.
     props:
@@ -1528,6 +1704,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#I&S-08
   - id: I&S-09
     class: control
+    title: Network Defense
     content: Define, implement and evaluate processes, procedures and  defense-in-depth
       techniques for protection, detection, and timely  response to network-based
       attacks.
@@ -1537,9 +1714,11 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#I&S-09
 - id: LOG
   class: domain
+  title: Logging and Monitoring
   components:
   - id: LOG-01
     class: control
+    title: Logging and Monitoring Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and  maintain
       policies and procedures for logging and monitoring. Review  and update the policies
       and procedures at least annually, or upon significant changes.
@@ -1549,6 +1728,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#LOG-01
   - id: LOG-02
     class: control
+    title: Audit Logs Protection
     content: Define, implement and evaluate processes, procedures and technical measures
       to ensure the security and retention of audit logs.
     props:
@@ -1557,6 +1737,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#LOG-02
   - id: LOG-03
     class: control
+    title: Security Monitoring and Alerting
     content: "Identify and monitor security-related events within \napplications and
       the underlying infrastructure. Define and \nimplement a system to generate alerts
       to responsible \nstakeholders based on such events and corresponding \nmetrics."
@@ -1566,6 +1747,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#LOG-03
   - id: LOG-04
     class: control
+    title: Audit Logs Access and Accountability
     content: Restrict audit log access to authorized identities and maintain records
       of that access.
     props:
@@ -1574,6 +1756,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#LOG-04
   - id: LOG-05
     class: control
+    title: Audit Logs Monitoring and Response
     content: Implement and maintain capabilities to correlate and monitor security
       audit logs for the detection of suspicious or anomalous activity that deviates
       from typical or expected patterns. Establish and follow a defined process to
@@ -1584,6 +1767,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#LOG-05
   - id: LOG-06
     class: control
+    title: Clock Synchronization
     content: Use a reliable time source across all relevant information processing
       systems.
     props:
@@ -1592,6 +1776,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#LOG-06
   - id: LOG-07
     class: control
+    title: Logging Scope
     content: Establish, document and implement which information meta/data system
       events should be logged. Review and update the scope at least annually or whenever
       there is a change in the threat environment, and as per relevant regulatory
@@ -1602,6 +1787,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#LOG-07
   - id: LOG-08
     class: control
+    title: Audit Logs Sanitization
     content: Define, implement and evaluate technical measures for service customers
       to detect and scrub or tokenize sensitive data from logs to prevent unauthorized
       exposure, as per applicable laws and regulations.
@@ -1611,6 +1797,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#LOG-08
   - id: LOG-09
     class: control
+    title: Log Records
     content: Generate audit records containing relevant security information.
     props:
       control_type: Cloud & AI Related
@@ -1618,6 +1805,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#LOG-09
   - id: LOG-10
     class: control
+    title: Audit Records Protection
     content: Protect audit records from unauthorized access, modification, and  deletion.
     props:
       control_type: Cloud & AI Related
@@ -1625,6 +1813,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#LOG-10
   - id: LOG-11
     class: control
+    title: Encryption Monitoring and Reporting
     content: Establish and maintain a monitoring and internal reporting capability
       over the operations of cryptographic, encryption and key management  policies,
       processes, procedures, and controls.
@@ -1634,6 +1823,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#LOG-11
   - id: LOG-12
     class: control
+    title: Transaction/Activity Logging
     content: Log and monitor key lifecycle management events to enable auditing and
       reporting on usage of cryptographic keys.
     props:
@@ -1642,6 +1832,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#LOG-12
   - id: LOG-13
     class: control
+    title: Access Control Logs
     content: Monitor and log physical access using an auditable access  control system.
     props:
       control_type: Cloud-Specific
@@ -1649,6 +1840,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#LOG-13
   - id: LOG-14
     class: control
+    title: Failures and Anomalies Reporting
     content: Define, implement and evaluate processes, procedures and technical measures
       for the reporting of anomalies and failures of the monitoring  system and provide
       immediate notification to the accountable party.
@@ -1658,6 +1850,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#LOG-14
   - id: LOG-15
     class: control
+    title: Input Monitoring
     content: Log and monitor all input events (content and metadata) to enable auditing
       and reporting on the usage of AI models.
     props:
@@ -1666,6 +1859,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#LOG-15
   - id: LOG-16
     class: control
+    title: Output Monitoring
     content: Log and monitor all output events (content and metadata) to enable auditing
       and reporting on the usage of AI models.
     props:
@@ -1674,9 +1868,11 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#LOG-16
 - id: MDS
   class: domain
+  title: Model Security
   components:
   - id: MDS-01
     class: control
+    title: Training Pipeline Security
     content: Define, implement, and evaluate policies, procedures, and technical measures
       that ensure the security of the Training Pipeline. Regularly review and update
       policies, procedures and technical measures to address new security threats
@@ -1687,6 +1883,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#MDS-01
   - id: MDS-02
     class: control
+    title: Model Artifact Scanning
     content: Define, implement, and evaluate policies, procedures, and technical measures
       for the scanning of model artifacts for vulnerabilities and attacks, at each
       step of the service lifecycle and at each hand over point. Regularly review
@@ -1698,6 +1895,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#MDS-02
   - id: MDS-03
     class: control
+    title: Model Documentation
     content: Define, implement, enforce, approve, document, communicate, maintain
       and evaluate processes and procedures for model documentation. Regularly review
       and update the model documentation.
@@ -1707,6 +1905,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#MDS-03
   - id: MDS-04
     class: control
+    title: Model Documentation Requirements
     content: Establish and implement baseline requirements for Model documentation.
     props:
       control_type: AI-Specific
@@ -1714,6 +1913,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#MDS-04
   - id: MDS-05
     class: control
+    title: Model Documentation Validation
     content: Define, implement, and evaluate processes, procedures, and technical
       measures for the validation of the Model documentation aligned with the current
       model.
@@ -1723,6 +1923,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#MDS-05
   - id: MDS-06
     class: control
+    title: Adversarial Attack Analysis
     content: Define, implement, and evaluate processes and technical measures to assess
       adversarial threats specific to each AI model.
     props:
@@ -1731,6 +1932,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#MDS-06
   - id: MDS-07
     class: control
+    title: Robustness against Adversarial Attack / Model Hardening
     content: Define, implement, and evaluate processes, procedures, and technical
       measures for Model Hardening to mitigate relevant adversarial attacks as identified
       in the Threat Analysis and Adversarial Threat Analysis.
@@ -1740,6 +1942,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#MDS-07
   - id: MDS-08
     class: control
+    title: Model Integrity Checks
     content: Regularly calculate and compare checksums using cryptographic hashes
       of model checkpoints to detect unauthorized modifications. Apply at least annually
       based on the level of risk, or after any change of hands.
@@ -1749,6 +1952,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#MDS-08
   - id: MDS-09
     class: control
+    title: Model Signing/Ownership Verification
     content: Sign models cryptographically and verify signatures to ensure model provenance
       and ownership, any time the model changes hands or is loaded from storage.
     props:
@@ -1757,6 +1961,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#MDS-09
   - id: MDS-10
     class: control
+    title: Model Continuous Monitoring
     content: Define, implement, and evaluate processes, procedures, and technical
       measures for continuous monitoring of model performance metrics over time to
       identify sudden shifts or unexpected changes in predictions that could degrade
@@ -1767,6 +1972,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#MDS-10
   - id: MDS-11
     class: control
+    title: Model Failure
     content: Perform a risk-based evaluation of the model and model serving infrastructure
       for model failure. Define and implement measures to mitigate model and model
       serving infrastructure failures, and regularly evaluate throughout the AI system's
@@ -1777,6 +1983,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#MDS-11
   - id: MDS-12
     class: control
+    title: Open Model Risk Assessment
     content: Establish a process to evaluate risk associated with open models. Periodically
       review these risk factors, and implement a process to monitor and mitigate any
       determined vulnerabilities.
@@ -1786,6 +1993,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#MDS-12
   - id: MDS-13
     class: control
+    title: Secure Model Format
     content: Adopt secure model formats and processes for AI model serialization where
       applicable.
     props:
@@ -1794,9 +2002,11 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#MDS-13
 - id: SEF
   class: domain
+  title: Security Incident Management, E-Discovery, & Cloud Forensics
   components:
   - id: SEF-01
     class: control
+    title: Security Incident Management Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for Security Incident Management, E-Discovery,  and
       Forensics. Review and update the policies and procedures at least annually,
@@ -1807,6 +2017,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#SEF-01
   - id: SEF-02
     class: control
+    title: Service Management Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and  maintain
       policies and procedures for the timely management of  security incidents. Review
       and update the policies and procedures at  least annually, or upon significant  changes.
@@ -1816,6 +2027,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#SEF-02
   - id: SEF-03
     class: control
+    title: Incident Response Plans
     content: 'Establish, document, approve, communicate, apply, evaluate and maintain
       a security incident response plan, which includes but is not limited to: a communication
       strategy for notifying relevant internal departments, impacted service customers,
@@ -1827,6 +2039,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#SEF-03
   - id: SEF-04
     class: control
+    title: Incident Response Testing
     content: Exercise the incident response plans at planned intervals or upon significant
       changes.
     props:
@@ -1835,6 +2048,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#SEF-04
   - id: SEF-05
     class: control
+    title: Incident Response Metrics
     content: Establish, monitor and report information security incident metrics.
     props:
       control_type: Cloud & AI Related
@@ -1842,6 +2056,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#SEF-05
   - id: SEF-06
     class: control
+    title: Event Triage Processes
     content: Define, implement and evaluate processes, procedures and technical measures
       supporting business processes to triage security-related events.
     props:
@@ -1850,6 +2065,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#SEF-06
   - id: SEF-07
     class: control
+    title: Incident Management and Response
     content: Define, implement and evaluate processes, procedures and technical measures
       for timely and effective response to security incidents in accordance with incident
       categories and severity levels. Review, update, and test processes and procedures
@@ -1860,6 +2076,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#SEF-07
   - id: SEF-08
     class: control
+    title: Security Breach Notification
     content: "Define and implement processes, procedures and technical \nmeasures
       for security breach notifications. Report material \nsecurity breaches including
       any relevant supply chain \nbreaches, as per applicable SLAs, laws and regulations."
@@ -1869,6 +2086,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#SEF-08
   - id: SEF-09
     class: control
+    title: Incident Records Management
     content: Establish and maintain a secure repository of security incident records.
       Regularly review the incident records to identify patterns, root causes, and
       systemic vulnerabilities, and implement relevant corrective measures.
@@ -1878,6 +2096,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#SEF-09
   - id: SEF-10
     class: control
+    title: Points of Contact Maintenance
     content: Maintain points of contact for applicable regulation authorities, national
       and local law enforcement, and other legal jurisdictional authorities.  Review
       and update the points of contact at least annually.
@@ -1887,9 +2106,11 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#SEF-10
 - id: STA
   class: domain
+  title: Supply Chain Management, Transparency, and Accountability
   components:
   - id: STA-01
     class: control
+    title: Supply Chain Risk Management Policies and Procedures
     content: Establish, document, approve, communicate, apply, evaluate, and maintain
       policies and procedures for supply chain risk management. Review and update
       the policies and procedures at least annually, or upon significant changes.
@@ -1899,6 +2120,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#STA-01
   - id: STA-02
     class: control
+    title: SSRM Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and  maintain
       policies and procedures for the application of the Shared  Security Responsibility
       Model (SSRM) within the organization.  Review and update the policies and procedures
@@ -1909,6 +2131,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#STA-02
   - id: STA-03
     class: control
+    title: SSRM Supply Chain
     content: Apply, document, implement and manage the SSRM throughout the  supply
       chain.
     props:
@@ -1917,6 +2140,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#STA-03
   - id: STA-04
     class: control
+    title: SSRM Guidance
     content: Provide SSRM Guidance to the service customers detailing information
       about the SSRM applicability throughout the supply chain.
     props:
@@ -1925,6 +2149,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#STA-04
   - id: STA-05
     class: control
+    title: SSRM Control Ownership
     content: Delineate the shared ownership and applicability of all CSA AICM  controls
       according to the SSRM.
     props:
@@ -1933,6 +2158,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#STA-05
   - id: STA-06
     class: control
+    title: SSRM Documentation Review
     content: Review and validate the SSRM documentation.
     props:
       control_type: Cloud & AI Related
@@ -1940,6 +2166,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#STA-06
   - id: STA-07
     class: control
+    title: SSRM Control Implementation
     content: Implement, operate, and audit or assess the portions of the SSRM which
       the organization is responsible for.
     props:
@@ -1948,6 +2175,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#STA-07
   - id: STA-08
     class: control
+    title: Supply Chain Inventory
     content: Develop and maintain an inventory of all supply chain relationships.
     props:
       control_type: Cloud & AI Related
@@ -1955,6 +2183,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#STA-08
   - id: STA-09
     class: control
+    title: Service Bill of Material (BOM)
     content: Define, implement, and enforce a process for establishing a Bill of Material
       for the service supply chain. Review and update the Bill of Material at least
       annually, or upon significant changes.
@@ -1964,6 +2193,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#STA-09
   - id: STA-10
     class: control
+    title: Supply Chain Risk Management
     content: Periodically review risk factors associated with supply chain relationships.
     props:
       control_type: Cloud & AI Related
@@ -1971,6 +2201,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#STA-10
   - id: STA-11
     class: control
+    title: Primary Service and Contractual Agreement
     content: "Service agreements must incorporate at least the following \nmutually-agreed
       upon provisions and/or terms: \n• Scope, characteristics and location of business
       \nrelationship and services offered \n• Information security requirements (including
@@ -1984,6 +2215,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#STA-11
   - id: STA-12
     class: control
+    title: Supply Chain Agreement Review
     content: Review supply chain agreements at least annually, or upon significant
       changes.
     props:
@@ -1992,6 +2224,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#STA-12
   - id: STA-13
     class: control
+    title: Supply Chain Compliance Assessment
     content: Define and implement a process for conducting internal assessments to
       confirm conformance and effectiveness of standards, policies,  procedures, and
       service level agreement activities at least annually.
@@ -2001,6 +2234,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#STA-13
   - id: STA-14
     class: control
+    title: Supply Chain Service Agreement Compliance
     content: Implement policies requiring all service providers throughout the supply
       chain to comply with information security, confidentiality, access control,
       privacy, audit, personnel policy and service level requirements and standards.
@@ -2010,6 +2244,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#STA-14
   - id: STA-15
     class: control
+    title: Supply Chain Governance Review
     content: Review the organization's service providers' IT governance policies and
       procedures at least annually, or upon significant changes.
     props:
@@ -2018,6 +2253,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#STA-15
   - id: STA-16
     class: control
+    title: Supply Chain Data Security Assessment
     content: Define and implement a process for conducting risk-based security assessments
       of the supply chain.
     props:
@@ -2026,9 +2262,11 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#STA-16
 - id: TVM
   class: domain
+  title: Threat & Vulnerability Management
   components:
   - id: TVM-01
     class: control
+    title: Threat and Vulnerability Management Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures to identify, report and prioritize the remediation of
       vulnerabilities and threats, in order to protect systems against vulnerability
@@ -2040,6 +2278,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#TVM-01
   - id: TVM-02
     class: control
+    title: Malware and Malicious Instructions Protection Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures to protect against malware and malicious instructions.
       Review and update the policies and procedures at least annually, or upon significant
@@ -2050,6 +2289,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#TVM-02
   - id: TVM-03
     class: control
+    title: Vulnerability Identification
     content: Define, implement and evaluate processes, procedures and technical measures
       for the detection of vulnerabilities on organizationally managed assets at least
       monthly.
@@ -2059,6 +2299,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#TVM-03
   - id: TVM-04
     class: control
+    title: Threat Analysis and Modelling
     content: Define, implement and evaluate threat analysis processes and procedures
       to identify, assess and review the threat landscape for Cloud and AI systems.
       Build threat models according to industry best practices to inform the risk
@@ -2069,6 +2310,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#TVM-04
   - id: TVM-05
     class: control
+    title: Detection Updates
     content: Define, implement and evaluate processes, procedures and technical measures
       to update detection tools, threat signatures, and indicators  of compromise
       on a weekly, or more frequent basis.
@@ -2078,6 +2320,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#TVM-05
   - id: TVM-06
     class: control
+    title: External Library Vulnerabilities
     content: Define, implement and evaluate processes, procedures and technical measures
       to identify updates for applications which use third party or open source libraries
       according to the organization's vulnerability management policy.
@@ -2087,6 +2330,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#TVM-06
   - id: TVM-07
     class: control
+    title: Penetration Testing
     content: Define, implement and evaluate processes, procedures and technical measures
       for the periodic performance of penetration testing by independent third parties.
     props:
@@ -2095,6 +2339,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#TVM-07
   - id: TVM-08
     class: control
+    title: Vulnerability Remediation Schedule
     content: Define, implement and evaluate processes, procedures and technical measures
       based on identified risks to support scheduled and emergency responses to vulnerability
       identification.
@@ -2104,6 +2349,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#TVM-08
   - id: TVM-09
     class: control
+    title: Vulnerability Prioritization
     content: Use a risk-based method for effective prioritization of vulnerability
       remediation using an industry recognized framework.
     props:
@@ -2112,6 +2358,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#TVM-09
   - id: TVM-10
     class: control
+    title: Threat Response
     content: Use a risk-based method for the prioritization and mitigation of threats,
       leveraging an industry-recognized framework to guide threat decision-making
       and protection measures.
@@ -2121,6 +2368,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#TVM-10
   - id: TVM-11
     class: control
+    title: Vulnerability Management Reporting
     content: Define and implement a process for tracking and reporting  vulnerability
       identification and remediation activities that includes stakeholder notification.
     props:
@@ -2129,6 +2377,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#TVM-11
   - id: TVM-12
     class: control
+    title: Vulnerability Management Metrics
     content: Establish, monitor and report metrics for vulnerability identification
       and remediation at defined intervals.
     props:
@@ -2137,6 +2386,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#TVM-12
   - id: TVM-13
     class: control
+    title: Guardrails
     content: Define and implement processes, procedures and technical measures to  apply
       guardrails to the AI system. Continuously evaluate guardrails for changes in
       regulatory requirements  and risk scenarios.
@@ -2146,9 +2396,11 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#TVM-13
 - id: UEM
   class: domain
+  title: Universal Endpoint Management
   components:
   - id: UEM-01
     class: control
+    title: Endpoint Devices Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and  maintain
       policies and procedures for all endpoints. Review and update the policies and
       procedures at least annually, or upon significant changes.
@@ -2158,6 +2410,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#UEM-01
   - id: UEM-02
     class: control
+    title: Application and Service Approval
     content: Define, document, apply and evaluate a list of approved services, applications
       and sources of applications (stores) acceptable for use by  endpoints when accessing
       or storing organization-managed data.
@@ -2167,6 +2420,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#UEM-02
   - id: UEM-03
     class: control
+    title: Compatibility
     content: Define and implement a process for the validation of the endpoint device's
       compatibility with operating systems and applications.
     props:
@@ -2175,6 +2429,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#UEM-03
   - id: UEM-04
     class: control
+    title: Endpoint Inventory
     content: Maintain an inventory of all endpoints used to store, access and process
       company data.
     props:
@@ -2183,6 +2438,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#UEM-04
   - id: UEM-05
     class: control
+    title: Endpoint Management
     content: Define, implement and evaluate processes, procedures and technical measures
       to enforce policies and controls for all endpoints permitted  to access systems
       and/or store, transmit, or process organizational  data.
@@ -2192,6 +2448,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#UEM-05
   - id: UEM-06
     class: control
+    title: Automatic Lock Screen
     content: Configure all relevant interactive-use endpoints to require an automatic
       lock screen.
     props:
@@ -2200,6 +2457,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#UEM-06
   - id: UEM-07
     class: control
+    title: Operating Systems
     content: Manage changes to endpoint operating systems, patch levels, and/or applications
       through the company's change management processes.
     props:
@@ -2208,6 +2466,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#UEM-07
   - id: UEM-08
     class: control
+    title: Storage Encryption
     content: Protect information from unauthorized disclosure on managed  endpoint
       devices with storage encryption.
     props:
@@ -2216,6 +2475,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#UEM-08
   - id: UEM-09
     class: control
+    title: Anti-Malware Detection and Prevention
     content: Configure managed endpoints with anti-malware detection and prevention
       technology and services.
     props:
@@ -2224,6 +2484,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#UEM-09
   - id: UEM-10
     class: control
+    title: Software Firewall
     content: Configure managed endpoints with properly configured software firewalls.
     props:
       control_type: Cloud & AI Related
@@ -2231,6 +2492,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#UEM-10
   - id: UEM-11
     class: control
+    title: Data Loss Prevention
     content: Configure managed endpoints with Data Loss Prevention (DLP) technologies
       and rules in accordance with a risk assessment.
     props:
@@ -2239,6 +2501,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#UEM-11
   - id: UEM-12
     class: control
+    title: Remote Locate
     content: Enable remote geo-location capabilities for all managed mobile endpoints,  according
       to all applicable laws and regulations.
     props:
@@ -2247,6 +2510,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#UEM-12
   - id: UEM-13
     class: control
+    title: Remote Wipe
     content: Define, implement and evaluate processes, procedures and technical measures
       to enable the deletion of company data remotely on managed endpoint devices.
     props:
@@ -2255,6 +2519,7 @@ components:
       - /frameworks/cloudsecurityalliance.org/aicm/1.1#UEM-13
   - id: UEM-14
     class: control
+    title: Third-Party Endpoint Security Posture
     content: Define, implement and evaluate processes, procedures and technical and/or
       contractual measures to maintain proper security of third-party endpoints with
       access to organizational assets.

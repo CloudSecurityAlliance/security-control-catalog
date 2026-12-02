@@ -160,7 +160,7 @@ RSpec.describe AllowedValuesValidator do
             'value_type' => 'boolean',
             'categories' => [{
               'category' => 'all',
-              'values'   => [{ 'control' => 'A-01', 'value' => true }]
+              'values'   => [{ 'control_id' => 'A-01', 'value' => true }]
             }]
           }]
         )
@@ -174,7 +174,7 @@ RSpec.describe AllowedValuesValidator do
             'value_type' => 'boolean',
             'categories' => [{
               'category' => 'all',
-              'values'   => [{ 'control' => 'A-01', 'value' => 'yes' }]
+              'values'   => [{ 'control_id' => 'A-01', 'value' => 'yes' }]
             }]
           }]
         )
@@ -188,7 +188,7 @@ RSpec.describe AllowedValuesValidator do
             'value_type' => 'boolean',
             'categories' => [{
               'category' => 'all',
-              'values'   => [{ 'control' => 'A-01', 'value' => 'yes' }]
+              'values'   => [{ 'control_id' => 'A-01', 'value' => 'yes' }]
             }]
           }]
         )
@@ -204,7 +204,7 @@ RSpec.describe AllowedValuesValidator do
             'allowed_values'=> ['low', 'medium', 'high'],
             'categories'    => [{
               'category' => 'all',
-              'values'   => [{ 'control' => 'A-01', 'value' => 'medium' }]
+              'values'   => [{ 'control_id' => 'A-01', 'value' => 'medium' }]
             }]
           }]
         )
@@ -219,7 +219,7 @@ RSpec.describe AllowedValuesValidator do
             'allowed_values' => ['low', 'medium', 'high'],
             'categories'     => [{
               'category' => 'all',
-              'values'   => [{ 'control' => 'A-01', 'value' => 'extreme' }]
+              'values'   => [{ 'control_id' => 'A-01', 'value' => 'extreme' }]
             }]
           }]
         )
@@ -234,7 +234,7 @@ RSpec.describe AllowedValuesValidator do
             'allowed_values' => ['low', 'medium', 'high'],
             'categories'     => [{
               'category' => 'all',
-              'values'   => [{ 'control' => 'A-01', 'value' => 'extreme' }]
+              'values'   => [{ 'control_id' => 'A-01', 'value' => 'extreme' }]
             }]
           }]
         )
@@ -252,7 +252,7 @@ RSpec.describe AllowedValuesValidator do
           'value_type' => 'boolean',
           'categories' => [{
             'title'  => 'All',
-            'values' => [{ 'control' => control_ref, 'value' => true }]
+            'values' => [{ 'control_id' => control_ref, 'value' => true }]
           }]
         }]
       end

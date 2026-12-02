@@ -1,0 +1,22 @@
+name: AI-CAIQ v1 Change Log
+releases:
+  - version: AI-CAIQ v1.1.1
+    date: '2026-07-13'
+    changes:
+    - description: Updated SEF-06 Control's question which contained two versions. Removed the previous version and kept the alternative formulation.
+      component: AI-CAIQ 
+  - version: AI-CAIQ v1.1.0
+    date: '2026-03-17'
+    changes:
+    - description: Updated Control IDs, Question IDs, and Consensus Assessment Questions.
+      component: AI-CAIQ 
+  - version: AI-CAIQ v1.0.2
+    date: '2025-09-29'
+    changes:
+    - description: Updated AI-CAIQ, including answer columns
+      component: AI-CAIQ 
+  - version: AI-CAIQ v1.0.1
+    date: '2025-08-25'
+    changes:
+    - description: Initial release of the AI-CAIQ, in sync with the AICM
+      component: AI-CAIQ
