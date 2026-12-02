@@ -3464,10 +3464,12 @@ entries:
 - sources:
   - TVM-04
   targets:
-  - iso42001:A.6.2
+  - iso42001:A.6.2.3
+  - iso42001:B.6.2.3
   - iso42001:A.6.2.6
   - iso42001:B.6.2.6
-  - iso42001:A.7
+  - iso42001:A.7.2
+  - iso42001:B.7.2
   - iso27001:A.5.7
   gap_level: Partial Gap
   analysis: N/A

@@ -43,9 +43,11 @@ implementation_guidelines:
 components:
 - id: A&A
   class: domain
+  title: Audit & Assurance
   components:
   - id: A&A-01
     class: control
+    title: Audit and Assurance Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       audit and assurance policies and procedures and standards. Review and update
       the policies and procedures at least annually, or upon significant changes.
@@ -53,24 +55,28 @@ components:
       control_type: Cloud & AI Related
   - id: A&A-02
     class: control
+    title: Independent Assessments
     content: Conduct independent audit and assurance assessments according to relevant
       standards at least annually.
     props:
       control_type: Cloud & AI Related
   - id: A&A-03
     class: control
+    title: Risk Based Planning Assessment
     content: Perform independent audit and assurance assessments according to risk-based
       plans and policies, and in response to significant changes or emerging risks.
     props:
       control_type: Cloud & AI Related
   - id: A&A-04
     class: control
+    title: Requirements Compliance
     content: Verify compliance with all relevant standards, regulations, legal/contractual,
       and statutory requirements applicable to the audit.
     props:
       control_type: Cloud & AI Related
   - id: A&A-05
     class: control
+    title: Audit Management Process
     content: Define and implement an Audit Management process aligned with relevant
       auditing standards, to support audit planning, risk analysis, security control
       assessment, conclusion, remediation schedules, report generation, and review
@@ -79,6 +85,7 @@ components:
       control_type: Cloud & AI Related
   - id: A&A-06
     class: control
+    title: Remediation
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       a risk-based corrective action plan to remediate audit findings, regularly review
       and report remediation status to relevant stakeholders.
@@ -86,9 +93,11 @@ components:
       control_type: Cloud & AI Related
 - id: AIS
   class: domain
+  title: Application & Interface Security
   components:
   - id: AIS-01
     class: control
+    title: Application and Interface Security Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for application security. Review and update the policies
       and procedures at least annually, or upon significant changes.
@@ -96,17 +105,20 @@ components:
       control_type: Cloud & AI Related
   - id: AIS-02
     class: control
+    title: Application Security Baseline Requirements
     content: Establish, document and maintain baseline requirements for securing applications.
     props:
       control_type: Cloud & AI Related
   - id: AIS-03
     class: control
+    title: Application Security Metrics
     content: Define and implement technical and operational metrics in alignment with
       business objectives, security requirements, and compliance obligations.
     props:
       control_type: Cloud & AI Related
   - id: AIS-04
     class: control
+    title: Secure Application Development Lifecycle
     content: Define and implement a secure SDLC process for application requirements
       analysis, planning, design, development, testing, deployment, and operation
       in accordance with security requirements.
@@ -114,6 +126,7 @@ components:
       control_type: Cloud & AI Related
   - id: AIS-05
     class: control
+    title: Application Security Testing
     content: Implement a testing strategy, including criteria for acceptance of new  information
       systems, upgrades and new versions, which provides  application security assurance
       and maintains compliance while meeting  organizational delivery goals.  Automate
@@ -122,18 +135,21 @@ components:
       control_type: Cloud & AI Related
   - id: AIS-06
     class: control
+    title: Secure Application Deployment
     content: Establish and implement strategies and capabilities for secure, standardized,
       and compliant application deployment. Automate where possible.
     props:
       control_type: Cloud & AI Related
   - id: AIS-07
     class: control
+    title: Application Vulnerability Remediation
     content: Define and implement a process to remediate application security vulnerabilities,
       automating remediation when possible.
     props:
       control_type: Cloud & AI Related
   - id: AIS-08
     class: control
+    title: API Security
     content: Define and implement processes, procedures, and technical measures to
       secure APIs. Review and update for any improvements at least annually, or upon
       significant changes.
@@ -141,6 +157,7 @@ components:
       control_type: Cloud & AI Related
   - id: AIS-09
     class: control
+    title: Input Validation
     content: Validate, filter, modify or block, as necessary, input against adversarial
       patterns, failure patterns and unwanted behaviour according to organizational
       policies and applicable laws and regulations.
@@ -148,6 +165,7 @@ components:
       control_type: Cloud & AI Related
   - id: AIS-10
     class: control
+    title: Output Validation
     content: Validate, filter, modify or block, as necessary, output against adversarial
       patterns, failure patterns and unwanted behaviour according to organisational
       policies and applicable laws and regulations.
@@ -155,17 +173,20 @@ components:
       control_type: Cloud & AI Related
   - id: AIS-11
     class: control
+    title: Agents Security Boundaries
     content: Establish security boundaries for agents.
     props:
       control_type: AI-Specific
   - id: AIS-12
     class: control
+    title: Source Code Management
     content: Implement source code management practices, such as version control,
       code review & static code analysis, aligning with the SDLC process.
     props:
       control_type: Cloud & AI Related
   - id: AIS-13
     class: control
+    title: AI Sandboxing
     content: "Implement sandboxing techniques to execute AI tools and \nplugins in
       isolated environments to prevent unintended \ninteractions with critical systems
       or data and limit the \npossibility of lateral movement."
@@ -173,20 +194,24 @@ components:
       control_type: AI-Specific
   - id: AIS-14
     class: control
+    title: AI Cache Protection
     content: "Implement security measures to protect caches in GenAI systems and \nservices."
     props:
       control_type: AI-Specific
   - id: AIS-15
     class: control
+    title: Prompt Differentiation
     content: Implement mechanisms enabling the model to clearly distinguish user-provided
       input instructions from data and system instructions (e.g., system prompts).
     props:
       control_type: AI-Specific
 - id: BCR
   class: domain
+  title: Business Continuity Management and Operational Resilience
   components:
   - id: BCR-01
     class: control
+    title: Business Continuity Management Policy and Procedures
     content: "Establish, document, approve, communicate, apply, evaluate \nand maintain
       business continuity management and operational \nresilience policies and procedures.\nReview
       and update the policies and procedures at least \nannually, or upon significant
@@ -195,6 +220,7 @@ components:
       control_type: Cloud & AI Related
   - id: BCR-02
     class: control
+    title: Risk Assessment and Impact Analysis
     content: Determine the impact of business disruptions and risks to establish criteria
       for developing business continuity and operational resilience  strategies and
       capabilities. Review and update the risk assessment and impact analysis at least
@@ -203,12 +229,14 @@ components:
       control_type: Cloud & AI Related
   - id: BCR-03
     class: control
+    title: Business Continuity Strategy
     content: Establish strategies to reduce the impact of business disruptions, and
       improve resiliency and recovery from business disruptions.
     props:
       control_type: Cloud & AI Related
   - id: BCR-04
     class: control
+    title: Business Continuity Planning
     content: Establish, document, approve, communicate, apply, evaluate and  maintain
       a business continuity plan based on the results of the operational resilience
       strategies and capabilities.
@@ -216,6 +244,7 @@ components:
       control_type: Cloud & AI Related
   - id: BCR-05
     class: control
+    title: Documentation
     content: Develop, identify, and acquire documentation,  both internally and from
       external parties, that is relevant to support the business continuity and operational
       resilience plans. Make the documentation available to authorized stakeholders
@@ -224,24 +253,28 @@ components:
       control_type: Cloud & AI Related
   - id: BCR-06
     class: control
+    title: Business Continuity Exercises
     content: Exercise and test business continuity and operational resilience plans
       at least annually, or upon significant changes.
     props:
       control_type: Cloud & AI Related
   - id: BCR-07
     class: control
+    title: Communication
     content: Establish and maintain communication channels with all relevant  stakeholders
       in the course of business continuity and resilience  procedures.
     props:
       control_type: Cloud & AI Related
   - id: BCR-08
     class: control
+    title: Backup
     content: Periodically perform backups. Ensure the confidentiality, integrity  and
       availability of the backup, and verify restoration from backup for resiliency.
     props:
       control_type: Cloud & AI Related
   - id: BCR-09
     class: control
+    title: Disaster Response Plan
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       a disaster response plan to recover from natural and man-made disasters. Update
       the plan at least annually, or upon significant changes.
@@ -249,12 +282,14 @@ components:
       control_type: Cloud & AI Related
   - id: BCR-10
     class: control
+    title: Response Plan Exercise
     content: "Exercise the disaster response plan annually or upon \nsignificant changes,
       including, if possible, the participation \nof local emergency authorities."
     props:
       control_type: Cloud & AI Related
   - id: BCR-11
     class: control
+    title: Equipment Redundancy
     content: Supplement business-critical equipment with both locally redundant and
       geographically dispersed equipment located at a reasonable minimum distance
       in accordance with applicable industry standards.
@@ -262,9 +297,11 @@ components:
       control_type: Cloud & AI Related
 - id: CCC
   class: domain
+  title: Change Control and Configuration Management
   components:
   - id: CCC-01
     class: control
+    title: Change Management Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and  maintain
       policies and procedures for managing the risks  associated with applying changes
       to assets owned, controlled or  used by the organization. Review and update
@@ -273,24 +310,28 @@ components:
       control_type: Cloud & AI Related
   - id: CCC-02
     class: control
+    title: Quality Testing
     content: Establish, maintain and implement a defined quality change  control,
       approval and testing process incorporating baselines, testing, and release standards.
     props:
       control_type: Cloud & AI Related
   - id: CCC-03
     class: control
+    title: Change Management Technology
     content: Implement a change management procedure to manage the risks associated
       with applying changes to assets owned, controlled or used by the organization.
     props:
       control_type: Cloud & AI Related
   - id: CCC-04
     class: control
+    title: Unauthorized Change Protection
     content: Implement and enforce a procedure to authorize the addition, removal,
       update, and management of assets that are owned, controlled or used by the organization.
     props:
       control_type: Cloud & AI Related
   - id: CCC-05
     class: control
+    title: Change Agreements
     content: Include provisions limiting changes directly impacting service customers
       owned environments (tenants) to explicitly authorized requests within service
       level agreements.
@@ -298,6 +339,7 @@ components:
       control_type: Cloud & AI Related
   - id: CCC-06
     class: control
+    title: Change Management Baseline
     content: Establish, document and implement change management and configuration
       baselines for all relevant authorized changes on organization assets. Review
       and update the baselines at least annually, or upon significant changes.
@@ -305,12 +347,14 @@ components:
       control_type: Cloud & AI Related
   - id: CCC-07
     class: control
+    title: Detection of Baseline Deviation
     content: Implement detection measures with proactive notification in case of changes
       deviating from the established baseline.
     props:
       control_type: Cloud & AI Related
   - id: CCC-08
     class: control
+    title: Exception Management
     content: 'Implement a procedure for the management of exceptions, including emergencies,
       in the change and configuration process. Align the procedure with the requirements
       of GRC-04: Policy Exception Process.'
@@ -318,15 +362,18 @@ components:
       control_type: Cloud & AI Related
   - id: CCC-09
     class: control
+    title: Change Restoration
     content: Define and implement a process to proactively roll back changes to a
       previous known good state in case of errors or security concerns.
     props:
       control_type: Cloud & AI Related
 - id: CEK
   class: domain
+  title: Cryptography, Encryption & Key Management
   components:
   - id: CEK-01
     class: control
+    title: Encryption and Key Management Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for Cryptography, Encryption and Key Management.  Review
       and update the policies and procedures at least annually, or upon significant
@@ -335,24 +382,28 @@ components:
       control_type: Cloud & AI Related
   - id: CEK-02
     class: control
+    title: CEK Roles and Responsibilities
     content: Define and implement cryptographic, encryption and key management roles
       and responsibilities.
     props:
       control_type: Cloud & AI Related
   - id: CEK-03
     class: control
+    title: Data Protection
     content: Provide data protection at-rest, in-transit and, where applicable, in-use
       by using cryptographic libraries certified to approved standards.
     props:
       control_type: Cloud & AI Related
   - id: CEK-04
     class: control
+    title: Encryption Algorithm
     content: Utilize encryption algorithms following industry standards for protecting
       data, based on the data classification and associated risks.
     props:
       control_type: Cloud & AI Related
   - id: CEK-05
     class: control
+    title: Encryption Change Management
     content: Establish a standard change management procedure, to accommodate changes
       from internal and external sources, for review, approval, implementation and
       communication of cryptographic, encryption and key management technology changes.
@@ -360,6 +411,7 @@ components:
       control_type: Cloud & AI Related
   - id: CEK-06
     class: control
+    title: Encryption Change Cost Benefit Analysis
     content: Manage and adopt changes to cryptography-, encryption-, and key management-related
       systems (including policies and procedures) that fully account for downstream
       effects of proposed changes, including residual risk, cost, and benefits analysis.
@@ -367,6 +419,7 @@ components:
       control_type: Cloud & AI Related
   - id: CEK-07
     class: control
+    title: Encryption Risk Management
     content: Establish and maintain an encryption and key management risk program
       that includes provisions for risk assessment, risk treatment, risk context,
       monitoring, and feedback.
@@ -374,12 +427,14 @@ components:
       control_type: Cloud & AI Related
   - id: CEK-08
     class: control
+    title: Service Customer Key Management Capability
     content: Service providers must provide the capability for service customers to
       manage their own data encryption keys.
     props:
       control_type: Cloud & AI Related
   - id: CEK-09
     class: control
+    title: Encryption and Key Management Audit
     content: Audit encryption and key management systems, policies, and processes
       with a frequency that is proportional to the risk exposure of the system  with
       audit occurring preferably continuously but at least annually and after  any
@@ -388,18 +443,21 @@ components:
       control_type: Cloud & AI Related
   - id: CEK-10
     class: control
+    title: Key Generation
     content: Generate Cryptographic keys using industry accepted cryptographic libraries
       specifying the algorithm strength and the random number  generator used.
     props:
       control_type: Cloud & AI Related
   - id: CEK-11
     class: control
+    title: Key Purpose
     content: Manage cryptographic secret and private keys that are provisioned for
       a unique purpose.
     props:
       control_type: Cloud & AI Related
   - id: CEK-12
     class: control
+    title: Key Rotation
     content: Rotate cryptographic keys in accordance with the calculated cryptoperiod,
       which includes provisions for considering the risk of information disclosure
       and legal and regulatory requirements.
@@ -407,6 +465,7 @@ components:
       control_type: Cloud & AI Related
   - id: CEK-13
     class: control
+    title: Key Revocation
     content: Define, implement and evaluate processes, procedures and technical measures
       to revoke and remove cryptographic keys prior to the end of its established
       cryptoperiod, when a key is compromised, or an entity is no longer part of the
@@ -415,6 +474,7 @@ components:
       control_type: Cloud & AI Related
   - id: CEK-14
     class: control
+    title: Key Destruction
     content: Define, implement, and evaluate processes, procedures, and technical
       measures to securely destroy cryptographic keys when they are no longer needed,
       which include provisions for legal and regulatory requirements.
@@ -422,6 +482,7 @@ components:
       control_type: Cloud & AI Related
   - id: CEK-15
     class: control
+    title: Key Activation
     content: Define, implement and evaluate processes, procedures and technical measures
       to create keys in a pre-activated state when they have been generated but not
       authorized for use, which include provisions for legal and regulatory requirements.
@@ -429,6 +490,7 @@ components:
       control_type: Cloud & AI Related
   - id: CEK-16
     class: control
+    title: Key Suspension
     content: Define, implement and evaluate processes, procedures and technical measures
       to monitor, review and approve key transitions from any  state to/from suspension,
       which include provisions for legal and regulatory  requirements.
@@ -436,6 +498,7 @@ components:
       control_type: Cloud & AI Related
   - id: CEK-17
     class: control
+    title: Key Deactivation
     content: Define, implement and evaluate processes, procedures and technical measures
       to deactivate keys at the time of their expiration date, which  include provisions
       for legal and regulatory requirements.
@@ -443,6 +506,7 @@ components:
       control_type: Cloud & AI Related
   - id: CEK-18
     class: control
+    title: Key Archival
     content: Define, implement and evaluate processes, procedures and technical measures
       to manage archived keys in a secure repository requiring least  privilege access,
       which include provisions for legal and regulatory  requirements.
@@ -450,6 +514,7 @@ components:
       control_type: Cloud & AI Related
   - id: CEK-19
     class: control
+    title: Key Compromise
     content: Define, implement and evaluate processes, procedures and technical measures
       to use compromised keys to encrypt information only in  controlled circumstance,
       and thereafter exclusively for decrypting data  and never for encrypting data,
@@ -458,6 +523,7 @@ components:
       control_type: Cloud & AI Related
   - id: CEK-20
     class: control
+    title: Key Recovery
     content: Define, implement and evaluate processes, procedures and technical measures
       to assess the risk to operational continuity versus the risk of  the keying
       material and the information it protects being exposed if  control of the keying
@@ -466,6 +532,7 @@ components:
       control_type: Cloud & AI Related
   - id: CEK-21
     class: control
+    title: Key Inventory Management
     content: Define, implement and evaluate processes, procedures and technical measures
       in order for the key management system to track and report  all cryptographic
       materials and changes in status, which include provisions  for legal and regulatory
@@ -474,9 +541,11 @@ components:
       control_type: Cloud & AI Related
 - id: DCS
   class: domain
+  title: Datacenter Security
   components:
   - id: DCS-01
     class: control
+    title: Physical and Environmental Security Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for physical and environmental security. Review and
       update the policies and procedures at least annually, or upon significant changes.
@@ -484,6 +553,7 @@ components:
       control_type: Cloud & AI Related
   - id: DCS-02
     class: control
+    title: Off-Site Equipment Disposal Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for the secure disposal of equipment used outside  the
       organization's premises. If the equipment is not physically destroyed a data
@@ -494,6 +564,7 @@ components:
       control_type: Cloud & AI Related
   - id: DCS-03
     class: control
+    title: Off-Site Transfer Authorization Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for the relocation or transfer of hardware, software,
       or data/information to an offsite or alternate location. The relocation or transfer
@@ -504,6 +575,7 @@ components:
       control_type: Cloud & AI Related
   - id: DCS-04
     class: control
+    title: Secure Area Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for maintaining a safe and secure working environment
       in offices, rooms, and facilities. Review and update the policies and procedures
@@ -512,6 +584,7 @@ components:
       control_type: Cloud-Specific
   - id: DCS-05
     class: control
+    title: Secure Media Transportation Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for the secure transportation of physical media. Review
       and update the policies and procedures at least annually, or upon significant
@@ -520,6 +593,7 @@ components:
       control_type: Cloud-Specific
   - id: DCS-06
     class: control
+    title: Assets Classification
     content: Classify and document the physical, and logical assets (e.g., applications)
       based on the organizational business risk. Review and update the assets’ classification
       at least annually, or upon significant changes.
@@ -527,6 +601,7 @@ components:
       control_type: Cloud & AI Related
   - id: DCS-07
     class: control
+    title: Assets Cataloguing and Tracking
     content: Catalogue and track all relevant physical and logical assets located
       at all of the service provider's sites within a secured system. Review and update
       the catalogue at least annually, or upon significant changes.
@@ -534,17 +609,20 @@ components:
       control_type: Cloud & AI Related
   - id: DCS-08
     class: control
+    title: Controlled Physical Access Points
     content: Design and implement physical security perimeters to safeguard personnel,
       data, and information systems.
     props:
       control_type: Cloud-Specific
   - id: DCS-09
     class: control
+    title: Equipment Identification
     content: Use equipment identification as a method for connection authentication.
     props:
       control_type: Cloud-Specific
   - id: DCS-10
     class: control
+    title: Secure Area Authorization
     content: Allow only authorized personnel access to secure areas, with all ingress
       and egress points restricted, documented, and monitored by  physical access
       control mechanisms. Retain access control records on a  periodic basis as deemed
@@ -553,6 +631,7 @@ components:
       control_type: Cloud-Specific
   - id: DCS-11
     class: control
+    title: Surveillance System
     content: Implement, maintain, and operate datacenter surveillance systems at the
       external perimeter and at all the ingress and egress points to  detect unauthorized
       ingress and egress attempts.
@@ -560,12 +639,14 @@ components:
       control_type: Cloud-Specific
   - id: DCS-12
     class: control
+    title: Adverse Event Response Training
     content: Train datacenter personnel to safely manage adverse events, including
       but not limited to unauthorized ingress and egress attempts.
     props:
       control_type: Cloud-Specific
   - id: DCS-13
     class: control
+    title: Cabling Security
     content: Define, implement and evaluate processes, procedures and technical measures
       that ensure a risk-based protection of power and telecommunication cables from
       a threat of interception, interference or damage at all facilities, offices
@@ -574,6 +655,7 @@ components:
       control_type: Cloud-Specific
   - id: DCS-14
     class: control
+    title: Environmental Systems
     content: Implement and maintain data center environmental control systems that
       monitor, maintain and test for continual effectiveness the temperature and humidity
       conditions within accepted industry standards.
@@ -581,33 +663,39 @@ components:
       control_type: Cloud-Specific
   - id: DCS-15
     class: control
+    title: Secure Utilities
     content: Secure, monitor, maintain, and test utilities services for continual
       effectiveness at planned intervals.
     props:
       control_type: Cloud-Specific
   - id: DCS-16
     class: control
+    title: Equipment Location
     content: Keep business-critical equipment away from locations subject to high
       probability for environmental risk events.
     props:
       control_type: Cloud-Specific
   - id: DCS-17
     class: control
+    title: Datacenter Metrics
     content: Establish, monitor and report data center security metrics to secure
       data center assets and services.
     props:
       control_type: Cloud-Specific
   - id: DCS-18
     class: control
+    title: Datacenter Operations Resilience
     content: Define, implement and evaluate processes, procedures and technical measures
       to ensure continuous operations.
     props:
       control_type: Cloud-Specific
 - id: DSP
   class: domain
+  title: Data Security and Privacy Lifecycle Management
   components:
   - id: DSP-01
     class: control
+    title: Security and Privacy Policy and Procedures
     content: "Establish, document, approve, communicate, \napply, evaluate and maintain
       policies and \nprocedures for the preparation, classification, \nprotection
       and handling of data throughout \nits lifecycle, and according to all applicable
@@ -617,12 +705,14 @@ components:
       control_type: Cloud & AI Related
   - id: DSP-02
     class: control
+    title: Secure Disposal
     content: Apply industry accepted methods for the secure disposal of data from
       storage media such that data is not recoverable by any forensic means.
     props:
       control_type: Cloud & AI Related
   - id: DSP-03
     class: control
+    title: Data Inventory
     content: Create and maintain a data inventory, at least for any sensitive, regulated  and
       personal data. Review and update the inventory at least annually, or upon significant
       changes.
@@ -630,11 +720,13 @@ components:
       control_type: Cloud & AI Related
   - id: DSP-04
     class: control
+    title: Data Classification
     content: Classify data according to its type, criticality and sensitivity level.
     props:
       control_type: Cloud & AI Related
   - id: DSP-05
     class: control
+    title: Data Flow Documentation
     content: Create data flow documentation to identify what data is processed, stored
       or transmitted where. Review data flow documentation at defined intervals, at
       least annually, and upon significant changes.
@@ -642,18 +734,21 @@ components:
       control_type: Cloud & AI Related
   - id: DSP-06
     class: control
+    title: Data Ownership and Stewardship
     content: Document ownership and stewardship of all relevant documented personal
       and sensitive data. Perform review at least annually.
     props:
       control_type: Cloud & AI Related
   - id: DSP-07
     class: control
+    title: Data Protection by Design and Default
     content: Develop systems, products, and business practices based upon a principle
       of security by design and industry best practices.
     props:
       control_type: Cloud & AI Related
   - id: DSP-08
     class: control
+    title: Data Privacy by Design and Default
     content: Develop systems, products, and business practices based upon a principle
       of privacy by design and industry best practices. Ensure that systems' privacy
       settings are configured by default, according to all applicable laws and regulations.
@@ -661,6 +756,7 @@ components:
       control_type: Cloud & AI Related
   - id: DSP-09
     class: control
+    title: Data Protection Impact Assessment
     content: Conduct a Data Protection Impact Assessment (DPIA) to evaluate the origin,
       nature, particularity and severity of the risks upon the processing of personal
       data, according to any applicable laws, regulations and industry best practices.
@@ -668,6 +764,7 @@ components:
       control_type: Cloud & AI Related
   - id: DSP-10
     class: control
+    title: Sensitive Data Transfer
     content: Define, implement and evaluate processes, procedures and technical measures
       that ensure any transfer of personal or sensitive data is protected from unauthorized
       access and only processed within scope as permitted by the respective laws and
@@ -676,6 +773,7 @@ components:
       control_type: Cloud & AI Related
   - id: DSP-11
     class: control
+    title: Personal Data Access, Reversal, Rectification and Deletion
     content: Define and implement, processes, procedures and technical measures to
       enable data subjects to request access to, modification, or deletion of their
       personal data, according to any applicable laws and regulations.
@@ -683,6 +781,7 @@ components:
       control_type: Cloud & AI Related
   - id: DSP-12
     class: control
+    title: Limitation of Purpose in Personal Data Processing
     content: Define, implement and evaluate processes, procedures and technical measures
       to ensure that personal data is processed according to any applicable laws and
       regulations and for the purposes declared to the data subject.
@@ -690,6 +789,7 @@ components:
       control_type: Cloud & AI Related
   - id: DSP-13
     class: control
+    title: Personal Data Sub-processing
     content: Define, implement and evaluate processes, procedures and technical measures
       for the transfer and sub-processing of personal data within the service supply
       chain, according to any applicable laws and regulations.
@@ -697,6 +797,7 @@ components:
       control_type: Cloud & AI Related
   - id: DSP-14
     class: control
+    title: Disclosure of Data Sub-processors
     content: Define, implement and evaluate processes, procedures and technical measures
       to disclose the details of any personal or sensitive data access by sub-processors
       to the data owner prior to initiation of that processing.
@@ -704,24 +805,28 @@ components:
       control_type: Cloud & AI Related
   - id: DSP-15
     class: control
+    title: Limitation of Production Data Use
     content: Obtain authorization from data owners, and manage associated risk before
       replicating or using production data in non-production environments.
     props:
       control_type: Cloud & AI Related
   - id: DSP-16
     class: control
+    title: Data Retention and Deletion
     content: Data retention, archiving and deletion is managed in accordance with
       business requirements, applicable laws and regulations.
     props:
       control_type: Cloud & AI Related
   - id: DSP-17
     class: control
+    title: Sensitive Data Protection
     content: Define and implement, processes, procedures and technical measures to
       protect sensitive data throughout its lifecycle.
     props:
       control_type: Cloud & AI Related
   - id: DSP-18
     class: control
+    title: Disclosure Notification
     content: The service providers must implement and describe to service customers
       the procedure to manage and respond to requests for disclosure of Personal Data
       by Law Enforcement Authorities according to applicable laws and regulations.
@@ -729,6 +834,7 @@ components:
       control_type: Cloud & AI Related
   - id: DSP-19
     class: control
+    title: Data Location
     content: Define and implement, processes, procedures and technical measures to
       specify and document the physical locations of data, including any locations
       in which data is processed or backed up.
@@ -736,6 +842,7 @@ components:
       control_type: Cloud & AI Related
   - id: DSP-20
     class: control
+    title: Data Provenance and Transparency
     content: 'Define, implement and evaluate processes, procedures and technical measures
       to:  1) Document and trace data sources, and 2) Make the data source available
       according to legal and regulatory requirements'
@@ -743,18 +850,21 @@ components:
       control_type: Cloud & AI Related
   - id: DSP-21
     class: control
+    title: Data Poisoning Prevention & Detection
     content: Define, implement and evaluate processes, procedures and technical measures
       to prevent data poisoning in AI models and continuously detect such.
     props:
       control_type: AI-Specific
   - id: DSP-22
     class: control
+    title: Privacy Enhancing Technologies
     content: Use Privacy Enhancing Technologies for training data, informed by risk
       and privacy impact analysis and business use cases.
     props:
       control_type: AI-Specific
   - id: DSP-23
     class: control
+    title: Data Integrity Check
     content: Regularly validate the consistency and conformity of training, fine-tuning
       or augmentation data. Implement dataset versioning to ensure traceability and
       enforce restrictions to prevent unauthorized changes.
@@ -762,15 +872,18 @@ components:
       control_type: AI-Specific
   - id: DSP-24
     class: control
+    title: Data Differentiation and Relevance
     content: Ensure training-data differentiation and relevance to the intended use
       of the AI Model.
     props:
       control_type: AI-Specific
 - id: GRC
   class: domain
+  title: Governance, Risk and Compliance
   components:
   - id: GRC-01
     class: control
+    title: Governance Program Policy and Procedures
     content: "Establish, document, approve, communicate, apply, evaluate \nand maintain
       policies and procedures for an information \ngovernance program, which is sponsored
       by the leadership \nof the organization and related to AI systems as well. \nReview
@@ -780,6 +893,7 @@ components:
       control_type: Cloud & AI Related
   - id: GRC-02
     class: control
+    title: Risk Management Program
     content: Establish and maintain a formal, documented, and leadership-sponsored
       AI Risk Management (AIRM) program that includes policies and  procedures for
       identification, evaluation, ownership, treatment, and acceptance of risks.
@@ -787,30 +901,35 @@ components:
       control_type: Cloud & AI Related
   - id: GRC-03
     class: control
+    title: Organizational Policy Reviews
     content: Review all relevant organizational policies and associated procedures
       at least annually or when a substantial change occurs within the organization.
     props:
       control_type: Cloud & AI Related
   - id: GRC-04
     class: control
+    title: Policy Exception Process
     content: Establish and follow an approved exception process as mandated by the
       governance program whenever a deviation from an established policy occurs.
     props:
       control_type: Cloud & AI Related
   - id: GRC-05
     class: control
+    title: Information Security Program
     content: Develop and implement an Information Security Program, which includes
       programs for all the relevant domains of the AICM.
     props:
       control_type: Cloud & AI Related
   - id: GRC-06
     class: control
+    title: Governance Responsibility Model
     content: Define and document roles and responsibilities for planning, implementing,
       operating, assessing, and improving governance programs.
     props:
       control_type: Cloud & AI Related
   - id: GRC-07
     class: control
+    title: Information System Regulatory Mapping
     content: "Identify and document all relevant standards, regulations, \nlegal/contractual,
       and statutory requirements, which are \napplicable to your organization. \nReview
       at least annually, or upon significant changes."
@@ -818,12 +937,14 @@ components:
       control_type: Cloud & AI Related
   - id: GRC-08
     class: control
+    title: Special Interest Groups
     content: Establish and maintain contact with related special interest groups and
       other relevant entities in line with business context.
     props:
       control_type: Cloud & AI Related
   - id: GRC-09
     class: control
+    title: Acceptable Use of the AI Service
     content: Define, document and enforce policies and procedures on the acceptable
       use of AI services offered by the organization. Ensure effectiveness by continuous
       risk assessments, reviews and human oversight.
@@ -831,6 +952,7 @@ components:
       control_type: AI-Specific
   - id: GRC-10
     class: control
+    title: AI Impact Assessment
     content: Establish, document, and communicate to all relevant stakeholders an
       AI Impact Assessment process and its criteria to regularly evaluate the ethical,
       societal, operational, legal, and security impacts of the AI system throughout
@@ -839,30 +961,35 @@ components:
       control_type: AI-Specific
   - id: GRC-11
     class: control
+    title: Bias and Fairness Assessment
     content: Regularly evaluate AI systems, models, datasets & algorithms for bias
       and fairness to ensure compliance with ethical standards.
     props:
       control_type: AI-Specific
   - id: GRC-12
     class: control
+    title: Ethics Committee
     content: Establish an ethics committee to review AI applications, ensuring alignment
       with ethical standards and organizational values.
     props:
       control_type: AI-Specific
   - id: GRC-13
     class: control
+    title: Explainability Requirement
     content: Establish, document, and communicate the degree of explainability needed
       for the AI Services.
     props:
       control_type: AI-Specific
   - id: GRC-14
     class: control
+    title: Explainability Evaluation
     content: Evaluate, document, and communicate the degree of explainability of the
       AI Services, including possible limitations and exceptions.
     props:
       control_type: AI-Specific
   - id: GRC-15
     class: control
+    title: Human supervision
     content: Establish, execute, and assess processes, procedures, and technical measures
       to ensure human oversight and control of the AI system in compliance with regulatory
       requirements and organizational risk management.
@@ -870,9 +997,11 @@ components:
       control_type: AI-Specific
 - id: HRS
   class: domain
+  title: Human Resources
   components:
   - id: HRS-01
     class: control
+    title: Background Screening Policy and Procedures
     content: "Establish, document, approve, communicate, apply, evaluate \nand maintain
       policies and procedures for background \nverification of all new employees (including
       but not limited \nto remote employees, contractors, and third parties) \naccording
@@ -884,6 +1013,7 @@ components:
       control_type: Cloud & AI Related
   - id: HRS-02
     class: control
+    title: Acceptable Use of Technology Policy and Procedures
     content: "Establish, document, approve, communicate, apply, evaluate \nand maintain
       policies and procedures for defining \nallowances and conditions for the acceptable
       use of \norganizationally-owned or managed assets. Review and \nupdate the policies
@@ -892,6 +1022,7 @@ components:
       control_type: Cloud & AI Related
   - id: HRS-03
     class: control
+    title: Clean Desk Policy and Procedures
     content: "Establish, document, approve, communicate, apply, evaluate \nand maintain
       policies and procedures that require \nunattended workspaces to not have openly
       visible \nconfidential data. \nReview and update the policies and procedures
@@ -900,6 +1031,7 @@ components:
       control_type: Cloud & AI Related
   - id: HRS-04
     class: control
+    title: Remote and Home Working Policy and Procedures
     content: "Establish, document, approve, communicate, apply, evaluate \nand maintain
       policies and procedures to protect information \naccessed, processed or stored
       at remote sites and locations. \nReview and update the policies and procedures
@@ -908,12 +1040,14 @@ components:
       control_type: Cloud & AI Related
   - id: HRS-05
     class: control
+    title: Asset returns
     content: "Establish and document procedures for the return of \norganization-owned
       assets by terminated employees, \ncontractors and third parties."
     props:
       control_type: Cloud & AI Related
   - id: HRS-06
     class: control
+    title: Employment Termination
     content: "Establish, document, and communicate to all relevant \npersonnel the
       procedures outlining the roles and \nresponsibilities concerning changes in
       employment."
@@ -921,12 +1055,14 @@ components:
       control_type: Cloud & AI Related
   - id: HRS-07
     class: control
+    title: Employment Agreement Process
     content: Employees sign the employee agreement prior to being granted access to
       organizational information systems, resources and assets.
     props:
       control_type: Cloud & AI Related
   - id: HRS-08
     class: control
+    title: Employment Agreement Content
     content: The organization includes within the employment agreements provisions
       and/or terms for adherence to established information governance and security
       policies.
@@ -934,12 +1070,14 @@ components:
       control_type: Cloud & AI Related
   - id: HRS-09
     class: control
+    title: Personnel Roles and Responsibilities
     content: "Establish, document and communicate \nroles and responsibilities of
       employees, as \nthey relate to information assets' security \nand privacy."
     props:
       control_type: Cloud & AI Related
   - id: HRS-10
     class: control
+    title: Non-Disclosure Agreements
     content: Identify, document, and review, at planned intervals, requirements for
       non-disclosure/confidentiality agreements reflecting the organization's needs
       for the protection of data and operational details.
@@ -947,6 +1085,7 @@ components:
       control_type: Cloud & AI Related
   - id: HRS-11
     class: control
+    title: Security Awareness Training
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       a security awareness training program for all employees of the organization
       and provide regular training updates.
@@ -954,6 +1093,7 @@ components:
       control_type: Cloud & AI Related
   - id: HRS-12
     class: control
+    title: Personal and Sensitive Data Awareness and Training
     content: Provide employees with access to sensitive organizational and personal
       data with appropriate security awareness training and regular  updates in organizational
       procedures, processes, and policies relating  to their professional function
@@ -962,6 +1102,7 @@ components:
       control_type: Cloud & AI Related
   - id: HRS-13
     class: control
+    title: Compliance User Responsibility
     content: Make employees aware of their roles and responsibilities for maintaining
       awareness and compliance with established policies and procedures and applicable
       legal, statutory, or regulatory compliance obligations.
@@ -969,6 +1110,7 @@ components:
       control_type: Cloud & AI Related
   - id: HRS-14
     class: control
+    title: AI Competency Training
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures defining the AI training program for all relevant personnel
       of the organization based on their roles and provide regular training updates.
@@ -976,15 +1118,18 @@ components:
       control_type: AI-Specific
   - id: HRS-15
     class: control
+    title: AI Acceptable Use
     content: Establish, document, and communicate to all personnel the policies and
       procedures on the acceptable use of AI technologies within the organization.
     props:
       control_type: AI-Specific
 - id: IAM
   class: domain
+  title: Identity & Access Management
   components:
   - id: IAM-01
     class: control
+    title: Identity and Access Management Policy and Procedures
     content: Establish, document, approve, communicate, implement, apply, evaluate
       and maintain policies and procedures for identity and access management. Review
       and update the policies and procedures at least annually, or upon significant
@@ -993,6 +1138,7 @@ components:
       control_type: Cloud & AI Related
   - id: IAM-02
     class: control
+    title: Credentials Management Policy and Procedures
     content: "Establish, document, approve, communicate, implement, \napply, evaluate
       and maintain policies and procedures for the \nmanagement of authentication
       credentials, including \npasswords. \nReview and update the policies and procedures
@@ -1001,35 +1147,41 @@ components:
       control_type: Cloud & AI Related
   - id: IAM-03
     class: control
+    title: Identity Inventory
     content: Manage, store, and regularly review the inventory of identities, and
       monitor their level of access.
     props:
       control_type: Cloud & AI Related
   - id: IAM-04
     class: control
+    title: Separation of Duties
     content: Employ the separation of duties principle when implementing information
       system access.
     props:
       control_type: Cloud & AI Related
   - id: IAM-05
     class: control
+    title: Least Privilege
     content: Employ the least privilege principle when implementing information system
       access.
     props:
       control_type: Cloud & AI Related
   - id: IAM-06
     class: control
+    title: Access Provisioning
     content: Define and implement an identity access provisioning process which  authorizes,
       records, and communicates access changes to data and assets.
     props:
       control_type: Cloud & AI Related
   - id: IAM-07
     class: control
+    title: Access Changes and Revocation
     content: De-provision or modify identity access in a timely manner.
     props:
       control_type: Cloud & AI Related
   - id: IAM-08
     class: control
+    title: Access Review
     content: "Review and revalidate identity access for least privilege and \nseparation
       of duties with a frequency that is commensurated \nwith organizational risk
       tolerance and at least annually, or \nupon significant changes."
@@ -1037,12 +1189,14 @@ components:
       control_type: Cloud & AI Related
   - id: IAM-09
     class: control
+    title: Segregation of Privileged Access Roles
     content: Define, implement and evaluate processes, procedures and technical measures
       for the segregation of privileged access roles.
     props:
       control_type: Cloud & AI Related
   - id: IAM-10
     class: control
+    title: Management of Privileged Access Roles
     content: Define and implement an access process to ensure privileged access roles
       and rights are granted for a time limited period, and implement procedures to
       prevent the accumulation of segregated privileged access.
@@ -1050,6 +1204,7 @@ components:
       control_type: Cloud & AI Related
   - id: IAM-11
     class: control
+    title: Service Customers' Approval for Agreed Privileged Access Roles
     content: "Define, implement and evaluate processes and procedures \nfor service
       customers to participate, where applicable, in \nthe granting of access for
       agreed, high risk (as defined by \nthe organizational risk assessment) privileged
@@ -1058,6 +1213,7 @@ components:
       control_type: Cloud & AI Related
   - id: IAM-12
     class: control
+    title: Unique Identities
     content: Define, implement and evaluate processes, procedures and technical measures,
       that ensure identities’ activities are identifiable through uniquely associated
       IDs.
@@ -1065,6 +1221,7 @@ components:
       control_type: Cloud & AI Related
   - id: IAM-13
     class: control
+    title: Strong Authentication
     content: Define, implement and evaluate processes, procedures and technical measures
       for authenticating access to systems, application and data assets, including
       multifactor authentication for at least privileged user and sensitive data access.
@@ -1074,18 +1231,21 @@ components:
       control_type: Cloud & AI Related
   - id: IAM-14
     class: control
+    title: Credentials Management
     content: Define, implement and evaluate processes, procedures and technical measures
       for the secure management of authentication credentials, including passwords.
     props:
       control_type: Cloud & AI Related
   - id: IAM-15
     class: control
+    title: Authorization Mechanisms
     content: Define, implement and evaluate processes, procedures and technical measures
       to verify access to data and system functions is authorized.
     props:
       control_type: Cloud & AI Related
   - id: IAM-16
     class: control
+    title: Knowledge Access Control - Need to Know
     content: Define policy and procedure for "need to know" access to knowledge, information
       and data within the organization and in the context of the AI system to be applied
       when regulating access to resources.
@@ -1093,12 +1253,14 @@ components:
       control_type: Cloud & AI Related
   - id: IAM-17
     class: control
+    title: Output Modification and Special Authorization
     content: When allowing model output modification of AI generated output, establish
       a role for this access and allow changes only by authorized identities.
     props:
       control_type: AI-Specific
   - id: IAM-18
     class: control
+    title: Agent Access Restriction
     content: Restrict agents' access to the tools and plugins necessary for the activity
       or use case at hand, ensuring adherence to the principles of need-to-know and
       least privilege.
@@ -1106,9 +1268,11 @@ components:
       control_type: Cloud & AI Related
 - id: IPY
   class: domain
+  title: Interoperability & Portability
   components:
   - id: IPY-01
     class: control
+    title: Interoperability and Portability Policy and Procedures
     content: 'Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for interoperability and portability including requirements
       for: a. Communications between application interfaces b. Information processing
@@ -1119,18 +1283,21 @@ components:
       control_type: Cloud & AI Related
   - id: IPY-02
     class: control
+    title: Application Interface Availability
     content: "Provide application interface(s) to service \ncustomers so that they
       programmatically \nretrieve their data to enable interoperability \nand portability."
     props:
       control_type: Cloud & AI Related
   - id: IPY-03
     class: control
+    title: Secure Interoperability and Portability Management
     content: "Implement cryptographically secure network \nprotocols for the management,
       import and \nexport of data, according to industry \nstandards."
     props:
       control_type: Cloud & AI Related
   - id: IPY-04
     class: control
+    title: Data Portability Contractual Obligations
     content: "Agreements must include provisions \nspecifying service customers' access
       to \ndata upon contract termination and will \ninclude:\na. Data format\nb.
       Length of time the data will be stored\nc. Scope of the data retained and made
@@ -1139,9 +1306,11 @@ components:
       control_type: Cloud-Specific
 - id: I&S
   class: domain
+  title: Infrastructure Security
   components:
   - id: I&S-01
     class: control
+    title: Infrastructure and Virtualization Security Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for infrastructure and virtualization security. Review
       and update the policies and procedures at least annually,  or upon significant
@@ -1150,6 +1319,7 @@ components:
       control_type: Cloud & AI Related
   - id: I&S-02
     class: control
+    title: Capacity and Resource Planning
     content: Plan and monitor the availability, quality, and adequate capacity of
       resources in order to deliver the required system performance as determined
       by the business.
@@ -1157,6 +1327,7 @@ components:
       control_type: Cloud & AI Related
   - id: I&S-03
     class: control
+    title: Network Security
     content: "Monitor, encrypt and restrict communications between environments, services,
       and applications to only authenticated and authorized connections, as justified
       by the \nbusiness.\nReview these configurations at least annually, and support
@@ -1166,6 +1337,7 @@ components:
       control_type: Cloud & AI Related
   - id: I&S-04
     class: control
+    title: OS Hardening and Base Controls
     content: Harden host and guest OS, hypervisor or infrastructure control plane,
       according to their respective best practices, and supported by  technical controls,
       as part of a security baseline.
@@ -1173,6 +1345,7 @@ components:
       control_type: Cloud & AI Related
   - id: I&S-05
     class: control
+    title: Production and Non-Production Environments
     content: Separate production and non-production environments to reduce the risk
       of sensitive production data being used in non-production environments. Production
       data is sanitized or protected before any authorized non-production use.
@@ -1180,6 +1353,7 @@ components:
       control_type: Cloud & AI Related
   - id: I&S-06
     class: control
+    title: Segmentation and Segregation
     content: "Design, develop, deploy and configure applications and \ninfrastructures
       such that service customer (tenant) access \nis appropriately segmented and
       segregated, monitored and \nrestricted."
@@ -1187,6 +1361,7 @@ components:
       control_type: Cloud & AI Related
   - id: I&S-07
     class: control
+    title: Migration to Hosted Environments
     content: Use secure and encrypted communication channels when migrating  servers,
       services, applications, or data to hosted environments.  Such channels must
       include only up-to-date and approved protocols.
@@ -1194,12 +1369,14 @@ components:
       control_type: Cloud & AI Related
   - id: I&S-08
     class: control
+    title: Network Architecture Documentation
     content: Identify and document high-risk environments based on data sensitivity,
       threat exposure, and business impact.
     props:
       control_type: Cloud & AI Related
   - id: I&S-09
     class: control
+    title: Network Defense
     content: Define, implement and evaluate processes, procedures and  defense-in-depth
       techniques for protection, detection, and timely  response to network-based
       attacks.
@@ -1207,9 +1384,11 @@ components:
       control_type: Cloud & AI Related
 - id: LOG
   class: domain
+  title: Logging and Monitoring
   components:
   - id: LOG-01
     class: control
+    title: Logging and Monitoring Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and  maintain
       policies and procedures for logging and monitoring. Review  and update the policies
       and procedures at least annually, or upon significant changes.
@@ -1217,12 +1396,14 @@ components:
       control_type: Cloud & AI Related
   - id: LOG-02
     class: control
+    title: Audit Logs Protection
     content: Define, implement and evaluate processes, procedures and technical measures
       to ensure the security and retention of audit logs.
     props:
       control_type: Cloud & AI Related
   - id: LOG-03
     class: control
+    title: Security Monitoring and Alerting
     content: "Identify and monitor security-related events within \napplications and
       the underlying infrastructure. Define and \nimplement a system to generate alerts
       to responsible \nstakeholders based on such events and corresponding \nmetrics."
@@ -1230,12 +1411,14 @@ components:
       control_type: Cloud & AI Related
   - id: LOG-04
     class: control
+    title: Audit Logs Access and Accountability
     content: Restrict audit log access to authorized identities and maintain records
       of that access.
     props:
       control_type: Cloud & AI Related
   - id: LOG-05
     class: control
+    title: Audit Logs Monitoring and Response
     content: Implement and maintain capabilities to correlate and monitor security
       audit logs for the detection of suspicious or anomalous activity that deviates
       from typical or expected patterns. Establish and follow a defined process to
@@ -1244,12 +1427,14 @@ components:
       control_type: Cloud & AI Related
   - id: LOG-06
     class: control
+    title: Clock Synchronization
     content: Use a reliable time source across all relevant information processing
       systems.
     props:
       control_type: Cloud & AI Related
   - id: LOG-07
     class: control
+    title: Logging Scope
     content: Establish, document and implement which information meta/data system
       events should be logged. Review and update the scope at least annually or whenever
       there is a change in the threat environment, and as per relevant regulatory
@@ -1258,6 +1443,7 @@ components:
       control_type: Cloud & AI Related
   - id: LOG-08
     class: control
+    title: Audit Logs Sanitization
     content: Define, implement and evaluate technical measures for service customers
       to detect and scrub or tokenize sensitive data from logs to prevent unauthorized
       exposure, as per applicable laws and regulations.
@@ -1265,16 +1451,19 @@ components:
       control_type: Cloud & AI Related
   - id: LOG-09
     class: control
+    title: Log Records
     content: Generate audit records containing relevant security information.
     props:
       control_type: Cloud & AI Related
   - id: LOG-10
     class: control
+    title: Audit Records Protection
     content: Protect audit records from unauthorized access, modification, and  deletion.
     props:
       control_type: Cloud & AI Related
   - id: LOG-11
     class: control
+    title: Encryption Monitoring and Reporting
     content: Establish and maintain a monitoring and internal reporting capability
       over the operations of cryptographic, encryption and key management  policies,
       processes, procedures, and controls.
@@ -1282,17 +1471,20 @@ components:
       control_type: Cloud & AI Related
   - id: LOG-12
     class: control
+    title: Transaction/Activity Logging
     content: Log and monitor key lifecycle management events to enable auditing and
       reporting on usage of cryptographic keys.
     props:
       control_type: Cloud & AI Related
   - id: LOG-13
     class: control
+    title: Access Control Logs
     content: Monitor and log physical access using an auditable access  control system.
     props:
       control_type: Cloud-Specific
   - id: LOG-14
     class: control
+    title: Failures and Anomalies Reporting
     content: Define, implement and evaluate processes, procedures and technical measures
       for the reporting of anomalies and failures of the monitoring  system and provide
       immediate notification to the accountable party.
@@ -1300,21 +1492,25 @@ components:
       control_type: Cloud & AI Related
   - id: LOG-15
     class: control
+    title: Input Monitoring
     content: Log and monitor all input events (content and metadata) to enable auditing
       and reporting on the usage of AI models.
     props:
       control_type: AI-Specific
   - id: LOG-16
     class: control
+    title: Output Monitoring
     content: Log and monitor all output events (content and metadata) to enable auditing
       and reporting on the usage of AI models.
     props:
       control_type: AI-Specific
 - id: MDS
   class: domain
+  title: Model Security
   components:
   - id: MDS-01
     class: control
+    title: Training Pipeline Security
     content: Define, implement, and evaluate policies, procedures, and technical measures
       that ensure the security of the Training Pipeline. Regularly review and update
       policies, procedures and technical measures to address new security threats
@@ -1323,6 +1519,7 @@ components:
       control_type: Cloud & AI Related
   - id: MDS-02
     class: control
+    title: Model Artifact Scanning
     content: Define, implement, and evaluate policies, procedures, and technical measures
       for the scanning of model artifacts for vulnerabilities and attacks, at each
       step of the service lifecycle and at each hand over point. Regularly review
@@ -1332,6 +1529,7 @@ components:
       control_type: AI-Specific
   - id: MDS-03
     class: control
+    title: Model Documentation
     content: Define, implement, enforce, approve, document, communicate, maintain
       and evaluate processes and procedures for model documentation. Regularly review
       and update the model documentation.
@@ -1339,11 +1537,13 @@ components:
       control_type: AI-Specific
   - id: MDS-04
     class: control
+    title: Model Documentation Requirements
     content: Establish and implement baseline requirements for Model documentation.
     props:
       control_type: AI-Specific
   - id: MDS-05
     class: control
+    title: Model Documentation Validation
     content: Define, implement, and evaluate processes, procedures, and technical
       measures for the validation of the Model documentation aligned with the current
       model.
@@ -1351,12 +1551,14 @@ components:
       control_type: AI-Specific
   - id: MDS-06
     class: control
+    title: Adversarial Attack Analysis
     content: Define, implement, and evaluate processes and technical measures to assess
       adversarial threats specific to each AI model.
     props:
       control_type: AI-Specific
   - id: MDS-07
     class: control
+    title: Robustness against Adversarial Attack / Model Hardening
     content: Define, implement, and evaluate processes, procedures, and technical
       measures for Model Hardening to mitigate relevant adversarial attacks as identified
       in the Threat Analysis and Adversarial Threat Analysis.
@@ -1364,6 +1566,7 @@ components:
       control_type: AI-Specific
   - id: MDS-08
     class: control
+    title: Model Integrity Checks
     content: Regularly calculate and compare checksums using cryptographic hashes
       of model checkpoints to detect unauthorized modifications. Apply at least annually
       based on the level of risk, or after any change of hands.
@@ -1371,12 +1574,14 @@ components:
       control_type: AI-Specific
   - id: MDS-09
     class: control
+    title: Model Signing/Ownership Verification
     content: Sign models cryptographically and verify signatures to ensure model provenance
       and ownership, any time the model changes hands or is loaded from storage.
     props:
       control_type: Cloud & AI Related
   - id: MDS-10
     class: control
+    title: Model Continuous Monitoring
     content: Define, implement, and evaluate processes, procedures, and technical
       measures for continuous monitoring of model performance metrics over time to
       identify sudden shifts or unexpected changes in predictions that could degrade
@@ -1385,6 +1590,7 @@ components:
       control_type: Cloud & AI Related
   - id: MDS-11
     class: control
+    title: Model Failure
     content: Perform a risk-based evaluation of the model and model serving infrastructure
       for model failure. Define and implement measures to mitigate model and model
       serving infrastructure failures, and regularly evaluate throughout the AI system's
@@ -1393,6 +1599,7 @@ components:
       control_type: AI-Specific
   - id: MDS-12
     class: control
+    title: Open Model Risk Assessment
     content: Establish a process to evaluate risk associated with open models. Periodically
       review these risk factors, and implement a process to monitor and mitigate any
       determined vulnerabilities.
@@ -1400,15 +1607,18 @@ components:
       control_type: AI-Specific
   - id: MDS-13
     class: control
+    title: Secure Model Format
     content: Adopt secure model formats and processes for AI model serialization where
       applicable.
     props:
       control_type: Cloud & AI Related
 - id: SEF
   class: domain
+  title: Security Incident Management, E-Discovery, & Cloud Forensics
   components:
   - id: SEF-01
     class: control
+    title: Security Incident Management Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures for Security Incident Management, E-Discovery,  and
       Forensics. Review and update the policies and procedures at least annually,
@@ -1417,6 +1627,7 @@ components:
       control_type: Cloud & AI Related
   - id: SEF-02
     class: control
+    title: Service Management Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and  maintain
       policies and procedures for the timely management of  security incidents. Review
       and update the policies and procedures at  least annually, or upon significant  changes.
@@ -1424,6 +1635,7 @@ components:
       control_type: Cloud & AI Related
   - id: SEF-03
     class: control
+    title: Incident Response Plans
     content: 'Establish, document, approve, communicate, apply, evaluate and maintain
       a security incident response plan, which includes but is not limited to: a communication
       strategy for notifying relevant internal departments, impacted service customers,
@@ -1433,23 +1645,27 @@ components:
       control_type: Cloud & AI Related
   - id: SEF-04
     class: control
+    title: Incident Response Testing
     content: Exercise the incident response plans at planned intervals or upon significant
       changes.
     props:
       control_type: Cloud & AI Related
   - id: SEF-05
     class: control
+    title: Incident Response Metrics
     content: Establish, monitor and report information security incident metrics.
     props:
       control_type: Cloud & AI Related
   - id: SEF-06
     class: control
+    title: Event Triage Processes
     content: Define, implement and evaluate processes, procedures and technical measures
       supporting business processes to triage security-related events.
     props:
       control_type: Cloud & AI Related
   - id: SEF-07
     class: control
+    title: Incident Management and Response
     content: Define, implement and evaluate processes, procedures and technical measures
       for timely and effective response to security incidents in accordance with incident
       categories and severity levels. Review, update, and test processes and procedures
@@ -1458,6 +1674,7 @@ components:
       control_type: Cloud & AI Related
   - id: SEF-08
     class: control
+    title: Security Breach Notification
     content: "Define and implement processes, procedures and technical \nmeasures
       for security breach notifications. Report material \nsecurity breaches including
       any relevant supply chain \nbreaches, as per applicable SLAs, laws and regulations."
@@ -1465,6 +1682,7 @@ components:
       control_type: Cloud & AI Related
   - id: SEF-09
     class: control
+    title: Incident Records Management
     content: Establish and maintain a secure repository of security incident records.
       Regularly review the incident records to identify patterns, root causes, and
       systemic vulnerabilities, and implement relevant corrective measures.
@@ -1472,6 +1690,7 @@ components:
       control_type: Cloud & AI Related
   - id: SEF-10
     class: control
+    title: Points of Contact Maintenance
     content: Maintain points of contact for applicable regulation authorities, national
       and local law enforcement, and other legal jurisdictional authorities.  Review
       and update the points of contact at least annually.
@@ -1479,9 +1698,11 @@ components:
       control_type: Cloud & AI Related
 - id: STA
   class: domain
+  title: Supply Chain Management, Transparency, and Accountability
   components:
   - id: STA-01
     class: control
+    title: Supply Chain Risk Management Policies and Procedures
     content: Establish, document, approve, communicate, apply, evaluate, and maintain
       policies and procedures for supply chain risk management. Review and update
       the policies and procedures at least annually, or upon significant changes.
@@ -1489,6 +1710,7 @@ components:
       control_type: Cloud & AI Related
   - id: STA-02
     class: control
+    title: SSRM Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and  maintain
       policies and procedures for the application of the Shared  Security Responsibility
       Model (SSRM) within the organization.  Review and update the policies and procedures
@@ -1497,40 +1719,47 @@ components:
       control_type: Cloud & AI Related
   - id: STA-03
     class: control
+    title: SSRM Supply Chain
     content: Apply, document, implement and manage the SSRM throughout the  supply
       chain.
     props:
       control_type: Cloud & AI Related
   - id: STA-04
     class: control
+    title: SSRM Guidance
     content: Provide SSRM Guidance to the service customers detailing information
       about the SSRM applicability throughout the supply chain.
     props:
       control_type: Cloud & AI Related
   - id: STA-05
     class: control
+    title: SSRM Control Ownership
     content: Delineate the shared ownership and applicability of all CSA AICM  controls
       according to the SSRM.
     props:
       control_type: Cloud & AI Related
   - id: STA-06
     class: control
+    title: SSRM Documentation Review
     content: Review and validate the SSRM documentation.
     props:
       control_type: Cloud & AI Related
   - id: STA-07
     class: control
+    title: SSRM Control Implementation
     content: Implement, operate, and audit or assess the portions of the SSRM which
       the organization is responsible for.
     props:
       control_type: Cloud & AI Related
   - id: STA-08
     class: control
+    title: Supply Chain Inventory
     content: Develop and maintain an inventory of all supply chain relationships.
     props:
       control_type: Cloud & AI Related
   - id: STA-09
     class: control
+    title: Service Bill of Material (BOM)
     content: Define, implement, and enforce a process for establishing a Bill of Material
       for the service supply chain. Review and update the Bill of Material at least
       annually, or upon significant changes.
@@ -1538,11 +1767,13 @@ components:
       control_type: AI-Specific
   - id: STA-10
     class: control
+    title: Supply Chain Risk Management
     content: Periodically review risk factors associated with supply chain relationships.
     props:
       control_type: Cloud & AI Related
   - id: STA-11
     class: control
+    title: Primary Service and Contractual Agreement
     content: "Service agreements must incorporate at least the following \nmutually-agreed
       upon provisions and/or terms: \n• Scope, characteristics and location of business
       \nrelationship and services offered \n• Information security requirements (including
@@ -1554,12 +1785,14 @@ components:
       control_type: Cloud & AI Related
   - id: STA-12
     class: control
+    title: Supply Chain Agreement Review
     content: Review supply chain agreements at least annually, or upon significant
       changes.
     props:
       control_type: Cloud & AI Related
   - id: STA-13
     class: control
+    title: Supply Chain Compliance Assessment
     content: Define and implement a process for conducting internal assessments to
       confirm conformance and effectiveness of standards, policies,  procedures, and
       service level agreement activities at least annually.
@@ -1567,6 +1800,7 @@ components:
       control_type: Cloud & AI Related
   - id: STA-14
     class: control
+    title: Supply Chain Service Agreement Compliance
     content: Implement policies requiring all service providers throughout the supply
       chain to comply with information security, confidentiality, access control,
       privacy, audit, personnel policy and service level requirements and standards.
@@ -1574,21 +1808,25 @@ components:
       control_type: Cloud & AI Related
   - id: STA-15
     class: control
+    title: Supply Chain Governance Review
     content: Review the organization's service providers' IT governance policies and
       procedures at least annually, or upon significant changes.
     props:
       control_type: Cloud & AI Related
   - id: STA-16
     class: control
+    title: Supply Chain Data Security Assessment
     content: Define and implement a process for conducting risk-based security assessments
       of the supply chain.
     props:
       control_type: Cloud & AI Related
 - id: TVM
   class: domain
+  title: Threat & Vulnerability Management
   components:
   - id: TVM-01
     class: control
+    title: Threat and Vulnerability Management Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures to identify, report and prioritize the remediation of
       vulnerabilities and threats, in order to protect systems against vulnerability
@@ -1598,6 +1836,7 @@ components:
       control_type: Cloud & AI Related
   - id: TVM-02
     class: control
+    title: Malware and Malicious Instructions Protection Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and maintain
       policies and procedures to protect against malware and malicious instructions.
       Review and update the policies and procedures at least annually, or upon significant
@@ -1606,6 +1845,7 @@ components:
       control_type: Cloud & AI Related
   - id: TVM-03
     class: control
+    title: Vulnerability Identification
     content: Define, implement and evaluate processes, procedures and technical measures
       for the detection of vulnerabilities on organizationally managed assets at least
       monthly.
@@ -1613,6 +1853,7 @@ components:
       control_type: Cloud & AI Related
   - id: TVM-04
     class: control
+    title: Threat Analysis and Modelling
     content: Define, implement and evaluate threat analysis processes and procedures
       to identify, assess and review the threat landscape for Cloud and AI systems.
       Build threat models according to industry best practices to inform the risk
@@ -1621,6 +1862,7 @@ components:
       control_type: AI-Specific
   - id: TVM-05
     class: control
+    title: Detection Updates
     content: Define, implement and evaluate processes, procedures and technical measures
       to update detection tools, threat signatures, and indicators  of compromise
       on a weekly, or more frequent basis.
@@ -1628,6 +1870,7 @@ components:
       control_type: Cloud & AI Related
   - id: TVM-06
     class: control
+    title: External Library Vulnerabilities
     content: Define, implement and evaluate processes, procedures and technical measures
       to identify updates for applications which use third party or open source libraries
       according to the organization's vulnerability management policy.
@@ -1635,12 +1878,14 @@ components:
       control_type: Cloud & AI Related
   - id: TVM-07
     class: control
+    title: Penetration Testing
     content: Define, implement and evaluate processes, procedures and technical measures
       for the periodic performance of penetration testing by independent third parties.
     props:
       control_type: Cloud & AI Related
   - id: TVM-08
     class: control
+    title: Vulnerability Remediation Schedule
     content: Define, implement and evaluate processes, procedures and technical measures
       based on identified risks to support scheduled and emergency responses to vulnerability
       identification.
@@ -1648,12 +1893,14 @@ components:
       control_type: Cloud & AI Related
   - id: TVM-09
     class: control
+    title: Vulnerability Prioritization
     content: Use a risk-based method for effective prioritization of vulnerability
       remediation using an industry recognized framework.
     props:
       control_type: Cloud & AI Related
   - id: TVM-10
     class: control
+    title: Threat Response
     content: Use a risk-based method for the prioritization and mitigation of threats,
       leveraging an industry-recognized framework to guide threat decision-making
       and protection measures.
@@ -1661,18 +1908,21 @@ components:
       control_type: Cloud & AI Related
   - id: TVM-11
     class: control
+    title: Vulnerability Management Reporting
     content: Define and implement a process for tracking and reporting  vulnerability
       identification and remediation activities that includes stakeholder notification.
     props:
       control_type: Cloud & AI Related
   - id: TVM-12
     class: control
+    title: Vulnerability Management Metrics
     content: Establish, monitor and report metrics for vulnerability identification
       and remediation at defined intervals.
     props:
       control_type: Cloud & AI Related
   - id: TVM-13
     class: control
+    title: Guardrails
     content: Define and implement processes, procedures and technical measures to  apply
       guardrails to the AI system. Continuously evaluate guardrails for changes in
       regulatory requirements  and risk scenarios.
@@ -1680,9 +1930,11 @@ components:
       control_type: AI-Specific
 - id: UEM
   class: domain
+  title: Universal Endpoint Management
   components:
   - id: UEM-01
     class: control
+    title: Endpoint Devices Policy and Procedures
     content: Establish, document, approve, communicate, apply, evaluate and  maintain
       policies and procedures for all endpoints. Review and update the policies and
       procedures at least annually, or upon significant changes.
@@ -1690,6 +1942,7 @@ components:
       control_type: Cloud & AI Related
   - id: UEM-02
     class: control
+    title: Application and Service Approval
     content: Define, document, apply and evaluate a list of approved services, applications
       and sources of applications (stores) acceptable for use by  endpoints when accessing
       or storing organization-managed data.
@@ -1697,18 +1950,21 @@ components:
       control_type: Cloud & AI Related
   - id: UEM-03
     class: control
+    title: Compatibility
     content: Define and implement a process for the validation of the endpoint device's
       compatibility with operating systems and applications.
     props:
       control_type: Cloud & AI Related
   - id: UEM-04
     class: control
+    title: Endpoint Inventory
     content: Maintain an inventory of all endpoints used to store, access and process
       company data.
     props:
       control_type: Cloud & AI Related
   - id: UEM-05
     class: control
+    title: Endpoint Management
     content: Define, implement and evaluate processes, procedures and technical measures
       to enforce policies and controls for all endpoints permitted  to access systems
       and/or store, transmit, or process organizational  data.
@@ -1716,53 +1972,62 @@ components:
       control_type: Cloud & AI Related
   - id: UEM-06
     class: control
+    title: Automatic Lock Screen
     content: Configure all relevant interactive-use endpoints to require an automatic
       lock screen.
     props:
       control_type: Cloud & AI Related
   - id: UEM-07
     class: control
+    title: Operating Systems
     content: Manage changes to endpoint operating systems, patch levels, and/or applications
       through the company's change management processes.
     props:
       control_type: Cloud & AI Related
   - id: UEM-08
     class: control
+    title: Storage Encryption
     content: Protect information from unauthorized disclosure on managed  endpoint
       devices with storage encryption.
     props:
       control_type: Cloud & AI Related
   - id: UEM-09
     class: control
+    title: Anti-Malware Detection and Prevention
     content: Configure managed endpoints with anti-malware detection and prevention
       technology and services.
     props:
       control_type: Cloud & AI Related
   - id: UEM-10
     class: control
+    title: Software Firewall
     content: Configure managed endpoints with properly configured software firewalls.
     props:
       control_type: Cloud & AI Related
   - id: UEM-11
     class: control
+    title: Data Loss Prevention
     content: Configure managed endpoints with Data Loss Prevention (DLP) technologies
       and rules in accordance with a risk assessment.
     props:
       control_type: Cloud & AI Related
   - id: UEM-12
     class: control
+    title: Remote Locate
     content: Enable remote geo-location capabilities for all managed mobile endpoints,  according
       to all applicable laws and regulations.
     props:
       control_type: Cloud & AI Related
   - id: UEM-13
     class: control
+    title: Remote Wipe
     content: Define, implement and evaluate processes, procedures and technical measures
       to enable the deletion of company data remotely on managed endpoint devices.
     props:
       control_type: Cloud & AI Related
   - id: UEM-14
     class: control
+    title: Third-Party Endpoint Security Posture
     content: Define, implement and evaluate processes, procedures and technical and/or
       contractual measures to maintain proper security of third-party endpoints with
       access to organizational assets.

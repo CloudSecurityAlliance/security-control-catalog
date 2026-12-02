@@ -283,9 +283,9 @@ applicability:
     categories:
       - title: Cloud/AI Processing Infrastructure (PI)
         values:
-          - control: A&A-01
+          - control_id: A&A-01
             value: Shared across the supply chain
-          - control: A&A-03
+          - control_id: A&A-03
             value: Shared Cloud Service Provider-Model Provider (Shared CSP-MP)
           # ... one entry per control
   - dimension: architectural-relevance
@@ -294,9 +294,9 @@ applicability:
     categories:
       - title: Physical
         values:
-          - control: A&A-01
+          - control_id: A&A-01
             value: true
-          - control: AIS-01
+          - control_id: AIS-01
             value: false
           # ...
   - dimension: lifecycle-relevance
@@ -305,9 +305,9 @@ applicability:
     categories:
       - title: Preparation
         values:
-          - control: A&A-01
+          - control_id: A&A-01
             value: [Data collection, Data curation, Data storage]
-          - control: A&A-05
+          - control_id: A&A-05
             value: [N/A]
           # ...
       - title: Development
@@ -319,7 +319,7 @@ applicability:
     categories:
       - title: Model manipulation
         values:
-          - control: A&A-01
+          - control_id: A&A-01
             value: true
           # ...
 ```
@@ -345,8 +345,8 @@ Fields:
   anything today. This mirrors the `actors` vocabulary already proposed for `auditing_guidelines` below.
 - `categories` (required): a list of `{title, values}`. `title` is the row grouping within the dimension — a stack
   layer for `ownership`/`architectural-relevance`, a threat name for `threat-category`, a lifecycle phase for
-  `lifecycle-relevance`. `values` is a list of `{control, value}` pairs, one per control the dimension covers, where
-  `control` is a short component reference and `value`'s shape matches the dimension's `value_type`.
+  `lifecycle-relevance`. `values` is a list of `{control_id, value}` pairs, one per control the dimension covers, where
+  `control_id` is a short component reference and `value`'s shape matches the dimension's `value_type`.
 
 Note that `lifecycle-relevance` is structurally two levels deep: the outer `title` (e.g. "Preparation") is a lifecycle
 phase from `taxonomy.yaml`'s `Lifecycle` category, and each control's `value` is itself a list of the specific
@@ -366,6 +366,14 @@ assessment_questionnaire:
   name: AI Consensus Assessments Initiative Questionnaire
   acronym: AI-CAIQ
   version: 1.1.0
+  change_log:
+    $include: change-log.yaml
+  response_options:
+    answer: ['Yes', 'No', NA]
+    ssrm_ownership:
+      - Owned by CSP
+      - Shared CSP-MP
+      # ...
   questions:
     - id: A&A-01.1
       control_id: A&A-01
@@ -385,6 +393,11 @@ Fields:
   versioned `1.1.0`. Worth deciding explicitly whether the questionnaire is allowed its own independent version, or
   whether it should always inherit the parent catalog's `version` (in which case the field would be redundant and
   could be dropped).
+- `change_log` (optional): the questionnaire's own release history, in the same shape as the catalog-level
+  `change_log`.
+- `response_options` (optional): the values a respondent can pick when answering, keyed by response field. `answer`
+  lists the allowed answers (e.g. `Yes`/`No`/`NA`) and `ssrm_ownership` the allowed SSRM control-ownership values.
+  Each is a non-empty list of unique strings.
 - `questions` (required): a list of `{id, control_id, body}`.
   - `id`: currently a dotted short reference, `<control-id>.<n>` (e.g. `A&A-01.1`), unique within the questionnaire.
   - `control_id`: a short reference to the control this question assesses.

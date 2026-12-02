@@ -2,6 +2,25 @@
 name: AI Consensus Assessments Initiative Questionnaire
 acronym: AI-CAIQ
 version: 1.1.0
+change_log:
+  $include: change-log.yaml
+response_options:
+  answer:
+  - 'Yes'
+  - 'No'
+  - NA
+  ssrm_ownership:
+  - Owned by CSP
+  - Owned by MP
+  - Owned by OSP
+  - Owned by AP
+  - Owned by AIC
+  - Shared across the supply chain
+  - Shared CSP-MP
+  - Shared MP-OSP
+  - Shared OSP-AP
+  - Shared AP-AIC
+  - Not Determined
 questions:
 - id: A&A-01.1
   control_id: A&A-01

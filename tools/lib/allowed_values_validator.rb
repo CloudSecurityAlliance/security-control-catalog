@@ -82,11 +82,11 @@ class AllowedValuesValidator
         vals_loc = child_loc(child_loc(cats_loc, cat_i), 'values')
 
         (cat['values'] || []).each_with_index do |entry, entry_i|
-          ref = entry['control']
+          ref = entry['control_id']
           next unless ref
           next if @component_ids.include?(ref)
 
-          control_loc = child_loc(child_loc(vals_loc, entry_i), 'control') || child_loc(vals_loc, entry_i)
+          control_loc = child_loc(child_loc(vals_loc, entry_i), 'control_id') || child_loc(vals_loc, entry_i)
           log_with_chain(
             "Unknown control reference '#{ref}' in applicability dimension '#{dim['dimension']}'",
             control_loc
@@ -119,7 +119,7 @@ class AllowedValuesValidator
           if dim['value_type'] == 'boolean'
             unless v == true || v == false
               log_with_chain(
-                "Control '#{entry['control']}': value must be boolean but got '#{v}'" \
+                "Control '#{entry['control_id']}': value must be boolean but got '#{v}'" \
                 " for dimension '#{dim['dimension']}'",
                 val_loc
               )
@@ -129,7 +129,7 @@ class AllowedValuesValidator
             Array(dim['value_type'] == 'string[]' ? v : [v]).each do |s|
               next if dim['allowed_values'].include?(s.to_s)
               log_with_chain(
-                "Control '#{entry['control']}': invalid value '#{s}'" \
+                "Control '#{entry['control_id']}': invalid value '#{s}'" \
                 " for dimension '#{dim['dimension']}'" \
                 " (allowed: #{dim['allowed_values'].join(', ')})",
                 val_loc
