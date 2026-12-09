@@ -11,6 +11,7 @@ require 'catalog'
 require 'catalog_list'
 require 'reference_validator'
 require 'allowed_values_validator'
+require 'csa/structure_validator'
 
 RSpec.configure do |config|
   config.before(:each) do

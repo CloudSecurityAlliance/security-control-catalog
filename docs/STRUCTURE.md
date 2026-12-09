@@ -519,7 +519,7 @@ worth deciding where a catalog-wide change log should live: duplicated (with eac
 The `documentation` section represents an array of objects, each with a `label` and a `content`:
 
 - `label` (required): a unique string identifier describing the documentation element (e.g. `introduction`).
-- `content` (required): the corresponding documentation content, in Markdown.
+- `content` (required): the corresponding documentation content. May be a Markdown string, any other string, or arbitrary structured YAML.
 
 ```yaml
 documentation:
