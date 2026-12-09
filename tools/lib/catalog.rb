@@ -4,6 +4,7 @@ require_relative './yaml_include'
 require_relative './workflow'
 require_relative './allowed_values_validator'
 require_relative './reference_validator'
+require_relative './csa/structure_validator'
 require 'json_schemer'
 
 class Catalog
@@ -55,11 +56,14 @@ class Catalog
       validate_version &&
       validate_unique_ids &&
       validate_references &&
-      validate_allowed_values
+      validate_allowed_values &&
+      validate_csa_structure
   end
 
+  SCHEMA_PATH = File.expand_path('../../schema/catalog.schema.json', __dir__)
+
   def validate_schema
-    schema = JSON.parse(File.read("schema/catalog.schema.json"))
+    schema = JSON.parse(File.read(SCHEMA_PATH))
     errors = JSONSchemer.schema(schema).validate(self.content)
     errors.each do |error|
       path = YamlInclude.path_from_json_pointer(error['data_pointer'])
@@ -108,6 +112,11 @@ class Catalog
 
   def validate_allowed_values
     AllowedValuesValidator.new(content, locations, component_ids: component_ids).validate
+  end
+
+  def validate_csa_structure
+    return true unless organization == 'cloudsecurityalliance.org'
+    CSA::StructureValidator.new(self).validate
   end
 
   def component_ids

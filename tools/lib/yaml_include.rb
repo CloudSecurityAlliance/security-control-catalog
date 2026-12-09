@@ -202,8 +202,13 @@ module YamlInclude
       end
 
       rel_path = value_node.value
-      # target = current_file.dirname.join(rel_path).expand_path
-      target = current_file.dirname.join(rel_path)
+      # A leading / means "relative to the repository root" (the working
+      # directory from which the validator is run), not the filesystem root.
+      target = if rel_path.start_with?("/")
+        Pathname.new(rel_path.delete_prefix("/"))
+      else
+        current_file.dirname.join(rel_path)
+      end
       here = frame_for(current_file, value_node)
       new_frame_stack = frame_stack + [here]
       extension = target.extname.downcase

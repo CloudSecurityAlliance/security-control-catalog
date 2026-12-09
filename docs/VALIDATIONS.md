@@ -4,9 +4,9 @@ This document describes all the checks performed by `tools/catalog-validator.rb`
 when it validates the catalog files in this repository. Checks are listed in the
 order they run, grouped by what they are looking for.
 
-Each catalog file is validated on its own first (sections 1–6), and then all
+Each catalog file is validated on its own first (sections 1–7), and then all
 catalogs are validated together as a group to check cross-catalog relationships
-(section 7).
+(sections 8–9).
 
 ---
 
@@ -19,8 +19,11 @@ indentation, or an unclosed quote will cause this check to fail with the exact
 line number of the problem.
 
 **`$include` directives** — Catalog files can be split across multiple files
-using the special `$include` key. The tool resolves every include and reports
-an error if:
+using the special `$include` key. A relative path (e.g. `components/controls.yaml`)
+is resolved from the directory of the file containing the `$include`. A path
+starting with `/` (e.g. `/frameworks/shared/intro.md`) is resolved from the
+repository root (the directory the validator is run from), not from the
+filesystem root. The tool resolves every include and reports an error if:
 
 - An included file does not exist.
 - An included file has an unsupported extension (only `.yaml`, `.yml`, `.txt`,
@@ -52,6 +55,10 @@ schema (`schema/catalog.schema.json`).
 **Component fields** — Every component (control, domain, article, etc.) must
 have an `id` and a `class`. Extra fields that are not part of the schema are
 rejected.
+
+**Documentation entries** — Each entry in `documentation` must have a `label`.
+Its `content` may be a Markdown string, any other string (such as a file path
+to an image), or arbitrary structured YAML.
 
 **Mapping structure** — A mapping set must specify either a single target
 catalog (`target_resource`) or multiple target catalogs (`target_resources`),
@@ -142,11 +149,59 @@ exactly `true` or `false`. A string like `"yes"` or `"true"` is not accepted.
 `applicability` section (which maps controls to dimensions such as threat
 categories or deployment models). Boolean dimensions must get `true`/`false`,
 and string dimensions with a fixed vocabulary must use one of their declared
-values.
+values. In addition, every `control_id` listed in an applicability dimension
+must be an ID declared in `components`.
+
+> **Example error:** `Unknown control reference 'GHOST' in applicability
+> dimension 'ownership'`
 
 ---
 
-## 7. Cross-catalog mappings
+## 7. CSA catalog structure
+
+Catalogs published by the Cloud Security Alliance (those under a
+`cloudsecurityalliance.org` folder, such as the SCC and AICM) must also follow
+the CSA control-matrix layout. These checks are skipped for all other
+organizations.
+
+**Domains** — Every top-level component must have `class: domain`, an ID of
+one to four capital letters optionally joined by `&` (e.g. `AIS`, `A&A`), a
+non-blank `title`, and at least one control.
+
+**Controls** — Every component directly inside a domain must:
+
+- have `class: control`;
+- have an ID of the form `<DOMAIN>-<NN>` (e.g. `AIS-01`), where the prefix
+  matches the parent domain's ID;
+- be a leaf (no nested `components`);
+- have a non-blank `title` and a non-blank `content` (the control
+  specification).
+
+> **Example error:** `Control id 'DSP-03' prefix 'DSP' does not match parent
+> domain 'AIS'`
+
+**Assessment questionnaire** — If the catalog has an `assessment_questionnaire`:
+
+- each question ID must have the form `<CONTROL-ID>.<n>` (e.g. `AIS-01.1`);
+- the question's `control_id`, when given, must match the ID prefix;
+- the questions of each control must be numbered 1, 2, 3, … with no gaps or
+  duplicates.
+
+A control that has no questions produces a warning, not an error.
+
+> **Example error:** `Question 'AIS-01.3': expected number 2 for control
+> 'AIS-01', got 3 (gap or duplicate in question sequence)`
+
+**Documentation files** — When a `documentation` entry's `content` is a path
+to an image or PDF (`.png`, `.jpg`, `.jpeg`, `.gif`, `.svg`, `.pdf`), that
+file must exist, relative to the catalog's directory.
+
+> **Example error:** `Documentation 'diagram': file not found at
+> catalog/cloudsecurityalliance.org/scc/1.0/images/diagram.png`
+
+---
+
+## 8. Cross-catalog mappings
 
 After all catalogs are loaded, the tool checks every mapping that points to
 another catalog. This catches broken links between frameworks.
@@ -200,7 +255,7 @@ errors.
 
 ---
 
-## 8. Cross-catalog origins
+## 9. Cross-catalog origins
 
 Controls may carry an optional `origin` field — a list of path strings that
 record which controls in other frameworks a given control was derived from or

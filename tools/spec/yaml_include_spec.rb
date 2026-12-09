@@ -123,6 +123,15 @@ RSpec.describe YamlInclude do
         expect { YamlInclude.load_file_with_locations(path) }
           .to raise_error(YamlInclude::IncludeError, /unsupported/i)
       end
+
+      it 'resolves an absolute $include path relative to CWD, not the including file' do
+        write('shared/data.yaml', "shared: true\n")
+        write('sub/root.yaml', "included:\n  $include: /shared/data.yaml\n")
+        Dir.chdir(@dir) do
+          data, = YamlInclude.load_file_with_locations('sub/root.yaml')
+          expect(data['included']['shared']).to eq(true)
+        end
+      end
     end
   end
 

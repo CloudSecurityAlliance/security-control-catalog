@@ -409,8 +409,7 @@
           "description": "Unique string identifier for the documentation element (e.g. \"introduction\")."
         },
         "content": {
-          "type": "string",
-          "description": "Documentation content, in Markdown."
+          "description": "Documentation content. May be a Markdown string, any other string, or arbitrary structured YAML."
         }
       }
     },
